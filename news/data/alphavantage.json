@@ -922,6 +922,43 @@
             ]
         },
         {
+            "title": "Why Ethereum Is Sinking Today",
+            "url": "https://www.fool.com/investing/2025/08/18/why-ethereum-is-sinking-today/",
+            "time_published": "20250818T191745",
+            "authors": [
+                "Keith Noonan"
+            ],
+            "summary": "The crypto market is getting hit with sell-offs today, and Ethereum is participating in the pullback.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829836%2Fcopy-of-red-decline-stocks-down-bear.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.167523,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.640873",
+                    "ticker_sentiment_score": "0.316731",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "X-Bow Systems and U.S. Army Announce $13.9 Million Joint Investment for Next-Generation GMLRS Rocket Motor",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47194789/x-bow-systems-and-u-s-army-announce-13-9-million-joint-investment-for-next-generation-gmlrs-rocket",
             "time_published": "20250818T191400",
@@ -1619,6 +1656,49 @@
             ]
         },
         {
+            "title": "First Guaranty Bancshares  ( FGBI )  Reports Q2 Loss, Lags Revenue Estimates",
+            "url": "https://www.zacks.com/stock/news/2731175/first-guaranty-bancshares-fgbi-reports-q2-loss-lags-revenue-estimates",
+            "time_published": "20250818T184502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "First Guaranty Bancshares (FGBI) delivered earnings and revenue surprises of -205.00% and -1.63%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default229.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999981"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.125792,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FGBI",
+                    "relevance_score": "0.391923",
+                    "ticker_sentiment_score": "0.072538",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GNTY",
+                    "relevance_score": "0.330876",
+                    "ticker_sentiment_score": "0.063923",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Time for a Web3 reality check: Which altcoin sectors are really delivering?",
             "url": "https://cointelegraph.com/news/time-for-a-web3-reality-check-which-altcoin-sectors-are-really-delivering",
             "time_published": "20250818T184500",
@@ -1871,6 +1951,76 @@
             ]
         },
         {
+            "title": "Ampco-Pittsburgh Stock Down Following Weak Q2 Earnings",
+            "url": "https://www.zacks.com/stock/news/2731102/ampco-pittsburgh-stock-down-following-weak-q2-earnings",
+            "time_published": "20250818T183000",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "AP reports a second-quarter 2025 loss as restructuring costs and weaker mill roll demand weigh on results.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/charts/14/1755533620.png",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.875462"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.075711,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AP",
+                    "relevance_score": "0.155786",
+                    "ticker_sentiment_score": "0.00702",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "NeurAxis Stock Down Following Q2 Earnings Despite Revenue Growth",
+            "url": "https://www.zacks.com/stock/news/2731099/neuraxis-stock-down-following-q2-earnings-despite-revenue-growth",
+            "time_published": "20250818T182700",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "NRXS reports strong second-quarter 2025 revenue growth and lower losses, but gross margin compression remains a key concern.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/charts/d8/1755531159.png",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.996718"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.16816,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MASI",
+                    "relevance_score": "0.056674",
+                    "ticker_sentiment_score": "0.091002",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Why Is Carlsmed Stock Gaining Monday? - Carlsmed  ( NASDAQ:CARL ) ",
             "url": "https://www.benzinga.com/analyst-stock-ratings/initiation/25/08/47193717/carlsmeds-personalized-spine-implants-get-significant-reimbursement-advantage",
             "time_published": "20250818T182542",
@@ -1962,235 +2112,84 @@
             ]
         },
         {
-            "title": "In praise of complicated investing strategies",
-            "url": "https://www.economist.com/finance-and-economics/2025/08/18/in-praise-of-complicated-investing-strategies",
-            "time_published": "20250818T181205",
+            "title": "Stratus Posts Q2 Earnings on Home Sales, Boosts Buyback Plan",
+            "url": "https://www.zacks.com/stock/news/2731098/stratus-posts-q2-earnings-on-home-sales-boosts-buyback-plan",
+            "time_published": "20250818T182200",
             "authors": [
-                "The Economist"
+                "Zacks Equity Research"
             ],
-            "summary": "To understand markets, forget Occam's razor ...",
-            "banner_image": "https://www.economist.com/content-assets/images/20250823_FND001.jpg",
-            "source": "The Economist",
-            "category_within_source": "Finance",
-            "source_domain": "www.economist.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.167911,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Bitcoin, XRP Longs Get Rekt and Charts Flash Warning Signs: Analysis",
-            "url": "https://decrypt.co/335647/bitcoin-xrp-price-longs-rekt-charts-flash-warning-analysis",
-            "time_published": "20250818T181202",
-            "authors": [
-                "Jose Antonio Lanz"
-            ],
-            "summary": "Profit-taking dip or trend reversal? Sentiment on prediction markets remains bullish, but the charts are suggesting caution for the first time in a while.",
-            "banner_image": "https://img.decrypt.co/insecure/rs:fit:3840:0:0:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/BTCUSD_2025-08-18_12-38-26.png@webp",
-            "source": "Decrypt.co",
+            "summary": "STRS posts improved Q2 earnings on higher home sales and asset gains, expands its buyback program, and strengthens liquidity.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/charts/fa/1755534515.png",
+            "source": "Zacks Commentary",
             "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
+            "source_domain": "www.zacks.com",
             "topics": [
                 {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
+                    "topic": "Earnings",
+                    "relevance_score": "0.96136"
                 },
                 {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Economy - Macro",
-                    "relevance_score": "0.158519"
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
                 }
             ],
-            "overall_sentiment_score": 0.126249,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.241817",
-                    "ticker_sentiment_score": "0.062954",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.215654",
-                    "ticker_sentiment_score": "0.017852",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "WAREHOUSE TEAMSTERS AT UNFI WIN LUCRATIVE FIRST CONTRACT",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47193416/warehouse-teamsters-at-unfi-win-lucrative-first-contract",
-            "time_published": "20250818T180900",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "SARASOTA, Fla., Aug. 18, 2025 /PRNewswire/ -- More than 300 warehouse workers at United Natural Foods Inc. ( UNFI ) , represented by Teamsters Local 79, have overwhelmingly ratified a powerful five-year collective bargaining agreement.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.269863,
+            "overall_sentiment_score": 0.198956,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": [
                 {
-                    "ticker": "META",
-                    "relevance_score": "0.09439",
-                    "ticker_sentiment_score": "0.0",
+                    "ticker": "STRS",
+                    "relevance_score": "0.068502",
+                    "ticker_sentiment_score": "0.069459",
                     "ticker_sentiment_label": "Neutral"
                 },
                 {
-                    "ticker": "UNFI",
-                    "relevance_score": "0.764287",
-                    "ticker_sentiment_score": "0.51015",
-                    "ticker_sentiment_label": "Bullish"
+                    "ticker": "AWON",
+                    "relevance_score": "0.068502",
+                    "ticker_sentiment_score": "0.112521",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
         {
-            "title": "Mesa Laboratories Executes Previously-Announced Strategic Financing Plan - Mesa Laboratories  ( NASDAQ:MLAB ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47193186/mesa-laboratories-executes-previously-announced-strategic-financing-plan",
-            "time_published": "20250818T180156",
+            "title": "Sypris Incurs Loss in Q2 Due to Tariffs, Secures Major Defense Contracts",
+            "url": "https://www.zacks.com/stock/news/2731068/sypris-incurs-loss-in-q2-due-to-tariffs-secures-major-defense-contracts",
+            "time_published": "20250818T181800",
             "authors": [
-                "Globe Newswire"
+                "Zacks Equity Research"
             ],
-            "summary": "LAKEWOOD, Colo., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Mesa Laboratories, Inc. MLAB ( we, us, our, \"Mesa\" or the \"Company\" ) today announced that it has executed on its previously-announced financial strategy, repaying $97.5 million aggregate principal of the Company's 1.375% Convertible Senior ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
+            "summary": "SYPR incurs a net loss per share and year-over-year revenue decline in Q2, but strong defense and energy orders lift backlog and support long-term growth prospects.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/charts/6d/1755534260.png",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
             "topics": [
                 {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
+                    "topic": "Earnings",
+                    "relevance_score": "0.972476"
                 },
                 {
                     "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.858979"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.17165,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MLAB",
-                    "relevance_score": "0.147216",
-                    "ticker_sentiment_score": "0.160859",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "IBM Options Trading: A Deep Dive into Market Sentiment - IBM  ( NYSE:IBM ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47193179/ibm-options-trading-a-deep-dive-into-market-sentiment",
-            "time_published": "20250818T180153",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Financial giants have made a conspicuous bullish move on IBM. Our analysis of options history for IBM IBM revealed 22 unusual trades. Delving into the details, we found 40% of traders were bullish, while 18% showed bearish tendencies.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.99393"
-                }
-            ],
-            "overall_sentiment_score": 0.207601,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IBM",
-                    "relevance_score": "0.741116",
-                    "ticker_sentiment_score": "0.269771",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "A Closer Look at Walmart's Options Market Dynamics - Walmart  ( NYSE:WMT ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47193172/a-closer-look-at-walmarts-options-market-dynamics",
-            "time_published": "20250818T180144",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Deep-pocketed investors have adopted a bearish approach towards Walmart WMT, and it's something market players shouldn't ignore. Our tracking of public options records at Benzinga unveiled this significant move today.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Retail & Wholesale",
                     "relevance_score": "0.5"
                 },
                 {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980922"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
+                    "topic": "Manufacturing",
                     "relevance_score": "0.5"
                 }
             ],
-            "overall_sentiment_score": 0.227955,
-            "overall_sentiment_label": "Somewhat-Bullish",
+            "overall_sentiment_score": 0.070466,
+            "overall_sentiment_label": "Neutral",
             "ticker_sentiment": [
                 {
-                    "ticker": "EVR",
-                    "relevance_score": "0.052918",
-                    "ticker_sentiment_score": "0.074841",
+                    "ticker": "CVGI",
+                    "relevance_score": "0.115787",
+                    "ticker_sentiment_score": "0.016384",
                     "ticker_sentiment_label": "Neutral"
                 },
                 {
-                    "ticker": "WMT",
-                    "relevance_score": "0.71174",
-                    "ticker_sentiment_score": "0.350625",
-                    "ticker_sentiment_label": "Bullish"
+                    "ticker": "SYPR",
+                    "relevance_score": "0.058047",
+                    "ticker_sentiment_score": "-0.015012",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         }
