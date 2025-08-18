@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "de6b34f2-5df3-47f6-a147-1c249ee6cb9b",
+            "title": "Greeks.Live：以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力",
+            "description": "PANews 8月18日消息，Greeks.Live中文社区简报显示，以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力，预计价格或下跌5%-7%。\n此外，社区建议在价格波动较小时设置对冲策略，但需注意频繁操作带来的风险。期权交易方面，当前以太坊波动率较高，建议在4000美元附近卖出看跌期权，同时搭配其他策略应对可能的单边行情。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/de6b34f2-5df3-47f6-a147-1c249ee6cb9b.html",
+            "pub_date": "2025-08-18 23:03:30",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c",
             "title": "某巨鲸在Hyperliquid存入400万美元USDC，并以3倍杠杆做空HYPE",
             "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸在Hyperliquid平台存入400万美元USDC，并以3倍杠杆做空HYPE。同时，该地址还设置了一笔价值250万美元的TWAP订单，用于现货市场购买HYPE。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，美国精品咖啡连锁企业Reborn Coffee宣布启动战略评估，探索将受监管的数字资产纳入财务管理及零售运营。公司计划通过区块链技术提升财务效率并多元化资本储备，同时推进全球扩张计划。CEO Jay Kim表示，此举旨在确保资本战略与市场创新同步，保护股东价值。公司强调目前仅处于探索阶段，尚未达成任何关于数字资产的协议，所有未来决策将遵守SEC法规并获董事会批准。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/a311db81-5756-43a0-bb12-77d0faa09e2b.html",
             "pub_date": "2025-08-18 20:41:02",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "4b4ce803-411f-4bd5-8dc7-429ddd8ad90d",
-            "title": "ETHZilla股票代码由“ATNF”变更为“ETHZ”，累计持有94,675枚ETH",
-            "description": "PANews 8月18日消息，纳斯达克上市公司ETHZilla Corporation宣布正式更名并启动以太坊资产管理战略，股票代码由“ATNF”变更为“ETHZ”，于2025年8月18日开始在纳斯达克交易。\n公司已累计持有94,675枚ETH，平均购入价为3,902.20美元，总价值约4.19亿美元，同时持有约1.87亿美元现金等价物。\nETHZilla通过成功的私募和可转债融资共筹集5.65亿美元，吸引了包括Polychain Capital、Electric Capital等60多家机构及知名加密投资者参与。公司计划通过差异化链上收益生成方案优化ETH管理，目标成为公募市场以太坊资产管理的标杆。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/4b4ce803-411f-4bd5-8dc7-429ddd8ad90d.html",
-            "pub_date": "2025-08-18 20:33:22",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
