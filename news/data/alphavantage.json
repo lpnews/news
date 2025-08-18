@@ -4,6 +4,1604 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Sports Analytics Market Surges to $4.75 billion by 2030 - Dominated by IBM  ( US ) , SAS Institute  ( US ) , SAP  ( Germany ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184500/sports-analytics-market-surges-to-4-75-billion-by-2030-dominated-by-ibm-us-sas-institute-us-sap-ge",
+            "time_published": "20250818T133000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Delray Beach, FL, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- According to MarketsandMarkets\u2122, the Sports Analytics Market is projected to grow from USD 2.29 billion in 2025 to USD 4.75 billion by 2030, at a CAGR of 15.7% during the forecast period. Increasing reliance on advanced analytics to ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.538269"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.478156,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ZBRA",
+                    "relevance_score": "0.04406",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "iQor Appoints Natalie Beckerman as EVP and Chief Business Officer",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184502/iqor-appoints-natalie-beckerman-as-evp-and-chief-business-officer",
+            "time_published": "20250818T133000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "FT. LAUDERDALE, Fla., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- iQor CXBPO\u2122, a global leader in full-lifecycle customer experience business process outsourcing ( BPO ) , today announced the appointment of Natalie Beckerman as Executive Vice President and Chief Business Officer.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.451088,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Aon Announces Strategic Investment in eMed to Scale GLP-1 Population Health Platform - Aon  ( NYSE:AON ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47184507/aon-announces-strategic-investment-in-emed-to-scale-glp-1-population-health-platform",
+            "time_published": "20250818T133000",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "Strategic investment is accelerating the transformation of employer-focused obesity solutions to boost adherence, retention and deliver breakthrough health outcomes with cost savings",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.459462"
+                }
+            ],
+            "overall_sentiment_score": 0.382967,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AON",
+                    "relevance_score": "0.532696",
+                    "ticker_sentiment_score": "0.477049",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.052685",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "This Occidental Petroleum Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday - Alta Equipment Group  ( NYSE:ALTG ) , Comstock  ( AMEX:LODE ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/25/08/47184336/this-occidental-petroleum-analyst-is-no-longer-bullish-here-are-top-5-downgrades",
+            "time_published": "20250818T132827",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "Top Wall Street analysts changed their outlook on these top names. For a complete view of all analyst rating changes, including upgrades, downgrades and initiations, please see our analyst ratings page.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Milan--Italy---November-1--2017-Occident.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.990999"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.191317,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.348103",
+                    "ticker_sentiment_score": "0.089259",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NNE",
+                    "relevance_score": "0.264897",
+                    "ticker_sentiment_score": "0.006004",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ALTG-P-A",
+                    "relevance_score": "0.178459",
+                    "ticker_sentiment_score": "0.090866",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.178459",
+                    "ticker_sentiment_score": "0.008793",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NOG",
+                    "relevance_score": "0.178459",
+                    "ticker_sentiment_score": "0.026166",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:NANO",
+                    "relevance_score": "0.178459",
+                    "ticker_sentiment_score": "0.004407",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Gabelli Funds to Host 31st Annual Aerospace & Defense Symposium at The Harvard Club, New York City Thursday, September 4, 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135081/0/en/Gabelli-Funds-to-Host-31st-Annual-Aerospace-Defense-Symposium-at-The-Harvard-Club-New-York-City-Thursday-September-4-2025.html",
+            "time_published": "20250818T132800",
+            "authors": [
+                "Gabelli Funds"
+            ],
+            "summary": "GREENWICH, Conn., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Gabelli Funds, LLC, is hosting our annual Aerospace & Defense Symposium at The Harvard Club in New York City on September 4th. The conference will draw top executives from more than ten companies, with a focus on the themes of strong demand ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/4f7831a5-9812-4d17-bc04-051f44ace3b1",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.293957,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Performance Shipping Inc. Secures Time Charter Contract for M/T P. Aliki at US$30,000 Per Day - Performance Shipping  ( NASDAQ:PSHG ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184332/performance-shipping-inc-secures-time-charter-contract-for-mt-p-aliki-at-us-30-000-per-day",
+            "time_published": "20250818T132754",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "ATHENS, Greece, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Performance Shipping Inc. PSHG ( \"we\" or the \"Company\" ) , a global shipping company specializing in the ownership of tanker vessels, today announced that it has entered into a time charter contract with Pakistan National Shipping Corporation ( ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                }
+            ],
+            "overall_sentiment_score": 0.026549,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PSHG",
+                    "relevance_score": "0.144853",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.048523",
+                    "ticker_sentiment_score": "0.035825",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Performance Shipping Inc. Secures Time Charter Contract for M/T P. Aliki at US$30,000 Per Day",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135080/14069/en/Performance-Shipping-Inc-Secures-Time-Charter-Contract-for-M-T-P-Aliki-at-US-30-000-Per-Day.html",
+            "time_published": "20250818T132700",
+            "authors": [
+                "Performance Shipping Inc."
+            ],
+            "summary": "ATHENS, Greece, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Performance Shipping Inc. ( NASDAQ: PSHG ) ( \"we\" or the \"Company\" ) , a global shipping company specializing in the ownership of tanker vessels, today announced that it has entered into a time charter contract with Pakistan National Shipping ...",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": 0.021755,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PSHG",
+                    "relevance_score": "0.149346",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.050044",
+                    "ticker_sentiment_score": "0.035889",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "First Patient Enrolled in Merit Medical's WRAPSODY  ( WRAP )  North America Registry",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135077/8028/en/First-Patient-Enrolled-in-Merit-Medical-s-WRAPSODY-WRAP-North-America-Registry.html",
+            "time_published": "20250818T132500",
+            "authors": [
+                "Merit Medical Systems",
+                "Inc."
+            ],
+            "summary": "SOUTH JORDAN, Utah, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Merit Medical Systems, Inc. ( NASDAQ: MMSI ) , a global leader of healthcare technology, announced today the successful enrollment of the first patient in the WRAP North America registry.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/19958d8f-47a4-44f3-a780-247335a68768",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.265818,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MMSI",
+                    "relevance_score": "0.175539",
+                    "ticker_sentiment_score": "0.186986",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Primega Group Acquires China Wangmao Liquor Industry Group to Enter the Premium Baijiu Market and Drive Diversified Growth - Primega Group Holdings  ( NASDAQ:ZDAI ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184306/primega-group-acquires-china-wangmao-liquor-industry-group-to-enter-the-premium-baijiu-market-and-",
+            "time_published": "20250818T132500",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "HONG KONG, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Primega Group ZDAI has officially announced the signing of a memorandum of understanding with China Wangmao Liquor Industry Group Co. Limited, planning to acquire the company through an equity purchase.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Mergers",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.383427,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ZDAI",
+                    "relevance_score": "0.586747",
+                    "ticker_sentiment_score": "0.591475",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Primega Group Acquires China Wangmao Liquor Industry Group to Enter the Premium Baijiu Market and Drive Diversified Growth",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135076/0/en/Primega-Group-Acquires-China-Wangmao-Liquor-Industry-Group-to-Enter-the-Premium-Baijiu-Market-and-Drive-Diversified-Growth.html",
+            "time_published": "20250818T132500",
+            "authors": [
+                "Primega Group Holdings Limited"
+            ],
+            "summary": "Primega acquires China Wangmao to enter premium Baijiu market, driving diversification and innovation.",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.391827,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ZDAI",
+                    "relevance_score": "0.613172",
+                    "ticker_sentiment_score": "0.608655",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wrap Technologies Secures $4.5M in Private Placement to Accelerate Emerging Counter-Drone Technologies and Dual-Use Go-to-Market Strategy - Wrap Technologies  ( NASDAQ:WRAP ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184304/wrap-technologies-secures-4-5m-in-private-placement-to-accelerate-emerging-counter-drone-technolog",
+            "time_published": "20250818T132452",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Accelerates Counter-UAS Fielding: Proceeds are expected to advance Wrap's recently announced Wrap-Merlin and Wrap-PANDA programs, which repurpose existing BolaWrap\u00ae 150 inventory into new counter-drone capabilities, enabling rapid progression from development to field application.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999691"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.246243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WRAP",
+                    "relevance_score": "0.139104",
+                    "ticker_sentiment_score": "0.192706",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Wrap Technologies Secures $4.5M in Private Placement to Accelerate Emerging Counter-Drone Technologies and Dual-Use Go-to-Market Strategy",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135078/0/en/Wrap-Technologies-Secures-4-5M-in-Private-Placement-to-Accelerate-Emerging-Counter-Drone-Technologies-and-Dual-Use-Go-to-Market-Strategy.html",
+            "time_published": "20250818T132400",
+            "authors": [
+                "Inc.",
+                "Wrap Technologies"
+            ],
+            "summary": "\u2022 Accelerates Counter-UAS Fielding: Proceeds are expected to advance Wrap's recently announced Wrap-Merlin and Wrap-PANDA programs, which repurpose existing BolaWrap\u00ae 150 inventory into new counter-drone capabilities, enabling rapid progression from development to field application. \u2022 Dual-Use ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/4bb925f9-68c4-4202-b586-7437078944f3",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.997874"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.253456,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WRAP",
+                    "relevance_score": "0.136113",
+                    "ticker_sentiment_score": "0.198035",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SaverOne Broadens its Relationship with Cemex: An Additional European Cemex Division Deploys SaverOne's Driver Distraction Prevention System",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135073/0/en/SaverOne-Broadens-its-Relationship-with-Cemex-An-Additional-European-Cemex-Division-Deploys-SaverOne-s-Driver-Distraction-Prevention-System.html",
+            "time_published": "20250818T132300",
+            "authors": [
+                "SaverOne 2014 Ltd."
+            ],
+            "summary": "Marks Continued Growth in SaverOne's Global Footprint and Further Expansion Within Cemex's Operations ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/d7f7459d-cd0f-4dac-bde4-7a1b6cd73884",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": 0.237395,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SVRE",
+                    "relevance_score": "0.101869",
+                    "ticker_sentiment_score": "0.140485",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "European Commission Grants Approval of OGSIVEO\u00ae  ( nirogacestat )  for the Treatment of Adults with Desmoid Tumors",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135074/0/en/European-Commission-Grants-Approval-of-OGSIVEO-nirogacestat-for-the-Treatment-of-Adults-with-Desmoid-Tumors.html",
+            "time_published": "20250818T132300",
+            "authors": [
+                "Inc.",
+                "SpringWorks Therapeutics"
+            ],
+            "summary": "OGSIVEO is the first and only therapy to receive marketing authorization in the EU for the treatment of desmoid tumors OGSIVEO is the first and only therapy to receive marketing authorization in the EU for the treatment of desmoid tumors ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/89f6acc3-0fc3-4af1-84a4-f5b95d218eb8",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.076649,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.017535",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.017535",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SWTX",
+                    "relevance_score": "0.035061",
+                    "ticker_sentiment_score": "0.117094",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Havila Kystruten AS: Invitation to Q2 2025 Earnings Call Presentation",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135072/0/en/Havila-Kystruten-AS-Invitation-to-Q2-2025-Earnings-Call-Presentation.html",
+            "time_published": "20250818T132200",
+            "authors": [
+                "Havila Kystruten AS"
+            ],
+            "summary": "Havila Kystruten AS will publish its Q2 2025 financial report on Thursday, August 28, 2025.",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.060769,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Why Is TeraWulf Stock Falling Monday? - TeraWulf  ( NASDAQ:WULF ) ",
+            "url": "https://www.benzinga.com/markets/offerings/25/08/47184263/terawulf-launches-400-million-convertible-notes-offering-to-fund-data-center-expansion",
+            "time_published": "20250818T132043",
+            "authors": [
+                "Anusuya Lahiri"
+            ],
+            "summary": "TeraWulf launches $400M convertible notes offering to fund capped calls, expand data centers & for corporate use. Google backs $1.4B for Fluidstack's CB-5 at Lake Mariner, boosting capacity to 360 MW and raising its stake in TeraWulf.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/AI3d-Graphics-Concept-Big-Data-Center-Fe.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.990999"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.196591,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WULF",
+                    "relevance_score": "0.843611",
+                    "ticker_sentiment_score": "0.305912",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.306198",
+                    "ticker_sentiment_score": "0.347937",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AEHL Signs Strategic Agreement with BitGo to Advance Bitcoin Acquisition and Security",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135071/0/en/AEHL-Signs-Strategic-Agreement-with-BitGo-to-Advance-Bitcoin-Acquisition-and-Security.html",
+            "time_published": "20250818T132000",
+            "authors": [
+                "Antelope Enterprise Holdings Limited"
+            ],
+            "summary": "New York, NY, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Antelope Enterprise Holdings Limited ( NASDAQ: AEHL, or the \"Company\" ) , today announced that its Bitcoin strategy has officially entered the second phase with the Company signing a formal cooperation agreement with BitGo, a global leader in ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/6a1bb323-a607-4697-ae81-8e2a87496a92",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.714479"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.24425,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AEHL",
+                    "relevance_score": "0.381625",
+                    "ticker_sentiment_score": "0.258622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.260189",
+                    "ticker_sentiment_score": "0.179702",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "\"OUT OF BOUNDS,\" #WERIDETOGETHER'S NEWEST PSA SERIES SHINES LIGHT ON THE EXPERIENCES OF VICTIMS OF SEXUAL ABUSE",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47184228/out-of-bounds-weridetogethers-newest-psa-series-shines-light-on-the-experiences-of-victims-of-sexu",
+            "time_published": "20250818T131700",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "Series features four hard-hitting PSAs and four long-form roundtable discussions featuring leading experts in abuse prevention; topics explore key facets of the victim experience, providing insight, language, and metaphor into \"what it's like\" for victims of sexual abuse or misconduct.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.110897,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:SOC",
+                    "relevance_score": "0.131284",
+                    "ticker_sentiment_score": "0.160341",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Metaplanet's Bitcoin Treasury Swells to 18,888 BTC With Fresh Buy",
+            "url": "https://decrypt.co/335603/metaplanets-bitcoin-treasury-swells-to-18888-btc-with-fresh-buy",
+            "time_published": "20250818T131603",
+            "authors": [
+                "Vince Dioquino"
+            ],
+            "summary": "The Japanese firm's latest buy puts its holdings at almost 63% of its Bitcoin acquisition goal for this year.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-26-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.503496"
+                }
+            ],
+            "overall_sentiment_score": -0.071645,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.803749",
+                    "ticker_sentiment_score": "-0.060816",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Autonomix Medical, Inc. to Participate in Virtual Investor Webinar Hosted by Ladenburg Thalmann & Co. Inc.",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135070/0/en/Autonomix-Medical-Inc-to-Participate-in-Virtual-Investor-Webinar-Hosted-by-Ladenburg-Thalmann-Co-Inc.html",
+            "time_published": "20250818T131500",
+            "authors": [
+                "Inc.",
+                "Autonomix Medical"
+            ],
+            "summary": "Live video webcast on Thursday, August 21st at 1:00 PM ET ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/8b0ba1bc-43b1-4445-b895-712da30f7df8",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.048421,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMIX",
+                    "relevance_score": "0.246582",
+                    "ticker_sentiment_score": "0.0857",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.124809",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "24/7 concierge: Zoom's agentic AI and virtual agent now extends to Zoom Phone, helping businesses capture more calls and opportunities - Zoom Communications  ( NASDAQ:ZM ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184184/247-concierge-zooms-agentic-ai-and-virtual-agent-now-extends-to-zoom-phone-helping-businesses-capt",
+            "time_published": "20250818T131316",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Zoom Virtual Agent expands to Zoom Phone, enabling a new concierge use case that delivers personalized support with agentic concierge capabilities to automate routine calls and streamline frontline service across departments",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.374075,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ZM",
+                    "relevance_score": "0.868151",
+                    "ticker_sentiment_score": "0.620555",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "24/7 concierge: Zoom's agentic AI and virtual agent now extends to Zoom Phone, helping businesses capture more calls and opportunities",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135069/0/en/24-7-concierge-Zoom-s-agentic-AI-and-virtual-agent-now-extends-to-Zoom-Phone-helping-businesses-capture-more-calls-and-opportunities.html",
+            "time_published": "20250818T131300",
+            "authors": [
+                "Zoom Video Communications",
+                "Inc."
+            ],
+            "summary": "Today, Zoom announced a new concierge use case for Zoom Virtual Agent, now integrated with Zoom Phone.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/1a5e6f52-9a8e-432b-84cc-7dfb0e6623e2",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.382417,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ZM",
+                    "relevance_score": "0.807885",
+                    "ticker_sentiment_score": "0.614044",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Versant to rename MSNBC, drop famed peacock logos in Comcast separation",
+            "url": "https://www.cnbc.com/2025/08/18/comcast-versant-rename-msnbc-peacock-logos.html",
+            "time_published": "20250818T131138",
+            "authors": [],
+            "summary": "They're the first real public-facing changes in Versant's upcoming separation from Comcast's NBCUniversal.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Business",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.048734,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.080188",
+                    "ticker_sentiment_score": "-0.036539",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CCZ",
+                    "relevance_score": "0.731871",
+                    "ticker_sentiment_score": "0.019098",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "European Commission Grants Approval of OGSIVEO\u00ae  ( nirogacestat )  for the Treatment of Adults with Desmoid Tumors",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184143/european-commission-grants-approval-of-ogsiveo-nirogacestat-for-the-treatment-of-adults-with-desmo",
+            "time_published": "20250818T131052",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "STAMFORD, Conn., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- SpringWorks Therapeutics, Inc., a healthcare company of Merck KGaA, Darmstadt, Germany, announced today that the European Commission ( EC ) granted marketing authorization for OGSIVEO\u00ae ( nirogacestat ) , an oral gamma secretase inhibitor, as ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.084303,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.02214",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.02214",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SWTX",
+                    "relevance_score": "0.08839",
+                    "ticker_sentiment_score": "0.081217",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Wall Street's Most Accurate Analysts Spotlight On 3 Financial Stocks Delivering High-Dividend Yields - Arbor Realty Trust  ( NYSE:ABR ) , Chimera Investment  ( NYSE:CIM ) ",
+            "url": "https://www.benzinga.com/trading-ideas/dividends/25/08/47184100/wall-streets-most-accurate-analysts-spotlight-on-3-financial-stocks-delivering-high-divid",
+            "time_published": "20250818T131005",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "During times of turbulence and uncertainty in the markets, many investors turn to dividend-yielding stocks. These are often companies that have high free cash flows and reward shareholders with a high dividend payout.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Dividend-Growth.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.87644"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.115112,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ABR",
+                    "relevance_score": "0.150592",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "0IJU",
+                    "relevance_score": "0.075635",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.075635",
+                    "ticker_sentiment_score": "-0.070676",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CIM",
+                    "relevance_score": "0.150592",
+                    "ticker_sentiment_score": "-0.182194",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "WU",
+                    "relevance_score": "0.150592",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IMXI",
+                    "relevance_score": "0.075635",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "European Commission Grants Approval of OGSIVEO\u00ae  ( nirogacestat )  for the Treatment of Adults with Desmoid Tumors",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135068/0/en/European-Commission-Grants-Approval-of-OGSIVEO-nirogacestat-for-the-Treatment-of-Adults-with-Desmoid-Tumors.html",
+            "time_published": "20250818T131000",
+            "authors": [
+                "Inc.",
+                "SpringWorks Therapeutics"
+            ],
+            "summary": "OGSIVEO is the first and only therapy to receive marketing authorization in the EU for the treatment of desmoid tumors OGSIVEO is the first and only therapy to receive marketing authorization in the EU for the treatment of desmoid tumors ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/89f6acc3-0fc3-4af1-84a4-f5b95d218eb8",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.074689,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.018684",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.018684",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SWTX",
+                    "relevance_score": "0.074634",
+                    "ticker_sentiment_score": "0.084199",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "This Synaptics Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Monday - Carlsmed  ( NASDAQ:CARL ) , Live Nation Entertainment  ( NYSE:LYV ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/initiation/25/08/47184090/this-synaptics-analyst-begins-coverage-on-a-bullish-note-here-are-top-5-initiati",
+            "time_published": "20250818T130945",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "Top Wall Street analysts changed their outlook on these top names. For a complete view of all analyst rating changes, including upgrades, downgrades and initiations, please see our analyst ratings page. MoffettNathanson analyst Robert Fishman initiated coverage on Live Nation Entertainment, Inc.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Crypto-Trader-Investor-Broker-Using-Smar_0.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.178784,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.142565",
+                    "ticker_sentiment_score": "-0.010172",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HSEEF",
+                    "relevance_score": "0.142565",
+                    "ticker_sentiment_score": "0.172839",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CARL",
+                    "relevance_score": "0.410059",
+                    "ticker_sentiment_score": "-0.022405",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NIQ",
+                    "relevance_score": "0.410059",
+                    "ticker_sentiment_score": "0.167691",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LYV",
+                    "relevance_score": "0.410059",
+                    "ticker_sentiment_score": "0.167691",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MH",
+                    "relevance_score": "0.410059",
+                    "ticker_sentiment_score": "0.36715",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "SYNA",
+                    "relevance_score": "0.52759",
+                    "ticker_sentiment_score": "0.121388",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Another solo Bitcoin miner hits jackpot with $371,000 block reward",
+            "url": "https://cointelegraph.com/news/solo-bitcoin-miner-371k-block-reward-august-2025",
+            "time_published": "20250818T130807",
+            "authors": [
+                "Ezra Reguerra"
+            ],
+            "summary": "ASICKey executive Samuel Li said that solo Bitcoin miners have a one in 650,000 chance of solving a block every 10 minutes with one petahash of hashpower.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bd32-4c08-7ac2-a2da-a204c3aa0849",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [],
+            "overall_sentiment_score": 0.068657,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.745397",
+                    "ticker_sentiment_score": "-0.099023",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "What's Going On With Pentair Stock Monday? - Pentair  ( NYSE:PNR ) ",
+            "url": "https://www.benzinga.com/m-a/25/08/47184043/pentairs-hydra-stop-purchase-to-support-sustainable-water-flow-in-growing-cities",
+            "time_published": "20250818T130715",
+            "authors": [
+                "Akanksha Bakshi"
+            ],
+            "summary": "Pentair to acquire Hydra-Stop for $290 million, with closing expected by late 2025. Hydra-Stop projects $50 million in 2025 revenue with profit margins close to 30%. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, Morgan Stanley, and ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Business-Handshake-For-Teamwork-Of-Busin.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Mergers",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                }
+            ],
+            "overall_sentiment_score": 0.227676,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.110462",
+                    "ticker_sentiment_score": "0.161622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.110462",
+                    "ticker_sentiment_score": "0.240363",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PNR",
+                    "relevance_score": "0.733479",
+                    "ticker_sentiment_score": "0.211532",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.110462",
+                    "ticker_sentiment_score": "0.161622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Transactions in connection with share buyback programme",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135067/0/en/Transactions-in-connection-with-share-buyback-programme.html",
+            "time_published": "20250818T130700",
+            "authors": [
+                "Pandora A/S"
+            ],
+            "summary": "On 5 February 2025, Pandora announced a new share buyback programme, cf. Company announcement no. 923. The share buyback programme is executed in accordance with Regulation ( EU ) No 596/2014 of the European Parliament and of the Council of 16 April 2014 on market abuse ( market abuse regulation ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/d0b383fd-1706-44d9-b97c-638bcdc4f635",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.238255,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Plotly's Product Innovation and Customer Adoption Position Company for Strong Second Half of 2025",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47184012/plotlys-product-innovation-and-customer-adoption-position-company-for-strong-second-half-of-2025",
+            "time_published": "20250818T130500",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "MONTREAL, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Plotly, the leading provider of AI-native data apps, today announced continued strong momentum across all areas of the business during the first half of 2025.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.297036,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "2 Stocks Under $5 to Buy in August",
+            "url": "https://www.fool.com/investing/2025/08/18/2-stocks-under-5-to-buy-in-august/",
+            "time_published": "20250818T130300",
+            "authors": [
+                "Matt Frankel"
+            ],
+            "summary": "Many stocks under $5 per share aren't worth a second glance. But these two could be exceptions.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829231%2Ffamily-watching-movies-streaming-2024.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.18377,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NXDR",
+                    "relevance_score": "0.285526",
+                    "ticker_sentiment_score": "0.212323",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FUBO",
+                    "relevance_score": "0.391486",
+                    "ticker_sentiment_score": "0.227699",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "This CVS Health Analyst Turns Bullish; Here Are Top 5 Upgrades For Monday - CVS Health  ( NYSE:CVS ) , Cogent Comms Hldgs  ( NASDAQ:CCOI ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/25/08/47183958/this-cvs-health-analyst-turns-bullish-here-are-top-5-upgrades-for-monday",
+            "time_published": "20250818T130209",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "Top Wall Street analysts changed their outlook on these top names. For a complete view of all analyst rating changes, including upgrades, downgrades and initiations, please see our analyst ratings page. Keybanc analyst Justin Patterson upgraded Duolingo, Inc.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Chandler--Arizona---April-08-2023cvs-Hea.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.990999"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.25"
+                }
+            ],
+            "overall_sentiment_score": 0.31541,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CVS",
+                    "relevance_score": "0.359447",
+                    "ticker_sentiment_score": "0.37172",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "RUN",
+                    "relevance_score": "0.273807",
+                    "ticker_sentiment_score": "0.473531",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TTAN",
+                    "relevance_score": "0.273807",
+                    "ticker_sentiment_score": "0.267347",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CCOI",
+                    "relevance_score": "0.184598",
+                    "ticker_sentiment_score": "0.116167",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.092927",
+                    "ticker_sentiment_score": "0.081349",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DUOL",
+                    "relevance_score": "0.273807",
+                    "ticker_sentiment_score": "0.153294",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "6 Undervalued Semiconductor And Software Stocks Flashing Strong Value Signals - IPG Photonics  ( NASDAQ:IPGP ) , inTest  ( AMEX:INTT ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47183929/6-undervalued-semiconductor-and-software-stocks-flashing-strong-value-signals",
+            "time_published": "20250818T130107",
+            "authors": [
+                "Rishabh Mishra"
+            ],
+            "summary": "While many investors chase high-growth stories, others hunt for value, seeking quality companies trading at a discount. For those investors, identifying potentially undervalued stocks is key. Here's a look at some software and semiconductor stocks that are flashing strong signals on value metrics.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Hinton-Compares-AI-Control.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999612"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.279186,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.04882",
+                    "ticker_sentiment_score": "0.084013",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SSTK",
+                    "relevance_score": "0.04882",
+                    "ticker_sentiment_score": "0.332414",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SYNA",
+                    "relevance_score": "0.14573",
+                    "ticker_sentiment_score": "-0.01307",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Morning Minute: Wall Street Loads Up on Bitcoin",
+            "url": "https://decrypt.co/335598/morning-minute-wall-street-loads-up-on-bitcoin",
+            "time_published": "20250818T130104",
+            "authors": [
+                "Tyler Warner"
+            ],
+            "summary": "Institutions are buying up Bitcoin, but the average fund manager is barely allocated to crypto. What does it mean?",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-town-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                }
+            ],
+            "overall_sentiment_score": 0.11544,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.038969",
+                    "ticker_sentiment_score": "0.080782",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.038969",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.077845",
+                    "ticker_sentiment_score": "0.125205",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.038969",
+                    "ticker_sentiment_score": "0.256391",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.116536",
+                    "ticker_sentiment_score": "0.093849",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CEP",
+                    "relevance_score": "0.038969",
+                    "ticker_sentiment_score": "0.013714",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.474688",
+                    "ticker_sentiment_score": "0.16132",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Diginex Limited Announces Completion of Definitive Agreement to Acquire Matter DK ApS, Expanding Its Sustainability Data and AI Capabilities - Diginex  ( NASDAQ:DGNX ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47183925/diginex-limited-announces-completion-of-definitive-agreement-to-acquire-matter-dk-aps-expanding-it",
+            "time_published": "20250818T130059",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "LONDON, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Diginex Limited ( \"Diginex\" ) DGNX, a leading provider of Sustainability RegTech solutions, today announced the signing of a definitive agreement for an all-share acquisition of Matter DK ApS ( \"Matter\" ) , an innovative ESG data company focused on ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Mergers",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.504227,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DGNX",
+                    "relevance_score": "0.588294",
+                    "ticker_sentiment_score": "0.709883",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Looking Into Constellation Brands's Recent Short Interest - Constellation Brands  ( NYSE:STZ ) ",
+            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47183906/looking-into-constellation-brandss-recent-short-interest",
+            "time_published": "20250818T130037",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Constellation Brands's STZ short percent of float has risen 10.22% since its last report. The company recently reported that it has 7.48 million shares sold short, which is 4.42% of all regular shares that are available for trading.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.271645,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "STZ",
+                    "relevance_score": "0.214937",
+                    "ticker_sentiment_score": "0.15169",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Is American Eagle Outfitters Gaining or Losing Market Support? - American Eagle Outfitters  ( NYSE:AEO ) ",
+            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47183898/is-american-eagle-outfitters-gaining-or-losing-market-support",
+            "time_published": "20250818T130031",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "American Eagle Outfitters's AEO short percent of float has risen 57.96% since its last report. The company recently reported that it has 28.40 million shares sold short, which is 25.4% of all regular shares that are available for trading.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.271622,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AEO",
+                    "relevance_score": "0.212115",
+                    "ticker_sentiment_score": "0.148503",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Looking Into Five Below's Recent Short Interest - Five Below  ( NASDAQ:FIVE ) ",
+            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47183880/looking-into-five-belows-recent-short-interest",
+            "time_published": "20250818T130025",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Five Below's FIVE short percent of float has risen 8.31% since its last report. The company recently reported that it has 3.64 million shares sold short, which is 6.78% of all regular shares that are available for trading. Based on its trading volume, it would take traders 3.14 days to cover ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.271645,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FIVE",
+                    "relevance_score": "0.214937",
+                    "ticker_sentiment_score": "0.15169",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Alibaba, Baidu lead China's fast-growing market for AI cloud services",
             "url": "https://www.scmp.com/tech/article/3322250/alibaba-baidu-lead-chinas-ai-cloud-boom-market-surges-55-us27-billion",
             "time_published": "20250818T130014",
@@ -148,1894 +1746,284 @@
             ]
         },
         {
-            "title": "Google, Kairos Power plan advanced nuclear plant for Tennessee Valley Authority grid by 2030",
-            "url": "https://www.cnbc.com/2025/08/18/google-kairos-nuclear-smr-tennessee-valley-authority-tva-data-center-ai.html",
-            "time_published": "20250818T125922",
-            "authors": [],
-            "summary": "It is the first deployment under an agreement that Google and Kairos signed last year to the launch the startup's nuclear technology at a commercial scale.",
-            "banner_image": null,
-            "source": "CNBC",
-            "category_within_source": "Top News",
-            "source_domain": "www.cnbc.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.684621"
-                }
-            ],
-            "overall_sentiment_score": 0.116659,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.340329",
-                    "ticker_sentiment_score": "0.209229",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "WFC",
-                    "relevance_score": "0.043898",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "BNC Expands Holdings to 325,000 BNB, Cementing Its Role as the World's Largest BNB Treasury",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135036/0/en/BNC-Expands-Holdings-to-325-000-BNB-Cementing-Its-Role-as-the-World-s-Largest-BNB-Treasury.html",
-            "time_published": "20250818T125600",
-            "authors": [
-                "CEA Industries Inc."
-            ],
-            "summary": "New York, Monday, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- BNB Network Company ( Nasdaq: BNC ) , the treasury management business of CEA Industries Inc., today announced another major milestone in its treasury strategy, with total holdings now reaching 325,000 BNB, an increase of 125,000 tokens from ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/0be03330-7ac7-4bd8-8324-b055c26afe62",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.534759,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BNC",
-                    "relevance_score": "0.872847",
-                    "ticker_sentiment_score": "0.754072",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BNB",
-                    "relevance_score": "0.958038",
-                    "ticker_sentiment_score": "0.766549",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "WOW Shareholders Should Contact Shareholder Rights Firm Julie & Holleman LLP Regarding Potential Legal Claims Over Unfair Merger - WideOpenWest  ( NYSE:WOW ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183523/wow-shareholders-should-contact-shareholder-rights-firm-julie-holleman-llp-regarding-potential-leg",
-            "time_published": "20250818T125531",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Julie & Holleman LLP, a top-tier shareholder rights firm, is investigating the proposed acquisition of WideOpenWest, Inc.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.962106"
-                }
-            ],
-            "overall_sentiment_score": 0.195486,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DBRG",
-                    "relevance_score": "0.204936",
-                    "ticker_sentiment_score": "0.093232",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WOW",
-                    "relevance_score": "0.56415",
-                    "ticker_sentiment_score": "0.350311",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "NYSE Content Advisory: Pre-Market Update + 'Taking Stock' Series launches before Closing Bell - Intercontinental Exchange  ( NYSE:ICE ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47183521/nyse-content-advisory-pre-market-update-taking-stock-series-launches-before-closing-bell",
-            "time_published": "20250818T125500",
+            "title": "Angel Studios Inc. Marks Milestone Toward Becoming Publicly Traded, Sets Meeting Date for Shareholder Approval - Southport Acquisition  ( OTC:PORT ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47183884/angel-studios-inc-marks-milestone-toward-becoming-publicly-traded-sets-meeting-date-for-shareholde",
+            "time_published": "20250818T130000",
             "authors": [
                 "PRNewswire"
             ],
-            "summary": "NEW YORK, Aug. 18, 2025 /PRNewswire/ -- The New York Stock Exchange ( NYSE ) provides a daily pre-market update directly from the NYSE Trading Floor. Access today's NYSE Pre-market update for market insights before trading begins. Stocks are fractionally lower following another winning week ...",
+            "summary": "Angel Studios Inc. Special Meeting to Approve the Business CombinationScheduled for Friday, September 5 at 10:00 am ET",
             "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
             "source": "Benzinga",
             "category_within_source": "General",
             "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980922"
-                }
-            ],
-            "overall_sentiment_score": 0.041755,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Trump's Immigration Policy Is 'Adding To Costs And Inflation,' Warns Moody's Chief Economist",
-            "url": "https://www.benzinga.com/markets/macro-economic-events/25/08/47183483/trumps-immigration-policy-is-adding-to-costs-and-inflation-warns-moodys-chief-econo",
-            "time_published": "20250818T125302",
-            "authors": [
-                "Namrata Sen"
-            ],
-            "summary": "Mark Zandi, the chief economist at Moody's, has issued a warning that the immigration policies of President Donald Trump could potentially cause inflation to rise from the current 2.5% to almost 4% by the start of next year.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/London--Uk---March-26th-2018-The-Symbol-.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.928139"
-                }
-            ],
-            "overall_sentiment_score": -0.187006,
-            "overall_sentiment_label": "Somewhat-Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MCO",
-                    "relevance_score": "0.089462",
-                    "ticker_sentiment_score": "-0.084076",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Top Wall Street Forecasters Revamp Amer Sports Expectations Ahead Of Q2 Earnings - Amer Sports  ( NYSE:AS ) ",
-            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47183479/top-wall-street-forecasters-revamp-amer-sports-expectations-ahead-of-q2-earnin",
-            "time_published": "20250818T125235",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "Amer Sports, Inc. AS will release earnings results for the second quarter before the opening bell on Tuesday, Aug. 19. Analysts expect the Helsinki, Finland-based company to report quarterly earnings at 2 cents per share, down from 5 cents per share in the year-ago period.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Side-View-Of-Concentrated-Crypto-Trader-.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.714479"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.929393"
-                }
-            ],
-            "overall_sentiment_score": 0.214484,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AS",
-                    "relevance_score": "0.328455",
-                    "ticker_sentiment_score": "0.315233",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.084423",
-                    "ticker_sentiment_score": "0.083966",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.084423",
-                    "ticker_sentiment_score": "0.071645",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.084423",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Empery Digital, Riskified And Other Big Stocks Moving Lower In Monday's Pre-Market Session - BitMine Immersion Techs  ( AMEX:BMNR ) , Empery Digital  ( NASDAQ:EMPD ) ",
-            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47183477/empery-digital-riskified-and-other-big-stocks-moving-lower-in-mondays-pre-market-session",
-            "time_published": "20250818T125219",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "U.S. stock futures were lower this morning, with the S&P 500 futures falling around 0.1% on Monday. Shares of Empery Digital Inc. EMPD fell sharply in pre-market trading. Empery Digital secured $25 million credit facility to fund share repurchases.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Display-Of-Stock-Market-Quotes_1.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999922"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.060965,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BMNR",
-                    "relevance_score": "0.212115",
-                    "ticker_sentiment_score": "-0.43545",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "NEGG",
-                    "relevance_score": "0.212115",
-                    "ticker_sentiment_score": "-0.077301",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "DFDV",
-                    "relevance_score": "0.107016",
-                    "ticker_sentiment_score": "-0.111762",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "INVZ",
-                    "relevance_score": "0.212115",
-                    "ticker_sentiment_score": "-0.301483",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "EMPD",
-                    "relevance_score": "0.409503",
-                    "ticker_sentiment_score": "0.468696",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "RSKD",
-                    "relevance_score": "0.212115",
-                    "ticker_sentiment_score": "-0.320085",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "FUFU",
-                    "relevance_score": "0.313484",
-                    "ticker_sentiment_score": "0.110442",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Top 3 Energy Stocks That May Crash In August - NGL Energy Partners  ( NYSE:NGL ) , Enerflex  ( NYSE:EFXT ) ",
-            "url": "https://www.benzinga.com/trading-ideas/short-ideas/25/08/47183468/top-3-energy-stocks-that-may-crash-in-august",
-            "time_published": "20250818T125201",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "As of Aug. 18, 2025, three stocks in the energy sector could be flashing a real warning to investors who value momentum as a key criteria in their trading decisions. The RSI is a momentum indicator, which compares a stock's strength on days when prices go up to its strength on days when prices go ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Cuts-raise-energy-bills.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.990999"
-                }
-            ],
-            "overall_sentiment_score": 0.326016,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "EFXT",
-                    "relevance_score": "0.216215",
-                    "ticker_sentiment_score": "0.259243",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "NGL",
-                    "relevance_score": "0.216215",
-                    "ticker_sentiment_score": "0.291625",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "5 Stocks In The Spotlight: Wall Street's Most Accurate Analysts Weigh In - Etoro Group  ( NASDAQ:ETOR ) , Coherent  ( NYSE:COHR ) ",
-            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47183465/5-stocks-in-the-spotlight-wall-streets-most-accurate-analysts-weigh-in-2",
-            "time_published": "20250818T125142",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "U.S. stocks settled mixed on Friday, with the S&P 500 closing lower during the session after data showed a dip in consumer confidence alongside mounting inflation concerns. However, broad market index recorded gains last week.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Crypto-Trader-Investor-Broker-Using-Smar.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999956"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.221519,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APG",
-                    "relevance_score": "0.058472",
-                    "ticker_sentiment_score": "0.100988",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TOL",
-                    "relevance_score": "0.116631",
-                    "ticker_sentiment_score": "0.043243",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ZIP",
-                    "relevance_score": "0.174167",
-                    "ticker_sentiment_score": "0.127079",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ETOR",
-                    "relevance_score": "0.174167",
-                    "ticker_sentiment_score": "0.073971",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MRCY",
-                    "relevance_score": "0.174167",
-                    "ticker_sentiment_score": "0.332231",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Navios Maritime Partners L.P. Announces the Date for the Release of Second Quarter Ended June 30, 2025 Results, Conference Call and Webcast",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135034/0/en/Navios-Maritime-Partners-L-P-Announces-the-Date-for-the-Release-of-Second-Quarter-Ended-June-30-2025-Results-Conference-Call-and-Webcast.html",
-            "time_published": "20250818T125100",
-            "authors": [
-                "Navios Maritime Partners L.P."
-            ],
-            "summary": "Conference Call & Webcast: Thursday, August 21, 2025 at 8:30 am ET Conference Call & Webcast: Thursday, August 21, 2025 at 8:30 am ET ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/c78a5586-78a9-4365-8976-0f74d7be183f",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.131152,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NMM",
-                    "relevance_score": "0.360752",
-                    "ticker_sentiment_score": "0.061798",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Form 8.3 - Warehouse REIT Plc",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135033/0/en/Form-8-3-Warehouse-REIT-Plc.html",
-            "time_published": "20250818T124900",
-            "authors": [
-                "Rathbones Group PLC"
-            ],
-            "summary": "...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.23066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Lockwood-Mathews Mansion Museum to Open New Exhibit on 19th Century Finance",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47183438/lockwood-mathews-mansion-museum-to-open-new-exhibit-on-19th-century-finance",
-            "time_published": "20250818T124800",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "NORWALK, Conn., Aug. 18, 2025 /PRNewswire/ -- On Sept. 4, 2025, 12-4 p.m. The Lockwood-Mathews Mansion Museum will open a new exhibition titled, \"Bulls of Wall Street: High Finance, Power, and Social Change in Victorian America.\"",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.160019,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Tyson Group Promotes Brandon Lawrence to Vice President of Sales, Northeast",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183435/tyson-group-promotes-brandon-lawrence-to-vice-president-of-sales-northeast",
-            "time_published": "20250818T124743",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "DUBLIN, Ohio, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Tyson Group, an award-winning leader in sales training and consulting-and listed as one of Inc. 5000's fastest-growing companies for three consecutive years-announced today the promotion of Brandon Lawrence to Vice President of Sales, Northeast.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.858979"
-                }
-            ],
-            "overall_sentiment_score": 0.388925,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Form 8.3 - Tritax Big Box Reit Plc",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135031/0/en/Form-8-3-Tritax-Big-Box-Reit-Plc.html",
-            "time_published": "20250818T124600",
-            "authors": [
-                "Rathbones Group PLC"
-            ],
-            "summary": "...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.23066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Dan Ives Just Revealed Four Explosive New Picks Into His AI Revolution 30 List - And He Says These Companies Will Define Future Of AI - CrowdStrike Holdings  ( NASDAQ:CRWD ) , Adobe  ( NASDAQ:ADBE ) ",
-            "url": "https://www.benzinga.com/etfs/new-etfs/25/08/47183417/dan-ives-just-revealed-four-explosive-new-picks-into-his-ai-revolution-30-list-and-he-says-these-co",
-            "time_published": "20250818T124557",
-            "authors": [
-                "Rishabh Mishra"
-            ],
-            "summary": "Prominent Wedbush analyst Dan Ives has updated the holdings of his \"AI Revolution 30\" list, the basis for his new ETF, by adding four new companies and removing three. In a post on X Monday, Ives announced the inclusion of cybersecurity leader CrowdStrike Holdings Inc. CRWD, gaming platform ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Hinton-Predicts-AI-Risk.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.993856"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.172556,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.170878",
-                    "ticker_sentiment_score": "0.135194",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.170878",
-                    "ticker_sentiment_score": "0.135194",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRWD",
-                    "relevance_score": "0.253866",
-                    "ticker_sentiment_score": "0.119359",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ADBE",
-                    "relevance_score": "0.170878",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CYBR",
-                    "relevance_score": "0.170878",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GEV",
-                    "relevance_score": "0.334008",
-                    "ticker_sentiment_score": "0.189204",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "RBLX",
-                    "relevance_score": "0.334008",
-                    "ticker_sentiment_score": "0.189204",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "IVZ",
-                    "relevance_score": "0.085936",
-                    "ticker_sentiment_score": "0.089294",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Rio2 Limited Announces Grant Of Equity Incentive Rewards",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135030/0/en/Rio2-Limited-Announces-Grant-Of-Equity-Incentive-Rewards.html",
-            "time_published": "20250818T124500",
-            "authors": [
-                "Rio2 Limited"
-            ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Rio2 Limited ( \"Rio2\" or \"the Company\" ) ( TSXV: RIO. OTCQX: RIOFF. BVL: RIO ) announces that it has granted a total of 1,730,000 restricted share units to executive officers and directors of the Company.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/a7d2c0c7-589c-4de2-97f4-ca53d4253858",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.211913,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "MedWellAi, Inc Joins Trump Mobile In Engaging BrighterMD To Develop Ai-Inhanced Healthcare Telemedicine Platform, Focused On $24.46 Billion Corporate Wellness Market - MedWellAI  ( OTC:MWAI ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47183376/medwellai-inc-joins-trump-mobile-in-engaging-brightermd-to-develop-ai-inhanced-healthcare-telemedi",
-            "time_published": "20250818T124500",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "CLEARWATER, Fla., Aug. 18, 2025 /PRNewswire/ -- MedWell Ai, Inc, ( \"Company\" ) MWAI is pleased to confirm the collaboration and execution of Software Development Agreement with BrighterMD, to develop and launch Company's latest initiative: TeleMD.Ai - Nationwide B2B and B2C Healthcare and ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.366395,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APG",
-                    "relevance_score": "0.044843",
-                    "ticker_sentiment_score": "0.232391",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.022431",
-                    "ticker_sentiment_score": "0.219723",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DGX",
-                    "relevance_score": "0.022431",
-                    "ticker_sentiment_score": "0.109706",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NET",
-                    "relevance_score": "0.022431",
-                    "ticker_sentiment_score": "0.219723",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "WLDS",
-                    "relevance_score": "0.022431",
-                    "ticker_sentiment_score": "0.128099",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HCSG",
-                    "relevance_score": "0.022431",
-                    "ticker_sentiment_score": "0.219723",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Form 8.3 - Life Science REIT Plc",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135029/0/en/Form-8-3-Life-Science-REIT-Plc.html",
-            "time_published": "20250818T124400",
-            "authors": [
-                "Rathbones Group PLC"
-            ],
-            "summary": "...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.23066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Form 8.3 - Empiric Student Property Plc",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135028/0/en/Form-8-3-Empiric-Student-Property-Plc.html",
-            "time_published": "20250818T124200",
-            "authors": [
-                "Rathbones Group PLC"
-            ],
-            "summary": "...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.23066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Form 8.3 - Apax Global Alpha Limited",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135027/0/en/Form-8-3-Apax-Global-Alpha-Limited.html",
-            "time_published": "20250818T124000",
-            "authors": [
-                "Rathbones Group PLC"
-            ],
-            "summary": "...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.23066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "BitMine's Crypto Holdings Surpass 1.52 Million ETH To Become Second-Biggest Crypto Treasury - BitMine Immersion Techs  ( AMEX:BMNR ) ",
-            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47183305/bitmines-crypto-holdings-surpass-1-52-million-eth-to-become-second-biggest-crypto-treasury",
-            "time_published": "20250818T123858",
-            "authors": [
-                "Murtuza J Merchant"
-            ],
-            "summary": "Lee compared regulatory changes like the GENIUS Act and SEC's Project Crypto to the U.S. leaving the gold standard. Ethereum is positioned as a long-term macro trade, with AI and Wall Street activity increasingly moving onto blockchain infrastructure.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Hand-Holding-A-Silver-Ethereum-eth-Crypt.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Economy - Macro",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.30086,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BMNR",
-                    "relevance_score": "0.186738",
-                    "ticker_sentiment_score": "0.286701",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.09402",
-                    "ticker_sentiment_score": "0.154155",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.09402",
-                    "ticker_sentiment_score": "0.154155",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.09402",
-                    "ticker_sentiment_score": "0.271688",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.276909",
-                    "ticker_sentiment_score": "0.363483",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.762438",
-                    "ticker_sentiment_score": "0.394302",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Ether trader turns $125K into $43M, locks in $7M after market downturn",
-            "url": "https://cointelegraph.com/news/ether-trader-turns-125k-43m-market-downturn",
-            "time_published": "20250818T123858",
-            "authors": [
-                "Zoltan Vardai"
-            ],
-            "summary": "A savvy trader turned a $125,000 investment into nearly $43 million at its peak, before locking in almost $7 million worth of profit after the market downturn decreased their long positions.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bd12-2740-7145-a47f-ed8e59ceb51d",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.839681"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.576289"
-                }
-            ],
-            "overall_sentiment_score": 0.250772,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.172713",
-                    "ticker_sentiment_score": "0.282072",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.809496",
-                    "ticker_sentiment_score": "0.484218",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Genius Group Provides Update on Legal Cases",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135026/0/en/Genius-Group-Provides-Update-on-Legal-Cases.html",
-            "time_published": "20250818T123600",
-            "authors": [
-                "Genius Group Limited"
-            ],
-            "summary": "SINGAPORE, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Genius Group Limited ( NYSE American: GNS ) ( \"Genius Group\" or the \"Company\" ) , a leading AI-powered, Bitcoin-first education group, has scheduled a Live Spaces call on X.com at 9.00am Eastern Time, August 26, 2025 to provide a legal update and ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/e62e86f6-ad9b-4da9-b300-25047747aced/picture1.png",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.12851,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.140485",
-                    "ticker_sentiment_score": "0.207197",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "22nd Century to Participate in the Emerging Growth Conference on August 20, 2025",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135025/0/en/22nd-Century-to-Participate-in-the-Emerging-Growth-Conference-on-August-20-2025.html",
-            "time_published": "20250818T123600",
-            "authors": [
-                "Inc.",
-                "22nd Century Group"
-            ],
-            "summary": "MOCKSVILLE, N.C., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- 22nd Century Group, Inc. ( Nasdaq: XXII ) , the only tobacco products company that has for 27 years led and continues to lead the fight against the harms of smoking driven by nicotine addiction, today announced that Larry Firestone, Chief ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/87fdf5a1-cd47-453a-8da2-d983abb94ff4",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.06686,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "XXII",
-                    "relevance_score": "0.324495",
-                    "ticker_sentiment_score": "-0.058989",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Reborn Coffee Launches Strategic Review of Regulated Digital Asset Integration in Treasury and Retail Operations",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135024/0/en/Reborn-Coffee-Launches-Strategic-Review-of-Regulated-Digital-Asset-Integration-in-Treasury-and-Retail-Operations.html",
-            "time_published": "20250818T123100",
-            "authors": [
-                "Inc.",
-                "Reborn Coffee"
-            ],
-            "summary": "Specialty Coffee Chain Sees Potential to Leverage Blockchain Innovation Across Treasury Management, Payments, and Customer Engagement while Advancing Aggressive Global Expansion Plans",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/e31690f2-8d46-4007-b5c9-1f9cd9ebe3a6",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.233255,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "REBN",
-                    "relevance_score": "0.321393",
-                    "ticker_sentiment_score": "0.441202",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.066047",
-                    "ticker_sentiment_score": "0.289231",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.066047",
-                    "ticker_sentiment_score": "0.289231",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Reborn Coffee Launches Strategic Review of Regulated Digital Asset Integration in Treasury and Retail Operations - Reborn Coffee  ( NASDAQ:REBN ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183233/reborn-coffee-launches-strategic-review-of-regulated-digital-asset-integration-in-treasury-and-ret",
-            "time_published": "20250818T123100",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Specialty Coffee Chain Sees Potential to Leverage Blockchain Innovation Across Treasury Management, Payments, and Customer Engagement while Advancing Aggressive Global Expansion Plans BREA, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Reborn Coffee Inc.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                }
-            ],
-            "overall_sentiment_score": 0.20139,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "REBN",
-                    "relevance_score": "0.34974",
-                    "ticker_sentiment_score": "0.394267",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.060236",
-                    "ticker_sentiment_score": "0.288241",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.060236",
-                    "ticker_sentiment_score": "0.288241",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "HYPE, SUI Lead Altcoin Losses as Ethereum Dips Under $4,300",
-            "url": "https://decrypt.co/335599/hype-sui-lead-altcoin-losses-as-ethereum-dips-under-4300",
-            "time_published": "20250818T123037",
-            "authors": [
-                "Vismaya V"
-            ],
-            "summary": "Analysts called the market move \"a corrective pullback within an uptrend,\" ahead of Thursday's Jackson Hole Economic Symposium.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/hyperliquid-decrypt-style-gID_7.jpg",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.769861"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": -0.268259,
-            "overall_sentiment_label": "Somewhat-Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.354319",
-                    "ticker_sentiment_score": "-0.210016",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "CRYPTO:DOGE",
-                    "relevance_score": "0.181819",
-                    "ticker_sentiment_score": "-0.144105",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ADA",
-                    "relevance_score": "0.181819",
-                    "ticker_sentiment_score": "-0.445706",
-                    "ticker_sentiment_label": "Bearish"
-                }
-            ]
-        },
-        {
-            "title": "Journey Medical Corporation to Present at the Emerging Growth Conference - Fortress Biotech  ( NASDAQ:FBIO ) , Journey Medical  ( NASDAQ:DERM ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183221/journey-medical-corporation-to-present-at-the-emerging-growth-conference",
-            "time_published": "20250818T123018",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SCOTTSDALE, Ariz., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Journey Medical Corporation DERM ( \"Journey Medical,\" \"the Company,\" \"we\" or \"our\" ) , a commercial-stage pharmaceutical company primarily focused on selling and marketing FDA-approved prescription pharmaceutical products for the treatment ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.839681"
-                }
-            ],
-            "overall_sentiment_score": 0.221986,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.126119",
-                    "ticker_sentiment_score": "0.188036",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "FBIO",
-                    "relevance_score": "0.249106",
-                    "ticker_sentiment_score": "0.230957",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DERM",
-                    "relevance_score": "0.887556",
-                    "ticker_sentiment_score": "0.36415",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Opinion | US negotiators face tough task to secure trade deal with China",
-            "url": "https://www.scmp.com/opinion/world-opinion/article/3322129/us-negotiators-face-tough-task-secure-trade-deal-china",
-            "time_published": "20250818T123007",
-            "authors": [
-                "Wendy Cutler"
-            ],
-            "summary": "With the tariff truce extended to November 10, US and Chinese negotiators can now focus on shaping a trade deal in the lead-up to a possible summit between US President Donald Trump and Chinese President Xi Jinping this autumn.",
-            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/18/c305f7eb-1224-4b6d-8fc6-69bb6778e371_fd971f03.jpg?itok=nUBzNtvN&v=1755509515",
-            "source": "South China Morning Post",
-            "category_within_source": "Economy",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.230548,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.042647",
-                    "ticker_sentiment_score": "0.135346",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Advent Technologies and Stralis announce Pioneering Relationship to Advance Hydrogen Electric Flight - Advent Technologies Hldgs  ( NASDAQ:ADN ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183185/advent-technologies-and-stralis-announce-pioneering-relationship-to-advance-hydrogen-electric-flig",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "LIVERMORE, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Advent Technologies Holdings, Inc. ADN an innovation-driven leader in the fuel cell and hydrogen technology sector, is supplying its proprietary membrane electrode assembly technology to Stralis Aircraft, based in Australia, for their ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.918141"
-                }
-            ],
-            "overall_sentiment_score": 0.125966,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ADN",
-                    "relevance_score": "0.159043",
-                    "ticker_sentiment_score": "0.056118",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Alliance Entertainment Celebrates Texas Chain Saw Day with Three New Handmade by Robots Collector's Edition \"Leatherface\" Figures - Alliance Entertainment  ( NASDAQ:AENT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183186/alliance-entertainment-celebrates-texas-chain-saw-day-with-three-new-handmade-by-robots-collectors",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SUNRISE, Fla., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Alliance Entertainment Holding Corporation AENT, a leading distributor and fulfillment partner of entertainment and pop culture collectibles, is thrilled to announce the release of three new Collector-Edition Handmade by Robots\u2122 vinyl figures ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.684621"
-                }
-            ],
-            "overall_sentiment_score": 0.138321,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AENT",
-                    "relevance_score": "0.18223",
-                    "ticker_sentiment_score": "0.26247",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SNROF",
-                    "relevance_score": "0.036756",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Leviathan Gold Announces Completion by Cura Exploration Botswana Corp. of a $3,500,000 Private Placement, satisfying a condition precedent under the Proposed Transaction - Leviathan Gold  ( OTC:LVXFF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183191/leviathan-gold-announces-completion-by-cura-exploration-botswana-corp-of-a-3-500-000-private-place",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Leviathan Gold Ltd. ( \"Leviathan\" or the \"Company\" ) ( LVX - TSXV, LVXFF - OTC, 0GP - FSE ) is pleased to announce that Cura Exploration Botswana Corp. ( \"Cura\" ) has completed a private placement financing of its securities for ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.684621"
-                }
-            ],
-            "overall_sentiment_score": 0.186433,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LVXFF",
-                    "relevance_score": "0.160277",
-                    "ticker_sentiment_score": "0.142288",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "HeartCore's Go IPO Client, rYojbaba Co., Ltd., Begins Trading on the Nasdaq Stock Market - HeartCore Enterprises  ( NASDAQ:HTCR ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183190/heartcores-go-ipo-client-ryojbaba-co-ltd-begins-trading-on-the-nasdaq-stock-market",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK and TOKYO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- HeartCore Enterprises, Inc. HTCR ( \"HeartCore\" or the \"Company\" ) , a leading enterprise software and consulting services company based in Tokyo, announced its Go IPO client, rYojbaba Co., Ltd. ( \"rYojbaba\" ) , has successfully commenced ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.9545"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.796627"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.259748,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "RYOJ",
-                    "relevance_score": "0.350564",
-                    "ticker_sentiment_score": "0.274423",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "HTCR",
-                    "relevance_score": "0.214937",
-                    "ticker_sentiment_score": "0.130708",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Workhorse Group and Motiv Electric Trucks Remind Shareholders to Submit Questions for Joint Conference Call on Tuesday, August 19, 2025 at 10:00 a.m. ET - Workhorse Gr  ( NASDAQ:WKHS ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183183/workhorse-group-and-motiv-electric-trucks-remind-shareholders-to-submit-questions-for-joint-confer",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Conference Call to Discuss Previously Announced Transaction and Workhorse's Second Quarter 2025 Financial Results Shareholders Can Submit Questions by Emailing shareholder@workhorse.com CINCINNATI and FOSTER CITY, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Workhorse Group Inc.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Mergers",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.995973"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.148671,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WKHS",
-                    "relevance_score": "0.365792",
-                    "ticker_sentiment_score": "0.14113",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Workhorse Group and Motiv Electric Trucks Remind Shareholders to Submit Questions for Joint Conference Call on Tuesday, August 19, 2025 at 10:00 a.m. ET",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135017/0/en/Workhorse-Group-and-Motiv-Electric-Trucks-Remind-Shareholders-to-Submit-Questions-for-Joint-Conference-Call-on-Tuesday-August-19-2025-at-10-00-a-m-ET.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Workhorse Group",
-                "Inc."
-            ],
-            "summary": "Conference Call to Discuss Previously Announced Transaction and Workhorse's Second Quarter 2025 Financial Results ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/aa2a96de-9c3a-40a4-91ee-e9e32b0e475a",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980716"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.148813,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WKHS",
-                    "relevance_score": "0.379147",
-                    "ticker_sentiment_score": "0.147468",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "How Advanced Lead Enrichment Drives Revenue Growth: Complete B2B Playbook",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47183188/how-advanced-lead-enrichment-drives-revenue-growth-complete-b2b-playbook",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Delray Beach, FL, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- MarketsandMarkets\u2122 SalesPlay introduced its groundbreaking Lead Enrichment Transformation Engine, a comprehensive solution that automatically transforms basic contact information into detailed buyer profiles.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.628196,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Houston American Energy Corp. enters their next stage of development with the appointment of best in industry Engineering and Service Provider",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135010/0/en/Houston-American-Energy-Corp-enters-their-next-stage-of-development-with-the-appointment-of-best-in-industry-Engineering-and-Service-Provider.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Houston American Energy Corp."
-            ],
-            "summary": "Climate change Industry leaders in environmental infrastructure delivery ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/3da1355f-42f6-4aa5-bc0a-ab86e6d12064",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
             "topics": [
                 {
                     "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.108179"
+                    "relevance_score": "0.451494"
                 },
                 {
                     "topic": "Financial Markets",
-                    "relevance_score": "0.818451"
+                    "relevance_score": "1.0"
                 }
             ],
-            "overall_sentiment_score": 0.312929,
+            "overall_sentiment_score": 0.255474,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
         },
         {
-            "title": "Biodexa Announces Enrolment of First Patients into Pivotal Phase 3 Serenta Trial in Familial Adenomatous Polyposis  ( FAP ) ",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135015/0/en/Biodexa-Announces-Enrolment-of-First-Patients-into-Pivotal-Phase-3-Serenta-Trial-in-Familial-Adenomatous-Polyposis-FAP.html",
-            "time_published": "20250818T123000",
+            "title": "Diginex Limited Announces Completion of Definitive Agreement to Acquire Matter DK ApS, Expanding Its Sustainability Data and AI Capabilities",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135062/0/en/Diginex-Limited-Announces-Completion-of-Definitive-Agreement-to-Acquire-Matter-DK-ApS-Expanding-Its-Sustainability-Data-and-AI-Capabilities.html",
+            "time_published": "20250818T130000",
             "authors": [
-                "Biodexa Pharmaceuticals PLC"
+                "Diginex Solutions (HK) Limited"
             ],
-            "summary": "August ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/8367259c-e117-4264-9988-26f7e36b032f",
+            "summary": "LONDON, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Diginex Limited ( \"Diginex\" ) ( NASDAQ: DGNX ) , a leading provider of Sustainability RegTech solutions, today announced the signing of a definitive agreement for an all-share acquisition of Matter DK ApS ( \"Matter\" ) , an innovative ESG data company ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/c11fe4f0-6fab-455c-9241-db671f70ee1e",
             "source": "GlobeNewswire",
             "category_within_source": "n/a",
             "source_domain": "www.globenewswire.com",
             "topics": [
                 {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Life Sciences",
+                    "topic": "Technology",
                     "relevance_score": "1.0"
                 },
                 {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.050552,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PFE",
-                    "relevance_score": "0.027257",
-                    "ticker_sentiment_score": "0.098993",
-                    "ticker_sentiment_label": "Neutral"
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
                 },
                 {
-                    "ticker": "BDRX",
-                    "relevance_score": "0.108712",
-                    "ticker_sentiment_score": "-0.046099",
-                    "ticker_sentiment_label": "Neutral"
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.444756,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DGNX",
+                    "relevance_score": "0.51927",
+                    "ticker_sentiment_score": "0.685831",
+                    "ticker_sentiment_label": "Bullish"
                 }
             ]
         },
         {
-            "title": "Century Casinos Announces Rocky Gap Casino, Resort & Golf Honored with Multiple Accolades in Casino Player Magazine's 'Best of Gaming Awards 2025: Maryland' - Century Casinos  ( NASDAQ:CNTY ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47183207/century-casinos-announces-rocky-gap-casino-resort-golf-honored-with-multiple-accolades-in-casino-p",
-            "time_published": "20250818T123000",
+            "title": "Kartoon Studios Announces Revenue Surge of Stan Lee Consumer Products",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135040/0/en/Kartoon-Studios-Announces-Revenue-Surge-of-Stan-Lee-Consumer-Products.html",
+            "time_published": "20250818T130000",
+            "authors": [
+                "Kartoon Studios"
+            ],
+            "summary": "Studio Expands Program Highlighted by Marvel Film and Disney Theme Park Licenses with New Partnerships - Including Madame Tussauds, Topps, Panini Publishing and More- Accelerating Monetization of Iconic Stan Lee IP Iconic Marvel Creator has grown to over 30 Million Followers Across Instagram, ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/95a303cb-c801-4362-983d-b1472bac00a3/image2.png",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.366412,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.084722",
+                    "ticker_sentiment_score": "0.184068",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.084722",
+                    "ticker_sentiment_score": "0.184068",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Yogurtland and GRAMMY\u00ae Winner Laufey Debut Exclusive Frozen Yogurt Flavor Swirl for 'A Very Laufey Day' Celebration",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47183844/yogurtland-and-grammy-winner-laufey-debut-exclusive-frozen-yogurt-flavor-swirl-for-a-very-laufey-d",
+            "time_published": "20250818T130000",
             "authors": [
                 "PRNewswire"
             ],
-            "summary": "COLORADO SPRINGS, Colo., Aug. 18, 2025 /PRNewswire/ -- Century Casinos, Inc. ( Nasdaq Capital Market\u00ae: CNTY ) announced today that its Rocky Gap Casino, Resort & Golf ( \"Rocky Gap\" ) received multiple first-place awards in Casino Player Magazine's Best of Gaming Awards 2025: Maryland.",
+            "summary": "A delicious duet with TikTok sensation Laufey, featuring an exclusive flavor swirl available August 18 to 31 and a limited-edition giant spoon in-store gift with purchase on August 24, celebrating her third album's release on August 22",
             "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
             "source": "Benzinga",
             "category_within_source": "General",
             "source_domain": "www.benzinga.com",
             "topics": [
                 {
-                    "topic": "Real Estate & Construction",
+                    "topic": "Technology",
                     "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.891286"
                 }
             ],
-            "overall_sentiment_score": 0.243616,
-            "overall_sentiment_label": "Somewhat-Bullish",
+            "overall_sentiment_score": 0.405422,
+            "overall_sentiment_label": "Bullish",
             "ticker_sentiment": [
                 {
-                    "ticker": "CNTY",
-                    "relevance_score": "0.567746",
-                    "ticker_sentiment_score": "0.162986",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
+                    "ticker": "SPOT",
+                    "relevance_score": "0.050572",
+                    "ticker_sentiment_score": "0.131634",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.050572",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
         {
-            "title": "Leviathan Gold Announces Completion by Cura Exploration Botswana Corp. of a $3,500,000 Private Placement, satisfying a condition precedent under the Proposed Transaction",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135013/0/en/Leviathan-Gold-Announces-Completion-by-Cura-Exploration-Botswana-Corp-of-a-3-500-000-Private-Placement-satisfying-a-condition-precedent-under-the-Proposed-Transaction.html",
-            "time_published": "20250818T123000",
+            "title": "Marble Slab Creamery Debuts Dubai Chocolate Sundae",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135051/0/en/Marble-Slab-Creamery-Debuts-Dubai-Chocolate-Sundae.html",
+            "time_published": "20250818T130000",
             "authors": [
-                "Leviathan Gold Ltd."
+                "FAT Brands Inc."
             ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Leviathan Gold Ltd. ( \"Leviathan\" or the \"Company\" ) ( LVX - TSXV, LVXFF - OTC, 0GP - FSE ) is pleased to announce that Cura Exploration Botswana Corp. ( \"Cura\" ) has completed a private placement financing of its securities for ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/eed15535-1664-43b1-b9bd-a10a1f91d836",
+            "summary": "Beloved Ice Cream Franchise Launches Decadent Creation in Partnership with The Dairy Alliance ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/532d0033-1189-4cb8-a23e-33335b4a4f17",
             "source": "GlobeNewswire",
             "category_within_source": "n/a",
             "source_domain": "www.globenewswire.com",
             "topics": [
                 {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
                 }
             ],
-            "overall_sentiment_score": 0.195848,
-            "overall_sentiment_label": "Somewhat-Bullish",
+            "overall_sentiment_score": 0.378942,
+            "overall_sentiment_label": "Bullish",
             "ticker_sentiment": [
                 {
-                    "ticker": "LVXFF",
-                    "relevance_score": "0.167322",
-                    "ticker_sentiment_score": "0.167489",
+                    "ticker": "FAT",
+                    "relevance_score": "0.220809",
+                    "ticker_sentiment_score": "0.318479",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "QSR",
+                    "relevance_score": "0.055881",
+                    "ticker_sentiment_score": "0.205967",
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
         {
-            "title": "Safe and Green Development Corporation Reports Over 3,200% Year-Over-Year Revenue Growth in Q2 2025; Resource Group Integration Positions Company for Accelerated Second-Half Performance",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135008/0/en/Safe-and-Green-Development-Corporation-Reports-Over-3-200-Year-Over-Year-Revenue-Growth-in-Q2-2025-Resource-Group-Integration-Positions-Company-for-Accelerated-Second-Half-Performa.html",
-            "time_published": "20250818T123000",
+            "title": "Crazy Woman Creek Bancorp Announces Redemption of Subordinated Notes",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135043/29806/en/Crazy-Woman-Creek-Bancorp-Announces-Redemption-of-Subordinated-Notes.html",
+            "time_published": "20250818T130000",
             "authors": [
-                "Safe and Green Development Corporation"
+                "Crazy Woman Creek Bancorp",
+                "Inc."
             ],
-            "summary": "MIAMI, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Safe and Green Development Corporation ( NASDAQ: SGD ) ( \"SGD\" or the \"Company\" ) , a real estate development and environmental solutions company, today announced financial results for the three and six months ended June 30, 2025.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/3d6699ce-52d9-49dc-b115-ff5366aec0b2",
+            "summary": "BUFFALO, Wyo., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Crazy Woman Creek Bancorp, Inc. ( OTCPK:CRZY ) today announced a full redemption of its $2.0 million aggregate principal amount of fixed-to-floating rate subordinated notes due August 14, 2030 ( the \"Notes\" ) .",
+            "banner_image": "",
             "source": "GlobeNewswire",
             "category_within_source": "n/a",
             "source_domain": "www.globenewswire.com",
             "topics": [
                 {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
+                    "topic": "Economy - Monetary",
                     "relevance_score": "0.310843"
                 },
                 {
                     "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.298327,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SGD",
-                    "relevance_score": "0.202932",
-                    "ticker_sentiment_score": "0.208899",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Journey Medical Corporation to Present at the Emerging Growth Conference",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135023/0/en/Journey-Medical-Corporation-to-Present-at-the-Emerging-Growth-Conference.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Journey Medical Corporation"
-            ],
-            "summary": "SCOTTSDALE, Ariz., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Journey Medical Corporation ( Nasdaq: DERM ) ( \"Journey Medical,\" \"the Company,\" \"we\" or \"our\" ) , a commercial-stage pharmaceutical company primarily focused on selling and marketing FDA-approved prescription pharmaceutical products for the ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/68f0b467-248f-4250-9cda-2c7a68a11a1d",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.614606"
-                }
-            ],
-            "overall_sentiment_score": 0.251834,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.146025",
-                    "ticker_sentiment_score": "0.21038",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "FBIO",
-                    "relevance_score": "0.2872",
-                    "ticker_sentiment_score": "0.266025",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DERM",
-                    "relevance_score": "0.902368",
-                    "ticker_sentiment_score": "0.384063",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Quoin Pharmaceuticals Appoints New Chief Financial Officer to Support Commercialization Strategy",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135016/0/en/Quoin-Pharmaceuticals-Appoints-New-Chief-Financial-Officer-to-Support-Commercialization-Strategy.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Inc.",
-                "Quoin Pharmaceuticals"
-            ],
-            "summary": "ASHBURN, Va., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Quoin Pharmaceuticals Ltd. ( NASDAQ: QNRX ) ( \"Quoin\" or the \"Company\" ) , a late clinical stage specialty pharmaceutical company focused on rare and orphan diseases, today announced the appointment of its new Chief Financial Officer as the ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/97898170-da72-44f1-9ea6-51df7a67274a",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.142072,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "QNRX",
-                    "relevance_score": "0.12165",
-                    "ticker_sentiment_score": "0.055716",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "APTV",
-                    "relevance_score": "0.040691",
-                    "ticker_sentiment_score": "0.026014",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "HeartCore's Go IPO Client, rYojbaba Co., Ltd., Begins Trading on the Nasdaq Stock Market",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135011/0/en/HeartCore-s-Go-IPO-Client-rYojbaba-Co-Ltd-Begins-Trading-on-the-Nasdaq-Stock-Market.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "HeartCore Enterprises Inc."
-            ],
-            "summary": "NEW YORK and TOKYO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- HeartCore Enterprises, Inc. ( Nasdaq: HTCR ) ( \"HeartCore\" or the \"Company\" ) , a leading enterprise software and consulting services company based in Tokyo, announced its Go IPO client, rYojbaba Co., Ltd. ( \"rYojbaba\" ) , has successfully ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/10816ece-f988-4eff-8173-d9adcdf5dfd7",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.9545"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.175145,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "RYOJ",
-                    "relevance_score": "0.266246",
-                    "ticker_sentiment_score": "0.226341",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "HTCR",
-                    "relevance_score": "0.108222",
-                    "ticker_sentiment_score": "0.065175",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Advent Technologies and Stralis announce Pioneering Relationship to Advance Hydrogen Electric Flight",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135014/0/en/Advent-Technologies-and-Stralis-announce-Pioneering-Relationship-to-Advance-Hydrogen-Electric-Flight.html",
-            "time_published": "20250818T123000",
-            "authors": [
-                "Inc.",
-                "Advent Technologies Holdings"
-            ],
-            "summary": "LIVERMORE, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Advent Technologies Holdings, Inc. ( NASDAQ: ADN ) an innovation-driven leader in the fuel cell and hydrogen technology sector, is supplying its proprietary membrane electrode assembly technology to Stralis Aircraft, based in Australia, for ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/e7558df7-45a6-41c9-8284-5e53d7bf13b6",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
                     "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.77141"
                 }
             ],
-            "overall_sentiment_score": 0.116699,
-            "overall_sentiment_label": "Neutral",
+            "overall_sentiment_score": 0.163061,
+            "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": [
                 {
-                    "ticker": "ADN",
-                    "relevance_score": "0.125898",
-                    "ticker_sentiment_score": "0.030434",
-                    "ticker_sentiment_label": "Neutral"
+                    "ticker": "CRZY",
+                    "relevance_score": "0.766478",
+                    "ticker_sentiment_score": "0.201179",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
         {
-            "title": "Longevity In A Capsule: Jupiter Neurosciences Launches First Three Supplements Under Nugevia\u2122 Brand - Jupiter Neurosciences  ( NASDAQ:JUNS ) ",
-            "url": "https://www.benzinga.com/partner/biotech/25/08/47183167/longevity-in-a-capsule-jupiter-neurosciences-launches-first-three-supplements-under-nugevia-brand",
-            "time_published": "20250818T122930",
+            "title": "PrizePicks Features Marshawn Lynch, Adam Devine, Druski and Reggie Bush in New Commercial Series for Football Season",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47183871/prizepicks-features-marshawn-lynch-adam-devine-druski-and-reggie-bush-in-new-commercial-series-for",
+            "time_published": "20250818T130000",
             "authors": [
-                "Meg Flippin"
+                "PRNewswire"
             ],
-            "summary": "Jupiter Neurosciences Inc. JUNS, a clinical-stage pharmaceutical company developing JOTROL\u2122 - an enhanced orally administered resveratrol formulation known for its antioxidant and anti-inflammatory effects - is solidifying its two-pronged business approach with the launch of Nugevia\u2122, its ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Screenshot-2025-08-18-at-5-57-58PM.png?width=1200&height=800&fit=crop",
+            "summary": "Campaign Brings Together Unexpected Duos Celebrating that \"It's Good to Be Right\" Click here to view campaign assets ( credit: PrizePicks )",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.428315,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "NATURIUM LAUNCHES FIRST-EVER BRAND CAMPAIGN CELEBRATING \"EVERY ONE, EVERY WHERE, EVERY DAY\" - e.l.f. Beauty  ( NYSE:ELF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47183839/naturium-launches-first-ever-brand-campaign-celebrating-every-one-every-where-every-day",
+            "time_published": "20250818T130000",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "LOS ANGELES, Aug. 18, 2025 /PRNewswire/ -- Naturium, the beloved skincare brand known for delivering science-backed formulas at accessible prices, is proud to announce the launch of its first-ever brand campaign.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
             "source": "Benzinga",
             "category_within_source": "General",
             "source_domain": "www.benzinga.com",
             "topics": [
                 {
                     "topic": "Earnings",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.383156,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "JUNS",
-                    "relevance_score": "0.420783",
-                    "ticker_sentiment_score": "0.432025",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Is Quantum Computing Inc. Stock a Buy After Earnings?",
-            "url": "https://www.fool.com/investing/2025/08/18/is-quantum-computing-inc-stock-a-buy-after-earning/",
-            "time_published": "20250818T122600",
-            "authors": [
-                "Adam Spatacco"
-            ],
-            "summary": "Quantum Computing has become a popular stock in the artificial intelligence (AI) landscape over the last year.",
-            "banner_image": "https://media.ycharts.com/charts/00f85a003fc52cedb6b6361ae1202024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.997405"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.928769"
+                    "relevance_score": "0.158519"
                 },
                 {
                     "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.234893,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.056943",
-                    "ticker_sentiment_score": "0.137961",
-                    "ticker_sentiment_label": "Neutral"
+                    "relevance_score": "1.0"
                 },
                 {
-                    "ticker": "QUBT",
-                    "relevance_score": "0.113597",
-                    "ticker_sentiment_score": "0.15322",
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.506611,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.118647",
+                    "ticker_sentiment_score": "0.210511",
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 },
                 {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.056943",
-                    "ticker_sentiment_score": "0.137961",
+                    "ticker": "META",
+                    "relevance_score": "0.059488",
+                    "ticker_sentiment_score": "0.139002",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PINS",
+                    "relevance_score": "0.059488",
+                    "ticker_sentiment_score": "0.139002",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "RDDT",
+                    "relevance_score": "0.059488",
+                    "ticker_sentiment_score": "0.139002",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
