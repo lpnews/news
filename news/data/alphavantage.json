@@ -4,6 +4,259 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "$1000 Invested In Ensign Group 15 Years Ago Would Be Worth This Much Today - Ensign Group  ( NASDAQ:ENSG ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47198612/1000-invested-in-ensign-group-15-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250818T221518",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Ensign Group ENSG has outperformed the market over the past 15 years by 9.34% on an annualized basis producing an average annual return of 22.15%. Currently, Ensign Group has a market capitalization of $9.47 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ENSG",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bitcoin Treasury KindlyMD Closes $200 Million Raise to Buy More BTC",
+            "url": "https://decrypt.co/335709/bitcoin-treasury-kindlymd-closes-200m-raise-buy-btc",
+            "time_published": "20250818T221144",
+            "authors": [
+                "Mat Di Salvo"
+            ],
+            "summary": "The firm is among a growing list of companies that are looking to build their BTC holdings.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/bitcoin-bull-decrypt-style-gID_7.jpg",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.977154"
+                }
+            ],
+            "overall_sentiment_score": 0.106247,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.093653",
+                    "ticker_sentiment_score": "0.058415",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.841981",
+                    "ticker_sentiment_score": "0.266432",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "California legislature passes bill that gives interest on insurance payouts to homeowners",
+            "url": "https://www.cnbc.com/2025/08/18/california-insurance-natural-disasters-newsom.html",
+            "time_published": "20250818T221119",
+            "authors": [],
+            "summary": "The bill, which would apply to both existing insurance payouts and to any new escrow accounts, heads to Gov. Gavin Newsom's desk for his signature.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Business",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.576289"
+                }
+            ],
+            "overall_sentiment_score": 0.048539,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "ROSEN, A TOP-RANKED LAW FIRM, Encourages Neogen Corporation Investors to Secure Counsel Before Important Deadline in Securities Class Action - NEOG - Neogen  ( NASDAQ:NEOG ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198595/rosen-a-top-ranked-law-firm-encourages-neogen-corporation-investors-to-secure-counsel-before-impor",
+            "time_published": "20250818T221100",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- WHY: Rosen Law Firm, a global investor rights law firm, reminds purchasers of common stock of Neogen Corporation NEOG between January 5, 2023 and June 3, 2025, inclusive ( the \"Class Period\" ) , of the important September 16, 2025 lead plaintiff ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.938793"
+                }
+            ],
+            "overall_sentiment_score": 0.225434,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.063258",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NEOG",
+                    "relevance_score": "0.366061",
+                    "ticker_sentiment_score": "0.24412",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Alto Neuroscience, Inc. Investors: Please contact the Portnoy Law Firm to recover your losses; September 19, 2025 Deadline to file Lead Plaintiff Motion - Alto Neuroscience  ( NYSE:ANRO ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198516/alto-neuroscience-inc-investors-please-contact-the-portnoy-law-firm-to-recover-your-losses-septemb",
+            "time_published": "20250818T220111",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.918141"
+                }
+            ],
+            "overall_sentiment_score": -0.081615,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ANRO",
+                    "relevance_score": "0.690822",
+                    "ticker_sentiment_score": "-0.186725",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much You Would Have Made Owning Cloudflare Stock In The Last 5 Years - Cloudflare  ( NYSE:NET ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47198283/heres-how-much-you-would-have-made-owning-cloudflare-stock-in-the-last-5-years",
+            "time_published": "20250818T220029",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Cloudflare NET has outperformed the market over the past 5 years by 25.42% on an annualized basis producing an average annual return of 39.06%. Currently, Cloudflare has a market capitalization of $71.00 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NET",
+                    "relevance_score": "0.971845",
+                    "ticker_sentiment_score": "0.386039",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "P/E Ratio Insights for Amazon.com - Amazon.com  ( NASDAQ:AMZN ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47198280/pe-ratio-insights-for-amazon-com",
+            "time_published": "20250818T220026",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In the current session, the stock is trading at $231.26, after a 0.10% spike. Over the past month, Amazon.com Inc. AMZN stock increased by 1.77%, and in the past year, by 29.41%.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.998356"
+                }
+            ],
+            "overall_sentiment_score": 0.169701,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Cohen Circle Acquisition Corp. II Announces the Separate Trading of its Class A Ordinary Shares and Warrants, Commencing August 22, 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135359/0/en/Cohen-Circle-Acquisition-Corp-II-Announces-the-Separate-Trading-of-its-Class-A-Ordinary-Shares-and-Warrants-Commencing-August-22-2025.html",
+            "time_published": "20250818T220000",
+            "authors": [
+                "Cohen Circle Acquisition Corp. II"
+            ],
+            "summary": "PHILADELPHIA, PA, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Cohen Circle Acquisition Corp. II ( NASDAQ:CCIIU ) ( the \"Company\" ) announced today that, commencing August 22, 2025, holders of the units sold in the Company's initial public offering may elect to separately trade the Company's Class A ...",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.157349,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Agora, Inc. Reports Second Quarter 2025 Financial Results - Agora  ( NASDAQ:API ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47198276/agora-inc-reports-second-quarter-2025-financial-results",
             "time_published": "20250818T220000",
@@ -50,6 +303,117 @@
                     "ticker": "API",
                     "relevance_score": "0.338582",
                     "ticker_sentiment_score": "0.25197",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why TeraWulf Stock Soared Again Today",
+            "url": "https://www.fool.com/investing/2025/08/18/why-terawulf-stock-soared-today/",
+            "time_published": "20250818T220000",
+            "authors": [
+                "Johnny Rice"
+            ],
+            "summary": "The massive investments in AI data centers continue.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829908%2Fgettyimages-1295808919-1200x800-5b2df79.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.127898,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WULF",
+                    "relevance_score": "0.900307",
+                    "ticker_sentiment_score": "0.22161",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.416844",
+                    "ticker_sentiment_score": "0.420941",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.145145",
+                    "ticker_sentiment_score": "0.142022",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Agora, Inc. Reports Second Quarter 2025 Financial Results",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135360/0/en/Agora-Inc-Reports-Second-Quarter-2025-Financial-Results.html",
+            "time_published": "20250818T220000",
+            "authors": [
+                "Agora",
+                "Inc."
+            ],
+            "summary": "SANTA CLARA, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Agora, Inc. ( NASDAQ: API ) ( the \"Company\" ) , a pioneer and leader in conversational AI and real-time engagement technology, today announced its unaudited financial results for the second quarter ended June 30, 2025.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/92917d35-53f4-4a8e-9307-28df2b643d28",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.99676"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999999"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.244279,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "APG",
+                    "relevance_score": "0.017638",
+                    "ticker_sentiment_score": "0.06615",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ISHM",
+                    "relevance_score": "0.017638",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "API",
+                    "relevance_score": "0.276452",
+                    "ticker_sentiment_score": "0.219591",
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
@@ -117,6 +481,43 @@
                     "relevance_score": "0.389889",
                     "ticker_sentiment_score": "0.16087",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Palo Alto Networks Sales Rise 16 Percent",
+            "url": "https://www.fool.com/data-news/2025/08/18/palo-alto-networks-sales-rise-16-percent/",
+            "time_published": "20250818T215400",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Palo Alto Networks ( NASDAQ:PANW ) reported fourth-quarter 2025 earnings on August 18, 2025, with revenue rising 16% year-over-year to $2.54 billion. Platformization deals reached new highs, next-generation security annual recurring revenue ( ARR ) climbed 32% year-over-year to $5.58 billion, and ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.995077"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.288893,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PANW",
+                    "relevance_score": "0.148273",
+                    "ticker_sentiment_score": "0.081751",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -269,6 +670,28 @@
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
+        },
+        {
+            "title": "Why Newsmax Stock Surged 15% Higher Today",
+            "url": "https://www.fool.com/investing/2025/08/18/why-newsmax-stock-surged-15-higher-today/",
+            "time_published": "20250818T214729",
+            "authors": [
+                "Eric Volkman"
+            ],
+            "summary": "Not for the first time, the company has effectively made peace with a legal opponent.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829909%2Ftwo-people-seated-on-a-sofa-and-watching-tv.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.858979"
+                }
+            ],
+            "overall_sentiment_score": 0.110751,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
         },
         {
             "title": "Here's How Much $100 Invested In Ingersoll Rand 5 Years Ago Would Be Worth Today - Ingersoll Rand  ( NYSE:IR ) ",
@@ -1601,455 +2024,6 @@
                     "ticker": "CWST",
                     "relevance_score": "0.106541",
                     "ticker_sentiment_score": "-0.0011",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Critical One Announces Upsized Non-Brokered Private Placement - Critical One Energy  ( OTC:MMTLF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197207/critical-one-announces-upsized-non-brokered-private-placement",
-            "time_published": "20250818T205301",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR DISSEMINATION IN THE UNITED STATES",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.125882,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Critical One Announces Upsized Non-Brokered Private Placement",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135337/0/en/Critical-One-Announces-Upsized-Non-Brokered-Private-Placement.html",
-            "time_published": "20250818T205300",
-            "authors": [
-                "Critical One Energy Inc."
-            ],
-            "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR DISSEMINATION IN THE UNITED STATES ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/7cdcb56b-dd6c-460c-93b8-0d37a5ddcdab",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.142442,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Fabrinet Posts 21% Revenue Jump in Q4",
-            "url": "https://www.fool.com/data-news/2025/08/18/fabrinet-posts-21-revenue-jump-in-q4/",
-            "time_published": "20250818T204915",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Fabrinet ( NYSE:FN ) , an advanced optical and precision manufacturing specialist, posted its quarterly results on August 18, 2025. The company delivered record revenue and earnings, with GAAP revenue of $909.7 million surpassed consensus expectations by over $96 million.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.220117,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FN",
-                    "relevance_score": "0.362725",
-                    "ticker_sentiment_score": "0.191846",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why Opendoor Technologies Stock Skyrocketed Today",
-            "url": "https://www.fool.com/investing/2025/08/18/why-opendoor-technologies-stock-skyrocketed-today/",
-            "time_published": "20250818T204738",
-            "authors": [
-                "Johnny Rice"
-            ],
-            "summary": "A key personnel change is fueling this meme stock's rally.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829855%2Fopenai.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": -0.046145,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPEN",
-                    "relevance_score": "0.305058",
-                    "ticker_sentiment_score": "0.112662",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "If You Invested $100 In This Stock 5 Years Ago, You Would Have This Much Today - RTX  ( NYSE:RTX ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47197098/if-you-invested-100-in-this-stock-5-years-ago-you-would-have-this-much-today",
-            "time_published": "20250818T204520",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "RTX RTX has outperformed the market over the past 5 years by 7.24% on an annualized basis producing an average annual return of 20.87%. Currently, RTX has a market capitalization of $208.14 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Astrotech Corporation Appoints Nihanth Badugu as Chief Operating Officer",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135334/0/en/Astrotech-Corporation-Appoints-Nihanth-Badugu-as-Chief-Operating-Officer.html",
-            "time_published": "20250818T204500",
-            "authors": [
-                "Astrotech Corporation"
-            ],
-            "summary": "AUSTIN, Texas, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Astrotech Corporation ( Nasdaq: ASTC ) ( the \"Company\" or \"Astrotech\" ) , today announced that it has appointed Nihanth Badugu as Chief Operating Officer ( \"COO\" ) of the Company. Mr. Badugu's appointment is effective as of August 13, 2025.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/f11263f7-9416-4535-8528-6b0962b861ca",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.614606"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.147896,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ASTC",
-                    "relevance_score": "0.429359",
-                    "ticker_sentiment_score": "0.404335",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "TMO",
-                    "relevance_score": "0.045224",
-                    "ticker_sentiment_score": "0.118223",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Was the Bitcoin price bottom $114.7K?: Data suggests it's time for a reversal",
-            "url": "https://cointelegraph.com/news/was-the-bitcoin-price-bottom-dollar114-7k-data-suggests-it-s-time-for-a-reversal",
-            "time_published": "20250818T204432",
-            "authors": [
-                "Marcel Pechman"
-            ],
-            "summary": "Bitcoin derivatives, spot ETFs, top trader positions, and stablecoin demand suggest BTC's correction is near completion.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198beba-1f36-72b1-9e1b-00ba45be12c0",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.576289"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.769861"
-                }
-            ],
-            "overall_sentiment_score": 0.016986,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FOREX:USD",
-                    "relevance_score": "0.07031",
-                    "ticker_sentiment_score": "-0.032502",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.71032",
-                    "ticker_sentiment_score": "0.077718",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Blink Charging Reports 38 Percent Gain",
-            "url": "https://www.fool.com/data-news/2025/08/18/blink-charging-reports-38-percent-gain/",
-            "time_published": "20250818T204011",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Blink Charging ( NASDAQ:BLNK ) , a provider of electric vehicle ( EV ) charging equipment and services, reported its second quarter results on August 18, 2025. The headline news from the earnings release was a major revenue beat, with the company delivering $28.7 million in revenue-well above the ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.155209,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BLNK",
-                    "relevance_score": "0.209004",
-                    "ticker_sentiment_score": "0.141236",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Fabrinet Q4 Earnings Beat Estimates While Demand Rises - Fabrinet  ( NYSE:FN ) ",
-            "url": "https://www.benzinga.com/markets/earnings/25/08/47196982/fabrinet-beats-q4-earnings-estimates-company-highlights-growing-demand-across-all-aspects-of-bus",
-            "time_published": "20250818T203710",
-            "authors": [
-                "Adam Eckert"
-            ],
-            "summary": "Fabrinet reports fourth-quarter revenue of $909.69 million, beating analyst estimates of $884.87 million. Fabrinet reports fourth-quarter adjusted earnings of $2.65 per share, beating estimates of $2.64 per share.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Stuttgart--Germany---06-27-2024-Person-H.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999346"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.258156,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FN",
-                    "relevance_score": "0.869914",
-                    "ticker_sentiment_score": "0.372",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.109455",
-                    "ticker_sentiment_score": "0.161103",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.109455",
-                    "ticker_sentiment_score": "0.161103",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "BROAD ARROW ACHIEVES NUMEROUS WORLD RECORD PRICES AT 2025 MONTEREY JET CENTER AUCTION - Hagerty  ( NYSE:HGTY ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47196974/broad-arrow-achieves-numerous-world-record-prices-at-2025-monterey-jet-center-auction",
-            "time_published": "20250818T203636",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Grosse Pointe, Michigan, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Broad Arrow Auctions, a Hagerty HGTY company, saw no less than eight new record auction prices set at its annual flagship Monterey Jet Center sale, held August 13-14 in conjunction with Motorlux, the sold-out official kick-off to ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.17297,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SSNLF",
-                    "relevance_score": "0.021465",
-                    "ticker_sentiment_score": "0.038529",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.021465",
-                    "ticker_sentiment_score": "0.038529",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.042915",
-                    "ticker_sentiment_score": "0.105914",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "FUJHF",
-                    "relevance_score": "0.021465",
-                    "ticker_sentiment_score": "0.140972",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HGTY",
-                    "relevance_score": "0.273493",
-                    "ticker_sentiment_score": "0.071485",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AWTRF",
-                    "relevance_score": "0.021465",
-                    "ticker_sentiment_score": "0.085212",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Vor Bio Reports Inducement Grants Under Nasdaq Listing Rule 5635 ( c )  ( 4 ) ",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135332/0/en/Vor-Bio-Reports-Inducement-Grants-Under-Nasdaq-Listing-Rule-5635-c-4.html",
-            "time_published": "20250818T203500",
-            "authors": [
-                "Vor Biopharma"
-            ],
-            "summary": "CAMBRIDGE, Mass., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Vor Bio ( Nasdaq: VOR ) , a clinical-stage biotechnology company transforming the treatment of autoimmune diseases, today announced that, between August 4, 2025, and August 18, 2025, the Compensation Committee of the Board of Directors ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/dde67700-b1b4-40c4-b930-13bd71804762",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.99393"
-                }
-            ],
-            "overall_sentiment_score": 0.261179,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VOR",
-                    "relevance_score": "0.25168",
-                    "ticker_sentiment_score": "0.148438",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Palo Alto Networks Revenue Jumps in Q4",
-            "url": "https://www.fool.com/data-news/2025/08/18/palo-alto-networks-revenue-jumps-in-q4/",
-            "time_published": "20250818T203307",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Palo Alto Networks ( NASDAQ:PANW ) , a leading global cybersecurity provider, reported its fiscal fourth quarter 2025 financial results on August 18, 2025. The company delivered results that were well ahead of analyst expectations, with non-GAAP earnings per share ( EPS ) at $0.95, surpassing ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.283508,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PANW",
-                    "relevance_score": "0.183546",
-                    "ticker_sentiment_score": "0.144922",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
