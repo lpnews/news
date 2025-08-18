@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "834069cd-02a2-4e0a-a6c5-69c9cf4e9960",
+            "title": "某加密网红因350万美元“加密劫持”被判刑一年，已缴纳50万美元罚金及一辆奔驰",
+            "description": "PANews 8月18日消息，据报道，美国内布拉斯加州男子Charles O. Parks III（网名“CP3O”）因策划价值350万美元的非法“加密劫持”计划被判处一年零一天监禁。他通过窃取云计算资源非法挖矿，获利近100万美元，并用于购买奢侈品。\nParks已缴纳50万美元罚金及一辆梅赛德斯奔驰，赔偿金额待定。据悉，他曾伪装为教育平台骗取云服务商计算资源，用于挖掘以太坊、莱特币和门罗币，并通过交易所和银行洗钱。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/834069cd-02a2-4e0a-a6c5-69c9cf4e9960.html",
+            "pub_date": "2025-08-18 19:41:57",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "7f56e76d-fa00-4b4a-85d4-58889f707641",
+            "title": "数据：上周29家公司增持近3900枚比特币",
+            "description": "PANews 8月18日消息，据@btcNLNico统计，8月11日至17日期间，共有62项与比特币企业储备相关的公告发布，包括新增2家储备企业（其中一家为烟草公司）、10项未来储备计划（价值约1.05亿美元）、29家公司新增3,859.5枚BTC。此外，还有12项计划筹集超过2.19亿美元以购买更多比特币，以及10项储备相关的额外披露。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/7f56e76d-fa00-4b4a-85d4-58889f707641.html",
+            "pub_date": "2025-08-18 19:45:01",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0405b70a-935f-400b-8cdd-e70e48adc89b",
             "title": "Binance Pay、SPAR和DFX.swiss合作，在100多家瑞士商店提供加密货币支付服务",
             "description": "PANews 8月18日消息，SPAR瑞士宣布与币安支付（Binance Pay）和DFX.swiss合作，在超过100家门店支持加密货币支付，并计划扩展至300+门店。\n消费者可使用包括稳定币在内的100多种加密货币支付，无需任何Gas费用，支付款项通过DFX.swiss即时转换为法币结算。商家相比传统卡支付可节省三分之二的佣金费用。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月18日消息，据ai_9684xtpa监测，地址0x4ED...bC853在过去两小时内从交易所提出79.34枚WBTC和1860枚ETH，总价值约1708万美元，疑似抄底。\n提出时WBTC价格为$115,410，ETH价格为$4,262。目前该地址持有价值约1.53亿美元的BTC和ETH，这些资产均为过去一周内从交易所提出。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/75a873cf-bc92-405e-98c7-86b9620a8dfe.html",
             "pub_date": "2025-08-18 17:19:16",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e35ca17e-9f12-4c16-97c2-728f7edf1179",
-            "title": "QCP Capital：市场关注鲍威尔的讲话是否会打破当前11.2万至12万美元区间",
-            "description": "PANews 8月18日消息，据QCP Capital报告，BTC价格从118,000美元跌至115,000美元，ETH从4,500美元跌至4,300美元，导致超过4亿美元的多头头寸被清算。这延续了上周5%的回调趋势，当时DeFi领域的清算金额超过10亿美元，同时市场出现获利了结现象。\n资金费率转为负值，风险逆转偏向看跌期权，显示市场在杰克逊霍尔会议前持谨慎态度。然而，机构需求保持强劲，Metaplanet在周末增持了775枚BTC。尽管PPI数据超预期（0.9% vs 0.2%）增加了美联储政策的不确定性，BTC价格仍维持在112,000至120,000美元区间。市场关注美联储主席鲍威尔的讲话是否会打破当前区间，或是机构持续的积累为下一步行情铺垫基础。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e35ca17e-9f12-4c16-97c2-728f7edf1179.html",
-            "pub_date": "2025-08-18 17:14:49",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "73095fbd-5660-4a61-bc82-6032de01a0b6",
-            "title": "币安启动第三轮600万枚Solayer（LAYER）空投计划",
-            "description": "PANews 8月18日消息，币安宣布推出第三轮Solayer（LAYER）HODLer空投计划，作为18,000,000枚LAYER空投的一部分。本轮将发放6,000,000枚LAYER代币，符合条件的用户需在2025年7月20日08:00至7月24日07:59期间使用BNB申购保本赚币（定期和/或活期）或链上赚币产品。\n空投将在公告发布后24小时内完成分发。此外，未来还将有6,000,000枚LAYER用于后续空投，代币总供应量为1,000,000,000 LAYER，智能合约部署于Solana链。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/73095fbd-5660-4a61-bc82-6032de01a0b6.html",
-            "pub_date": "2025-08-18 17:08:26",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
