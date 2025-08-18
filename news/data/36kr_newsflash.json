@@ -3,6 +3,28 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3428309341490568,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3428309341490568,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755519396331,
+                    "widgetTitle": "\u56fd\u535a\u7535\u5b50\uff1a\u8be2\u4ef7\u8f6c\u8ba9\u521d\u6b65\u5b9a\u4ef7\u4e3a51.51\u5143/\u80a1",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u56fd\u535a\u7535\u5b50\u516c\u544a\uff0c\u6839\u636e2025\u5e748\u670818\u65e5\u8be2\u4ef7\u7533\u8d2d\u60c5\u51b5\uff0c\u521d\u6b65\u786e\u5b9a\u7684\u672c\u6b21\u8be2\u4ef7\u8f6c\u8ba9\u4ef7\u683c\u4e3a51.51\u5143/\u80a1\u3002\u53c2\u4e0e\u8be2\u4ef7\u8f6c\u8ba9\u62a5\u4ef7\u7684\u673a\u6784\u6295\u8d44\u8005\u5bb6\u6570\u4e3a26\u5bb6\uff0c\u5408\u8ba1\u6709\u6548\u8ba4\u8d2d\u80a1\u4efd\u6570\u91cf\u4e3a21,611,000\u80a1\uff0c\u5bf9\u5e94\u7684\u6709\u6548\u8ba4\u8d2d\u500d\u6570\u4e3a1.45\u500d\u3002\u672c\u6b21\u8be2\u4ef7\u8f6c\u8ba9\u62df\u8f6c\u8ba9\u80a1\u4efd\u5df2\u83b7\u5168\u989d\u8ba4\u8d2d\uff0c\u521d\u6b65\u786e\u5b9a\u53d7\u8ba9\u65b9\u4e3a24\u5bb6\u673a\u6784\u6295\u8d44\u8005\uff0c\u62df\u53d7\u8ba9\u80a1\u4efd\u603b\u6570\u4e3a14,900,373\u80a1\u3002\u6b64\u6b21\u8f6c\u8ba9\u4e0d\u6d89\u53ca\u516c\u53f8\u63a7\u5236\u6743\u53d8\u66f4\uff0c\u4e0d\u4f1a\u5f71\u54cd\u516c\u53f8\u6cbb\u7406\u7ed3\u6784\u548c\u6301\u7eed\u7ecf\u8425\u3002",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fstatic.sse.com.cn%2F%2Fdisclosure%2Flistedinfo%2Fannouncement%2Fc%2Fnew%2F2025-08-19%2F688375_20250819_GGAO.pdf",
+                    "statComment": 0,
+                    "hasRelevant": 0,
+                    "relevantProject": {
+                        "projectUrlRoute": "https://36kr.com/project/2011473260348681",
+                        "projectName": "\u56fd\u535a\u7535\u5b50"
+                    }
+                },
+                "route": "detail_newsflash?itemId=3428309341490568",
+                "siteId": 1
+            },
+            {
                 "itemId": 3428305905602183,
                 "itemType": 20,
                 "templateMaterial": {
@@ -367,31 +389,9 @@
                 },
                 "route": "detail_newsflash?itemId=3428202138111616",
                 "siteId": 1
-            },
-            {
-                "itemId": 3428201168735875,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3428201168735875,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755512793990,
-                    "widgetTitle": "2\u8fde\u677f\u5357\u4e9a\u65b0\u6750\uff1a\u751f\u4ea7\u7ecf\u8425\u60c5\u51b5\u6b63\u5e38 \u4e0d\u5b58\u5728\u5e94\u62ab\u9732\u800c\u672a\u62ab\u9732\u7684\u91cd\u5927\u4fe1\u606f",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5357\u4e9a\u65b0\u6750\u516c\u544a\uff0c\u516c\u53f8\u76ee\u524d\u751f\u4ea7\u7ecf\u8425\u60c5\u51b5\u4e00\u5207\u6b63\u5e38\uff0c\u672a\u53d1\u751f\u91cd\u5927\u53d8\u5316\u3002\u5e02\u573a\u73af\u5883\u3001\u884c\u4e1a\u653f\u7b56\u672a\u53d1\u751f\u91cd\u5927\u8c03\u6574\uff0c\u4ea7\u54c1\u7814\u53d1\u3001\u751f\u4ea7\u53ca\u9500\u552e\u6b63\u5e38\u63a8\u8fdb\uff0c\u5185\u90e8\u751f\u4ea7\u7ecf\u8425\u79e9\u5e8f\u6b63\u5e38\u3002\u622a\u81f3\u672c\u516c\u544a\u62ab\u9732\u65e5\uff0c\u516c\u53f8\u53ca\u63a7\u80a1\u80a1\u4e1c\u3001\u5b9e\u9645\u63a7\u5236\u4eba\u4e0d\u5b58\u5728\u6b63\u5728\u7b79\u5212\u5e76\u8d2d\u91cd\u7ec4\u3001\u80a1\u4efd\u53d1\u884c\u3001\u503a\u52a1\u91cd\u7ec4\u3001\u4e1a\u52a1\u91cd\u7ec4\u3001\u8d44\u4ea7\u5265\u79bb\u548c\u8d44\u4ea7\u6ce8\u5165\u7b49\u91cd\u5927\u4e8b\u9879\uff0c\u4ea6\u4e0d\u5b58\u5728\u5176\u4ed6\u5e94\u62ab\u9732\u800c\u672a\u62ab\u9732\u7684\u91cd\u5927\u4fe1\u606f\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fstockmc.xueqiu.com%2F202508%2F688519_20250819_PPZS.pdf",
-                    "statComment": 0,
-                    "hasRelevant": 0,
-                    "relevantProject": {
-                        "projectUrlRoute": "https://36kr.com/project/1817523154683783",
-                        "projectName": "\u5357\u4e9a\u65b0\u6750"
-                    }
-                },
-                "route": "detail_newsflash?itemId=3428201168735875",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI4MzA1OTA1NjAyMTgzLCJsYXN0SWQiOjM0MjgyMDExNjg3MzU4NzUsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxOTE4NjYyMSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1MTI3OTM5OTAsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI4MzA5MzQxNDkwNTY4LCJsYXN0SWQiOjM0MjgyMDIxMzgxMTE2MTYsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxOTM5NjMzMSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1MTI4NTMxNTYsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
