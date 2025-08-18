@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 873776,
+            "title": "SEC Delays Decisions on Key Crypto ETFs Until October",
+            "description": "According to Cointelegraph, the U.S. Securities and Exchange Commission (SEC) has postponed its rulings on several significant cryptocurrency exchange-traded funds (ETFs), extending the review deadlines into October. The SEC's notices, filed on August 18, set new decision dates for these ETFs: October 8 for NYSE Arca’s Truth Social Bitcoin and Ethereum ETF, October 16 for 21Shares’ and Bitwise’s Solana ETFs, and October 19 for the 21Shares Core XRP Trust. The Truth Social Bitcoin and Ethereum ETF, submitted on June 24, is structured as a commodity-based trust that holds Bitcoin (BTC) and Ether (ETH) directly, issuing shares backed by these assets. Although it carries the branding of U.S. President Donald Trump’s Truth Social platform, it operates similarly to other spot Bitcoin and Ether ETFs currently available in the market.\n\nCboe BZX is also seeking approval for the first U.S. spot Solana ETFs through filings from 21Shares and Bitwise. These ETFs would hold Solana (SOL) tokens, providing investors with a secure method to gain exposure to Solana’s price movements. Additionally, 21Shares has filed a separate application to launch the Core XRP Trust, which is designed to hold XRP and track its market value. Initially filed in February and later amended, the trust was nearing its 180-day deadline before the SEC granted itself an additional 60 days for review.\n\nThe SEC's recent extensions are part of a broader trend of delays in ETF decisions, which have been occurring throughout the summer. Many of these decisions are expected to be finalized this fall. In March, Cointelegraph reported that the SEC had delayed decisions on multiple altcoin ETF proposals, including those tied to XRP, Litecoin, and Dogecoin. Among these was CoinShares’ application for a spot Litecoin ETF, which would hold Litecoin (LTC) directly and issue shares backed by the token. The SEC's extension placed its deadline within the same timeframe as other altcoin filings.\n\nSeparately, the SEC has extended its review of Bitwise’s request to allow in-kind creations and redemptions for its spot Bitcoin and Ethereum ETFs, with a decision now expected in September. This decision will determine whether investors can exchange ETF shares directly for the underlying cryptocurrency rather than cash. The SEC often utilizes its full extension periods to thoroughly evaluate new products and gather public feedback. Bloomberg ETF analyst James Seyffart noted that the SEC typically takes the full time to respond to a 19b-4 filing, with most filings having final due dates in October. An early decision would be considered unusual.\n\nThe U.S. market currently features a dozen spot Bitcoin ETFs, several Ether products, and a growing number of applications for Solana, XRP, and other tokens. Globally, over a hundred crypto-related ETFs are listed. BlackRock’s iShares Bitcoin Trust leads the market with more than $87 billion in assets under management, benefiting from its scale, liquidity, and brand strength, which have attracted the majority of investment flows while competitors remain significantly smaller.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873776&language=en-US",
+            "pub_date": "2025-08-19 05:33:41",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873774,
             "title": "SEC pushes back decisions on Truth Social, Solana, XRP crypto ETFs",
             "description": "The SEC has pushed back decisions on Truth Social’s Bitcoin-Ethereum ETF, Solana products from 21Shares and Bitwise and 21Shares’ Core XRP Trust — all now set for October deadlines.\nsource: https://cointelegraph.com/news/sec-pushes-back-decisions-truth-social-solana-xrp-crypto-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -186,16 +196,6 @@
             "description": "This will be the first company in Holland to launch a reserve asset backed by the top cryptocurrency, which has experienced a rough few days and remains in the red.\nsource: https://cryptopotato.com/another-one-dutch-firm-amdax-to-roll-out-bitcoin-treasury-strategy/",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873735&language=en-US",
             "pub_date": "2025-08-19 04:17:49",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873734,
-            "title": "U.S. Treasury Seeks Public Input on Combating Crypto-Related Illegal Activities",
-            "description": "According to BlockBeats, the U.S. Treasury is soliciting public feedback on how financial institutions should address illegal activities involving cryptocurrencies. This initiative follows the recent enactment of a landmark stablecoin bill.\n\nOn Monday, the Treasury submitted a request for comments on \"innovative methods to detect illegal activities involving digital assets.\" The notice highlights the new law, titled the \"Guidance and Establishing National Innovation for U.S. Stablecoins Act\" (GENIUS), which directs the Treasury to inquire about the use of application programming interfaces (API), artificial intelligence, digital identity verification, and blockchain technology.\n\nU.S. Treasury Secretary Besant stated on Monday that stablecoins will expand the global channels for dollar usage by billions, while significantly increasing the demand for U.S. Treasury bonds supporting stablecoins. This scenario is described as a win-win-win for stablecoin users, issuers, and the U.S. Treasury.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873734&language=en-US",
-            "pub_date": "2025-08-19 04:13:34",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
