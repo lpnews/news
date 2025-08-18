@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 873445,
+            "title": "Solo Miner Achieves Rare Bitcoin Block Success Amid Rising Network Challenges",
+            "description": "According to Cointelegraph, a solo Bitcoin miner achieved a remarkable feat by successfully mining a Bitcoin block on Sunday, earning a payout of 3.137 BTC, valued at approximately $371,000 at the time. The miner utilized the Solo CK pool, a platform designed for solo miners, to mine block 910,440. This accomplishment included the standard reward of 3.125 BTC along with approximately 0.012 BTC in transaction fees, totaling $1,455 from 4,913 transactions.\n\nDespite the dominance of large-scale industrial mining operations in Bitcoin's hashrate, the likelihood of a solo miner successfully mining a block remains exceedingly low. However, with the use of efficient hardware, smaller miners can occasionally secure block rewards. Throughout this year, several solo miners with modest setups have managed to claim block rewards independently. Notably, one miner succeeded in February, while another earned $350,000 on July 4. On July 27, yet another solo miner achieved a block reward, collecting $373,000.\n\nSamuel Li, the chief technology officer of ASICKey, a mining equipment company, explained to Cointelegraph that solo miners are not merely relying on luck but are benefiting from \"powerful, efficient hardware.\" Li emphasized that modern mining equipment is designed to deliver substantial hashrates without the excessive power consumption associated with traditional miners. Nevertheless, the odds for solo miners remain largely unchanged, with solo mining still resembling a \"lottery\" unless one controls tens of petahashes per second (PH/s), which is the minimum required for a statistically significant chance of success within a reasonable timeframe. Li noted that a miner with one PH/s of hashpower has a 1 in 650,000 chance of solving a block every 10 minutes.\n\nThe increasing network difficulty has posed challenges even for established Bitcoin mining companies. These companies have experienced the effects of rising network difficulty and hashrate, compounded by a reduced block subsidy due to Bitcoin halving. Data from CryptoQuant indicates that the Bitcoin network's difficulty was at 129 trillion at the time of writing, nearing all-time highs. This trend of increasing difficulty has persisted over time. In response to heightened competition and challenges in the mining sector, large mining companies have diversified into areas such as artificial intelligence and high-performance computing (HPC) to offset the shortfalls in their mining operations.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873445&language=en-US",
+            "pub_date": "2025-08-18 21:13:40",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873444,
+            "title": "ETHZilla Transitions to Ethereum Strategic Reserve with New Branding",
+            "description": "According to BlockBeats, ETHZilla, formerly known as 180 Life Sciences Corp, has announced a significant rebranding initiative as part of its strategic shift towards becoming an Ethereum reserve platform. The company, listed on Nasdaq under the new ticker symbols 'ETHZ' for common stock and 'ETHZW' for public warrants, aims to build a community-driven Ethereum reserve platform. The previous ticker symbols 'ATNF' and 'ATNFW' have been retired, and shareholders are not required to take any action regarding this change.\n\nFollowing the successful completion of a $425 million private investment in public equity (PIPE) and a $156.25 million convertible note issuance, ETHZilla has acquired 94,675 ETH at an average purchase price of $3,902.20 per ETH, currently valued at approximately $419 million. Additionally, the company holds around $187 million in cash equivalents.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873444&language=en-US",
+            "pub_date": "2025-08-18 21:16:19",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873433,
             "title": "Chainlink rises 57.6% in a month, but THIS falling rate points to…",
             "description": "From January to April, Chainlink saw a slow-growing user base that remained loyal.\nsource: https://ambcrypto.com/chainlink-rises-57-6-in-a-month-but-this-falling-rate-points-to/",
@@ -176,26 +196,6 @@
             "description": "On Aug 18, 2025, 12:11 PM(UTC). According to Binance Market Data, Ethereum has crossed the 4,300 USDT benchmark and is now trading at 4,303.620117 USDT, with a narrowed narrowed 5.37% decrease in 24 hours.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873379&language=en-US",
             "pub_date": "2025-08-18 20:11:40",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873377,
-            "title": "TeraWulf Plans $400 Million Fundraising Through Stock Offering",
-            "description": "According to Foresight News, Nasdaq-listed Bitcoin mining company TeraWulf has announced plans to raise $400 million through a stock offering, contingent on market conditions and other factors. The company also intends to grant initial purchasers of convertible bonds an option to buy up to an additional $60 million in principal within 13 days of the initial issuance. The funds raised are intended for data center expansion and general corporate purposes.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873377&language=en-US",
-            "pub_date": "2025-08-18 20:14:46",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873378,
-            "title": "Strategy Acquires 430 Bitcoins at $119,666 Each",
-            "description": "According to BlockBeats, Strategy has purchased 430 bitcoins between August 11 and August 17. The acquisition was made at an average price of $119,666 per bitcoin, totaling approximately $51.4 million.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873378&language=en-US",
-            "pub_date": "2025-08-18 20:14:46",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
