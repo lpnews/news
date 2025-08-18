@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "4151cb71-cfe7-45de-b7d7-aa3b70481e18",
+            "title": "Circle收购Malachite推动Arc区块链测试网上线",
+            "description": "PANews 8月18日消息，据Informal Systems消息，其高性能BFT共识引擎Malachite已被Circle收购，用于支持新开源Layer-1区块链网络Arc的推出，Arc专注于稳定币金融，预计今年晚些时候上线测试网。Malachite采用Tendermint算法，模块化设计提升了性能、可靠性和安全性，并保持开源以促进行业创新。部分Informal团队成员将加入Circle推动Arc开发，Informal将继续支持其他Malachite应用及区块链技术发展。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/4151cb71-cfe7-45de-b7d7-aa3b70481e18.html",
+            "pub_date": "2025-08-18 23:57:48",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "b76f0a5c-324c-4777-9b5a-67d84131aa0a",
             "title": "PLUME上线币安最高触及0.1035美元，现报价0.092美元",
             "description": "PANews 8月18日消息，据币安行情数据显示，PLUME现货已上线币安，最高触及0.1035美元，现报价0.092美元，较开盘价0.072美元上涨27.99%。\n此前消息，币安推出第32期HODLer空投项目Plume (PLUME)，币安将于8月18日23:00开通PLUME交易对，包括USDT、USDC、BNB、FDUSD和TRY，并适用种子标签交易规则。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，据Bitfinex Alpha报道，比特币上周短暂触及历史新高123,640美元后回调5.4%，受美国通胀数据影响，市场风险偏好下降。目前BTC价格在历史高点与区间低点之间盘整，预计在美联储释放宽松信号或ETF资金流入等强劲催化剂出现前，价格将继续维持区间震荡。\n以太坊表现突出，从4月的1,386美元涨至上周的4,783美元，接近2021年的峰值4,864美元，其强势推动资金流向高风险资产，比特币主导率两个月内从65%降至59%。尽管这一轮动能吸引了更多投机兴趣，但缺乏结构性资金流入使得山寨币市场波动加剧，整体市场仍处于关键转折点。\n此外，美国7月通胀数据显示服务业成本和关税相关商品价格持续上涨，核心通胀创六个月新高，生产者价格指数（PPI）超预期增长，企业利润空间被进一步压缩。这表明通胀压力仍然存在，美联储在9月政策会议上的路径面临挑战，市场对快速降息的预期或过于乐观。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/43ec849d-2323-485f-bc2e-bdb13bc32d00.html",
             "pub_date": "2025-08-18 22:09:39",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "33a32bc0-5f37-460e-962a-6c162822f3d9",
-            "title": "SOL Strategies验证者质押钱包数突破6,031个，创下新纪录",
-            "description": "PANews 8月18日消息，SOL Strategies宣布其验证者质押钱包数突破6,031个，创下新纪录。此前，该公司向SEC提交的40-F表格显示，截至6月已有超过370万枚SOL委托给验证者，较5月增加16.3万枚。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/33a32bc0-5f37-460e-962a-6c162822f3d9.html",
-            "pub_date": "2025-08-18 21:50:29",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
