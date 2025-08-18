@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "4eafd604-6a1d-4561-91ef-890fd9f45b39",
+            "title": "Gnosis Chain提议支付1万美元漏洞披露赏金",
+            "description": "PANews 8月18日消息，Gnosis Chain核心团队提议向发现共识漏洞的研究员支付一次性赏金1万美元。据提案GIP-132介绍，该漏洞由cergyk于2025年2月25日披露，可能导致链分裂。问题已于3月17日通过Nethermind的更新修复。若漏洞被利用，将导致Nethermind和Erigon处理交易方式不一致，进而引发链分叉。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/4eafd604-6a1d-4561-91ef-890fd9f45b39.html",
+            "pub_date": "2025-08-18 23:35:40",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "hsbn79xf",
             "title": "过去24小时全网合约爆仓5.88亿美元，主爆空单",
             "description": "PANews 8月18日消息，Coinglass数据显示，过去24小时加密货币市场全网合约爆仓5.88亿美元，其中多单爆仓8427.42万美元，空单爆仓5.04亿美元。BTC爆仓总金额1.30亿美元，ETH爆仓总金额2.39亿美元。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，Backpack Exchange宣布从今日起将每日发布储备证明，所有数据由OtterSec构建并验证。用户可通过全新储备透明页面探索钱包详情、查看资产分布并验证余额。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/ac7345ab-bfbe-4963-859f-28c2ebf8f4b5.html",
             "pub_date": "2025-08-18 21:26:08",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "3ab309fe-46ab-4856-87b8-dc3762ee2ca1",
-            "title": "今日10只比特币ETF净流入722枚BTC，9只以太坊ETF净流入25,218枚ETH",
-            "description": "PANews 8月18日消息，据Lookonchain数据更新，10只比特币ETF净流入722枚BTC（约合8348万美元），其中iShares（Blackrock）流入976枚BTC（约合1.13亿美元），当前持仓达749,945枚BTC（约合866.7亿美元）。同时，9只以太坊ETF净流入25,218枚ETH（约合1.09亿美元），iShares（Blackrock）流入76,851枚ETH（约合3.34亿美元），持仓达3,567,302枚ETH（约合154.9亿美元）。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/3ab309fe-46ab-4856-87b8-dc3762ee2ca1.html",
-            "pub_date": "2025-08-18 21:27:42",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
