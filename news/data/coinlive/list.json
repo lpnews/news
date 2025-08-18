@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 873447,
+            "title": "WazirX wins 95% creditor backing in second restructuring vote",
+            "description": "Over 95% of WazirX users back amended restructuring plan, paving way for court approval and swift access to frozen crypto balances.\nsource: https://www.thestreet.com/crypto/markets/wazirx-wins-95-creditor-backing-in-second-restructuring-vote",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873447&language=en-US",
+            "pub_date": "2025-08-18 21:11:37",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873446,
+            "title": "Japan’s Metaplanet Doubles Down On Bitcoin As Price Dives Under $115,000, Buys 775 More BTC",
+            "description": "Metaplanet has amassed an additional 775 BTC worth roughly $93 million, reinforcing its position as the only non-US company among the top 10 corporate Bitcoin holders.\nsource: https://zycrypto.com/japans-metaplanet-doubles-down-on-bitcoin-as-price-dives-under-115000-buys-775-more-btc/",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873446&language=en-US",
+            "pub_date": "2025-08-18 21:11:48",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873445,
             "title": "Solo Miner Achieves Rare Bitcoin Block Success Amid Rising Network Challenges",
             "description": "According to Cointelegraph, a solo Bitcoin miner achieved a remarkable feat by successfully mining a Bitcoin block on Sunday, earning a payout of 3.137 BTC, valued at approximately $371,000 at the time. The miner utilized the Solo CK pool, a platform designed for solo miners, to mine block 910,440. This accomplishment included the standard reward of 3.125 BTC along with approximately 0.012 BTC in transaction fees, totaling $1,455 from 4,913 transactions.\n\nDespite the dominance of large-scale industrial mining operations in Bitcoin's hashrate, the likelihood of a solo miner successfully mining a block remains exceedingly low. However, with the use of efficient hardware, smaller miners can occasionally secure block rewards. Throughout this year, several solo miners with modest setups have managed to claim block rewards independently. Notably, one miner succeeded in February, while another earned $350,000 on July 4. On July 27, yet another solo miner achieved a block reward, collecting $373,000.\n\nSamuel Li, the chief technology officer of ASICKey, a mining equipment company, explained to Cointelegraph that solo miners are not merely relying on luck but are benefiting from \"powerful, efficient hardware.\" Li emphasized that modern mining equipment is designed to deliver substantial hashrates without the excessive power consumption associated with traditional miners. Nevertheless, the odds for solo miners remain largely unchanged, with solo mining still resembling a \"lottery\" unless one controls tens of petahashes per second (PH/s), which is the minimum required for a statistically significant chance of success within a reasonable timeframe. Li noted that a miner with one PH/s of hashpower has a 1 in 650,000 chance of solving a block every 10 minutes.\n\nThe increasing network difficulty has posed challenges even for established Bitcoin mining companies. These companies have experienced the effects of rising network difficulty and hashrate, compounded by a reduced block subsidy due to Bitcoin halving. Data from CryptoQuant indicates that the Bitcoin network's difficulty was at 129 trillion at the time of writing, nearing all-time highs. This trend of increasing difficulty has persisted over time. In response to heightened competition and challenges in the mining sector, large mining companies have diversified into areas such as artificial intelligence and high-performance computing (HPC) to offset the shortfalls in their mining operations.",
@@ -176,26 +196,6 @@
             "description": "According to BlockBeats, Wall Street Journal reporter Nick Timiraos, known as the 'Fed's mouthpiece,' shared on social media that economists have recalculated CPI and PPI data into the PCE index. They anticipate the core PCE inflation rate for July to be 0.28%, translating to an annual rate of 3.4%, which would increase the year-over-year growth to 2.9%. The overall PCE inflation rate is expected to be moderate, with a month-over-month increase of 0.21% and a year-over-year rise of 2.6%.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873397&language=en-US",
             "pub_date": "2025-08-18 20:33:40",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873390,
-            "title": "Analyst sets Cardano’s (ADA) path to $1.10",
-            "description": "Cardano (ADA) is facing a critical test after a strong multi-week rally, with analysts split on whether the token can extend … Continue reading The post Analyst sets Cardano’s (ADA) path to $1.\nsource: https://finbold.com/analyst-sets-cardanos-ada-path-to-1-10/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873390&language=en-US",
-            "pub_date": "2025-08-18 20:15:57",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873379,
-            "title": "Ethereum(ETH) Surpasses 4,300 USDT with a Narrowed 5.37% Decrease in 24 Hours",
-            "description": "On Aug 18, 2025, 12:11 PM(UTC). According to Binance Market Data, Ethereum has crossed the 4,300 USDT benchmark and is now trading at 4,303.620117 USDT, with a narrowed narrowed 5.37% decrease in 24 hours.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873379&language=en-US",
-            "pub_date": "2025-08-18 20:11:40",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
