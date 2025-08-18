@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3428230089067908,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3428230089067908,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755514559147,
+                    "widgetTitle": "\u65e5\u672c\u62df\u6279\u51c6\u53d1\u884c\u65e5\u5143\u7a33\u5b9a\u5e01",
+                    "widgetContent": "\u65e5\u672c\u7ecf\u6d4e\u65b0\u95fb\u793e8\u670818\u65e5\u62a5\u9053\uff0c\u65e5\u672c\u91d1\u878d\u5385\u6700\u65e9\u5c06\u4e8e\u4eca\u5e74\u79cb\u5b63\u6279\u51c6\u53d1\u884c\u8be5\u56fd\u9996\u6b3e\u951a\u5b9a\u65e5\u5143\u8d44\u4ea7\u7684\u7a33\u5b9a\u5e01\uff0c\u65e8\u5728\u7528\u4e8e\u56fd\u9645\u6c47\u6b3e\u7b49\u9886\u57df\u3002\uff08\u592e\u89c6\u65b0\u95fb\uff09",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fbaijiahao.baidu.com%2Fs%3Fid%3D1840788284843940545%26wfr%3Dspider%26for%3Dpc",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3428230089067908",
+                "siteId": 1
+            },
+            {
                 "itemId": 3428226301152644,
                 "itemType": 20,
                 "templateMaterial": {
@@ -374,27 +392,9 @@
                 },
                 "route": "detail_newsflash?itemId=3428158398811529",
                 "siteId": 1
-            },
-            {
-                "itemId": 3428148551994752,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3428148551994752,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755509582519,
-                    "widgetTitle": "\u56fd\u7535\u7535\u529b\uff1a\u4e0a\u534a\u5e74\u51c0\u5229\u6da636.87\u4ebf\u5143\uff0c\u540c\u6bd4\u4e0b\u964d45.11%",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u56fd\u7535\u7535\u529b\u53d1\u5e03\u534a\u5e74\u62a5\u3002\u62a5\u544a\u663e\u793a\uff0c\u4e0a\u534a\u5e74\u516c\u53f8\u8425\u4e1a\u6536\u5165776.55\u4ebf\u5143\uff0c\u540c\u6bd4\u4e0b\u964d9.52%\uff1b\u5f52\u5c5e\u4e8e\u4e0a\u5e02\u516c\u53f8\u80a1\u4e1c\u7684\u51c0\u5229\u6da636.87\u4ebf\u5143\uff0c\u540c\u6bd4\u4e0b\u964d45.11%\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fstatic.sse.com.cn%2F%2Fdisclosure%2Flistedinfo%2Fannouncement%2Fc%2Fnew%2F2025-08-19%2F600795_20250819_BYV2.pdf",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3428148551994752",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI4MjI2MzAxMTUyNjQ0LCJsYXN0SWQiOjM0MjgxNDg1NTE5OTQ3NTIsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxNDMyNzk1MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1MDk1ODI1MTksImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI4MjMwMDg5MDY3OTA4LCJsYXN0SWQiOjM0MjgxNTgzOTg4MTE1MjksImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxNDU1OTE0NywibGFzdENyZWF0ZVRpbWUiOjE3NTU1MTAxODM1MjEsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
