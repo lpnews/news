@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "d33674b5-994e-4cc0-b62d-2360b7ed983d",
+            "title": "Qubic将于8月20日实施Epoch 175减半，将每周有效发行量减少约50%",
+            "description": "PANews 8月18日消息，Qubic宣布将在北京时间2025年8月20日实施Epoch 175减半，这是其代币经济框架的重要里程碑。此次减半将是Qubic历史上最大规模的代币发行量削减，旨在通过增加代币燃烧比例（从15%提升至55%），将每周有效发行量减少约50%，从8500亿QUBIC降至4250亿QUBIC。预计到2025年底，总供应量将约为173万亿QUBIC，延缓达到200万亿供应上限的时间。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/d33674b5-994e-4cc0-b62d-2360b7ed983d.html",
+            "pub_date": "2025-08-18 19:30:13",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "13bdcc22-db0c-495e-83f8-8cf37777a429",
             "title": "以太坊ICO参与者一周内向Kraken存入9803枚ETH，价值约1985万美元",
             "description": "PANews 8月18日消息，据Onchain Lens监测，一名以太坊ICO参与者刚向Kraken交易所转入4460枚ETH，价值约1985万美元。过去7天内，该参与者累计存入9803枚ETH，总价值约4388万美元。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，Binance Alpha将于8月20日率先上线DecentralGPT（DGC），符合条件用户可用Alpha积分在Alpha Events页面领取空投。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/f73c6d28-9e78-4b17-b198-74e2da76a2fd.html",
             "pub_date": "2025-08-18 17:01:10",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "11e68c9d-135b-430b-9c0b-3f1e4cbd8245",
-            "title": "一巨鲸再次携9600万USDC入场开设15,353枚ETH多头头寸",
-            "description": "PANews 8月18日消息，据Lookonchain监测，鲸鱼地址0x89Da携9,600万美元USDC重返市场，再次开设15,353枚ETH（约6,560万美元）多头头寸。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/11e68c9d-135b-430b-9c0b-3f1e4cbd8245.html",
-            "pub_date": "2025-08-18 16:51:10",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
