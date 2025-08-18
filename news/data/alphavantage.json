@@ -4,6 +4,779 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Here's How Much $1000 Invested In HCA Healthcare 10 Years Ago Would Be Worth Today - HCA Healthcare  ( NYSE:HCA ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47199050/heres-how-much-1000-invested-in-hca-healthcare-10-years-ago-would-be-worth-today",
+            "time_published": "20250818T231518",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "HCA Healthcare HCA has outperformed the market over the past 10 years by 3.69% on an annualized basis producing an average annual return of 16.83%. Currently, HCA Healthcare has a market capitalization of $92.10 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HCA",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "IRBT DEADLINE: ROSEN, GLOBAL INVESTOR COUNSEL, Encourages iRobot Corporation Investors with Losses in Excess of $100K to Secure Counsel Before Important Deadline in Securities Class Action - IRBT - iRobot  ( NASDAQ:IRBT ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47199049/irbt-deadline-rosen-global-investor-counsel-encourages-irobot-corporation-investors-with-losses-in",
+            "time_published": "20250818T231500",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- WHY: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of iRobot Corporation IRBT between January 29, 2024 and March 11, 2025, both dates inclusive ( the \"Class Period\" ) , of the important September 5, 2025 lead ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.134169,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IRBT",
+                    "relevance_score": "0.131284",
+                    "ticker_sentiment_score": "0.153648",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.065866",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "MAG Announces Election Deadline for Arrangement with Pan American",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135377/0/en/MAG-Announces-Election-Deadline-for-Arrangement-with-Pan-American.html",
+            "time_published": "20250818T231500",
+            "authors": [
+                "MAG Silver Corp."
+            ],
+            "summary": "All amounts expressed in U.S. dollars unless otherwise indicated.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/eba2ebcc-9fa4-4b0d-9f69-cbde09e97827",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999491"
+                }
+            ],
+            "overall_sentiment_score": 0.233578,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FNLPF",
+                    "relevance_score": "0.051663",
+                    "ticker_sentiment_score": "0.156486",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CMSQF",
+                    "relevance_score": "0.025845",
+                    "ticker_sentiment_score": "0.12232",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PAAS",
+                    "relevance_score": "0.025845",
+                    "ticker_sentiment_score": "0.199906",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Trump 2.0 At 200 Days: Palantir Surges, Tesla Slumps - Palantir Technologies  ( NASDAQ:PLTR ) ",
+            "url": "https://www.benzinga.com/markets/large-cap/25/08/47199030/trump-2-0-at-200-days-palantir-surges-tesla-slumps",
+            "time_published": "20250818T231149",
+            "authors": [
+                "Erica Kollmann"
+            ],
+            "summary": "Palantir leads the S&P 500 with a stunning 160% gain in Trump's first 200 days. NRG Energy is the only stock to make the top 20 in both of Trump's terms. Get more market-moving news first with AI-powered analysis that turns noise into opportunity.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/National-Harbor--Md--Usa--February-24--2.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.2"
+                }
+            ],
+            "overall_sentiment_score": 0.340477,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ANET",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "0.280439",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NRG",
+                    "relevance_score": "0.282234",
+                    "ticker_sentiment_score": "0.329319",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DG",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "-0.178847",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "-0.193625",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "VRTX",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "0.280439",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ALGN",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "0.280439",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.190417",
+                    "ticker_sentiment_score": "0.481066",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Fabrinet Q4 FY2025 Earnings Call Transcript - Fabrinet  ( NYSE:FN ) ",
+            "url": "https://www.benzinga.com/markets/earnings/25/08/47199002/fabrinet-q4-fy2025-earnings-call-transcript",
+            "time_published": "20250818T230334",
+            "authors": [
+                "Erica Kollmann"
+            ],
+            "summary": "Fabrinet FN reported its fourth-quarter financial results after Monday's closing bell. Below are the transcripts from the fourth quarter earnings call. FN is encountering selling pressure. Get the market research here.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Fabrinet.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999174"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.280966,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FN",
+                    "relevance_score": "0.03642",
+                    "ticker_sentiment_score": "0.114781",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.006072",
+                    "ticker_sentiment_score": "0.12311",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TTLTF",
+                    "relevance_score": "0.006072",
+                    "ticker_sentiment_score": "0.157556",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "TeraWulf Inc. Announces Upsize and Pricing of $850 Million Convertible Notes Offering - TeraWulf  ( NASDAQ:WULF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198989/terawulf-inc-announces-upsize-and-pricing-of-850-million-convertible-notes-offering",
+            "time_published": "20250818T230122",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "EASTON, Md., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- TeraWulf Inc. WULF ( \"TeraWulf\" or the \"Company\" ) , a leading owner and operator of vertically integrated, predominantly zero-carbon digital infrastructure, today announced the upsize and pricing of its offering of $850 million aggregate principal ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.163957,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WULF",
+                    "relevance_score": "0.181439",
+                    "ticker_sentiment_score": "0.04199",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.060951",
+                    "ticker_sentiment_score": "0.016078",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "TeraWulf Inc. Announces Upsize and Pricing of $850 Million Convertible Notes Offering",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135373/0/en/TeraWulf-Inc-Announces-Upsize-and-Pricing-of-850-Million-Convertible-Notes-Offering.html",
+            "time_published": "20250818T230100",
+            "authors": [
+                "Terawulf Inc."
+            ],
+            "summary": "EASTON, Md., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- TeraWulf Inc. ( Nasdaq: WULF ) ( \"TeraWulf\" or the \"Company\" ) , a leading owner and operator of vertically integrated, predominantly zero-carbon digital infrastructure, today announced the upsize and pricing of its offering of $850 million ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/6c3313b8-becc-419c-918e-1f19edf5b4fa",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.166428,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WULF",
+                    "relevance_score": "0.184834",
+                    "ticker_sentiment_score": "0.047115",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.06211",
+                    "ticker_sentiment_score": "0.017111",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Sienna Announces Offering of $175 Million of 4.112% Series E Senior Unsecured Debentures and Closing of Previously Announced Acquisition in Greater Toronto Area",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198985/sienna-announces-offering-of-175-million-of-4-112-series-e-senior-unsecured-debentures-and-closing",
+            "time_published": "20250818T230100",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NOT FOR DISSEMINATION TO U.S. NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES MARKHAM, Ontario, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Sienna Senior Living Inc. ( \"Sienna\" or the \"Company\" ) SIA announced today that it has agreed to issue $175 million aggregate principal amount of ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.858979"
+                }
+            ],
+            "overall_sentiment_score": 0.150187,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LWSCF",
+                    "relevance_score": "0.085629",
+                    "ticker_sentiment_score": "0.088641",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MORN",
+                    "relevance_score": "0.042876",
+                    "ticker_sentiment_score": "0.026779",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "$100 Invested In This Stock 5 Years Ago Would Be Worth This Much Today - Nutanix  ( NASDAQ:NTNX ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47198914/100-invested-in-this-stock-5-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250818T230026",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Nutanix NTNX has outperformed the market over the past 5 years by 13.42% on an annualized basis producing an average annual return of 27.05%. Currently, Nutanix has a market capitalization of $18.62 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NTNX",
+                    "relevance_score": "0.971845",
+                    "ticker_sentiment_score": "0.386039",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "My Take | China's involution problem is not just about supply but also demand",
+            "url": "https://www.scmp.com/opinion/china-opinion/article/3322265/chinas-involution-problem-not-just-about-supply-also-demand",
+            "time_published": "20250818T230007",
+            "authors": [
+                "Zhou Xin"
+            ],
+            "summary": "In economic policy documents, Beijing's leadership used the term \"involution\", neijuan in Chinese, in efforts to combat excessive competition in market segments such as photovoltaics and lithium batteries. The authorities, who criticised the domestic dumping of products, have directed local ...",
+            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/18/34bf7151-d520-4673-90cd-7329fc71ecc5_f8b90b26.jpg?itok=uoT4MGYu&v=1755520043",
+            "source": "South China Morning Post",
+            "category_within_source": "Money",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.113163,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Purpose Investments Inc. Announces August 2025 Distributions",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198908/purpose-investments-inc-announces-august-2025-distributions",
+            "time_published": "20250818T230000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "TORONTO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Purpose Investments Inc. ( \"Purpose\" ) is pleased to announce distributions for the month of August 2025 for its open-end exchange-traded funds and closed-end funds ( \"the Funds\" ) . The ex-distribution date for all Open-End Funds is August ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999941"
+                }
+            ],
+            "overall_sentiment_score": 0.217637,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FOREX:UZS",
+                    "relevance_score": "0.113597",
+                    "ticker_sentiment_score": "0.173849",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Lyno AI Early Bird Presale Reaches 289,733.988 Tokens Sold at $0.050",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198907/lyno-ai-early-bird-presale-reaches-289-733-988-tokens-sold-at-0-050",
+            "time_published": "20250818T230000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "ROAD TOWN, British Virgin Islands, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Lyno AI has announced strong progress in its Early Bird presale round, with more than 289,733.988 tokens sold to date at a presale rate of $0.050 per token. The milestone highlights growing investor participation during this ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.303683,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.06623",
+                    "ticker_sentiment_score": "0.122249",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Opthea Provides Corporate Update",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135369/0/en/Opthea-Provides-Corporate-Update.html",
+            "time_published": "20250818T230000",
+            "authors": [
+                "Opthea Limited"
+            ],
+            "summary": "Successful DFA settlement reached ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/6b4960e3-b3f5-41cb-8993-66ea0b111361",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.995077"
+                }
+            ],
+            "overall_sentiment_score": 0.207937,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OPT",
+                    "relevance_score": "0.243775",
+                    "ticker_sentiment_score": "0.173967",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "LEEF Brands Closes Oversubscribed Private Placement for CAD $2.09 Million - Leef Brands  ( OTC:LEEEF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198891/leef-brands-closes-oversubscribed-private-placement-for-cad-2-09-million",
+            "time_published": "20250818T225325",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- LEEF Brands, Inc. LEEFLEEEF ( \"LEEF\" or the \"Company\" ) , a premier California and New York cannabis operator, is pleased to announce the closing of its previously announced private placement offering ( the \"Offering\" ) .",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.257516,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Johnson Fistel, PLLP Investigates Claims on Behalf of Ibotta, Inc. Long-Term Shareholders - Ibotta  ( NYSE:IBTA ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198890/johnson-fistel-pllp-investigates-claims-on-behalf-of-ibotta-inc-long-term-shareholders",
+            "time_published": "20250818T225315",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "SAN DIEGO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Johnson Fistel, PLLP is investigating potential claims on behalf of Ibotta, Inc. IBTA shareholders against certain of its officers and directors who may have breached the fiduciary duties they owed to the Company.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.084076,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IBTA",
+                    "relevance_score": "0.636698",
+                    "ticker_sentiment_score": "0.118198",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KR",
+                    "relevance_score": "0.103331",
+                    "ticker_sentiment_score": "-0.168707",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "WMT",
+                    "relevance_score": "0.103331",
+                    "ticker_sentiment_score": "-0.168707",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "LEEF Brands Closes Oversubscribed Private Placement for CAD $2.09 Million",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135368/0/en/LEEF-Brands-Closes-Oversubscribed-Private-Placement-for-CAD-2-09-Million.html",
+            "time_published": "20250818T225300",
+            "authors": [
+                "LEEF Brands Inc."
+            ],
+            "summary": "LEEF Brands closes oversubscribed private placement at C$2.09M, issuing 8.36M units-doubling its original target and fueling growth in CA & NY.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/5c2d9556-e9bd-49ce-ac88-d5752dae280f",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.495866"
+                }
+            ],
+            "overall_sentiment_score": 0.275254,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Class Action Filed Against Altimmune, Inc. - Investors with Losses Encouraged to Contact Johnson Fistel - Altimmune  ( NASDAQ:ALT ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198888/class-action-filed-against-altimmune-inc-investors-with-losses-encouraged-to-contact-johnson-fiste",
+            "time_published": "20250818T225241",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "SAN DIEGO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Shareholder rights law firm Johnson Fistel, PLLP, announces that a class action lawsuit has been filed on behalf of investors who purchased securities of Altimmune, Inc. ( \"Altimmune\" ) ALT between August 10, 2023 and June 25, 2025, inclusive ( the ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.967645"
+                }
+            ],
+            "overall_sentiment_score": 0.162519,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ALT",
+                    "relevance_score": "0.397098",
+                    "ticker_sentiment_score": "0.058524",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "CHARTER  ( CHTR )  ALERT: Bragar Eagel & Squire, P.C. Announces that a Class Action Lawsuit Has Been Filed Against Charter Communications, Inc. and Encourages Investors to Contact the Firm - Charter Communications  ( NASDAQ:CHTR ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47198886/charter-chtr-alert-bragar-eagel-squire-p-c-announces-that-a-class-action-lawsuit-has-been-filed-ag",
+            "time_published": "20250818T225200",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Bragar Eagel & Squire, P.C. Litigation Partner Brandon Walker Encourages Investors Who Suffered Losses In Charter ( CHTR ) To Contact Him Directly To Discuss Their Options",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.014524,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CHTR",
+                    "relevance_score": "0.661658",
+                    "ticker_sentiment_score": "-0.13802",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.063594",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much $1000 Invested In ASML Holding 15 Years Ago Would Be Worth Today - ASML Holding  ( NASDAQ:ASML ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47198678/heres-how-much-1000-invested-in-asml-holding-15-years-ago-would-be-worth-today",
+            "time_published": "20250818T223023",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "ASML Holding ASML has outperformed the market over the past 15 years by 9.97% on an annualized basis producing an average annual return of 22.78%. Currently, ASML Holding has a market capitalization of $292.93 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ASML",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "3 Apple Product Announcements Beyond The iPhone That Could Make An Impact - Apple  ( NASDAQ:AAPL ) ",
+            "url": "https://www.benzinga.com/trading-ideas/long-ideas/25/08/47198660/apple-stock-to-end-2025-on-a-high-note-3-product-announcements-to-watch-and-its-not-the-",
+            "time_published": "20250818T222747",
+            "authors": [
+                "Chris Katje"
+            ],
+            "summary": "Apple investors and analysts are eagerly awaiting the release of the iPhone 17 later this year. A look at some smaller Apple products that could get updates and boost monetization opportunities. Get more market-moving news first with AI-powered analysis that turns noise into opportunity.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Apple.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": 0.236125,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.923969",
+                    "ticker_sentiment_score": "0.399182",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "$1000 Invested In Ensign Group 15 Years Ago Would Be Worth This Much Today - Ensign Group  ( NASDAQ:ENSG ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47198612/1000-invested-in-ensign-group-15-years-ago-would-be-worth-this-much-today",
             "time_published": "20250818T221518",
@@ -727,6 +1500,228 @@
             ]
         },
         {
+            "title": "Synopsys  ( SNPS )  Rises As Market Takes a Dip: Key Facts",
+            "url": "https://www.zacks.com/stock/news/2731709/synopsys-snps-rises-as-market-takes-a-dip-key-facts",
+            "time_published": "20250818T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the most recent trading session, Synopsys (SNPS) closed at $625.33, indicating a +1.2% shift from the previous trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default166.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.961735"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.183046,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNPS",
+                    "relevance_score": "0.459624",
+                    "ticker_sentiment_score": "0.142799",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "DocuSign  ( DOCU )  Ascends While Market Falls: Some Facts to Note",
+            "url": "https://www.zacks.com/stock/news/2731713/docusign-docu-ascends-while-market-falls-some-facts-to-note",
+            "time_published": "20250818T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the closing of the recent trading day, DocuSign (DOCU) stood at $71.7, denoting a +1.13% move from the preceding trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default128.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.983783"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": 0.213504,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DOCU",
+                    "relevance_score": "0.520477",
+                    "ticker_sentiment_score": "0.332564",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "NIO Inc.  ( NIO )  Advances While Market Declines: Some Information for Investors",
+            "url": "https://www.zacks.com/stock/news/2731712/nio-inc-nio-advances-while-market-declines-some-information-for-investors",
+            "time_published": "20250818T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "NIO Inc. (NIO) concluded the recent trading session at $4.87, signifying a +1.25% move from its prior day's close.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default22.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.891286"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.199524,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NIO",
+                    "relevance_score": "0.558244",
+                    "ticker_sentiment_score": "0.174495",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why the Market Dipped But Nutanix  ( NTNX )  Gained Today",
+            "url": "https://www.zacks.com/stock/news/2731714/why-the-market-dipped-but-nutanix-ntnx-gained-today",
+            "time_published": "20250818T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the closing of the recent trading day, Nutanix (NTNX) stood at $69.46, denoting a +1.14% move from the preceding trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default238.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.983783"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.193284,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NTNX",
+                    "relevance_score": "0.661658",
+                    "ticker_sentiment_score": "0.34038",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Abercrombie & Fitch  ( ANF )  Increases Despite Market Slip: Here's What You Need to Know",
+            "url": "https://www.zacks.com/stock/news/2731710/abercrombie-fitch-anf-increases-despite-market-slip-heres-what-you-need-to-know",
+            "time_published": "20250818T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the closing of the recent trading day, Abercrombie & Fitch (ANF) stood at $95.69, denoting a +1.99% move from the preceding trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default39.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.976913"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                }
+            ],
+            "overall_sentiment_score": 0.161104,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ANF",
+                    "relevance_score": "0.586141",
+                    "ticker_sentiment_score": "0.130651",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Chewy  ( CHWY )  Ascends While Market Falls: Some Facts to Note",
+            "url": "https://www.zacks.com/stock/news/2731711/chewy-chwy-ascends-while-market-falls-some-facts-to-note",
+            "time_published": "20250818T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the latest trading session, Chewy (CHWY) closed at $40.95, marking a +1.14% move from the previous day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default221.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.976913"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.189985,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CHWY",
+                    "relevance_score": "0.553265",
+                    "ticker_sentiment_score": "0.27129",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Solana Handles 100K Transactions Per Second in Test Run: Here's Why It Matters",
             "url": "https://decrypt.co/335705/solana-handles-100k-transactions-per-second-test-run",
             "time_published": "20250818T214319",
@@ -864,1166 +1859,48 @@
             ]
         },
         {
-            "title": "Here's How Much You Would Have Made Owning Kratos Defense & Security Stock In The Last 15 Years - Kratos Defense & Security  ( NASDAQ:KTOS ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198017/heres-how-much-you-would-have-made-owning-kratos-defense-security-stock-in-the-last-15-years",
-            "time_published": "20250818T213025",
+            "title": "Blink Charging  ( BLNK )  Reports Q2 Loss, Tops Revenue Estimates",
+            "url": "https://www.zacks.com/stock/news/2731678/blink-charging-blnk-reports-q2-loss-tops-revenue-estimates",
+            "time_published": "20250818T213501",
             "authors": [
-                "Benzinga Insights"
+                "Zacks Equity Research"
             ],
-            "summary": "Kratos Defense & Security KTOS has outperformed the market over the past 15 years by 1.13% on an annualized basis producing an average annual return of 13.94%. Currently, Kratos Defense & Security has a market capitalization of $11.65 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.215024,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Continues To Investigate Merger of DNOW, TASK, SQCF, and YMAB",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198002/hareholder-alert-the-m-a-class-action-firm-continues-to-investigate-merger-of-dnow-task-sqcf-and-y",
-            "time_published": "20250818T212913",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC ( the \"M&A Class Action Firm\" ) , has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2024 ISS Securities Class Action Services Report.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980716"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.199999,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CFGW",
-                    "relevance_score": "0.16171",
-                    "ticker_sentiment_score": "0.227029",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "YMAB",
-                    "relevance_score": "0.240489",
-                    "ticker_sentiment_score": "0.125258",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BX",
-                    "relevance_score": "0.081276",
-                    "ticker_sentiment_score": "0.11417",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MRC",
-                    "relevance_score": "0.081276",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SQCF",
-                    "relevance_score": "0.240489",
-                    "ticker_sentiment_score": "0.301272",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "URGENT: The M&A Class Action Firm Launches Legal Inquiry for the Merger - AMWD, ARIS, IMXI, and STAA",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197973/urgent-the-m-a-class-action-firm-launches-legal-inquiry-for-the-merger-amwd-aris-imxi-and-staa",
-            "time_published": "20250818T212648",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC ( the \"M&A Class Action Firm\" ) , has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2024 ISS Securities Class Action Services Report.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.938793"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.2"
-                }
-            ],
-            "overall_sentiment_score": 0.198123,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "0IJU",
-                    "relevance_score": "0.173333",
-                    "ticker_sentiment_score": "0.096107",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WES",
-                    "relevance_score": "0.087185",
-                    "ticker_sentiment_score": "0.118559",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ARIS",
-                    "relevance_score": "0.257442",
-                    "ticker_sentiment_score": "0.177634",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AMWD",
-                    "relevance_score": "0.257442",
-                    "ticker_sentiment_score": "0.191322",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "IMXI",
-                    "relevance_score": "0.257442",
-                    "ticker_sentiment_score": "0.130235",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "STAA",
-                    "relevance_score": "0.257442",
-                    "ticker_sentiment_score": "0.130235",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ALC",
-                    "relevance_score": "0.087185",
-                    "ticker_sentiment_score": "0.080289",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WU",
-                    "relevance_score": "0.087185",
-                    "ticker_sentiment_score": "0.080289",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MBC",
-                    "relevance_score": "0.173333",
-                    "ticker_sentiment_score": "0.178402",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "SEC pushes back decisions on Truth Social, Solana, XRP crypto ETFs",
-            "url": "https://cointelegraph.com/news/sec-pushes-back-decisions-truth-social-solana-xrp-crypto-etfs",
-            "time_published": "20250818T212554",
-            "authors": [
-                "Nate Kostar"
-            ],
-            "summary": "The SEC has pushed back decisions on Truth Social's Bitcoin-Ethereum ETF, Solana products from 21Shares and Bitwise and 21Shares' Core XRP Trust - all now set for October deadlines.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198becb-b6a2-741d-8a64-6f1c5eb95033",
-            "source": "Cointelegraph",
+            "summary": "Blink Charging (BLNK) delivered earnings and revenue surprises of -52.94% and +24.50%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default40.jpg",
+            "source": "Zacks Commentary",
             "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
+            "source_domain": "www.zacks.com",
             "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.983605"
-                }
-            ],
-            "overall_sentiment_score": 0.226377,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.528919",
-                    "ticker_sentiment_score": "0.478079",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.471718",
-                    "ticker_sentiment_score": "0.415192",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:DOGE",
-                    "relevance_score": "0.071784",
-                    "ticker_sentiment_score": "-0.079445",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:LTC",
-                    "relevance_score": "0.213048",
-                    "ticker_sentiment_score": "-0.061987",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Beyond Air Sales Jump 158 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/18/beyond-air-sales-jump-158-percent/",
-            "time_published": "20250818T212424",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Beyond Air ( NASDAQ:XAIR ) , a medical device company focused on nitric oxide therapies, released its Q1 fiscal 2026 results on August 18, 2025. The key highlight was a 157% rise in GAAP revenue compared to the prior-year quarter, reaching $1.8 million.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.162429,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AIQUF",
-                    "relevance_score": "0.033098",
-                    "ticker_sentiment_score": "0.098499",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "XAIR",
-                    "relevance_score": "0.19661",
-                    "ticker_sentiment_score": "0.097711",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PINC",
-                    "relevance_score": "0.033098",
-                    "ticker_sentiment_score": "0.194078",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "URGENT: The M&A Class Action Firm Launches Legal Inquiry for the Merger - RGLD, SNV, ZIMV, and MESA",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197942/urgent-the-m-a-class-action-firm-launches-legal-inquiry-for-the-merger-rgld-snv-zimv-and-mesa",
-            "time_published": "20250818T212330",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC ( the \"M&A Class Action Firm\" ) , has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2024 ISS Securities Class Action Services Report.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.25"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.25"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.25"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.25"
-                }
-            ],
-            "overall_sentiment_score": 0.249963,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MESA",
-                    "relevance_score": "0.242084",
-                    "ticker_sentiment_score": "0.226654",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SAND",
-                    "relevance_score": "0.08183",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SNV",
-                    "relevance_score": "0.242084",
-                    "ticker_sentiment_score": "0.392373",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "ZIMV",
-                    "relevance_score": "0.318897",
-                    "ticker_sentiment_score": "0.149507",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "RGLD",
-                    "relevance_score": "0.318897",
-                    "ticker_sentiment_score": "0.053108",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Nyxoah  ( NYXH )  Q2 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/18/nyxoah-nyxh-q2-2025-earnings-call-transcript/",
-            "time_published": "20250818T212252",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Monday, Aug. 18, 2025 at 4:30 p.m. ETChief Executive Officer - Olivier TaelmanContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.95493"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980922"
-                }
-            ],
-            "overall_sentiment_score": 0.274456,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTRK",
-                    "relevance_score": "0.006549",
-                    "ticker_sentiment_score": "0.122092",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NYXH",
-                    "relevance_score": "0.065416",
-                    "ticker_sentiment_score": "0.190075",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Nyxoah Q2 Revenue Jumps 74 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/18/nyxoah-q2-revenue-jumps-74-percent/",
-            "time_published": "20250818T212146",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Nyxoah ( NASDAQ:NYXH ) reported second quarter 2025 earnings on August 18, 2025, highlighting FDA Pre-Market Approval ( PMA ) for its GENEO system, revenue grew 73.8% year-over-year to \u20ac1.3 million, and active steps toward full-scale commercialization in the U.S.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.87644"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.241223,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NYXH",
-                    "relevance_score": "0.319933",
-                    "ticker_sentiment_score": "0.267666",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why UnitedHealth Stock Pushed Higher on Monday",
-            "url": "https://www.fool.com/investing/2025/08/18/why-unitedhealth-stock-pushed-higher-on-monday/",
-            "time_published": "20250818T212004",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "The insurer vaulted to prominence again last week -- this time for good reason.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829854%2Fperson-giving-the-thumbs-up-after-receiving-a-vaccination-shot.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.962106"
-                }
-            ],
-            "overall_sentiment_score": 0.38435,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BAC",
-                    "relevance_score": "0.143415",
-                    "ticker_sentiment_score": "0.369418",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "UNH",
-                    "relevance_score": "0.721785",
-                    "ticker_sentiment_score": "0.457991",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "BRK-A",
-                    "relevance_score": "0.143415",
-                    "ticker_sentiment_score": "0.115701",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Continues To Investigate Merger of VBTX, CFSB, PVBC, and DRRX",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197898/hareholder-alert-the-m-a-class-action-firm-continues-to-investigate-merger-of-vbtx-cfsb-pvbc-and-d",
-            "time_published": "20250818T211859",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Class Action Attorney Juan Monteverde with Monteverde & Associates PC ( the \"M&A Class Action Firm\" ) , has recovered millions of dollars for shareholders and is recognized as a Top 50 Firm in the 2024 ISS Securities Class Action Services Report.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980716"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.214276,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VBTX",
-                    "relevance_score": "0.327366",
-                    "ticker_sentiment_score": "0.314299",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "NBBK",
-                    "relevance_score": "0.167322",
-                    "ticker_sentiment_score": "0.118272",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PVBC",
-                    "relevance_score": "0.248682",
-                    "ticker_sentiment_score": "0.142376",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BHC",
-                    "relevance_score": "0.084127",
-                    "ticker_sentiment_score": "0.13947",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "DRRX",
-                    "relevance_score": "0.248682",
-                    "ticker_sentiment_score": "0.167728",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CFSB",
-                    "relevance_score": "0.402618",
-                    "ticker_sentiment_score": "0.299879",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Best Poor Credit Personal Loans in 2025: Layoffs, Inflation, and Tariffs Drive Record Demand for Emergency Loan Options",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197889/best-poor-credit-personal-loans-in-2025-layoffs-inflation-and-tariffs-drive-record-demand-for-emer",
-            "time_published": "20250818T211815",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Houston, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- This press release is for informational purposes only and does not provide financial advice. Some links in this article may be promotional affiliate links. If readers click on these links and complete a loan application, the publisher may receive ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.999326"
-                },
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.997228"
-                }
-            ],
-            "overall_sentiment_score": 0.112905,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Bridgeline Digital Reports Sales Drop",
-            "url": "https://www.fool.com/data-news/2025/08/18/bridgeline-digital-reports-sales-drop/",
-            "time_published": "20250818T211714",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Bridgeline Digital ( NASDAQ:BLIN ) , a software provider specializing in AI-powered search and digital experience solutions, reported Q3 FY2025 results on August 18, 2025. The headline news from the release: GAAP revenue declined slightly to $3.85 million in Q3 FY2025, falling short of the $3.93 ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
                 {
                     "topic": "Financial Markets",
                     "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.182495,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BLIN",
-                    "relevance_score": "0.167612",
-                    "ticker_sentiment_score": "0.088515",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much You Would Have Made Owning ONEOK Stock In The Last 5 Years - ONEOK  ( NYSE:OKE ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47197837/heres-how-much-you-would-have-made-owning-oneok-stock-in-the-last-5-years",
-            "time_published": "20250818T211528",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "ONEOK OKE has outperformed the market over the past 5 years by 8.49% on an annualized basis producing an average annual return of 22.13%. Currently, ONEOK has a market capitalization of $45.66 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OKE",
-                    "relevance_score": "0.971845",
-                    "ticker_sentiment_score": "0.386039",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Tevogen CEO Donates Personal Shares to Support Brain Injury Recovery - Tevogen Bio Holdings  ( NASDAQ:TVGNW ) , Tevogen Bio Holdings  ( NASDAQ:TVGN ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197830/tevogen-ceo-donates-personal-shares-to-support-brain-injury-recovery",
-            "time_published": "20250818T211500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "WARREN, N.J., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Tevogen ( \"Tevogen Bio Holdings Inc.\" or \"Company\" ) TVGN, today announced that Founder and CEO of Tevogen, Dr. Ryan Saadi, donated 10,000 of his personal shares of common stock to the Opportunity Project, a Millburn, N.J.-based nonprofit ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.796627"
-                }
-            ],
-            "overall_sentiment_score": 0.158165,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TVGN",
-                    "relevance_score": "0.118647",
-                    "ticker_sentiment_score": "0.174073",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Tevogen CEO Donates Personal Shares to Support Brain Injury Recovery",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135343/0/en/Tevogen-CEO-Donates-Personal-Shares-to-Support-Brain-Injury-Recovery.html",
-            "time_published": "20250818T211500",
-            "authors": [
-                "Tevogen Bio Inc"
-            ],
-            "summary": "WARREN, N.J., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Tevogen ( \"Tevogen Bio Holdings Inc.\" or \"Company\" ) ( Nasdaq: TVGN ) , today announced that Founder and CEO of Tevogen, Dr. Ryan Saadi, donated 10,000 of his personal shares of common stock to the Opportunity Project, a Millburn, N.J.-based ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/679fef4d-f32f-46a2-9452-c31af5cf4597",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.158414,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TVGN",
-                    "relevance_score": "0.123209",
-                    "ticker_sentiment_score": "0.18383",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Flexsteel EPS Jumps 67 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/18/flexsteel-eps-jumps-67-percent/",
-            "time_published": "20250818T211217",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Flexsteel Industries ( NASDAQ:FLXS ) , a manufacturer of residential upholstered furniture, reported results for the quarter ended June 30, 2025, on Aug. 18, 2025. The headline news was a clear beat on both adjusted ( non-GAAP ) earnings per share ( EPS ) and GAAP revenue versus Wall Street ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
                 },
                 {
                     "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.251754,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FLXS",
-                    "relevance_score": "0.090134",
-                    "ticker_sentiment_score": "0.108895",
-                    "ticker_sentiment_label": "Neutral"
+                    "relevance_score": "0.5"
                 },
                 {
-                    "ticker": "FOREX:UYU",
-                    "relevance_score": "0.045139",
-                    "ticker_sentiment_score": "0.258822",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Elon Musk's Starlink Suffers Second Service Outage in Two Weeks - AST SpaceMobile  ( NASDAQ:ASTS ) ",
-            "url": "https://www.benzinga.com/markets/tech/25/08/47197744/elon-musks-starlink-suffers-second-service-outage-in-two-weeks",
-            "time_published": "20250818T210902",
-            "authors": [
-                "Erica Kollmann"
-            ],
-            "summary": "Starlink suffers an brief outage on Monday. SpaceX successfully launches another batch of Starlink satellites from California's Vandenberg Space Force Base. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, Morgan Stanley, and more.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Toronto--Canada---November-16-2024-Starl.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
+                    "topic": "Earnings",
+                    "relevance_score": "0.999892"
                 },
                 {
                     "topic": "Technology",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
+                    "relevance_score": "0.5"
                 }
             ],
-            "overall_sentiment_score": 0.002385,
+            "overall_sentiment_score": 0.093957,
             "overall_sentiment_label": "Neutral",
             "ticker_sentiment": [
                 {
-                    "ticker": "TMUS",
-                    "relevance_score": "0.183895",
+                    "ticker": "BLNK",
+                    "relevance_score": "0.393977",
+                    "ticker_sentiment_score": "0.046064",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ZM",
+                    "relevance_score": "0.2035",
                     "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.092569",
-                    "ticker_sentiment_score": "0.153607",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.092569",
-                    "ticker_sentiment_score": "0.153607",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ASTS",
-                    "relevance_score": "0.272788",
-                    "ticker_sentiment_score": "0.089096",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "CyberArk Stock Is Rising After Hours: Here's Why - CyberArk Software  ( NASDAQ:CYBR ) ",
-            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47197673/cyberark-stock-is-rising-after-hours-heres-why",
-            "time_published": "20250818T210618",
-            "authors": [
-                "Adam Eckert"
-            ],
-            "summary": "Palo Alto beats analyst estimates on the top and bottom lines in the fourth quarter. CyberArk shares are rising in sympathy with Palo Alto. Palo Alto announces a deal to acquire CyberArk last month. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/The-Cyberark-Software-Logo-Appears-On-A-.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.87644"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.983783"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.285461,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CYBR",
-                    "relevance_score": "0.485711",
-                    "ticker_sentiment_score": "0.640574",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.103778",
-                    "ticker_sentiment_score": "0.158321",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.103778",
-                    "ticker_sentiment_score": "0.158321",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "PANW",
-                    "relevance_score": "0.398148",
-                    "ticker_sentiment_score": "0.215308",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "ISC Signs Agreement With Government of Ontario to Deliver New Digital Records System for Property Information",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197599/isc-signs-agreement-with-government-of-ontario-to-deliver-new-digital-records-system-for-property-",
-            "time_published": "20250818T210316",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "ISC to develop and operate a new digital records system for environmental property information. New digital portal will enable 24/7 self-service access to environmental property records, creating a faster, more efficient service.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.289018,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "III",
-                    "relevance_score": "0.084722",
-                    "ticker_sentiment_score": "0.132408",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "ISC Signs Agreement With Government of Ontario to Deliver New Digital Records System for Property Information",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135341/0/en/ISC-Signs-Agreement-With-Government-of-Ontario-to-Deliver-New-Digital-Records-System-for-Property-Information.html",
-            "time_published": "20250818T210300",
-            "authors": [
-                "Information Services Corporation"
-            ],
-            "summary": "REGINA, Saskatchewan, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Information Services Corporation ( TSX: ISC ) ( \"ISC\" or the \"Company\" ) has entered into an agreement with Ontario's Ministry of Environment, Conservation and Parks ( \"MECP\" ) to deliver a new digital records system.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/e7d28bcf-a7f3-4240-b353-0fa12ec8d899",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.295811,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "III",
-                    "relevance_score": "0.090134",
-                    "ticker_sentiment_score": "0.145415",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Hydreight Announces up to $10 Million Convertible Debenture Offering - Hydreight Technologies  ( OTC:HYDTF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197569/hydreight-announces-up-to-10-million-convertible-debenture-offering",
-            "time_published": "20250818T210228",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Hydreight Technologies Inc.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.905476"
-                }
-            ],
-            "overall_sentiment_score": 0.169172,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CCORF",
-                    "relevance_score": "0.029008",
-                    "ticker_sentiment_score": "0.111376",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HYDTF",
-                    "relevance_score": "0.057977",
-                    "ticker_sentiment_score": "0.108002",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "$100 Invested In Motorola Solutions 10 Years Ago Would Be Worth This Much Today - Motorola Solutions  ( NYSE:MSI ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47197527/100-invested-in-motorola-solutions-10-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250818T210134",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Motorola Solutions MSI has outperformed the market over the past 10 years by 9.4% on an annualized basis producing an average annual return of 22.53%. Currently, Motorola Solutions has a market capitalization of $76.83 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSI",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "P/E Ratio Insights for Chimera Investment - Chimera Investment  ( NYSE:CIM ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47197523/pe-ratio-insights-for-chimera-investment",
-            "time_published": "20250818T210128",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current session, Chimera Investment Inc. CIM is trading at $13.52, after a 0.73% decrease. Over the past month, the stock decreased by 3.50%, and in the past year, by 9.50%. With performance like this, long-term shareholders are more likely to start looking into the company's ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999897"
-                }
-            ],
-            "overall_sentiment_score": 0.092354,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CIM",
-                    "relevance_score": "0.272788",
-                    "ticker_sentiment_score": "0.014235",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "57% of Kalshi bettors predict Gemini will emerge as top AI text model in 2025",
-            "url": "https://cointelegraph.com/news/57-percent-kalshi-bettors-predict-gemini-top-ai-text-model-2025",
-            "time_published": "20250818T210026",
-            "authors": [
-                "Christopher Tepedino"
-            ],
-            "summary": "Gemini's lead comes after a series of updates, while OpenAI's ChatGPT and xAI's Grok have suffered missteps.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bed4-fe48-72e9-9951-d1546f9d884d",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.148781,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.276909",
-                    "ticker_sentiment_score": "-0.01664",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Tofutti Brands Sales Drop 11 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/18/tofutti-brands-sales-drop-11-percent/",
-            "time_published": "20250818T205545",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Tofutti Brands ( OTC:TOFB ) , a plant-based food company recognized for dairy-free cheese alternatives and frozen desserts, released its earnings for the quarter ended June 28, 2025, on August 18, 2025. The headline news was an 11% drop in net sales for the thirteen weeks ended June 28, 2025 ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.995015"
-                }
-            ],
-            "overall_sentiment_score": -0.01214,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Casella Waste Systems, Inc. Announces Remarketing of New York State Environmental Facilities Corporation Solid Waste Disposal Revenue Bonds - Casella Waste Systems  ( NASDAQ:CWST ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47197224/casella-waste-systems-inc-announces-remarketing-of-new-york-state-environmental-facilities-corpora",
-            "time_published": "20250818T205526",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "RUTLAND, Vt., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Casella Waste Systems, Inc. ( \"Casella\" ) CWST, a regional solid waste, recycling and resource management services company, today announced that it has commenced the remarketing of $37.5 million aggregate principal amount of New York State ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.996718"
-                }
-            ],
-            "overall_sentiment_score": 0.165453,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CWST",
-                    "relevance_score": "0.124809",
-                    "ticker_sentiment_score": "-0.001172",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Casella Waste Systems, Inc. Announces Remarketing of New York State Environmental Facilities Corporation Solid Waste Disposal Revenue Bonds",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135338/8693/en/Casella-Waste-Systems-Inc-Announces-Remarketing-of-New-York-State-Environmental-Facilities-Corporation-Solid-Waste-Disposal-Revenue-Bonds.html",
-            "time_published": "20250818T205500",
-            "authors": [
-                "Casella Waste Systems",
-                "Inc."
-            ],
-            "summary": "RUTLAND, Vt., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Casella Waste Systems, Inc. ( \"Casella\" ) ( NASDAQ:CWST ) , a regional solid waste, recycling and resource management services company, today announced that it has commenced the remarketing of $37.5 million aggregate principal amount of New York ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/d1dd6db1-d958-4180-8163-6b27f816f8ec",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.947132"
-                }
-            ],
-            "overall_sentiment_score": 0.160866,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CWST",
-                    "relevance_score": "0.106541",
-                    "ticker_sentiment_score": "-0.0011",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
