@@ -1,6 +1,17 @@
 {
     "data": [
         {
+            "id": "4486673",
+            "title": "Nvidia's robotics stack being used by over 2M developers",
+            "description": "<html><body><p>Nvidia (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/NVDA\" title=\"NVIDIA Corporation\">NVDA</a></span>) said on Monday that more than 2 million developers are now using the Nvidia robotics stack.</p>\n<p>Since the launch of the Nvidia Jetson platform in 2014, a growing ecosystem of over 150 hardware systems, software and sensor partners have joined the developer community to help enable more than 7,000 customers to adopt edge AI across industries, the company <a href=\"https://blogs.nvidia.com/blog/2-million-robotics-developers/\" rel=\"nofollow\" target=\"_blank\" title=\"said\">said</a> in a blog post.</p>\n<p>The U.S. AI giant noted that the next-generation Nvidia Jetson Thor platform is built for physical AI and humanoid robotics.</p>\n<p>It supports any popular AI framework and generative AI model and is compatible with the company's software stack from cloud to edge, including Nvidia Isaac for robotics simulation and development, Isaac GR00T humanoid robot foundation models, Nvidia Metropolis for vision AI and Nvidia Holoscan for real-time sensor processing.</p>\n</body></html>",
+            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2214434126/image_2214434126.jpg?io=getty-c-w750",
+            "link": "https://seekingalpha.com/news/4486673-nvidias-robotics-stack-being-used-by-over-2m-developers",
+            "pub_date": "2025-08-19 01:35:33",
+            "source": "seekalpha",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "4486662",
             "title": "Sunrun rises as RBC raises to Buy following Treasury guidance clarification",
             "description": "<html><body><p>Sunrun (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/RUN\" title=\"Sunrun Inc.\">RUN</a></span>) <span style=\"color: #008000;\">+8.1%</span> to a nine-month high in Monday's trading as RBC Capital upgraded the solar panel manufacturer to Outperform from Sector Perform with a $16 price target, raised from $12, following <a href=\"https://seekingalpha.com/news/4486232-solar-stocks-rise-as-trumps-tax-credit-guidance-less-stringent-than-feared\" target=\"_self\" title=\"Friday's clarification of U.S. Treasury guidance\">Friday's clarification of U.S. Treasury guidance</a> that firms up the longer-term outlook and business model.</p>\n<p>RBC analyst Christopher Dendrinos said the guidance upgrade provides longer-term demand visibility and largely removes the uncertainty from President Trump's previous executive order calling for stricter Treasury guidance on enforcement of \"commence construction\" rules.</p>\n<p>The updated guidance leaves safe harbor rules for residential solar largely unchanged, and while FEOC guidance has not yet been released, Dendrinos said this should not be particularly impactful for Sunrun (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/RUN\" title=\"Sunrun Inc.\">RUN</a></span>), since the company meets domestic content requirements for its installations and has visibility from its supplier that it can meet FEOC restrictions that will be implemented starting next year.</p>\n<p>Dendrinos said Sunrun (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/RUN\" title=\"Sunrun Inc.\">RUN</a></span>) is poised to potentially gain overall market share with the termination of the 25D tax credit at year-end 2025 that should drive demand to the TPO market where the company is a market leader.</p>\n</body></html>",
@@ -95,17 +106,6 @@
             "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1342257053/image_1342257053.jpg?io=getty-c-w750",
             "link": "https://seekingalpha.com/news/4486637-nextracker-hits-all-time-intraday-high-as-guggenheim-upgrades-to-buy",
             "pub_date": "2025-08-19 00:55:41",
-            "source": "seekalpha",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "4486612",
-            "title": "CSX sees ratings cut at BMO Capital with M&A premium seen as priced in",
-            "description": "<html><body><p> </p>\n<p>CSX Corporation (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/CSX\" title=\"CSX Corporation\">CSX</a></span>) traded lower on Monday after BMO Capital Markets downgraded the rails stock to a Market Perform rating after having it slotted at Outperform.</p>\n<p>Analyst Faadi Chamoun advised investors that the M&amp;A upside for CSX (CSC) is already likely priced into the current trading level. </p>\n<p>Chamoun said that since rail mergers are becoming a major factor influencing short- to medium-term implications for stocks in the sector, the firm has considered a wide range of potential consolidation scenarios and their implications for investment cases.</p>\n<p>\"While the instinct might be to favor the target in an M&amp;A deal, we believe there is significant uncertainty surrounding key details of any potential deal involving CSX,\" warned Chamoun. \"After a 20% appreciation in the stock since speculation about potential deals started, we now view the risk/reward profile as more balanced,\" he added.</p>\n<p>CSX (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/CSX\" title=\"CSX Corporation\">CSX</a></span>) was down <span style=\"color: #ff0000;\">1.0%</span> in Monday afternoon trading. The rails stock is up 2.8% over the last six weeks and trades near the top end of the 52-week range. Wall Street analysts and Seeking Alpha analysts both have a Buy rating on CSX (<a href=\"https://seekingalpha.com/symbol/CSX\" title=\"CSX Corporation\">CSX</a>), while the Seeking Alpha Quant Rating is flashing Hold.</p>\n</body></html>",
-            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2219495954/image_2219495954.jpg?io=getty-c-w750",
-            "link": "https://seekingalpha.com/news/4486612-csx-sees-ratings-cut-at-bmo-capital-with-ma-premium-seen-as-priced-in",
-            "pub_date": "2025-08-19 00:45:32",
             "source": "seekalpha",
             "kind": 1,
             "language": "en"
