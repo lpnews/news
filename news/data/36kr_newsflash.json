@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3428269517966983,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3428269517966983,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755516965696,
+                    "widgetTitle": "\u666f\u5609\u5fae\uff1a\u62df2.2\u4ebf\u5143\u589e\u8d44\u8bda\u6052\u5fae \u6210\u4e3a\u5176\u63a7\u80a1\u80a1\u4e1c",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u666f\u5609\u5fae\u516c\u544a\uff0c\u516c\u53f8\u62df\u4ee5\u81ea\u6709\u8d44\u91d12.2\u4ebf\u5143\u53c2\u4e0e\u65e0\u9521\u8bda\u6052\u5fae\u7535\u5b50\u6709\u9650\u516c\u53f8\u589e\u8d44\u9879\u76ee\uff0c\u589e\u8d44\u5b8c\u6210\u540e\uff0c\u516c\u53f8\u5c06\u76f4\u63a5\u6301\u6709\u76ee\u6807\u516c\u53f833.59%\u7684\u80a1\u6743\uff0c\u5e76\u901a\u8fc7\u4e00\u81f4\u884c\u52a8\u5173\u7cfb\uff0c\u5408\u8ba1\u53d6\u5f97\u76ee\u6807\u516c\u53f864.89%\u7684\u8868\u51b3\u6743\uff0c\u6210\u4e3a\u76ee\u6807\u516c\u53f8\u7684\u63a7\u80a1\u80a1\u4e1c\u3002\u8bda\u6052\u5fae\u951a\u5b9a\u8fb9\u7aef\u4fa7\u7b97\u529b\u5f15\u64ce\uff0c\u4e3b\u8425\u4e1a\u52a1\u4e3a\u8fb9\u7aef\u4fa7AI\u82af\u7247\u8bbe\u8ba1\u3001\u7814\u53d1\u4e0e\u9500\u552e\uff0c\u91c7\u7528Fabless\u7ecf\u8425\u6a21\u5f0f\uff0c\u4e1a\u52a1\u6db5\u76d6\u4e86\u96c6\u6210\u7535\u8def\u8bbe\u8ba1\u524d\u6cbf\u7814\u53d1\u3001\u82af\u7247\u67b6\u6784\u8bbe\u8ba1\u3001\u914d\u5957\u8f6f\u4ef6\u5f00\u53d1\u53ca\u884c\u4e1a\u89e3\u51b3\u65b9\u6848\u8d4b\u80fd\uff0c\u6784\u5efa\u4ece\u6280\u672f\u63a2\u7d22\u5230\u4ea7\u4e1a\u843d\u5730\u7684\u5168\u94fe\u6761\u80fd\u529b\u3002",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=http%3A%2F%2Fstatic.cninfo.com.cn%2Ffinalpage%2F2025-08-19%2F1224504532.pdf",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3428269517966983",
+                "siteId": 1
+            },
+            {
                 "itemId": 3428263559679368,
                 "itemType": 20,
                 "templateMaterial": {
@@ -371,27 +389,9 @@
                 },
                 "route": "detail_newsflash?itemId=3428183325822345",
                 "siteId": 1
-            },
-            {
-                "itemId": 3428179381456263,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3428179381456263,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755511464200,
-                    "widgetTitle": "\u4e2d\u56fd\u4eba\u5bff\u83b7\u5357\u5411\u8d44\u91d1\u51c0\u4e70\u51656.73\u4ebf\u6e2f\u5143",
-                    "widgetContent": "\u5357\u5411\u8d44\u91d1\u4eca\u65e5\u51c0\u4e70\u516513.86\u4ebf\u6e2f\u5143\u3002\u5176\u4e2d\u4e2d\u56fd\u4eba\u5bff\u3001\u963f\u91cc\u5df4\u5df4-W\u3001\u534e\u8679\u534a\u5bfc\u4f53\u51c0\u4e70\u5165\u989d\u4f4d\u5217\u524d\u4e09\uff0c\u5206\u522b\u83b7\u51c0\u4e70\u51656.73\u4ebf\u6e2f\u5143\u30016.17\u4ebf\u6e2f\u5143\u30013.89\u4ebf\u6e2f\u5143\u3002\u51c0\u5356\u51fa\u65b9\u9762\uff0c\u76c8\u5bcc\u57fa\u91d1\u3001\u6052\u751f\u4e2d\u56fd\u4f01\u4e1a\u3001\u5357\u65b9\u6052\u751f\u79d1\u6280\u5206\u522b\u906d\u51c0\u5356\u51fa64.13\u4ebf\u6e2f\u5143\u300114.45\u4ebf\u6e2f\u5143\u30015.74\u4ebf\u6e2f\u5143\u3002\uff08\u7b2c\u4e00\u8d22\u7ecf\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.yicai.com%2Fbrief%2F102779214.html",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3428179381456263",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI4MjYzNTU5Njc5MzY4LCJsYXN0SWQiOjM0MjgxNzkzODE0NTYyNjMsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxNjYwMjAzMSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1MTE0NjQyMDAsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI4MjY5NTE3OTY2OTgzLCJsYXN0SWQiOjM0MjgxODMzMjU4MjIzNDUsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTUxNjk2NTY5NiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1MTE3MDQ5NDUsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
