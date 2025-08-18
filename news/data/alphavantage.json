@@ -4,6 +4,779 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Roadzen Addresses Inaccurate Reporting of Analyst Expectations in Q1 FY2026 Results",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135162/0/en/Roadzen-Addresses-Inaccurate-Reporting-of-Analyst-Expectations-in-Q1-FY2026-Results.html",
+            "time_published": "20250818T152800",
+            "authors": [
+                "Roadzen Inc."
+            ],
+            "summary": "Recent media reports, originating from an AI-generated article on The Motley Fool and widely syndicated, misstated Roadzen's analyst expectations as over $21 million in Q1 revenue, implying a revenue miss of more than 50%.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/5101ee32-4aaf-4552-aa26-c4ed796caf72",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.365926"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.576289"
+                }
+            ],
+            "overall_sentiment_score": 0.09332,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RDZN",
+                    "relevance_score": "0.412298",
+                    "ticker_sentiment_score": "0.207574",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Free Mark Cuban Foundation AI Bootcamp Coming to Omaha This Fall",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47189024/free-mark-cuban-foundation-ai-bootcamp-coming-to-omaha-this-fall",
+            "time_published": "20250818T152353",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "OMAHA, Neb., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- The Mark Cuban Foundation, in partnership with Notified, will host a no-cost Artificial Intelligence Bootcamp for high school students in Omaha this fall.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.254778,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "What's Going On With Nvidia Stock Monday? - NVIDIA  ( NASDAQ:NVDA ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/reiteration/25/08/47188985/nvidias-ai-expansion-could-push-revenue-to-300-billion-by-2026-analyst-says",
+            "time_published": "20250818T152217",
+            "authors": [
+                "Anusuya Lahiri"
+            ],
+            "summary": "Analyst C.J. Muse raised Nvidia's price forecast to $240, citing Blackwell-driven growth and surging AI demand. Muse projects Nvidia revenue at $48B in Q2 and $55B in Q3, with Data Center sales driving beats well above consensus.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Nvidia.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.995077"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.119989,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.556784",
+                    "ticker_sentiment_score": "0.30458",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much $100 Invested In Celsius Holdings 5 Years Ago Would Be Worth Today - Celsius Holdings  ( NASDAQ:CELH ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188730/heres-how-much-100-invested-in-celsius-holdings-5-years-ago-would-be-worth-today",
+            "time_published": "20250818T151517",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Celsius Holdings CELH has outperformed the market over the past 5 years by 39.52% on an annualized basis producing an average annual return of 53.16%. Currently, Celsius Holdings has a market capitalization of $15.43 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CELH",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Trump administration moves to 'prevent benefits' for some under popular student loan forgiveness program",
+            "url": "https://www.cnbc.com/2025/08/18/trump-public-service-loan-forgiveness-pslf-eligibility.html",
+            "time_published": "20250818T151248",
+            "authors": [],
+            "summary": "The Trump administration says that its proposed changes to Public Service Loan Forgiveness \"may delay or prevent forgiveness for a subset of borrowers.\" ...",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                }
+            ],
+            "overall_sentiment_score": 0.176739,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Ethereum sets highest weekly close in 4 years: Watch these ETH price levels",
+            "url": "https://cointelegraph.com/news/ethereum-sets-highest-weekly-close-in-4-years-watch-these-eth-price-levels",
+            "time_published": "20250818T151000",
+            "authors": [
+                "Nancy Lubale"
+            ],
+            "summary": "Ethereum achieves its highest weekly close in four years, with key support between $4,000 and $4,150 and several resistance levels above.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bd98-6dc3-7d93-b4c7-7dc0b7172b3e",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.744043"
+                }
+            ],
+            "overall_sentiment_score": 0.07848,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.926461",
+                    "ticker_sentiment_score": "0.071651",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "OPENdoor Hits Golden Cross: Meme-Stock Mania Meets Technical Bull Signal - Opendoor Technologies  ( NASDAQ:OPEN ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47188510/opendoor-open-hits-golden-cross-meme-stock-mania-meets-technical-bull-signal",
+            "time_published": "20250818T150903",
+            "authors": [
+                "Surbhi Jain"
+            ],
+            "summary": "OPEN stock hits a Golden Cross; moving averages and MACD signal strong technical bullish momentum. Leadership changes, retail enthusiasm, and potential partnerships fuel fundamental optimism for growth. Get more market-moving news first with AI-powered analysis that turns noise into opportunity.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Opendoor-Technologies.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                }
+            ],
+            "overall_sentiment_score": 0.37546,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BYON",
+                    "relevance_score": "0.183895",
+                    "ticker_sentiment_score": "0.292207",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CVNA",
+                    "relevance_score": "0.183895",
+                    "ticker_sentiment_score": "0.297875",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BBBYQ",
+                    "relevance_score": "0.092569",
+                    "ticker_sentiment_score": "0.21155",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OPEN",
+                    "relevance_score": "0.584328",
+                    "ticker_sentiment_score": "0.580425",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Duolingo Upgraded: Analyst Sees AI As Ally, Not Threat - Duolingo  ( NASDAQ:DUOL ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/25/08/47188443/duolingo-upgraded-analyst-sees-ai-as-ally-not-threat",
+            "time_published": "20250818T150721",
+            "authors": [
+                "Priya Nigam"
+            ],
+            "summary": "Duolingo's product and viral marketing efforts lend upside to estimates. The company is replacing Hearts with Energy. Get the exact trades and sectors to target before August's biggest earnings-driven market moves. Details here \u2192",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Smartphone-With-The-Duolingo-Logo-Which-.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.225303,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DUOL",
+                    "relevance_score": "0.838487",
+                    "ticker_sentiment_score": "0.094757",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Now at reVolver Podcasts: Alquimia Energ\u00e9tica con Cathy Fern\u00e1ndez. A Transformative Journey into Energy Healing and Spiritual Growth",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47188366/now-at-revolver-podcasts-alquimia-energ-tica-con-cathy-fern-ndez-a-transformative-journey-into-ene",
+            "time_published": "20250818T150600",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "DALLAS, Aug. 18, 2025 /PRNewswire/ -- reVolver Podcasts proudly announces the debut of Alquimia Energ\u00e9tica con Cathy Fern\u00e1ndez, a bilingual ( Spanish and English ) podcast that guides listeners on a path to authentic transformation through the art and science of energy healing.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.402462,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SPOT",
+                    "relevance_score": "0.124809",
+                    "ticker_sentiment_score": "0.200006",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SSNLF",
+                    "relevance_score": "0.124809",
+                    "ticker_sentiment_score": "0.200006",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ROKU",
+                    "relevance_score": "0.124809",
+                    "ticker_sentiment_score": "0.200006",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Dogecoin Holds Above 20 Cents As Grayscale Seeks SEC Approval For Spot DOGE ETF",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47188192/dogecoin-holds-above-20-cents-as-grayscale-seeks-sec-approval-for-spot-doge-etf",
+            "time_published": "20250818T150254",
+            "authors": [
+                "Khyathi Dalal"
+            ],
+            "summary": "Grayscale has filed an S-1 registration with the SEC to launch a spot Dogecoin ETF, naming Coinbase as its prime broker. A trader highlighted Dogecoin flashing a buy signal, suggesting a potential bounce. Get more market-moving news first with AI-powered analysis that turns noise into opportunity.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Dogecoin-Doge-Group-Included-With-Crypto.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.905476"
+                }
+            ],
+            "overall_sentiment_score": 0.106834,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.107495",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.107495",
+                    "ticker_sentiment_score": "0.28214",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:XMR",
+                    "relevance_score": "0.107495",
+                    "ticker_sentiment_score": "-0.323902",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CRYPTO:DOGE",
+                    "relevance_score": "0.941495",
+                    "ticker_sentiment_score": "-0.105966",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "What the Options Market Tells Us About Target - Target  ( NYSE:TGT ) ",
+            "url": "https://www.benzinga.com/insights/options/25/08/47188182/what-the-options-market-tells-us-about-target",
+            "time_published": "20250818T150246",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Deep-pocketed investors have adopted a bullish approach towards Target TGT, and it's something market players shouldn't ignore. Our tracking of public options records at Benzinga unveiled this significant move today.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.986714"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.250732,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EVR",
+                    "relevance_score": "0.05339",
+                    "ticker_sentiment_score": "0.008",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.578355",
+                    "ticker_sentiment_score": "0.34206",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.05339",
+                    "ticker_sentiment_score": "0.008",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SoFi Technologies's Options: A Look at What the Big Money is Thinking - SoFi Technologies  ( NASDAQ:SOFI ) ",
+            "url": "https://www.benzinga.com/insights/options/25/08/47188178/sofi-technologiess-options-a-look-at-what-the-big-money-is-thinking",
+            "time_published": "20250818T150241",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Financial giants have made a conspicuous bearish move on SoFi Technologies. Our analysis of options history for SoFi Technologies SOFI revealed 20 unusual trades. Delving into the details, we found 40% of traders were bullish, while 45% showed bearish tendencies.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.99793"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.18182,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SOFI",
+                    "relevance_score": "0.6979",
+                    "ticker_sentiment_score": "0.219827",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.058759",
+                    "ticker_sentiment_score": "0.064984",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.058759",
+                    "ticker_sentiment_score": "0.064984",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Evaluating Apple Against Peers In Technology Hardware, Storage & Peripherals Industry - Apple  ( NASDAQ:AAPL ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188099/evaluating-apple-against-peers-in-technology-hardware-storage-amp-peripherals-industry",
+            "time_published": "20250818T150055",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In the fast-paced and cutthroat world of business, conducting thorough company analysis is essential for investors and industry experts. In this article, we will undertake a comprehensive industry comparison, evaluating Apple AAPL in comparison to its major competitors within the Technology ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.875462"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999922"
+                }
+            ],
+            "overall_sentiment_score": 0.258208,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.474958",
+                    "ticker_sentiment_score": "0.270273",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "How Is The Market Feeling About Chipotle Mexican Grill? - Chipotle Mexican Grill  ( NYSE:CMG ) ",
+            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47188087/how-is-the-market-feeling-about-chipotle-mexican-grill",
+            "time_published": "20250818T150043",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Chipotle Mexican Grill's CMG short percent of float has fallen 9.76% since its last report. The company recently reported that it has 24.63 million shares sold short, which is 1.85% of all regular shares that are available for trading.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.243658,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CMG",
+                    "relevance_score": "0.212115",
+                    "ticker_sentiment_score": "0.078508",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Inquiry Into Meta Platforms's Competitor Dynamics In Interactive Media & Services Industry - Meta Platforms  ( NASDAQ:META ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188078/inquiry-into-meta-platformss-competitor-dynamics-in-interactive-media-amp-services-industry",
+            "time_published": "20250818T150034",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Amidst today's fast-paced and highly competitive business environment, it is crucial for investors and industry enthusiasts to conduct comprehensive company evaluations.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.95493"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999701"
+                }
+            ],
+            "overall_sentiment_score": 0.322999,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.382193",
+                    "ticker_sentiment_score": "0.355925",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Price Over Earnings Overview: Bristol-Myers Squibb - Bristol-Myers Squibb  ( NYSE:BMY ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188077/price-over-earnings-overview-bristol-myers-squibb",
+            "time_published": "20250818T150031",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Looking into the current session, Bristol-Myers Squibb Inc. BMY shares are trading at $48.48, after a 0.08% increase. Moreover, over the past month, the stock went up by 0.96%, but in the past year, fell by 1.02%.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.998356"
+                }
+            ],
+            "overall_sentiment_score": 0.092775,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BMY",
+                    "relevance_score": "0.267804",
+                    "ticker_sentiment_score": "0.016377",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "How Is The Market Feeling About Teva Pharmaceutical Indus? - Teva Pharmaceutical Indus  ( NYSE:TEVA ) ",
+            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47188076/how-is-the-market-feeling-about-teva-pharmaceutical-indus",
+            "time_published": "20250818T150030",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Teva Pharmaceutical Indus's TEVA short percent of float has fallen 6.62% since its last report. The company recently reported that it has 49.89 million shares sold short, which is 4.37% of all regular shares that are available for trading.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.243633,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "In-Depth Analysis: Microsoft Versus Competitors In Software Industry - Microsoft  ( NASDAQ:MSFT ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188074/in-depth-analysis-microsoft-versus-competitors-in-software-industry",
+            "time_published": "20250818T150024",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In the dynamic and cutthroat world of business, conducting thorough company analysis is essential for investors and industry experts. In this article, we will undertake a comprehensive industry comparison, evaluating Microsoft MSFT and its primary competitors in the Software industry.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.928769"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999976"
+                }
+            ],
+            "overall_sentiment_score": 0.222114,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.447965",
+                    "ticker_sentiment_score": "0.324311",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Major Exercise Alert: Eric Etchart Exercises Options Worth $346K At Graco - Graco  ( NYSE:GGG ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188070/major-exercise-alert-eric-etchart-exercises-options-worth-346k-at-graco",
+            "time_published": "20250818T150019",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Highlighted on August 18, it was unveiled in an SEC filing that Etchart, Director at Graco GGG, executed a significant transaction involving the exercise of company stock options. What Happened: A notable Form 4 filing on Monday with the U.S.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.998663"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999967"
+                }
+            ],
+            "overall_sentiment_score": 0.252778,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GGG",
+                    "relevance_score": "0.380426",
+                    "ticker_sentiment_score": "0.305303",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Exploring The Competitive Space: NVIDIA Versus Industry Peers In Semiconductors & Semiconductor Equipment - NVIDIA  ( NASDAQ:NVDA ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47188061/exploring-the-competitive-space-nvidia-versus-industry-peers-in-semiconductors-amp-semiconductor-eq",
+            "time_published": "20250818T150014",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In today's rapidly changing and highly competitive business world, it is vital for investors and industry enthusiasts to carefully assess companies. In this article, we will perform a comprehensive industry comparison, evaluating NVIDIA NVDA against its key competitors in the Semiconductors & ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.938793"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999365"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.302426,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.43768",
+                    "ticker_sentiment_score": "0.426778",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Heilind Expands Inventory with Molex Mini-Fit Low Mating Force Terminal Series",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47188040/heilind-expands-inventory-with-molex-mini-fit-low-mating-force-terminal-series",
+            "time_published": "20250818T150000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "WILMINGTON, Mass., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Heilind Electronics, a leading global distributor of interconnect, electromechanical, and sensor solutions, is now stocking Molex Mini-Fit\u00ae Low Mating Force ( LMF ) Terminals.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.276926,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WMGTF",
+                    "relevance_score": "0.090816",
+                    "ticker_sentiment_score": "0.104071",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Tims China to Announce Second Quarter 2025 Financial Results on August 26, 2025",
             "url": "https://www.globenewswire.com/news-release/2025/08/18/3135141/0/en/Tims-China-to-Announce-Second-Quarter-2025-Financial-Results-on-August-26-2025.html",
             "time_published": "20250818T145900",
@@ -126,6 +899,28 @@
             ]
         },
         {
+            "title": "If You'd Invested $100 in Palantir Stock 3 Years Ago, Here's How Much You'd Have Today",
+            "url": "https://www.fool.com/investing/2025/08/18/if-youd-invested-100-in-palantir-stock-3-years-ago/",
+            "time_published": "20250818T144700",
+            "authors": [
+                "Stefon Walters"
+            ],
+            "summary": "Palantir has been one of the S&P 500's most explosive stocks over the past few years.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829444%2Fgettyimages-1582653488.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.989041"
+                }
+            ],
+            "overall_sentiment_score": 0.123719,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Here's How Much You Would Have Made Owning Insulet Stock In The Last 15 Years - Insulet  ( NASDAQ:PODD ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47187513/heres-how-much-you-would-have-made-owning-insulet-stock-in-the-last-15-years",
             "time_published": "20250818T144524",
@@ -237,6 +1032,113 @@
             ]
         },
         {
+            "title": "INVESTOR ALERT: Class Action Lawsuit Filed on Behalf of Unicycive Therapeutics  ( UNCY )  Investors - Holzer & Holzer, LLC Encourages Investors With Significant Losses to Contact the Firm - Unicycive Therapeutics  ( NASDAQ:UNCY ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47187489/investor-alert-class-action-lawsuit-filed-on-behalf-of-unicycive-therapeutics-uncy-investors-holze",
+            "time_published": "20250818T144436",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "ATLANTA, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Holzer & Holzer, LLC has filed a shareholder class action lawsuit against Unicycive Therapeutics, Inc. ( \"Unicycive\" or the \"Company\" ) UNCY. The lawsuit alleges that Defendants made materially false and/or misleading statements and/or failed to ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": -0.065954,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UNCY",
+                    "relevance_score": "0.399204",
+                    "ticker_sentiment_score": "-0.15428",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "What's Going On With FuboTV Stock Monday? - FuboTV  ( NYSE:FUBO ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47187412/fubotv-strengthens-premium-sports-lineup-with-nfl-uefa-and-ligue-1-in-key-global-markets",
+            "time_published": "20250818T144230",
+            "authors": [
+                "Anusuya Lahiri"
+            ],
+            "summary": "FuboTV and DAZN inked a multi-year Canada deal, bringing NFL, UEFA, EPL, Serie A, boxing and more to one platform. Molotov, Fubo's French unit, secured Ligue 1+ rights, boosting its premium sports lineup with live matches and exclusive content.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/FuboTV.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.796627"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": 0.276138,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MDNDF",
+                    "relevance_score": "0.128135",
+                    "ticker_sentiment_score": "0.127573",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FUBO",
+                    "relevance_score": "0.427597",
+                    "ticker_sentiment_score": "0.139136",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "EMCD Launches Coinhold OnLock: Unlock Crypto Liquidity Without Selling",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47187312/emcd-launches-coinhold-onlock-unlock-crypto-liquidity-without-selling",
+            "time_published": "20250818T144022",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "DUBAI, United Arab Emirates, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- EMCD, a global crypto-fintech platform and one of the world's top Bitcoin mining pools, has launched Coinhold OnLock - a new way to get instant liquidity without exiting your crypto position.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.194587,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WFHG",
+                    "relevance_score": "0.078099",
+                    "ticker_sentiment_score": "0.196226",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.376005",
+                    "ticker_sentiment_score": "0.362977",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "Sunrun  ( RUN )  Stock Surges Again As RBC Capital Issues Outperform Rating - Sunrun  ( NASDAQ:RUN ) ",
             "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47187265/sunrun-run-stock-surges-again-as-rbc-capital-issues-outperform-rating",
             "time_published": "20250818T143853",
@@ -298,6 +1200,63 @@
                     "relevance_score": "0.069094",
                     "ticker_sentiment_score": "0.14766",
                     "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "The Smartest Dividend Stocks to Buy With $500 Right Now",
+            "url": "https://www.fool.com/investing/2025/08/18/the-smartest-dividend-stocks-to-buy-with-500-right/",
+            "time_published": "20250818T143700",
+            "authors": [
+                "Rick Munarriz"
+            ],
+            "summary": "Keep collecting chunky payouts with two stocks built for economic volatility.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829744%2Fgettyimages-1255751395-1500x1000-6b42342.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.158353,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KO",
+                    "relevance_score": "0.493128",
+                    "ticker_sentiment_score": "0.240144",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "HPNN",
+                    "relevance_score": "0.052918",
+                    "ticker_sentiment_score": "0.115927",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "O",
+                    "relevance_score": "0.309539",
+                    "ticker_sentiment_score": "0.160343",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
@@ -1014,1081 +1973,6 @@
             "overall_sentiment_score": 0.47155,
             "overall_sentiment_label": "Bullish",
             "ticker_sentiment": []
-        },
-        {
-            "title": "Smart Money Is Betting Big In GEV Options - GE Vernova  ( NYSE:GEV ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47185927/smart-money-is-betting-big-in-gev-options",
-            "time_published": "20250818T140336",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Investors with a lot of money to spend have taken a bullish stance on GE Vernova GEV. We noticed this today when the trades showed up on publicly available options history that we track here at Benzinga. Whether these are institutions or just wealthy individuals, we don't know.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.996023"
-                }
-            ],
-            "overall_sentiment_score": 0.184303,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GEV",
-                    "relevance_score": "0.59135",
-                    "ticker_sentiment_score": "0.182289",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "WFC",
-                    "relevance_score": "0.050679",
-                    "ticker_sentiment_score": "0.041942",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.050679",
-                    "ticker_sentiment_score": "0.041942",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Spotlight on JD.com: Analyzing the Surge in Options Activity - JD.com  ( NASDAQ:JD ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47185921/spotlight-on-jd-com-analyzing-the-surge-in-options-activity",
-            "time_published": "20250818T140331",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Investors with a lot of money to spend have taken a bearish stance on JD.com JD. We noticed this today when the positions showed up on publicly available options history that we track here at Benzinga. Whether these are institutions or just wealthy individuals, we don't know.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.962106"
-                }
-            ],
-            "overall_sentiment_score": 0.172827,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.066047",
-                    "ticker_sentiment_score": "0.039118",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Smart Money Is Betting Big In Goldman Sachs Group Options - Goldman Sachs Group  ( NYSE:GS ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47185918/smart-money-is-betting-big-in-goldman-sachs-group-options",
-            "time_published": "20250818T140326",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Financial giants have made a conspicuous bullish move on Goldman Sachs Group. Our analysis of options history for Goldman Sachs Group GS revealed 12 unusual trades. Delving into the details, we found 33% of traders were bullish, while 33% showed bearish tendencies.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.684621"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999365"
-                }
-            ],
-            "overall_sentiment_score": 0.217316,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.547877",
-                    "ticker_sentiment_score": "0.284952",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.059935",
-                    "ticker_sentiment_score": "0.083",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "How To Trade SPY And Top Tech Stocks Today - Meta Platforms  ( NASDAQ:META ) , Tesla  ( NASDAQ:TSLA ) ",
-            "url": "https://www.benzinga.com/markets/equities/25/08/47185829/how-to-trade-spy-and-top-tech-stocks-using-technical-analysis",
-            "time_published": "20250818T140200",
-            "authors": [
-                "RIPS"
-            ],
-            "summary": "Today's economic calendar launches the week with a modest set of releases that could set a cautious tone for trading. The New York Fed Services Business Activity for August will provide a snapshot of regional service sector performance.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.459462"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.024744,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.073773",
-                    "ticker_sentiment_score": "0.121532",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.036926",
-                    "ticker_sentiment_score": "0.095453",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.110462",
-                    "ticker_sentiment_score": "0.261327",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.073773",
-                    "ticker_sentiment_score": "0.118954",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.073773",
-                    "ticker_sentiment_score": "0.059038",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "BexBack Empowers Traders with 100x Leverage, No-KYC Access, and Double Deposit Bonus",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185755/bexback-empowers-traders-with-100x-leverage-no-kyc-access-and-double-deposit-bonus",
-            "time_published": "20250818T140055",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SINGAPORE, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- BexBack Exchange has launched an exclusive promotion to help traders capture the opportunities of the ongoing crypto bull market. New users can enjoy a $50 Welcome Bonus and a 100% deposit bonus, while all traders benefit from up to 100x leverage and ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.459462"
-                }
-            ],
-            "overall_sentiment_score": 0.407925,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.409742",
-                    "ticker_sentiment_score": "0.437792",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:USDT",
-                    "relevance_score": "0.182506",
-                    "ticker_sentiment_score": "0.283581",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:XRP",
-                    "relevance_score": "0.061315",
-                    "ticker_sentiment_score": "0.118019",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Peering Into Viper Energy's Recent Short Interest - Viper Energy  ( NASDAQ:VNOM ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47185708/peering-into-viper-energys-recent-short-interest",
-            "time_published": "20250818T140040",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Viper Energy's VNOM short percent of float has risen 5.79% since its last report. The company recently reported that it has 12.59 million shares sold short, which is 27.78% of all regular shares that are available for trading.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.239726,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ENGS",
-                    "relevance_score": "0.214937",
-                    "ticker_sentiment_score": "0.14638",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "VNOM",
-                    "relevance_score": "0.214937",
-                    "ticker_sentiment_score": "0.109114",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "P/E Ratio Insights for FTAI Aviation - FTAI Aviation  ( NASDAQ:FTAI ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47185698/pe-ratio-insights-for-ftai-aviation",
-            "time_published": "20250818T140034",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current market session, FTAI Aviation Inc. FTAI stock price is at $144.53, after a 0.13% decrease. However, over the past month, the company's stock spiked by 30.14%, and in the past year, by 26.29%.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.998356"
-                }
-            ],
-            "overall_sentiment_score": 0.199093,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTAI",
-                    "relevance_score": "0.229149",
-                    "ticker_sentiment_score": "-0.038372",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Peering Into TD Synnex's Recent Short Interest - TD Synnex  ( NYSE:SNX ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47185696/peering-into-td-synnexs-recent-short-interest",
-            "time_published": "20250818T140033",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "TD Synnex's SNX short percent of float has fallen 16.04% since its last report. The company recently reported that it has 2.17 million shares sold short, which is 2.67% of all regular shares that are available for trading. Based on its trading volume, it would take traders 4.11 days to cover ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.243678,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SNX",
-                    "relevance_score": "0.214937",
-                    "ticker_sentiment_score": "0.081032",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "What Does the Market Think About eBay? - eBay  ( NASDAQ:EBAY ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47185686/what-does-the-market-think-about-ebay",
-            "time_published": "20250818T140027",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "eBay's EBAY short percent of float has fallen 8.85% since its last report. The company recently reported that it has 18.93 million shares sold short, which is 4.74% of all regular shares that are available for trading. Based on its trading volume, it would take traders 2.78 days to cover their ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.243722,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "EBAY",
-                    "relevance_score": "0.217834",
-                    "ticker_sentiment_score": "0.083615",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Medtronic Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Medtronic  ( NYSE:MDT ) ",
-            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47185685/medtronic-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-",
-            "time_published": "20250818T140025",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "Medtronic plc MDT will release financial results for the first quarter before the opening bell on Tuesday, Aug. 19. Analysts expect the Galway, Ireland-based company to report quarterly earnings at $1.23 per share, versus $1.23 per share in the year-ago period.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Chicago--Illinois--Usa--Aug-31--2023--Me.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.929393"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.614606"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.225707,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.083833",
-                    "ticker_sentiment_score": "0.083875",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.083833",
-                    "ticker_sentiment_score": "0.071567",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MDT",
-                    "relevance_score": "0.472338",
-                    "ticker_sentiment_score": "0.447992",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.083833",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $1000 Invested In BlackRock 15 Years Ago Would Be Worth Today - BlackRock  ( NYSE:BLK ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47185684/heres-how-much-1000-invested-in-blackrock-15-years-ago-would-be-worth-today",
-            "time_published": "20250818T140023",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "BlackRock BLK has outperformed the market over the past 15 years by 2.11% on an annualized basis producing an average annual return of 14.92%. Currently, BlackRock has a market capitalization of $176.26 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Workplace Safety Market is expected to generate a revenue of USD 44.39 Billion by 2031, Globally, at 13.50% CAGR: Verified Market Research\u00ae",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185639/workplace-safety-market-is-expected-to-generate-a-revenue-of-usd-44-39-billion-by-2031-globally-at",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Lewes, Delaware, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- The Global Workplace Safety Market Size is projected to grow at a CAGR of 13.50% from 2024 to 2031, according to a new report published by Verified Market Research\u00ae.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.77141"
-                }
-            ],
-            "overall_sentiment_score": 0.39753,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.020976",
-                    "ticker_sentiment_score": "0.133065",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HXGBY",
-                    "relevance_score": "0.020976",
-                    "ticker_sentiment_score": "0.133065",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.020976",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "APPN",
-                    "relevance_score": "0.020976",
-                    "ticker_sentiment_score": "0.133065",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "RSSS",
-                    "relevance_score": "0.020976",
-                    "ticker_sentiment_score": "0.163342",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "The Bank of Glen Burnie Expands Mortgage Services Through Acquisition of VA Wholesale Mortgage, Inc.",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135111/0/en/The-Bank-of-Glen-Burnie-Expands-Mortgage-Services-Through-Acquisition-of-VA-Wholesale-Mortgage-Inc.html",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Glen Burnie Bancorp"
-            ],
-            "summary": "Joining forces will expand The Bank of Glen Burnie's mortgage business line both in products and footprint, and will grow VA Wholesale Mortgage's reach and strength under The Bank of Glen Burnie name. Joining forces will expand The Bank of Glen Burnie's mortgage business line both in products and ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/eb0326a8-58e8-46a3-9911-9d006a814cb7",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.290588,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GLBZ",
-                    "relevance_score": "0.151539",
-                    "ticker_sentiment_score": "0.083208",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "The Bank of Glen Burnie Expands Mortgage Services Through Acquisition of VA Wholesale Mortgage, Inc. - Glen Burnie Bancorp  ( NASDAQ:GLBZ ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185631/the-bank-of-glen-burnie-expands-mortgage-services-through-acquisition-of-va-wholesale-mortgage-inc",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "GLEN BURNIE, Md., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- The Bank of Glen Burnie\u00ae, a wholly owned subsidiary of Glen Burnie Bancorp GLBZ, continued its plans for growth and expansion through today's completed acquisition of VA Wholesale Mortgage, Inc., announced Mark C.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.3086,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GLBZ",
-                    "relevance_score": "0.206509",
-                    "ticker_sentiment_score": "0.097031",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Bruce Power renews 10-year MSA with AtkinsR\u00e9alis; expected to be for up to $1B in additional work",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47185679/bruce-power-renews-10-year-msa-with-atkinsr-alis-expected-to-be-for-up-to-1b-in-additional-work",
-            "time_published": "20250818T140000",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "MSA will bolster orders to Canadian workers and manufacturing supply chain that supports Canadian-made CANDU reactors",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.216675,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WM",
-                    "relevance_score": "0.027257",
-                    "ticker_sentiment_score": "0.019003",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Power Transformer Market is expected to generate a revenue of USD 57.37 Billion by 2032, Globally, at 6.59% CAGR: Verified Market Research\u00ae",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185642/power-transformer-market-is-expected-to-generate-a-revenue-of-usd-57-37-billion-by-2032-globally-a",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Lewes, Delaware, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- The Global Power Transformer Market Size is projected to grow at a CAGR of 6.59% from 2026 to 2032, according to a new report published by Verified Market Research\u00ae.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.918141"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.262523,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MSBHF",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.018458",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SBGSF",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.018458",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MIELF",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.018458",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GE",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.018458",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "RSSS",
-                    "relevance_score": "0.019474",
-                    "ticker_sentiment_score": "0.162146",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "TalkingParents Hosts Raising Resilient Kids Through Co-Parenting Event",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185630/talkingparents-hosts-raising-resilient-kids-through-co-parenting-event",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Fort Walton Beach, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Leading co-parenting service, TalkingParents, is hosting a Co-Parenting & Coffee webinar in September. Raising Resilient Kids Through Co-Parenting will be a live presentation and Q&A session featuring clinical psychologist, therapist, and ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.255769,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NFLX",
-                    "relevance_score": "0.103778",
-                    "ticker_sentiment_score": "0.137728",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.103778",
-                    "ticker_sentiment_score": "0.265957",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "PINS",
-                    "relevance_score": "0.103778",
-                    "ticker_sentiment_score": "0.265957",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Equator Expands Customer Network with Leading Real Estate and Mortgage Companies",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135105/12071/en/Equator-Expands-Customer-Network-with-Leading-Real-Estate-and-Mortgage-Companies.html",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Altisource Portfolio Solutions S.A."
-            ],
-            "summary": "Equator, a leading SaaS platform for real estate transaction management, announces the addition of four prominent organizations to its list of customers.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/e1642ed1-211c-445b-9bdf-df0e24151eb8",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.508156,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ASPS",
-                    "relevance_score": "0.200688",
-                    "ticker_sentiment_score": "0.315057",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Global Ophthalmology Drugs Market to Reach USD 26.28 Billion by 2030 | MarketsandMarkets\u2122",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185628/global-ophthalmology-drugs-market-to-reach-usd-26-28-billion-by-2030-marketsandmarkets",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Delray Beach, FL, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- North America leads market expansion as companies advance next-generation ophthalmic therapies to address rising prevalence of vision-threatening diseases The global ophthalmology drugs market, valued at US$18.34 billion in 2024, stood at ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.256058,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OTLK",
-                    "relevance_score": "0.046543",
-                    "ticker_sentiment_score": "0.15642",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ADVM",
-                    "relevance_score": "0.046543",
-                    "ticker_sentiment_score": "0.118229",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "REGN",
-                    "relevance_score": "0.092927",
-                    "ticker_sentiment_score": "0.086729",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "FTRK",
-                    "relevance_score": "0.046543",
-                    "ticker_sentiment_score": "0.118229",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "COR",
-                    "relevance_score": "0.046543",
-                    "ticker_sentiment_score": "0.15642",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Equator Expands Customer Network with Leading Real Estate and Mortgage Companies - Altisource Portfolio  ( NASDAQ:ASPS ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185632/equator-expands-customer-network-with-leading-real-estate-and-mortgage-companies",
-            "time_published": "20250818T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "LUXEMBOURG, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Equator\u00ae, an Altisource\u00ae ASPS business and a leading SaaS platform for real estate transaction management, today announced the addition of four prominent organizations to its growing list of customers, including Renovo Financial ( RF Mortgage ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                }
-            ],
-            "overall_sentiment_score": 0.450846,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ASPS",
-                    "relevance_score": "0.175859",
-                    "ticker_sentiment_score": "0.27247",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "US Stocks Mixed; Riskified Shares Dip After Q2 Results - Magnitude International  ( NASDAQ:MAGH ) , Aspire Biopharma Hldgs  ( NASDAQ:ASBP ) ",
-            "url": "https://www.benzinga.com/markets/market-summary/25/08/47185439/us-stocks-mixed-riskified-shares-dip-after-q2-results",
-            "time_published": "20250818T135927",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "U.S. stocks traded mixed this morning, with the S&P 500 falling slightly on Monday. Following the market opening Monday, the Dow traded up 0.04% to 44,962.32 while the NASDAQ rose 0.02% to 21,626.69. The S&P 500 also fell, dropping, 0.03% to 6,448.06. Information technology shares jumped by 0.3% ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Wall-street-shutter3_1.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.796627"
-                }
-            ],
-            "overall_sentiment_score": 0.123269,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TPIC",
-                    "relevance_score": "0.156461",
-                    "ticker_sentiment_score": "0.348013",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "RSKD",
-                    "relevance_score": "0.156461",
-                    "ticker_sentiment_score": "-0.065148",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ASBP",
-                    "relevance_score": "0.156461",
-                    "ticker_sentiment_score": "0.216029",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MAGH",
-                    "relevance_score": "0.156461",
-                    "ticker_sentiment_score": "0.281384",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why Is Reborn Coffee Stock Surging Monday? - Reborn Coffee  ( NASDAQ:REBN ) ",
-            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47185347/reborn-coffee-expands-globally-eyes-blockchain-for-future-proof-financial-management",
-            "time_published": "20250818T135624",
-            "authors": [
-                "Akanksha Bakshi"
-            ],
-            "summary": "Reborn Coffee shares rose more than 7% Monday after unveiling blockchain treasury review. Company signed $1 million deal to launch flagship South Korea store this fall. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, Morgan Stanley, and ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Digital-Asset-Management--Document-Imagi.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.77141"
-                }
-            ],
-            "overall_sentiment_score": 0.305802,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.093653",
-                    "ticker_sentiment_score": "0.154014",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "REBN",
-                    "relevance_score": "0.362065",
-                    "ticker_sentiment_score": "0.454469",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.093653",
-                    "ticker_sentiment_score": "0.154014",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Globant Grows AI Revenue and Cuts Costs",
-            "url": "https://www.fool.com/data-news/2025/08/18/globant-grows-ai-revenue-and-cuts-costs/",
-            "time_published": "20250818T135619",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Globant ( NYSE:GLOB ) delivered revenue of $614.2 million ( up 4.5% year-over-year ) , a non-IFRS adjusted operating margin of 15%, and non-IFRS adjusted diluted EPS of $1.53. The firm implemented a business optimization plan, raised its pipeline to $3.7 billion ( up 25% from last year ) , and ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.929393"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.276983,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GLOB",
-                    "relevance_score": "0.38588",
-                    "ticker_sentiment_score": "0.294355",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "NEO Battery Materials Initiates Defence & Industrial Drone Battery Cell Development Program for High-Performance Solutions - NEO Battery Materials  ( OTC:NBMFF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185156/neo-battery-materials-initiates-defence-industrial-drone-battery-cell-development-program-for-high",
-            "time_published": "20250818T134807",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Resolving Primary Performance Limitation in Drones, Batteries, via Leveraging Proprietary Silicon Battery Materials, P-200 & P-300N Expects to Offer Industry-Leading Drone Battery Performance with Low Costs",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.050676,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "NEO Battery Materials Initiates Defence & Industrial Drone Battery Cell Development Program for High-Performance Solutions",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135093/0/en/NEO-Battery-Materials-Initiates-Defence-Industrial-Drone-Battery-Cell-Development-Program-for-High-Performance-Solutions.html",
-            "time_published": "20250818T134800",
-            "authors": [
-                "NEO Battery Materials Ltd."
-            ],
-            "summary": "TORONTO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- NEO Battery Materials Ltd. ( \"NEO\" or the \"Company\" ) ( TSXV: NBM ) ( OTC: NBMFF ) , a low-cost silicon battery materials developer that enables longer-running, rapid-charging batteries, is pleased to initiate a new development program for ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/6cf00f53-befe-4a9b-bb4b-1ae1450ef219/neo-battery.png",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.072251,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Hapbee Secures Strategic Backing and Commercial Agreement to Enter Multi-Billion Dollar Asian Wellness Market - Hapbee Techs  ( OTC:HAPBF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47185142/hapbee-secures-strategic-backing-and-commercial-agreement-to-enter-multi-billion-dollar-asian-well",
-            "time_published": "20250818T134720",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Hapbee Technologies Inc. ( \"Hapbee\" or the \"Company\" ) HAPBHAPBFHA ) today announced that Smile Group, a prominent Asia\u2011based venture builder and growth partner, has made a strategic investment in Hapbee and entered into a ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.744043"
-                }
-            ],
-            "overall_sentiment_score": 0.337463,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AZN",
-                    "relevance_score": "0.039548",
-                    "ticker_sentiment_score": "0.221666",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "HAPBF",
-                    "relevance_score": "0.157227",
-                    "ticker_sentiment_score": "0.326006",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ABNB",
-                    "relevance_score": "0.079",
-                    "ticker_sentiment_score": "0.208801",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
         }
     ]
 }
