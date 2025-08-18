@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c",
+            "title": "某巨鲸在Hyperliquid存入400万美元USDC，并以3倍杠杆做空HYPE",
+            "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸在Hyperliquid平台存入400万美元USDC，并以3倍杠杆做空HYPE。同时，该地址还设置了一笔价值250万美元的TWAP订单，用于现货市场购买HYPE。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c.html",
+            "pub_date": "2025-08-18 22:59:36",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "847c1895-6f7f-4760-8711-9e52265a9719",
             "title": "杰富瑞投资银行上调比特币矿企Core Scientific目标价至22美元",
             "description": "PANews 8月18日消息，Jefferies（杰富瑞投资银行）发布报告称，比特币矿企Core Scientific（CORZ）与CoreWeave的拟议合并面临估值偏离问题，若CoreWeave股价持续低迷，可能导致股东拒绝交易。报告将CORZ目标价从16美元上调至22美元，以反映收购影响。\n此外，若CoreWeave股价未在投票前回升，或需重新谈判交易条款，包括提高交换比例或引入价格保护机制。CORZ当前股价约为14.40美元，较目标价仍有显著上涨空间。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，纳斯达克上市公司ETHZilla Corporation宣布正式更名并启动以太坊资产管理战略，股票代码由“ATNF”变更为“ETHZ”，于2025年8月18日开始在纳斯达克交易。\n公司已累计持有94,675枚ETH，平均购入价为3,902.20美元，总价值约4.19亿美元，同时持有约1.87亿美元现金等价物。\nETHZilla通过成功的私募和可转债融资共筹集5.65亿美元，吸引了包括Polychain Capital、Electric Capital等60多家机构及知名加密投资者参与。公司计划通过差异化链上收益生成方案优化ETH管理，目标成为公募市场以太坊资产管理的标杆。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/4b4ce803-411f-4bd5-8dc7-429ddd8ad90d.html",
             "pub_date": "2025-08-18 20:33:22",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "2a952182-7c6b-4bce-84a2-962e1cb18f01",
-            "title": "打击加密金融犯罪的AI合规平台IVIX完成6000万美元B轮融资，OGVP领投",
-            "description": "PANews 8月18日消息，据Businesswire报道，人工智能合规平台IVIX宣布完成6000万美元B轮融资，OG Venture Partners (OGVP) 领投，Insight Partners、Citi Ventures、Team8、Disruptive AI、Cardumen Capital和Cerca等参投，新资金拟用于加速其研发能力，以在复杂的加密货币网络、区块链匿名交易、以及高频交易等领域打击金融犯罪，其AI图形分析可以揭示金融犯罪背后的隐形联系。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/2a952182-7c6b-4bce-84a2-962e1cb18f01.html",
-            "pub_date": "2025-08-18 20:25:50",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
