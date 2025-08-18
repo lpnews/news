@@ -1,6 +1,46 @@
 {
     "data": [
         {
+            "id": 873624,
+            "title": "Coinbase Pro Lists New Crypto Perpetual Contracts Internationally",
+            "description": "Coinbase Pro announces MNT, RSR, and SUPER perpetual contracts listings to start trading on August 21, 2025.\nsource: https://coincu.com/355725-coinbase-pro-new-perpetual-contracts",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873624&language=en-US",
+            "pub_date": "2025-08-19 00:38:28",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873623,
+            "title": "Is Proof-of-Work Truly Unbreakable? Next Qubic Move Could Shatter the Illusion",
+            "description": "The Qubic community has voted to target Dogecoin after its 51% takeover of Monero, sparking fears that even Bitcoin could be at risk. <p>The post Is Proof-of-Work Truly Unbreakable? Next Qubic Move Could Shatter the Illusion first appeared on Ecoinimist. </p>\nsource: https://ecoinimist.com/2025/08/18/pow-truly-unbreakable-qubic-move/?utm_source=rss&utm_medium=rss&utm_campaign=pow-truly-unbreakable-qubic-move",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873623&language=en-US",
+            "pub_date": "2025-08-19 00:39:57",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873622,
+            "title": "$SEI One of the coins that held its market stucture and is trading close to its local highs.\n\nThe structure is still bullish and I'm looking for this to take out that $0.39 level to continue the trend.\n\nWith Monaco coming onto SEI that's an additional layer of utility added to",
+            "description": "null\nsource: https://x.com/DaanCrypto/status/1957483249468403856",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873622&language=en-US",
+            "pub_date": "2025-08-19 00:42:29",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873621,
+            "title": "$BTC Retested the .786 fibonacci retracement level. This cycle, Bitcoin has been loving that area and generally sees a decent reaction. Just like this time. Shared about this in my telegram live this morning.\n\nOverall still in its larger range which is unchanged for the past",
+            "description": "null\nsource: https://x.com/DaanCrypto/status/1957483487256314049",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873621&language=en-US",
+            "pub_date": "2025-08-19 00:43:26",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873620,
             "title": "$500 Million in Crypto Liquidations Spark Major Fear: Here is What Happened",
             "description": "\"Recent liquidations amounting to $500 million in the cryptocurrency market have generated significant concern and anxiety among investors and traders. The dramatic scale of these liquidations has raised alarms about the stability and future of the crypto market. In this article, we will delve into the events that led to this substantial liquidation, examining the factors that triggered these sell-offs and the potential implications for the market moving forward.\"\nsource: https://blocknews.com/500-million-crypto-liquidations-spark-major-fear-here-is-what-happened/",
@@ -156,46 +196,6 @@
             "description": "'ICP Experiences a Significant Decline in Key Support Levels as the Token's Value Plummets by 7% Due to Heavy Selling Pressure from Institutional Investors.'\nsource: https://www.coindesk.com/markets/2025/08/18/icp-loses-key-support-as-token-falls-7-in-heavy-institutional-selling",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873579&language=en-US",
             "pub_date": "2025-08-18 23:48:11",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873578,
-            "title": "Bitcoin(BTC) Surpasses 116,000 USDT with a Narrowed 1.86% Decrease in 24 Hours",
-            "description": "On Aug 18, 2025, 15:50 PM(UTC). According to Binance Market Data, Bitcoin has crossed the 116,000 USDT benchmark and is now trading at 116,034.882813 USDT, with a narrowed narrowed 1.86% decrease in 24 hours.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873578&language=en-US",
-            "pub_date": "2025-08-18 23:50:47",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873577,
-            "title": "Starknet Community Approves v0.14.0 Update for September Launch",
-            "description": "According to PANews, the Starknet community has approved the v0.14.0 update proposal, scheduled to go live on the mainnet on September 1, 2025. This update marks a significant milestone in decentralization.\n\nThe new version introduces a multi-sequencer architecture and Tendermint consensus mechanism, along with a pre-confirmation feature for sub-second user experience. It will support multiple sequencers taking turns to produce blocks and operate the consensus mechanism. Additionally, the update introduces a transaction state 'pre-confirmation,' significantly enhancing transaction processing speed.\n\nThe fee market, based on EIP-1559, aims to optimize resource pricing, with a minimum fee set at 3 gFRI. The upgrade is expected to require approximately 15 minutes of downtime.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873577&language=en-US",
-            "pub_date": "2025-08-18 23:57:44",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873576,
-            "title": "Circle Internet Group Acquires Malachite Consensus Engine for Blockchain Network",
-            "description": "According to BlockBeats, Informal Systems announced that its high-performance consensus engine, Malachite, has been acquired by global fintech company Circle Internet Group (CRCL). The acquisition aims to support the launch of Arc, a Layer-1 blockchain network specifically designed for stablecoin finance.\n\nCircle's integration of Malachite is expected to enhance the performance, reliability, and security of stablecoin payments, advancing the vision of a low-cost, borderless, and trustworthy financial infrastructure. The Malachite codebase will remain under the Apache 2.0 open-source license, ensuring continued innovation within the industry.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873576&language=en-US",
-            "pub_date": "2025-08-18 23:58:02",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873575,
-            "title": "Short-Lived NFT Market Recovery Ends With $1.2 Billion Weekly Decline",
-            "description": "NFT market recovery ends abruptly with $1. 2B weekly decline shedding value from $9. 3B to $8. 1B as CryptoPunks loses $300M amid Ethereum's 9% pullback.\nsource: https://cryptonews.com/news/short-lived-nft-market-recovery-ends-with-1-2-billion-weekly-decline/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873575&language=en-US",
-            "pub_date": "2025-08-18 23:35:06",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
