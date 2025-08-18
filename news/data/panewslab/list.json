@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "hsbn79xf",
+            "title": "过去24小时全网合约爆仓5.88亿美元，主爆空单",
+            "description": "PANews 8月18日消息，Coinglass数据显示，过去24小时加密货币市场全网合约爆仓5.88亿美元，其中多单爆仓8427.42万美元，空单爆仓5.04亿美元。BTC爆仓总金额1.30亿美元，ETH爆仓总金额2.39亿美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/hsbn79xf.html",
+            "pub_date": "2025-08-18 23:30:01",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "04753daa-d5ae-43d8-bcfd-f4d1229771e9",
             "title": "Space and Time与a16z合作提升Jolt性能",
             "description": "PANews 8月18日消息，Space and Time宣布与a16z合作，采用Dory多项式承诺方案加速Jolt开发。Dory作为高性能零知识协议的标准实现，为Proof of SQL和Jolt提供支持。a16z近期公布Jolt性能提升6倍，得益于“Twist and Shout”内存校验技术与Space and Time的Dory实现。Dory方案优化了大数据集验证，适用于高吞吐量零知识系统。\nSpace and Time将继续与a16z及Make Infinite合作，为社区贡献优化实现，助力开发者构建高效零知识协议。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，据Lookonchain数据更新，10只比特币ETF净流入722枚BTC（约合8348万美元），其中iShares（Blackrock）流入976枚BTC（约合1.13亿美元），当前持仓达749,945枚BTC（约合866.7亿美元）。同时，9只以太坊ETF净流入25,218枚ETH（约合1.09亿美元），iShares（Blackrock）流入76,851枚ETH（约合3.34亿美元），持仓达3,567,302枚ETH（约合154.9亿美元）。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/3ab309fe-46ab-4856-87b8-dc3762ee2ca1.html",
             "pub_date": "2025-08-18 21:27:42",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "30ec956f-221a-4929-8b53-ed5512a8bd94",
-            "title": "Bonk.Fun在其发射台上新增\"积分\"标签",
-            "description": "PANews 8月18日消息，据SolanaFloor消息，Bonk.Fun在其发射台上新增积分标签，表明计划推出积分系统以激励创作者和交易者。此举正值其市场份额大幅下降之际，目前Pump.fun在新代币铸造、绑定代币及活跃钱包等关键指标上已占据领先地位。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/30ec956f-221a-4929-8b53-ed5512a8bd94.html",
-            "pub_date": "2025-08-18 21:22:08",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
