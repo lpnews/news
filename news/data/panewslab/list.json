@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "be00011b-8969-40ce-8f3a-ec7d094aba81",
+            "title": "Starknet已批准v0.14.0版本提案，该版本将于9月1日上线主网",
+            "description": "PANews 8月18日消息，Starknet社区已批准v0.14.0版本提案，该版本将于2025年9月1日上线主网，标志着去中心化的重要里程碑。\n更新包括多序列器架构及Tendermint共识机制、亚秒级用户体验的预确认功能，以及基于EIP-1559的费用市场。新版本将支持多序列器轮流出块并运行共识机制，同时引入交易状态“预确认”，显著提升交易处理速度。此外，费用市场将优化资源定价，最低费用设定为3 gFRI。升级预计需约15分钟停机时间。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/be00011b-8969-40ce-8f3a-ec7d094aba81.html",
+            "pub_date": "2025-08-18 23:40:47",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "3b00a2b5-e960-4415-9ef3-0852f0b257b9",
+            "title": "Coinbase已向美国交易者开放SOL和XRP永续合约交易",
+            "description": "PANews 8月18日消息，Coinbase宣布现已面向美国交易者开放SOL和XRP永续合约交易，支持高达5倍杠杆，无需每月到期。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/3b00a2b5-e960-4415-9ef3-0852f0b257b9.html",
+            "pub_date": "2025-08-18 23:45:10",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "4eafd604-6a1d-4561-91ef-890fd9f45b39",
             "title": "Gnosis Chain提议支付1万美元漏洞披露赏金",
             "description": "PANews 8月18日消息，Gnosis Chain核心团队提议向发现共识漏洞的研究员支付一次性赏金1万美元。据提案GIP-132介绍，该漏洞由cergyk于2025年2月25日披露，可能导致链分裂。问题已于3月17日通过Nethermind的更新修复。若漏洞被利用，将导致Nethermind和Erigon处理交易方式不一致，进而引发链分叉。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月18日消息，苏格兰老牌酒厂Bowmore与区块链平台Avalanche合作，发布首个代币化威士忌系列，将稀有酒品与数字所有权相结合。此次系列将于9月30日在TOKEN2049新加坡活动中正式亮相，现已开放预售。首发包括价值5500美元的Bowmore 30年Collector’s Edition（限量8瓶）和180美元的Bowmore 12年（限量150瓶）。每瓶威士忌均绑定唯一编号的NFT，提供可验证的所有权及防篡改认证。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/50fc5d81-88c7-4890-84b4-f7a38ed87edf.html",
             "pub_date": "2025-08-18 21:31:39",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e20eed50-324f-4a25-b6a4-d704a04aba0f",
-            "title": "币安PLUME空投问题解决，按计划上线交易",
-            "description": "PANews 8月18日消息，币安宣布关于PLUME HODLer空投相关问题已解决，符合条件的用户将按原计划收到空投奖励。PLUME将于8月18日23:00上线交易对，包括USDT、USDC、BNB、FDUSD和TRY，并适用种子标签交易规则。充值通道将于当日19:30开放。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e20eed50-324f-4a25-b6a4-d704a04aba0f.html",
-            "pub_date": "2025-08-18 21:35:29",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "ac7345ab-bfbe-4963-859f-28c2ebf8f4b5",
-            "title": "Backpack Exchange将每日发布储备证明，由OtterSec验证",
-            "description": "PANews 8月18日消息，Backpack Exchange宣布从今日起将每日发布储备证明，所有数据由OtterSec构建并验证。用户可通过全新储备透明页面探索钱包详情、查看资产分布并验证余额。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/ac7345ab-bfbe-4963-859f-28c2ebf8f4b5.html",
-            "pub_date": "2025-08-18 21:26:08",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
