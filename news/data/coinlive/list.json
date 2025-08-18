@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 873550,
+            "title": "Gauntlet and FalconX Launch Leverage Strategy with RWA",
+            "description": "According to Foresight News, risk management protocol Gauntlet has announced a collaboration with FalconX to introduce a leveraged Real-World Asset (RWA) strategy. This initiative is technically supported by Morpho Labs and developed in partnership with Pareto.\n\nThe strategy involves using Pareto FalconX Credit Vault (CV) tokens as collateral to borrow USDC. The borrowed funds are then used to purchase additional CV tokens under stringent risk management controls.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873550&language=en-US",
+            "pub_date": "2025-08-18 23:16:02",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873549,
+            "title": "Injective Partners with Squaretower to Launch On-Chain GPU Rental Market",
+            "description": "According to Foresight News, Injective has announced a collaboration with Squaretower, a company specializing in power market development, to introduce an on-chain trading market for hourly rental rates of Nvidia H100 GPUs. Utilizing a customized oracle from Squaretower, this market will provide hourly updates on rental prices from leading computing power suppliers.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873549&language=en-US",
+            "pub_date": "2025-08-18 23:16:09",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873543,
             "title": "Bitcoin Slides to $115K – Panic Selling Coming?",
             "description": "Bitcoin has fallen under the critical $118K threshold, with analysts cautioning that the breakdown could trigger renewed selling pressure and […] The post Bitcoin Slides to $115K – Panic Selling Coming? appeared first on Coindoo.\nsource: https://coindoo.com/bitcoin-slides-to-115k-panic-selling-coming/",
@@ -176,26 +196,6 @@
             "description": "The Royal Government of Bhutan has cut its Bitcoin exposure by selling more than $92 million of the top digital asset during the recent market downturn. On Aug. 18, blockchain analysis platform Onchain Lens reported that Bhutan moved 799. 69 BTC, valued at approximately $92\nsource: https://cryptoslate.com/insights/bhutan-trims-92-million-in-bitcoin-amid-market-dip/",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873500&language=en-US",
             "pub_date": "2025-08-18 22:20:31",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873499,
-            "title": "BitMine grows corporate Ethereum holdings to $6.6 billion, claims to be second-largest DAT after Strategy",
-            "description": "BitMine said it boosted its ether holdings to $6. 61 billion after buying 373,110 ETH last week, as it eyes up to 5% Ethereum's supply.\nsource: https://www.theblock.co/post/367244/bitmine-grows-corporate-ethereum-holdings-to-6-6-billion-claims-to-be-second-largest-dat-after-strategy?utm_source=rss&utm_medium=rss",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873499&language=en-US",
-            "pub_date": "2025-08-18 22:21:25",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873498,
-            "title": "JUST IN: 🇨🇳 CMB International becomes first Chinese firm to launch 24/7 Bitcoin and crypto trading.\n\nGlobal Bitcoin adoption is accelerating. 🟧",
-            "description": "null\nsource: https://x.com/BTC_Archive/status/1957448124693139893",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873498&language=en-US",
-            "pub_date": "2025-08-18 22:22:55",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
