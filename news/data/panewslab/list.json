@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "ed2f3de0-d7c1-4fa3-91e9-b3d47e95ea15",
+            "title": "Injective推出首个链上NVIDIA H100 GPU衍生品市场",
+            "description": "PANews 8月18日消息，Injective宣布推出首个链上市场，用于交易NVIDIA H100 GPU租赁价格。这一创新市场由Squaretower提供支持，通过去中心化预言机实时追踪H100 GPU每小时租赁费用，赋予用户对AI计算核心组件的金融化操作能力。\n据悉，H100 GPU是NVIDIA最先进的芯片之一，广泛应用于高性能计算和生成式AI领域。Injective此举不仅将AI基础设施引入链上，还为去中心化金融创造了全新资产类别，推动AI与加密金融的深度融合。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/ed2f3de0-d7c1-4fa3-91e9-b3d47e95ea15.html",
+            "pub_date": "2025-08-18 23:07:19",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "de6b34f2-5df3-47f6-a147-1c249ee6cb9b",
             "title": "Greeks.Live：以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力",
             "description": "PANews 8月18日消息，Greeks.Live中文社区简报显示，以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力，预计价格或下跌5%-7%。\n此外，社区建议在价格波动较小时设置对冲策略，但需注意频繁操作带来的风险。期权交易方面，当前以太坊波动率较高，建议在4000美元附近卖出看跌期权，同时搭配其他策略应对可能的单边行情。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，XRP财库公司VivoPower宣布与Energi达成协议，Energi将通过PIPE投资获得Tembo e-LV B.V. 51%股权，总企业估值为2亿美元。此交易将推动Tembo与Cactus Acquisition Corp 1 Limited的SPAC合并，当前优先事项为提交F-4注册声明。VivoPower将保留Tembo的显著股权，并已启动Tembo上市前董事会组建工作。\n此前消息，上市公司VivoPower宣布与Flare达成战略合作，将部署1亿美元XRP用于机构收益管理。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/b1bad1f7-ef99-42c1-bd11-6f6aa2e5448d.html",
             "pub_date": "2025-08-18 20:56:51",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "a311db81-5756-43a0-bb12-77d0faa09e2b",
-            "title": "Reborn Coffee评估数字资产整合以优化财务管理",
-            "description": "PANews 8月18日消息，美国精品咖啡连锁企业Reborn Coffee宣布启动战略评估，探索将受监管的数字资产纳入财务管理及零售运营。公司计划通过区块链技术提升财务效率并多元化资本储备，同时推进全球扩张计划。CEO Jay Kim表示，此举旨在确保资本战略与市场创新同步，保护股东价值。公司强调目前仅处于探索阶段，尚未达成任何关于数字资产的协议，所有未来决策将遵守SEC法规并获董事会批准。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/a311db81-5756-43a0-bb12-77d0faa09e2b.html",
-            "pub_date": "2025-08-18 20:41:02",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
