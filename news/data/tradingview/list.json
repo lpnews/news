@@ -1,6 +1,136 @@
 {
     "data": [
         {
+            "id": "DJN_DN20250819008979:0",
+            "title": "Nasdaq Net Change Percentage Gainers & Losers",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span> </span><br/><span>                              GAINERS </span><br/><span> </span><br/><span>COMPANY                   SYMBOL      LAST   CHANGE   PERCENT        VOLUME </span><br/><span>-------                   ------      ----   ------   -------        ------ </span><br/><span>Defiance Tgt 2x Sh PLTR     PLTZ      9.92     1.57     18.80    20,640,086 </span><br/><span>VisionWave Holdings         VWAV      8.81     1.37     18.41     1,544,564 </span><br/><span>Defiance Tgt 2x Shrt IONQ   IONZ     19.14     2.84     17.44       606,682 </span><br/><span>Upland Software             UPLD      2.58     0.36     16.22       884,162 </span><br/><span>Bolt Projects Holdings      BSLK      8.11     1.09     15.53    33,622,635 </span><br/><span>GrShr 2x Sh MSTR Daily      MSDD     28.92     3.80     15.11        11,155 </span><br/><span>Defiance Dly Tgt 2x Sh      SMST     29.37     3.79     14.82     1,825,771 </span><br/><span>Contineum Therapeutics      CTNM      9.30     1.20     14.81       527,243 </span><br/><span>GrShr 2x Long INTC Daily    INTW     23.98     2.98     14.19     4,479,214 </span><br/><span>Stratasys                   SSYS     10.61     1.29     13.84     5,466,780 </span><br/><span> </span><br/><span>                              LOSERS </span><br/><span> </span><br/><span>COMPANY                   SYMBOL      LAST   CHANGE   PERCENT        VOLUME </span><br/><span>-------                   ------      ----   ------   -------        ------ </span><br/><span>Viking Therapeutics         VKTX     24.36   -17.73    -42.12    64,248,537 </span><br/><span>Yimutian ADR                 YMT      2.80    -1.30    -31.71     2,947,592 </span><br/><span>Defiance Tgt 2X Lg SOUN     SOUX     32.54    -8.43    -20.58       198,052 </span><br/><span>GrShr 2x Long PLTR Daily    PTIR     24.86    -5.74    -18.76    11,411,258 </span><br/><span>Direxion Dly PLTR Bull 2X   PLTU     78.46   -18.06    -18.71     4,834,634 </span><br/><span>Leverage 2X Lg PLTR Dly     PLTG     27.64    -6.36    -18.71       713,598 </span><br/><span>Defiance Tgt 2X Lg RKLB     RKLX     69.02   -14.81    -17.67       472,296 </span><br/><span>GrShr 2x Long IONQ Daily    IONL     32.95    -6.91    -17.34       158,755 </span><br/><span>I-Mab ADR                   IMAB      4.21    -0.88    -17.29     2,756,434 </span><br/><span>Defiance Tgt 2X Lg RGTI     RGTX     43.68    -9.13    -17.29       750,096 </span><br/><span> </span><br/><span> </span><br/><span>Only includes stocks with a prior day close of $2 a share </span><br/><span>or higher and at least 2,000 shares traded today. </span><br/><span> </span><br/><span>Data are delayed at least 15 minutes. </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008979:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008975:0",
+            "title": "NYSE Most Active Issues",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span> </span><br/><span>                              VOLUME ACTIVES </span><br/><span> </span><br/><span>COMPANY                   SYMBOL        VOLUME      LAST   CHANGE   PERCENT </span><br/><span>-------                   ------        ------      ----   ------   ------- </span><br/><span>NIO ADR                      NIO    90,130,194      5.07     0.20      4.11 </span><br/><span>Nu Holdings Cl A              NU    70,133,882     13.12    -0.21     -1.58 </span><br/><span>BigBear.ai                  BBAI    60,009,908      5.50    -0.35     -5.98 </span><br/><span>Ford Motor                     F    57,960,017     11.58     0.12      1.05 </span><br/><span>Snap                        SNAP    45,032,452      7.18    -0.16     -2.18 </span><br/><span>Itau Unibanco ADR           ITUB    36,328,785      6.65    -0.32     -4.59 </span><br/><span>PG&amp;E                         PCG    33,720,483     15.60     0.50      3.31 </span><br/><span>Bank of America              BAC    33,713,789     48.08     0.16      0.33 </span><br/><span>D-Wave Quantum              QBTS    33,078,361     15.32    -1.24     -7.49 </span><br/><span>Amcor                       AMCR    32,299,611      8.53     0.05      0.59 </span><br/><span>Oscar Health                OSCR    30,602,756     16.63    -0.02     -0.12 </span><br/><span>TEGNA                       TGNA    29,626,612     21.05     0.87      4.31 </span><br/><span>Ambev ADR                   ABEV    29,160,363      2.17    -0.02     -0.91 </span><br/><span>Pfizer                       PFE    29,129,091     25.32     0.25      1.00 </span><br/><span>Archer Aviation             ACHR    28,099,546      9.29    -0.56     -5.69 </span><br/><span>Novo Nordisk ADR             NVO    25,831,190     54.78     1.03      1.92 </span><br/><span>Vale ADR                    VALE    24,903,985      9.71    -0.10     -1.02 </span><br/><span>QuantumScape                  QS    24,305,540      7.91    -0.89    -10.11 </span><br/><span>Joby Aviation               JOBY    24,200,850     14.85    -1.21     -7.53 </span><br/><span>UnitedHealth Group           UNH    22,188,841    304.24    -4.25     -1.38 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008975:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008978:0",
+            "title": "NYSE American Net Change Percentage Gainers & Losers",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span> </span><br/><span>                              GAINERS </span><br/><span> </span><br/><span>COMPANY                   SYMBOL      LAST   CHANGE   PERCENT        VOLUME </span><br/><span>-------                   ------      ----   ------   -------        ------ </span><br/><span>Enigmatig                    EGG      6.80     0.65     10.57        26,668 </span><br/><span>Toppoint Holdings           TOPP      2.20     0.17      8.37        18,258 </span><br/><span>Venu Holding                VENU     17.40     1.15      7.08        58,220 </span><br/><span>AIM ImmunoTech               AIM      2.51     0.15      6.36        60,062 </span><br/><span>Luda Technology Group        LUD      4.42     0.21      4.99        12,867 </span><br/><span>WidePoint                    WYY      4.09     0.19      4.87       190,536 </span><br/><span>BK Technologies             BKTI     67.64     2.96      4.58        87,778 </span><br/><span>Ambow Education ADR         AMBO      3.94     0.17      4.42        53,818 </span><br/><span>Zedge Cl B                  ZDGE      3.13     0.12      3.99        30,242 </span><br/><span>Stereotaxis                 STXS      2.88     0.10      3.60     1,239,230 </span><br/><span> </span><br/><span>                              LOSERS </span><br/><span> </span><br/><span>COMPANY                   SYMBOL      LAST   CHANGE   PERCENT        VOLUME </span><br/><span>-------                   ------      ----   ------   -------        ------ </span><br/><span>Calidi Biotherapeutics      CLDI      3.00    -1.10    -26.83       499,457 </span><br/><span>Catheter Precision          VTAK      3.16    -1.09    -25.65     1,200,184 </span><br/><span>Energy Fuels                UUUU      8.47    -1.85    -17.93    33,626,234 </span><br/><span>Houston American Energy     HUSA      8.49    -1.33    -13.54       217,215 </span><br/><span>Micropolis Holding          MCRP      1.93    -0.27    -12.27       129,639 </span><br/><span>Idaho Strategic Resources    IDR     23.67    -3.19    -11.88       772,815 </span><br/><span>CompX IntlA                  CIX     27.41    -3.35    -10.89        32,615 </span><br/><span>Tecogen                     TGEN      8.56    -0.96    -10.08       974,902 </span><br/><span>BitMine Immersion Techs     BMNR     49.78    -5.09     -9.28    49,843,389 </span><br/><span>Uranium Energy               UEC      9.66    -0.94     -8.87    15,558,798 </span><br/><span> </span><br/><span> </span><br/><span>Only includes stocks with a prior day close of $2 a share </span><br/><span>or higher and at least 2,000 shares traded today. </span><br/><span> </span><br/><span>Data are delayed at least 20 minutes. </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008978:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008976:0",
+            "title": "NYSE American Most Active Issues",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span> </span><br/><span>                              VOLUME ACTIVES </span><br/><span> </span><br/><span>COMPANY                   SYMBOL        VOLUME      LAST   CHANGE   PERCENT </span><br/><span>-------                   ------        ------      ----   ------   ------- </span><br/><span>DenisonMines                 DNN    53,183,340      1.93    -0.13     -6.31 </span><br/><span>BitMine Immersion Techs     BMNR    49,843,389     49.78    -5.09     -9.28 </span><br/><span>Energy Fuels                UUUU    33,626,234      8.47    -1.85    -17.93 </span><br/><span>B2Gold                       BTG    28,543,600      3.76    -0.13     -3.34 </span><br/><span>Nuburu                      BURU    18,659,498      0.17     0.00      1.19 </span><br/><span>Uranium Energy               UEC    15,558,798      9.66    -0.94     -8.87 </span><br/><span>Equinox Gold                 EQX    14,580,085      7.55    -0.42     -5.27 </span><br/><span>New Gold                     NGD    13,087,643      5.13    -0.07     -1.35 </span><br/><span>United States Antimony      UAMY     7,199,462      4.26    -0.23     -5.12 </span><br/><span>Northern Dynasty Minerals    NAK     6,233,627    0.8472    -0.05     -5.32 </span><br/><span>Ur-Energy                    URG     5,909,301      1.22    -0.07     -5.43 </span><br/><span>i-80 Gold                   IAUX     4,806,847    0.6876    -0.02     -3.15 </span><br/><span>Senseonics Holdings         SENS     4,779,802    0.4564    -0.01     -2.79 </span><br/><span>AtlasClear Holdings         ATCH     4,643,109    0.1929    -0.00     -1.38 </span><br/><span>Silvercorp Metals            SVM     4,373,517      4.30    -0.29     -6.32 </span><br/><span>SRx Health Solutions        SRXH     4,177,593      0.34    -0.08    -19.03 </span><br/><span>AgEagle Aerial Systems      UAVS     3,828,815      1.76    -0.10     -5.38 </span><br/><span>Taseko Mines                 TGB     3,739,975      3.08    -0.09     -2.84 </span><br/><span>Ocean Power Technologies    OPTT     3,681,185    0.4884    -0.02     -3.63 </span><br/><span>Galiano Gold                 GAU     3,495,495      2.01    -0.08     -3.83 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008976:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008977:0",
+            "title": "NASD Most Active Issues",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span> </span><br/><span>                              VOLUME ACTIVES </span><br/><span> </span><br/><span>COMPANY                   SYMBOL        VOLUME      LAST   CHANGE   PERCENT </span><br/><span>-------                   ------        ------      ----   ------   ------- </span><br/><span>Opendoor Technologies       OPEN   335,968,225      3.62    -0.16     -4.23 </span><br/><span>Intel                       INTC   296,064,882     25.31     1.65      6.97 </span><br/><span>NVIDIA                      NVDA   183,451,646    175.64    -6.37     -3.50 </span><br/><span>Palantir Technologies       PLTR   134,542,933    157.75   -16.28     -9.35 </span><br/><span>Graphjet Technology          GTI   116,377,314    0.0919     0.00      0.44 </span><br/><span>Direxion TSLA Bull 2X       TSLL   114,111,271     12.07    -0.44     -3.52 </span><br/><span>ProSh UltraPro Shrt QQQ     SQQQ   113,863,140     18.00     0.71      4.11 </span><br/><span>SoFi Technologies           SOFI    81,958,866     22.75    -1.48     -6.11 </span><br/><span>Tesla                       TSLA    75,134,394    329.31    -5.85     -1.75 </span><br/><span>Viking Therapeutics         VKTX    64,248,537     24.36   -17.73    -42.12 </span><br/><span>GIBO Holdings               GIBO    63,771,068    0.0222    -0.00    -13.95 </span><br/><span>Advanced Micro Devices       AMD    63,655,471    166.55    -9.59     -5.44 </span><br/><span>Lucid Group                 LCID    63,310,449      2.13    -0.05     -2.29 </span><br/><span>iShares Ethereum Tr ETF     ETHA    58,404,260     31.30    -1.67     -5.07 </span><br/><span>American Airlines Group      AAL    57,869,264     13.22     0.05      0.38 </span><br/><span>iShares Bitcoin Trust ETF   IBIT    56,129,302     64.19    -1.86     -2.82 </span><br/><span>ProShares UltraPro QQQ      TQQQ    54,831,104     89.34    -3.80     -4.08 </span><br/><span>Canaan ADR                   CAN    53,897,498    0.6705    -0.07     -9.17 </span><br/><span>Invesco QQQ Trust I          QQQ    53,164,564    569.28    -7.83     -1.36 </span><br/><span>Robinhood Markets           HOOD    49,071,105    107.50    -7.52     -6.54 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008977:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008983_20250819008983:0",
+            "title": "Macmahon Holdings Price Target Raised 26% to A$0.54/Share by Euroz Hartleys",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008983_20250819008983:0/",
+            "pub_date": "2025-08-20 05:42:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008987_20250819008987:0",
+            "title": "Judo Capital Price Target Cut 2.7% to A$2.16/Share by Jefferies",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008987_20250819008987:0/",
+            "pub_date": "2025-08-20 05:43:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "tradingview:4f0e1b28df28e:0",
+            "title": "Lottery.com Inc. SEC 10-Q Report",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><p class=\"\"><span>Lottery.com Inc., a leading provider of lottery products and services, has released its Form 10-Q report for the second quarter of 2025. The report highlights the company's financial performance and key business developments, reflecting both challenges and strategic initiatives aimed at future growth.</span></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Financial Highlights</span></strong></p><span> </span><p class=\"\"><span>Lottery.com Inc. reported the following key financial metrics for the three months ended June 30, 2025:</span></p><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Revenue</span></strong><span>: $191,762, a decrease from $256,998 for the same period in 2024, indicating a decline in sales.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Gross Profit</span></strong><span>: $29,029, down from $211,428 for the same period in 2024, reflecting a significant reduction in profitability.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Income (loss) from operations</span></strong><span>: $(3,947,512), compared to $(5,889,694) for the same period in 2024, showing a reduced operating loss.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Net loss</span></strong><span>: $(3,992,051), compared to $(5,971,666) for the same period in 2024, indicating a decrease in net loss.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Net loss per common share</span></strong><span>: $(0.13), compared to $(1.12) for the same period in 2024, reflecting an improvement in loss per share.</span></li></ul><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Business Highlights</span></strong></p><span> </span><p class=\"\"><span>Lottery.com Inc. has made significant strides in its business operations, focusing on expanding its market reach and launching new products:</span></p><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Revenue Segments</span></strong><span>: The company operates in three main segments: Sports, Entertainment, and Gaming. The Sports segment focuses on a global sports streaming and content platform, while the Entertainment segment generates revenue through ticket sales and affiliate commissions. The Gaming segment offers a platform for remote purchase of lottery games and provides data services.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Geographical Performance</span></strong><span>: The company targets markets in the United States, Latin America, India, and the Gulf Cooperation Council regions for its Sports.com platform, aiming to capitalize on fast-growing streaming adoption and underserved sports segments.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>New Product Launches</span></strong><span>: The company has launched Sports.com, a next-generation global sports streaming and content platform, which will initially operate on an ad-supported freemium model and plans to scale towards subscription and pay-per-view offerings.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>New Production Launches</span></strong><span>: The company announced the acquisition of rights to David Lloyd’s All-Sports Arena in Boca Raton, FL, which will be branded as “Sports.com All-Sports Arena, designed by David Lloyd.” This facility will blend state-of-the-art sporting infrastructure with co-working and business amenities.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Future Outlook</span></strong><span>: The company plans to expand its operations in Mexico and launch additional international lottery operations. It also aims to monetize Sports.com and keep expenditures in line with available operating capital to ensure continued operations.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Segment Reporting</span></strong><span>: The company operates as one reportable segment, providing lottery products and services, with the Chief Financial Officer identified as the Chief Operating Decision Maker.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Use of Estimates</span></strong><span>: The company relies on estimates and assumptions to determine reported amounts of assets, liabilities, revenue, and expenses, which are evaluated on an ongoing basis.</span></li></ul><p class=\"\"><span>SEC Filing: </span><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1673481/000164117225024882/form10-q.htm\" rel=\"nofollow\" target=\"_blank\">Lottery.com Inc. [ LTRY ] - 10-Q - Aug. 19, 2025</a></p></span></div></div>",
+            "link": "https://www.tradingview.com/news/tradingview:4f0e1b28df28e:0-lottery-com-inc-sec-10-q-report/",
+            "pub_date": "2025-08-20 05:43:01",
+            "source": "TradingView",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008991_20250819008991:0",
+            "title": "Sims Price Target Raised 2.6% to A$12.00/Share by Jefferies",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008991_20250819008991:0/",
+            "pub_date": "2025-08-20 05:44:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008998:0",
+            "title": "Nasdaq Composite Market Diary",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span>                       Today   Previous </span><br/><span>                       -----   -------- </span><br/><span>  Advanced             1,616      2,489 </span><br/><span>  Declined             2,979      2,071 </span><br/><span>  Unchanged              170        174 </span><br/><span>  Total Issues         4,765      4,734 </span><br/><span>  New Highs              107        134 </span><br/><span>  New Lows                99         73 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008998:0/",
+            "pub_date": "2025-08-20 05:45:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008996:0",
+            "title": "NYSE Composite Market Diary",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span>                       Today   Previous </span><br/><span>                       -----   -------- </span><br/><span>  Advanced             1,553      1,533 </span><br/><span>  Declined             1,207      1,229 </span><br/><span>  Unchanged               87         81 </span><br/><span>  Total Issues         2,847      2,843 </span><br/><span>  New Highs               67         61 </span><br/><span>  New Lows                20         22 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008996:0/",
+            "pub_date": "2025-08-20 05:45:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008997:0",
+            "title": "NYSE American Composite Market Diary",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><pre class=\"preformatted-zagxxLT_\" data-no-swipe=\"true\"><span>                       Today   Previous </span><br/><span>                       -----   -------- </span><br/><span>  Advanced                77        147 </span><br/><span>  Declined               209        137 </span><br/><span>  Unchanged                9          9 </span><br/><span>  Total Issues           295        293 </span><br/><span>  New Highs               11         14 </span><br/><span>  New Lows                 7          5 </span><br/><span> </span><br/><span> </span><br/><span>Source: WSJ Market Data Group </span><br/><span> </span></pre></span></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008997:0/",
+            "pub_date": "2025-08-20 05:45:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "DJN_DN20250819008994_20250819008994:0",
+            "title": "Challenger Downgraded to Hold from Buy by Jefferies",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
+            "link": "https://www.tradingview.com/news/DJN_DN20250819008994_20250819008994:0/",
+            "pub_date": "2025-08-20 05:45:00",
+            "source": "Dow Jones Newswires",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "DJN_DN20250819008841_20250819008906:0",
             "title": "Iluka Had A$502M Net Debt at June 30 Vs. A$115M at Dec 31>ILU.AU",
             "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
@@ -166,136 +296,6 @@
             "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
             "link": "https://www.tradingview.com/news/DJN_DN20250819008841_20250819008849:0/",
             "pub_date": "2025-08-20 05:33:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008841_20250819008841:0",
-            "title": "Iluka 1H Net A$92M, Down 31% on Year >ILU.AU",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008841_20250819008841:0/",
-            "pub_date": "2025-08-20 05:33:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "tradingview:7716dc51b10fb:0",
-            "title": "Fluent, Inc. SEC 10-Q Report",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>Fluent, Inc., a leading data-driven performance marketing company, has released its Form 10-Q report for the second quarter of 2025. The report highlights the company's financial performance and operational challenges during a period marked by revenue declines and strategic adjustments. Despite facing significant hurdles, Fluent, Inc. has shown improvements in cost management and operational efficiency.</span></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Financial Highlights</span></strong></p><span> </span><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Total Revenue</span></strong><span>: $44.7 million for the three months ended June 30, 2025, reflecting a decrease from $58.7 million in the same period in 2024, primarily due to challenges in sourcing traffic and changes in third-party publisher relationships.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Total Revenue</span></strong><span>: $99.9 million for the six months ended June 30, 2025, down from $124.7 million in the same period in 2024, indicating a continued decline in revenue.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Loss from operations</span></strong><span>: $(7.1) million for the three months ended June 30, 2025, compared to $(10.4) million in the same period in 2024, showing a slight improvement in operational efficiency.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Loss from operations</span></strong><span>: $(14.2) million for the six months ended June 30, 2025, compared to $(14.3) million in the same period in 2024, indicating stable operational performance despite revenue challenges.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Net loss</span></strong><span>: $(7.2) million for the three months ended June 30, 2025, compared to $(11.6) million in the same period in 2024, reflecting improved cost management.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Net loss</span></strong><span>: $(15.5) million for the six months ended June 30, 2025, compared to $(17.9) million in the same period in 2024, showing a reduction in net loss.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Basic and diluted loss per share</span></strong><span>: $(0.30) for the three months ended June 30, 2025, compared to $(0.75) in the same period in 2024, indicating a decrease in loss per share.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Basic and diluted loss per share</span></strong><span>: $(0.68) for the six months ended June 30, 2025, compared to $(1.11) in the same period in 2024, reflecting a significant improvement in per-share performance.</span></li></ul><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Business Highlights</span></strong></p><span> </span><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Revenue Segments</span></strong><span>: Fluent, Inc. reported revenue from several segments, including Owned and Operated, Commerce Media Solutions, Call Solutions, and AdParlor. The Owned and Operated segment generated $52,484 for the six months ended June 30, 2025, while Commerce Media Solutions contributed $28,740. Call Solutions added $15,709, and AdParlor accounted for $2,948.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Geographical Performance</span></strong><span>: The company experienced significant revenue from international markets, with $33,131 generated outside the United States for the six months ended June 30, 2025. Notably, 18.6% of the company's consolidated revenue was earned from customers located in Israel.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Operational Challenges</span></strong><span>: Fluent, Inc. faced challenges in sourcing traffic for its owned and operated digital media properties, impacting revenue and profitability. The FTC Consent Order also imposed more rigorous standards, affecting registration volumes.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Cost Management</span></strong><span>: The company has implemented workforce reductions and restructured long-term contracts to align with cash flow requirements, aiming to address ongoing profitability challenges.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Future Outlook</span></strong><span>: Management has expressed substantial doubt about the company's ability to continue as a going concern due to financial covenant non-compliance and liquidity challenges. However, efforts are underway to raise additional capital and modify financial covenants to stabilize operations.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Segment Performance</span></strong><span>: The Fluent segment, which includes Owned and Operated and Commerce Media Solutions, remains the primary revenue driver, while the Call Solutions segment also contributes significantly to the company's performance.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Strategic Adjustments</span></strong><span>: The company is considering potential divestments and further cost reduction measures to meet projected budgets and cash flow requirements, indicating a strategic focus on operational efficiency.</span></li></ul><p class=\"\"><span>SEC Filing: </span><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1460329/000143774925027383/flnt20250630_10q.htm\" rel=\"nofollow\" target=\"_blank\">Fluent, Inc. [ FLNT ] - 10-Q - Aug. 19, 2025</a></p></span></div></div>",
-            "link": "https://www.tradingview.com/news/tradingview:7716dc51b10fb:0-fluent-inc-sec-10-q-report/",
-            "pub_date": "2025-08-20 05:33:00",
-            "source": "TradingView",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "tradingview:f448fc70b0854:0",
-            "title": "Breeze Holdings Acquisition Corp. SEC 10-Q Report",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>Breeze Holdings Acquisition Corp., a special purpose acquisition company (SPAC), has released its Form 10-Q report for the second quarter of 2025. The report provides a detailed overview of the company's financial performance and ongoing business activities, including efforts to complete a business combination with YD Biopharma Limited.</span></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Financial Highlights</span></strong></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Operating Costs:</span></strong><span> $389,191 for the three months ended June 30, 2025, reflecting a decrease from $537,407 in the same period in 2024, indicating improved cost management.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Loss from Operations:</span></strong><span> $(389,191) for the three months ended June 30, 2025, compared to $(537,407) in the same period in 2024, showing a reduction in operational losses.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Net (Loss) Income:</span></strong><span> $(2,214,684) for the three months ended June 30, 2025, compared to $17,103,566 in the same period in 2024, primarily due to changes in the fair value of warrant liabilities.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Basic and Diluted Net (Loss) Income Per Share of Common Stock:</span></strong><span> $(0.65) for the three months ended June 30, 2025, compared to $4.05 in the same period in 2024, reflecting the impact of the net loss.</span></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Business Highlights</span></strong></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Business Combination Efforts:</span></strong><span> Breeze Holdings Acquisition Corp. is actively pursuing a business combination with YD Biopharma Limited, a Cayman Islands exempted company. The merger agreement includes a PIPE financing commitment of $13.2 million to support the transaction.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Extension of Business Combination Deadline:</span></strong><span> The company has extended the deadline for completing a business combination multiple times, with the current extension allowing until September 26, 2025. This extension provides additional time to finalize the merger with YD Biopharma.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Stockholder Meetings and Redemptions:</span></strong><span> Several stockholder meetings were held to approve extensions for the business combination deadline. During these meetings, stockholders were given the opportunity to redeem their shares, resulting in significant redemptions and adjustments to the number of outstanding shares.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Trust Account Management:</span></strong><span> The company continues to manage its Trust Account, which holds the proceeds from its Initial Public Offering. The funds are primarily held in cash in an interest-bearing account, and the company has been withdrawing funds to pay taxes and redeem shares.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Operational Challenges and Risks:</span></strong><span> The company faces operational risks due to geopolitical tensions, particularly in regions like China, South Korea, and Taiwan. These tensions could impact supply chains, costs, and market demand, posing challenges to completing a business combination.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Going Concern Considerations:</span></strong><span> Breeze Holdings has expressed concerns about its ability to continue as a going concern due to liquidity challenges. The company is relying on the successful completion of a business combination to address these concerns.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Regulatory and Market Challenges:</span></strong><span> The company has faced delisting from Nasdaq and is now trading on the OTCQX Best Market. Additionally, it has received notices regarding compliance with OTCQX rules, which could impact its market presence and operations.</span></p><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Future Outlook:</span></strong><span> Breeze Holdings is focused on completing the business combination with YD Biopharma by the extended deadline. The company is also exploring additional financing options to support its operations and transaction costs.</span></p><p class=\"\"><span>SEC Filing: </span><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1817640/000121390025078591/ea0252387-10q_breeze.htm\" rel=\"nofollow\" target=\"_blank\">Breeze Holdings Acquisition Corp. [ BRZH ] - 10-Q - Aug. 19, 2025</a></p></span></div></div>",
-            "link": "https://www.tradingview.com/news/tradingview:f448fc70b0854:0-breeze-holdings-acquisition-corp-sec-10-q-report/",
-            "pub_date": "2025-08-20 05:33:00",
-            "source": "TradingView",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "tradingview:99ab8d8dacc9e:0",
-            "title": "Borealis Foods Inc. SEC 10-Q Report",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>Borealis Foods Inc., a company specializing in high-protein ramen and other food products, has released its Form 10-Q report for the third quarter of 2024. The report highlights significant financial and operational improvements, reflecting the company's strategic initiatives and disciplined approach to expense management.</span></p><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Financial Highlights</span></strong></p><span> </span><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Revenues:</span></strong><span> $14.0 million, an increase of 6% from the prior-year period driven by a stronger customer mix and expansion into institutional channels.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Gross Profit:</span></strong><span> $1.41 million, or 10% of net revenue, reflecting operational efficiencies, an improved sales mix, and cost control initiatives.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Loss from Operations:</span></strong><span> $(6.27) million, improved from $(12.16) million in the first half of 2024 due to improved gross profit and reduced operating costs.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Net Loss:</span></strong><span> $(8.79) million, improved from $(14.73) million in the prior-year period, reflecting enhanced gross profit and cost reductions.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Adjusted EBITDA:</span></strong><span> $(1.33) million, compared to $(1.07) million in the prior-year period, with the modest decline attributable to timing of certain operational expenses.</span></li></ul><span> </span><p class=\"\"><strong class=\"root-Tkn6WL2y\"><span>Business Highlights</span></strong></p><span> </span><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Revenue Segments:</span></strong><span> Borealis Foods experienced a shift in its customer base, with significant contributions from institutional clients. A major institutional customer generated $3.9 million in sales, while two additional institutional clients contributed $1.6 million and $0.8 million, respectively. This reflects a strategic move away from dependency on a single retail partner.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Product Mix and Margin Enhancement:</span></strong><span> The company improved its product mix by increasing the contribution from institutional and branded product lines, reducing exposure to discount-driven mass retail, and lowering freight and promotional costs. Chef Woo High Protein Ramen and Ramen Express Flats showed strong performance, particularly in institutional channels.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>New Product Launches:</span></strong><span> Borealis Foods launched a prominent global brand partner in the premium retail segment, gaining early traction and expanding its market presence.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Operating Expenses and SG&amp;A Trends:</span></strong><span> The company reduced total SG&amp;A expenses by 42% year-over-year, driven by the conclusion of non-recurring professional services, lower marketing and promotional spending, and reduced training costs. This reflects a disciplined approach to expense management.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Future Outlook:</span></strong><span> Borealis Foods is focused on expanding into higher-margin categories and capturing greater profitability during key seasonal periods. The company is aligning inventory and production levels with committed demand from stable institutional customers to enhance working capital efficiency and cash flow conversion.</span></li><li class=\"listItem-bmN0_SHH\"><strong class=\"root-Tkn6WL2y\"><span>Going Concern:</span></strong><span> Management has identified recurring losses and negative cash flows as factors raising substantial doubt about the company's ability to continue as a going concern. Strategic initiatives are being implemented to drive revenue growth, manage expenses, and secure additional financing.</span></li></ul><p class=\"\"><span>SEC Filing: </span><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1852973/000121390025078599/ea0253805-10q_borealis.htm\" rel=\"nofollow\" target=\"_blank\">Borealis Foods Inc. [ BRLS ] - 10-Q - Aug. 19, 2025</a></p></span></div></div>",
-            "link": "https://www.tradingview.com/news/tradingview:99ab8d8dacc9e:0-borealis-foods-inc-sec-10-q-report/",
-            "pub_date": "2025-08-20 05:33:00",
-            "source": "TradingView",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008844_20250819008873:0",
-            "title": "Seeka Ltd.: Improved Growing Conditions Benefitted NZ Orcharding and Post-Harvest Businesses",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008844_20250819008873:0/",
-            "pub_date": "2025-08-20 05:34:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008841_20250819008879:0",
-            "title": "Iluka 1H Mineral Sands Ebitda Margin 39% >ILU.AU",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008841_20250819008879:0/",
-            "pub_date": "2025-08-20 05:34:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008871:0",
-            "title": "Green Plains Names Chris Osowski as Chief Executive Officer",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>By Stephen Nakrosis</span></p><p class=\"\"><span>Biorefining company Green Plains said Chris Osowski was named as its new chief executive officer, effective immediately.</span></p><p class=\"\"><span>He succeeds interim CEO Michelle Mapes, who will continue to serve in the role of chief legal and administration officer, Green Plains said.</span></p><p class=\"\"><span>Osowski, who most recently served as executive vice president, operations and technology, was also named as a member of the board. Before joining Green Plains, the company said, he was vice president, global technology for Archer Daniels Midland, and also held leadership positions at Tate &amp; Lyle, Renewable Energy Group, and POET.</span></p><p class=\"\"><span>Osowski will receive an annual base salary of $650,000.</span></p><p class=\"\"><span>Green Plains also said Trent Collins was named senior vice president of operations.</span></p><p class=\"\"><span>Write to Stephen Nakrosis at stephen.nakrosis@wsj.com</span></p></span></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008871:0/",
-            "pub_date": "2025-08-20 05:34:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008844_20250819008886:0",
-            "title": "Seeka Ltd.: Australian Business Increased Overall Production and Earnings",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008844_20250819008886:0/",
-            "pub_date": "2025-08-20 05:35:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008841_20250819008889:0",
-            "title": "Iluka 1H Mineral Sands Ebitda A$218M Vs. A$252M>ILU.AU",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008841_20250819008889:0/",
-            "pub_date": "2025-08-20 05:35:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008725_20250819008727:0",
-            "title": "Reliance Worldwide Price Target Cut 9% to A$4.55/Share by Ord Minnett",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008725_20250819008727:0/",
-            "pub_date": "2025-08-20 05:26:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008732:0",
-            "title": "Consumer Cos Down, But not by Much, After Home Depot Earnings — Consumer Roundup",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div><span><p class=\"\"><span>Consumer companies fell, but not by as much as the broad market, as the first major earnings report of the quarter from the sector was well received.</span></p><p class=\"\"><span>Home Depot shares rose after the home-improvement chain said tariffs may result in modest price increases, and warned that consumers continue to hold off on larger projects. Shares of Home Deport and rival Lowe's gained, reflecting investors' already modest expectations for the sector following a prolonged period of inflation and elevated rates on consumer loans.</span></p><p class=\"\"><span>U.S. housing starts rose sharply to 1.428 million in July.</span></p><p class=\"\"><span>Union leaders for Air Canada's flight attendants said members would return to work after a deal was reached to end a strike that grounded hundreds of flights, hitting around 500,000 customers.</span></p><p class=\"\"><span>Write to Rob Curran at rob.curran@dowjones.com</span></p></span></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008732:0-consumer-cos-down-but-not-by-much-after-home-depot-earnings-consumer-roundup/",
-            "pub_date": "2025-08-20 05:26:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008737_20250819008737:0",
-            "title": "XRF Scientific Price Target Raised 10% to A$2.34/Share by Euroz Hartleys",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008737_20250819008737:0/",
-            "pub_date": "2025-08-20 05:27:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819008724_20250819008741:0",
-            "title": "NovaBay Pharmaceuticals, Inc.: Former CEO Justin Hall Has Assumed the Newly Created Position of Vice Pres of Business Development >NBY",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819008724_20250819008741:0/",
-            "pub_date": "2025-08-20 05:27:00",
             "source": "Dow Jones Newswires",
             "kind": 1,
             "language": "en"
