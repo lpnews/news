@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "10a8a5f2-2596-404d-9f28-4d451f739eaf",
+            "title": "Everything Blockchain计划推出美国市场首个区块链+投机指数",
+            "description": "PANews 8月19日消息，据Everything Blockchain (OTC: EBZT)消息，该公司宣布将打造美国公开市场最具多样化的区块链资产组合。该组合以蓝筹资产如比特币（BTC）、Solana（SOL）和以太坊（ETH）为基础，同时涵盖AI代币、游戏/元宇宙项目及文化类memecoin等高增长领域。\n公司表示，这一单一股票标的将为投资者提供稳定与投机的平衡选择，填补公共市场缺乏创新型区块链投资工具的空白。EBZT计划通过OTC上市平台实现该策略，资产将由第三方托管并受董事会风险管理监督。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/10a8a5f2-2596-404d-9f28-4d451f739eaf.html",
+            "pub_date": "2025-08-19 19:01:37",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "3649defa-fac0-4ef0-9d52-7830eacd8238",
+            "title": "区块链结算公司Tassat任命Glen Sussman为CEO",
+            "description": "PANews 8月19日消息，区块链结算公司Tassat宣布任命现任总裁兼首席战略官Glen Sussman为首席执行官，接替Zain Saidin。Saidin将继续担任公司董事会成员并出任高级顾问，支持公司机构增长战略。\nSussman自2021年加入Tassat以来，推动了Lynq实时结算网络和美国首个代币化存款网络Digital Interbank Network的推出。Tassat计划进一步扩大Lynq平台的应用，并加速稳定币、代币化存款及数字资产证券的采用，以构建合规的机构级金融基础设施。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/3649defa-fac0-4ef0-9d52-7830eacd8238.html",
+            "pub_date": "2025-08-19 19:04:47",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "52bf2b80-0711-46da-b606-5ccbfb8081fe",
             "title": "某鲸鱼20小时内从Wintermute和Kraken提取994万美元ETH",
             "description": "PANews 8月19日消息，据Onchain Lens监测，一位鲸鱼在过去20小时内从Wintermute和Kraken提取2318枚ETH，总价值约994万美元。这些资产此前已持有6个月。目前该鲸鱼持有总计5191枚ETH，价值约2231万美元，累计获利达445万美元。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，据Marketscreener报道，瑞典加密交易公司Safello宣布将推出欧洲市场首只实物支持的TAO交易所交易产品（ETP），该ETP拟在瑞士证券交易所SIX Swiss Exchange、巴黎和阿姆斯特丹泛欧交易所以及德意志交易所Xetra上市，为机构和散户投资者提供对Bittensor原生代币TAO的投资机会。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/2271e17e-0e59-484a-99c6-523158c90e06.html",
             "pub_date": "2025-08-19 16:00:23",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "55f73921-f0d3-4f53-a9b7-7e5ad2196f29",
-            "title": "XT Exchange回应：正在进行系统升级，用户资金安全",
-            "description": "PANews 8月19日消息，加密货币交易所XT Exchange宣布正在进行系统升级，旨在提升服务与交易体验。官方表示团队正加速恢复全部服务，用户资金安全无虞。遇到问题可通过support@xt.com或指定表单反馈。\n此前部分用户反映因系统问题导致BTC贷款订单被强制清算，要求平台赔偿或恢复订单。经查看官网页面，代币价格显示明显异常。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/55f73921-f0d3-4f53-a9b7-7e5ad2196f29.html",
-            "pub_date": "2025-08-19 15:54:23",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "a0f89bb0-9c60-4cb0-9f34-198ff2c0a64f",
-            "title": "API3短时上涨超100%，随后略微回落",
-            "description": "PANews 8月19日消息，行情显示，API3短时上涨超100%，随后略微回落。\n稍早，Upbit上线API3的韩元、USDT交易对。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/a0f89bb0-9c60-4cb0-9f34-198ff2c0a64f.html",
-            "pub_date": "2025-08-19 15:35:28",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
