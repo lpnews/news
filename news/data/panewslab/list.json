@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "65158746-45c4-4f16-b451-6e8a021a496b",
+            "title": "西班牙对DeFi投资者征收1050万美元补税，因加密贷款被认定为资本收益",
+            "description": "PANews 8月19日消息，据当地媒体报道，一位西班牙DeFi投资者因使用加密资产抵押贷款被税务机关要求缴纳约1050万美元的补税。西班牙税务局将该行为认定为资本收益，尽管投资者并未出售资产或实现利润。\n报道称，该投资者此前已申报所有加密货币交易并缴纳了584万美元税款，但三年后税务机关对其通过DeFi协议抵押资产以获得贷款的行为征税。税务顾问表示，这种解读缺乏经济和法律依据，与西班牙及欧盟法律中对资本收益的定义相违背。\n西班牙税务局将稳定币贷款及向DeFi协议（如Beefy或Tarot）转移代币的行为视为应税事件，此举引发争议。根据西班牙个人所得税法第33条，资本收益需体现实际经济利益及净资产变化。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/65158746-45c4-4f16-b451-6e8a021a496b.html",
+            "pub_date": "2025-08-19 22:11:53",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "910e0eec-24f7-40e3-a689-de9fa07dd363",
             "title": "Valantis收购Hyperliquid第二大流动质押平台StakedHYPE",
             "description": "PANews 8月19日消息，去中心化交易协议Valantis宣布收购Hyperliquid区块链上第二大流动质押平台StakedHYPE，具体交易金额未披露。StakedHYPE的运营与开发将移交至Valantis Labs管理，其创始人Addison Spiegel将担任Valantis顾问。\nStakedHYPE总锁仓价值（TVL）超过2亿美元，仅次于Kinetiq，是Hyperliquid生态的重要组成部分。此前，Valantis已推出针对stHYPE和kHYPE的专属交易平台，目前两者的TVL总计约7000万美元，累计交易量超过5亿美元。\n未来，Valantis计划增强stHYPE代币的去中心化属性，深化与其DEX及Hyperliquid生态的整合，并将stHYPE发展为广泛的流动性网络。此次交易已完成，双方数周前开始具体谈判。Valantis背后投资方包括Kraken Ventures与Figment Capital等。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，SharpLink宣布以平均价格约4,648美元增持143,593枚ETH，总持仓达到740,760枚。截至2025年8月17日，公司通过ATM和直接发行筹集资金5.37亿美元，自6月2日以来的质押奖励累计达1,388枚ETH，ETH集中度提升94%至3.87。此外，公司尚有超过8,400万美元现金待部署。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/a3f2d7ac-4970-4feb-8c03-3b45aed63fbd.html",
             "pub_date": "2025-08-19 20:11:19",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "d92eb5e3-c5e0-4024-a85b-c8ab4829e44e",
-            "title": "KindlyMD收购5,744枚比特币扩展Nakamoto比特币储备",
-            "description": "PANews 8月19日消息，纳斯达克上市公司KindlyMD宣布通过其全资子公司Nakamoto Holdings收购5,743.91枚比特币，总持有量增至5,764.91枚。\n这是公司完成与Nakamoto合并后的首次比特币购买，交易金额约6.79亿美元，平均价格为每枚比特币118,204.88美元。KindlyMD首席执行官David Bailey表示，此举体现了公司对比特币作为企业和机构终极储备资产的信念，并计划长期积累至100万枚比特币，以推动全球金融新时代。\n此前消息，KindlyMD完成2亿美元可转债融资用于增持比特币。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/d92eb5e3-c5e0-4024-a85b-c8ab4829e44e.html",
-            "pub_date": "2025-08-19 20:09:16",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
