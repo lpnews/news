@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429459995659906,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429459995659906,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755589626688,
+                    "widgetTitle": "Arm\u6311\u6218\u82f1\u4f1f\u8fbe\uff1f\u4f20\u8058\u8bf7\u4e9a\u9a6c\u900aAI\u82af\u7247\u4e13\u5bb6\u5f00\u53d1\u81ea\u7814\u82af\u7247",
+                    "widgetContent": "\u636e\u77e5\u60c5\u4eba\u58eb\u900f\u9732\uff0cArm Holdings\u5df2\u8058\u8bf7\u4e9a\u9a6c\u900a\u4eba\u5de5\u667a\u80fd\u82af\u7247\u603b\u76d1Rami Sinno\u53c2\u4e0e\u5176\u81ea\u4e3b\u5b8c\u6574\u82af\u7247\u5f00\u53d1\u8ba1\u5212\u3002Sinno\u6b64\u524d\u8d1f\u8d23\u4e9a\u9a6c\u900a\u81ea\u7814AI\u82af\u7247Trainium\u548cInferentia\u7684\u7814\u53d1\uff0c\u8fd9\u4e24\u6b3e\u82af\u7247\u4e13\u95e8\u7528\u4e8e\u6784\u5efa\u548c\u8fd0\u884c\u5927\u578bAI\u5e94\u7528\u7a0b\u5e8f\u3002\uff08\u667a\u901a\u8d22\u7ecf\uff09",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.zhitongcaijing.com%2Fcontent%2Fdetail%2F1331431.html",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429459995659906",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429451662249346,
                 "itemType": 20,
                 "templateMaterial": {
@@ -359,27 +377,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429369703255683",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429365724302984,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429365724302984,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755583872821,
-                    "widgetTitle": "\u97e9\u56fd\u548c\u7f8e\u56fd\u636e\u6089\u53ef\u80fd\u7b7e\u7f72\u80fd\u6e90\u9886\u57df\u6295\u8d44\u534f\u8bae",
-                    "widgetContent": "Herald Business Newspaper\u672a\u63f4\u5f15\u6d88\u606f\u6765\u6e90\u62a5\u9053\uff0c\u97e9\u56fd\u548c\u7f8e\u56fd\u57288\u670825\u65e5\u674e\u5728\u660e\u4e0e\u7279\u6717\u666e\u4e4b\u95f4\u7684\u5cf0\u4f1a\u4e0a\uff0c\u53ef\u80fd\u7b7e\u7f72\u4e00\u9879\u6295\u8d44\u534f\u8bae\uff0c\u91cd\u70b9\u5173\u6ce8\u6838\u7535\u5382\u3001\u751f\u7269\u548c\u80fd\u6e90\u4ea7\u4e1a\u3002\u8be5\u62a5\u63f4\u5f15\u4e00\u4f4d\u4e0d\u613f\u900f\u9732\u59d3\u540d\u7684\u653f\u5e9c\u5b98\u5458\u7684\u8bdd\u79f0\uff0c\u97e9\u56fd\u4e0a\u4e2a\u6708\u4e0e\u7f8e\u56fd\u8fbe\u6210\u76841000\u4ebf\u7f8e\u5143\u80fd\u6e90\u4ea7\u54c1\u91c7\u8d2d\u534f\u8bae\u4e2d\uff0c25%\u5c06\u662f\u6db2\u5316\u5929\u7136\u6c14\uff0c\u5176\u4f59\u5c06\u662f\u539f\u6cb9\u3002\u97e9\u56fd\u56fd\u8425\u7684Korea Gas Corp\uff0e\u4e0b\u5468\u53ef\u80fd\u7b7e\u7f72\u6db2\u5316\u5929\u7136\u6c14\u91c7\u8d2d\u534f\u8bae\u3002\uff08\u65b0\u6d6a\u8d22\u7ecf\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2025-08-19%2Fdoc-infmnxmf2699577.shtml",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429365724302984",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NDUxNjYyMjQ5MzQ2LCJsYXN0SWQiOjM0MjkzNjU3MjQzMDI5ODQsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4OTExODA1NywibGFzdENyZWF0ZVRpbWUiOjE3NTU1ODM4NzI4MjEsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5NDU5OTk1NjU5OTA2LCJsYXN0SWQiOjM0MjkzNjk3MDMyNTU2ODMsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4OTYyNjY4OCwibGFzdENyZWF0ZVRpbWUiOjE3NTU1ODQxMTU2NzcsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
