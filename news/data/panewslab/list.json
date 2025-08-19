@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "67523bb9-c937-48e7-995d-9652265bd9ba",
+            "title": "英伟达CEO黄仁勋八笔交易卖出15万股股票，套现2710万美元",
+            "description": "PANews 8月19日消息，英伟达CEO黄仁勋在8月14-15日通过八笔交易卖出15万股股票，对英伟达套现2710万美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/67523bb9-c937-48e7-995d-9652265bd9ba.html",
+            "pub_date": "2025-08-19 08:28:44",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "39ab4686-d12f-44ce-a308-f2e55b678150",
+            "title": "乌克兰提出购买1000亿美元美国武器以换取安全保障",
+            "description": "PANews 8月19日消息，据英国金融时报报道，一份文件显示，作为协议的一部分，乌克兰将承诺在欧洲资助下购买价值1000亿美元美国武器，目的是在与俄罗斯达成和平协议后，获得美国对乌克兰安全的保证。根据这些提议，基辅和华盛顿还将达成一项500亿美元的协议，与乌克兰公司合作生产无人机。自2022年俄乌冲突爆发以来，这些公司一直是无人机技术的先锋。四名知情人士透露，在周一与美国总统特朗普在白宫会晤之前，乌克兰在与欧洲盟友的谈话要点清单中分享了与美国达成新安全协议的提议。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/39ab4686-d12f-44ce-a308-f2e55b678150.html",
+            "pub_date": "2025-08-19 08:31:01",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "7acd697e-78b4-4b3a-8897-5f9a1edfa8fb",
             "title": "Chamath Palihapitiya重返SPAC市场，拟募资2.5亿美元",
             "description": "PANews 8月19日消息，据Bloomberg报道，前Facebook高管（亿万富翁）Chamath Palihapitiya时隔近三年再度发起SPAC，旗下American Exceptionalism Acquisition Corp. A已递交2.5亿美元IPO申请，计划在纽交所上市，聚焦能源、人工智能、加密货币及国防领域。新SPAC无认股权证，创始人股份仅在股价较发行价上涨50%时归属。AEXA Sponsor LLC将以175万美元认购17.5万股A类股份。Palihapitiya警告散户投资风险，称仅SoFi Technologies Inc.交易价高于发行价，其余SPAC平均亏损达75%。本次发行由Banco Santander SA主承销，股票代码为AEXA。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月18日消息，Injective宣布推出首个链上市场，用于交易NVIDIA H100 GPU租赁价格。这一创新市场由Squaretower提供支持，通过去中心化预言机实时追踪H100 GPU每小时租赁费用，赋予用户对AI计算核心组件的金融化操作能力。\n据悉，H100 GPU是NVIDIA最先进的芯片之一，广泛应用于高性能计算和生成式AI领域。Injective此举不仅将AI基础设施引入链上，还为去中心化金融创造了全新资产类别，推动AI与加密金融的深度融合。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/ed2f3de0-d7c1-4fa3-91e9-b3d47e95ea15.html",
             "pub_date": "2025-08-18 23:07:19",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "de6b34f2-5df3-47f6-a147-1c249ee6cb9b",
-            "title": "Greeks.Live：以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力",
-            "description": "PANews 8月18日消息，Greeks.Live中文社区简报显示，以太坊本周至月底将有约88万枚退出质押，可能每周带来20亿美元的抛售压力，预计价格或下跌5%-7%。\n此外，社区建议在价格波动较小时设置对冲策略，但需注意频繁操作带来的风险。期权交易方面，当前以太坊波动率较高，建议在4000美元附近卖出看跌期权，同时搭配其他策略应对可能的单边行情。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/de6b34f2-5df3-47f6-a147-1c249ee6cb9b.html",
-            "pub_date": "2025-08-18 23:03:30",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c",
-            "title": "某巨鲸在Hyperliquid存入400万美元USDC，并以3倍杠杆做空HYPE",
-            "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸在Hyperliquid平台存入400万美元USDC，并以3倍杠杆做空HYPE。同时，该地址还设置了一笔价值250万美元的TWAP订单，用于现货市场购买HYPE。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c.html",
-            "pub_date": "2025-08-18 22:59:36",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
