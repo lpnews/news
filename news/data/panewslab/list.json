@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "5e4ce5fa-84e2-4e56-80bf-0ea0d9d57e34",
+            "title": "特朗普：开始安排普泽会，地点待定",
+            "description": "PANews 8月19日消息，美国总统特朗普在社交媒体上表示，在白宫会议期间，其与欧洲领导人讨论了对乌克兰的安全保证，这些保证将由欧洲各国在与美国的协调下提供。特朗普称，会议结束后，其与普京通了电话，并开始安排普京和泽连斯基之间的会晤，地点待定。该会晤结束后，将举行三边会谈，即俄乌两国总统加上其本人。副总统万斯、国务卿鲁比奥和特使威特科夫正在与俄罗斯和乌克兰进行协调。\n消息人士称，美国希望在8月底前促成普京与泽连斯基的会晤。德国总理默茨表示，会晤将在两周内进行。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/5e4ce5fa-84e2-4e56-80bf-0ea0d9d57e34.html",
+            "pub_date": "2025-08-19 08:33:44",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "67523bb9-c937-48e7-995d-9652265bd9ba",
             "title": "英伟达CEO黄仁勋八笔交易卖出15万股股票，套现2710万美元",
             "description": "PANews 8月19日消息，英伟达CEO黄仁勋在8月14-15日通过八笔交易卖出15万股股票，对英伟达套现2710万美元。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸地址（0x41d开头）以1.40美元的价格购买了359万枚AERO，总计耗费505万美元USDC。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/7726de5c-f814-492f-8b3a-ed19dffdd030.html",
             "pub_date": "2025-08-18 23:11:09",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "ed2f3de0-d7c1-4fa3-91e9-b3d47e95ea15",
-            "title": "Injective推出首个链上NVIDIA H100 GPU衍生品市场",
-            "description": "PANews 8月18日消息，Injective宣布推出首个链上市场，用于交易NVIDIA H100 GPU租赁价格。这一创新市场由Squaretower提供支持，通过去中心化预言机实时追踪H100 GPU每小时租赁费用，赋予用户对AI计算核心组件的金融化操作能力。\n据悉，H100 GPU是NVIDIA最先进的芯片之一，广泛应用于高性能计算和生成式AI领域。Injective此举不仅将AI基础设施引入链上，还为去中心化金融创造了全新资产类别，推动AI与加密金融的深度融合。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/ed2f3de0-d7c1-4fa3-91e9-b3d47e95ea15.html",
-            "pub_date": "2025-08-18 23:07:19",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
