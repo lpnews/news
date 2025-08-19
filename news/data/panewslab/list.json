@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "3f92841a-00a8-4fcd-a66d-f4fe2c3ac176",
+            "title": "ETH鲸鱼随市场下跌近1小时抛售超1.48亿美元ETH",
+            "description": "PANews 8月19日消息，据Lookonchain监测，随着市场下跌，ETH鲸鱼出现恐慌性抛售。地址0x1D8d一小时前向Coinbase存入17,972枚ETH，价值约7,740万美元；地址0x5A8E在过去12分钟内向Binance存入13,521枚ETH，价值约5,772万美元；地址0x3684在20分钟前向Binance存入3,003枚ETH，价值约1,289万美元。总计抛售金额已超1.48亿美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/3f92841a-00a8-4fcd-a66d-f4fe2c3ac176.html",
+            "pub_date": "2025-08-19 23:00:39",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "aa36fea6-1507-4d5c-a476-9c28e0c854bc",
             "title": "Base生态交易平台o1.exchange完成420万美元融资，Coinbase Ventures和AllianceDAO领投",
             "description": "PANews 8月19日消息，o1.exchange宣布完成420万美元融资，由Coinbase Ventures和AllianceDAO领投。\n平台正在Base链上打造首个全面交易终端，并推出新的现金返还计划，用户可享受45%返现率及41%推荐收益分成。交易终端功能包括：最快1区块内完成交易、多钱包管理与自托管钱包、跨链支持与桥接、TradingView企业级图表、Base链启动台集成以及Uniswap V4整合。此外，还提供高级订单功能如限价单、抢单和TWAP。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，Circle宣布其跨链流动性解决方案Circle Gateway已在主网上线。该服务允许用户在Arbitrum、Avalanche、Base、Ethereum、Optimism、Polygon及Unichain等区块链间实现统一的USDC余额访问，时间低于500毫秒。\n此外，未来还将支持更多区块链，包括Arc。Circle Gateway旨在帮助支付服务商、交易所、托管机构、钱包和资本效率优化工具简化操作流程，实现跨链流动性统一管理。多家合作伙伴，包括Aori、Blockradar、Cray、DaimoPay、Dfns等，正在共同推进这一创新解决方案的应用落地。\n此前消息，Circle推出新的开发者服务Circle Gateway。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/0538e83b-4dfa-461a-9b7f-d43dc19a83f2.html",
             "pub_date": "2025-08-19 21:02:45",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "782ed543-7cc0-4efa-b57e-280e95a5c59e",
-            "title": "某巨鲸持有3亿美元SOL和ETH多单，持仓浮盈近2000万美元",
-            "description": "PANews 8月19日消息，据ai_9684xtpa监测，Hyperliquid平台顶级交易员The White Whale当前通过六个地址持有价值约3亿美元的仓位，包括530,925.04枚SOL的多单和55,358.87枚ETH的多单。\n截至目前，这些仓位共计浮盈1989.5万美元，且为ETH本周大幅回撤后的盈亏情况，之前盈利更为可观。此外，其单个地址0xb8b...d67d2在Hyperliquid的30日盈亏排行榜上排名第三。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/782ed543-7cc0-4efa-b57e-280e95a5c59e.html",
-            "pub_date": "2025-08-19 20:41:06",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
