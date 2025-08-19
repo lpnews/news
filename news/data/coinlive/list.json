@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": 874270,
+            "title": "TRON DAO Partners with MetaMask for Enhanced Blockchain Accessibility",
+            "description": "According to PANews, TRON DAO has announced a partnership with MetaMask, integrating TRON directly into the MetaMask wallet. This collaboration will enable users to utilize TRON assets through MetaMask, facilitating more convenient cross-chain operations. TRON has established a significant presence in Asia, South America, Africa, and Europe, and this partnership aims to make blockchain technology more accessible to users globally. The two entities will also collaborate on promoting decentralized technology worldwide, with further details to be revealed in the future\nsource: https://www.binance.com/en/square/post/28527938298593?utm_source=BinanceNewsRSS",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874270&language=en-US",
+            "pub_date": "2025-08-19 21:27:19",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874269,
+            "title": "Smart contract companies, dumb insurance coverage",
+            "description": "Traditional insurance is failing digital asset companies. As tokenization hits $20 trillion, firms need tailored coverage — not off-the-shelf policies.\nsource: https://cointelegraph.com/news/smart-companies-dumb-insurance?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874269&language=en-US",
+            "pub_date": "2025-08-19 21:30:00",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874284,
+            "title": "Federal Reserve May Accelerate Rate Cuts After Powell's Term Ends",
+            "description": "According to BlockBeats, Monex USA has indicated that the Federal Reserve might expedite interest rate reductions following the conclusion of Jerome Powell's term as Chair. Additionally, it is likely that American companies will pass on the costs of tariffs to consumers.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874284&language=en-US",
+            "pub_date": "2025-08-19 21:33:33",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 874268,
             "title": "Concordium Launches Privacy-Focused Age Verification App",
             "description": "According to Cointelegraph, Concordium, a layer-1 proof-of-stake blockchain, has introduced a mobile application designed to verify users' age without disclosing their identity. The app, available for iOS and Android, employs zero-knowledge proofs (ZK-proofs) to enable users to confirm their age while maintaining privacy. This innovative solution creates an encrypted ID for age verification on third-party services, presenting a privacy-friendly alternative to traditional ID-based systems amid growing concerns over government-mandated verification.\n\nConcordium CEO Boris Bohrer-Bilowitzki emphasized the lack of effective age verification systems on the web, highlighting the privacy risks associated with existing solutions. ZK-proofs, a cryptographic method allowing information verification without disclosure, are popular among privacy-focused cryptocurrency developers. Concordium's app allows users to verify attributes such as name, date of birth, nationality, and document type without exposing this information to service providers. Instead, ZK-proofs confirm compliance with requirements like being over 18.\n\nThe launch of Concordium's app coincides with the UK's controversial mandatory online ID checks for age verification to access adult content, which includes a broad range of sites such as Wikipedia. Privacy advocates have criticized these measures, leading to increased VPN usage in the UK. The local communication regulator, Ofcom, has stated that reusable digital ID wallets sharing an \"adult/over-18\" attribute are valid implementations, potentially allowing ZK-proof-based services if they meet Ofcom's standards and UK data protection duties. Concordium is actively engaging with Ofcom regarding their age verification solutions.\n\nInterest in ZK-proofs extends beyond cryptocurrency projects. Google Wallet, the search giant's payment and digital card management application, integrated ZK-proofs for age verification in April, enabling speedy verification across various mobile devices, apps, and websites. This development underscores the growing adoption of privacy-focused technologies in digital services.",
@@ -166,36 +196,6 @@
             "description": "Saylor's Strategy Inc quietly reverses course on self-imposed stock sale restrictions below 2. 5x mNAV threshold as Bitcoin premium erodes and purchasing pace dramatically slows to just 430 BTC weekly from previous aggressive accumulation patterns.\nsource: https://cryptonews.com/news/saylor-reverses-course-on-stock-sales-as-strategys-premium-to-bitcoin-holdings-falls/",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874225&language=en-US",
             "pub_date": "2025-08-19 20:50:05",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874224,
-            "title": "Tether recruits ex-Trump adviser Bo Hines to bolster US strategy",
-            "description": "Tether has hired Bo Hines, a former adviser to President Donald Trump, as its Strategic Advisor for Digital Assets and US Strategy. The company confirmed on Aug. 19 that Hines will immediately begin working with Tether’s leadership to guide its expansion and regulatory engagement in the United States\nsource: https://cryptoslate.com/tether-recruits-ex-trump-adviser-bo-hines-to-bolster-us-strategy/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874224&language=en-US",
-            "pub_date": "2025-08-19 20:50:14",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874223,
-            "title": "Wall Street giant says Bitcoin to $200,000 is ‘highest conviction’ for this cycle",
-            "description": "Wall Street brokerage Bernstein has projected that Bitcoin (BTC) could climb as high as $200,000 in the current market cycle, calling it the firm’s strongest conviction bet on digital assets. Analysts Gautam Chhugani and Mahika Sapra forecast the cryptocurrency rising to a range of $150,000 to $200,000 within the next year. Such an outlook implies an 82% rally from Bitcoin’s current price of about $115,547. Bitcoin seven-day price chart\nsource: https://finbold.com/wall-street-giant-says-bitcoin-to-200000-is-highest-conviction-for-this-cycle/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874223&language=en-US",
-            "pub_date": "2025-08-19 20:50:16",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874218,
-            "title": "Dogecoin (DOGE) Price Might Jump 40% If Pattern Breakout Holds: Details",
-            "description": "Major pattern brewing on Dogecoin's 12-hour chart\nsource: https://u.today/dogecoin-doge-price-might-jump-40-if-pattern-breakout-holds-details",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874218&language=en-US",
-            "pub_date": "2025-08-19 20:33:00",
             "source": "coinlive",
             "kind": 2,
             "language": "en"

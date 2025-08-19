@@ -1,6 +1,76 @@
 {
     "data": [
         {
+            "title": "BitFuFu's net income surged 3,441% to $47.1 million in Q2, driven by cloud mining. CEO Leo Lu credited institutional adoption and scale for growth, with over half of Q2 revenue from new customers. The company had 36.2 EH/s of hashrate in Q2 and 38.6 EH/s in July, maintaining consistent supply and efficiency.",
+            "id": "56c657ed-46e8-40ef-91e0-258ade816df8",
+            "description": "BitFuFu Inc (NASDAQ: FUFU) has announced a significant increase in second-quarter net income, totaling $47.1 million, which represents a remarkable 3,441% surge from the previous year. This surge is attributed to the growing demand for cloud mining services. Chairman and CEO Leo Lu highlighted the pivotal role of institutional adoption and the company's infrastructure in driving this growth, revealing that over half of Q2 revenue came from new clients. Lu emphasized the appeal of cloud mining due to its ability to provide exposure to price appreciation and transaction fee revenue without the challenges of managing equipment and logistics. BitFuFu's extensive scale, with 36.2 EH/s of hashrate in Q2 and 38.6 EH/s in July, ensures consistent performance and efficiency that smaller competitors cannot rival. According to the company's unaudited financial report, total revenue... (The full story is accessible on Benzinga.com)",
+            "link": "https://www.markets.news/headlines/56c657ed-46e8-40ef-91e0-258ade816df8",
+            "pub_date": "2025-08-19 21:26:51",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Ethereum flows in Latin America surged to $45.5 billion from Jan 2021 to Jul 2025, growing ninefold and comprising 75% of all flows.",
+            "id": "d1536b55-ad94-4020-8c45-d0f6fd1420ae",
+            "description": "Between January 2021 and July 2025, transactions involving Ethereum in Latin America totaled $45.5 billion, constituting approximately 75% of total transactions during that period.",
+            "link": "https://www.markets.news/headlines/d1536b55-ad94-4020-8c45-d0f6fd1420ae",
+            "pub_date": "2025-08-19 21:29:31",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "New app by Concordium offers anonymous age verification using zero-knowledge proofs amidst UK regulations, fueled by growing demand for privacy solutions.",
+            "id": "49bc343d-dfd2-4ccc-aed3-7628954fbfd4",
+            "description": "Concordium has recently introduced a new mobile application that employs zero-knowledge proofs for verifying age anonymously. This move comes as a response to the increasing demand for privacy-preserving solutions in the UK, driven by regulatory standards. The app aims to provide users with a secure and confidential means of verifying their age without compromising their personal information.",
+            "link": "https://www.markets.news/headlines/49bc343d-dfd2-4ccc-aed3-7628954fbfd4",
+            "pub_date": "2025-08-19 21:29:33",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Crypto analyst predicts Bitcoin won't drop below $100K; $145K target set for current cycle to stay bullish.",
+            "id": "f67a6c85-a480-44be-bd6a-e587b94ab681",
+            "description": "Analyst BitQuant remains optimistic about Bitcoin's future, forecasting a bullish trend with price targets well above $100,000. The analyst believes that the bulls are in a secure position, indicating that the cryptocurrency is unlikely to dip anywhere close to the $100,000 mark.",
+            "link": "https://www.markets.news/headlines/f67a6c85-a480-44be-bd6a-e587b94ab681",
+            "pub_date": "2025-08-19 21:29:35",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Viking's oral weight loss drug, VK2735, disappoints in Phase 2 trial with up to 12.2% reduction in mean body weight after 13 weeks. Stock tanks.",
+            "id": "0cd14be2-03ac-4103-85a6-ff3064f27926",
+            "description": "Viking Therapeutics Inc. released positive data from its Phase 2 trial of VK2735, a dual agonist of GLP-1 and GIP receptors for metabolic disorders like obesity. The VENTURE-Oral Dosing trial met primary and secondary endpoints, showing significant reductions in body weight compared to placebo. VK2735 was well-tolerated over 13 weeks, with most adverse events categorized as mild or moderate. Participants saw up to a 12.2% reduction in body weight after 13 weeks of daily oral dosing. Full story on Benzinga.com.",
+            "link": "https://www.markets.news/headlines/0cd14be2-03ac-4103-85a6-ff3064f27926",
+            "pub_date": "2025-08-19 21:29:55",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "85e341b7-9eb9-487b-a0fe-6c52974b008b",
+            "description": "RUSSIAN COURT EXTENDS PRE-TRIAL DETENTION OF AGRICULTURE BILLIONAIRE MOSHKOVICH UNTIL END OF NOVEMBER - REPORTS",
+            "link": "https://www.markets.news/headlines/85e341b7-9eb9-487b-a0fe-6c52974b008b",
+            "pub_date": "2025-08-19 21:29:55",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "aa5ccdea-89b2-4a5d-b74f-60f0283d8e07",
+            "description": "Debbie Wasserman Schultz reported recent stock purchases, including SSYS, as of current updates.",
+            "link": "https://www.markets.news/headlines/aa5ccdea-89b2-4a5d-b74f-60f0283d8e07",
+            "pub_date": "2025-08-19 21:30:20",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "",
             "id": "5cf6ab77-aa34-4a7a-b1ad-5c9378abff46",
             "description": "US Commerce Secretary Lutnick ends remarks on CNBC.",
@@ -126,76 +196,6 @@
             "description": "Jeff Macomber has been appointed as the new Chief Technology Officer for Sightview in Durham, North Carolina. In this role, Macomber will lead efforts to update and streamline Sightview's products for optometrists, ophthalmologists, and opticians. This initiative aims to enhance the technological capabilities of the company and better serve its clients in the field.",
             "link": "https://www.markets.news/headlines/ab0e7b11-97fc-4759-a614-0b6fb52e0d8b",
             "pub_date": "2025-08-19 21:20:24",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "1539223a-33de-460d-adcf-970770edfb02",
-            "description": "U.S. COULD SEE 'HEFTY GROWTH HIT' FROM TARIFFS: MONEX USA U.S. COMPANIES ARE LIKELY TO PASS ON TARIFF COSTS TO CONSUMERS, SAYS MONEX USA",
-            "link": "https://www.markets.news/headlines/1539223a-33de-460d-adcf-970770edfb02",
-            "pub_date": "2025-08-19 21:12:23",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "4701c876-f246-48c6-aabf-2a89f3a91450",
-            "description": "US Commerce Secretary Lutnick on CNBC: Trump isn't after governance or voting in exchange for the 10% stake in Intel. $INTC",
-            "link": "https://www.markets.news/headlines/4701c876-f246-48c6-aabf-2a89f3a91450",
-            "pub_date": "2025-08-19 21:12:23",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "734baa99-1d9d-423d-b17b-5ad96309d40e",
-            "description": "US Commerce Secretary Lutnick: I want Intel to be successful in America. $INTC",
-            "link": "https://www.markets.news/headlines/734baa99-1d9d-423d-b17b-5ad96309d40e",
-            "pub_date": "2025-08-19 21:13:00",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "cc45d535-faa4-4672-9f98-67049f5d5546",
-            "description": "LUTNICK: TRUMP WANTS TO TURN MONEY FROM BIDEN INTO EQUITY",
-            "link": "https://www.markets.news/headlines/cc45d535-faa4-4672-9f98-67049f5d5546",
-            "pub_date": "2025-08-19 21:13:00",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "65dc75ff-2e78-40f0-b923-2f4565097303",
-            "description": "Lutnick Claims Biden Administration Provided Intelligence Funding Without Cost",
-            "link": "https://www.markets.news/headlines/65dc75ff-2e78-40f0-b923-2f4565097303",
-            "pub_date": "2025-08-19 21:13:00",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "3e7fdbc2-66bf-4f92-97dc-0b530116094c",
-            "description": "Putin informed the Crown Prince of Saudi Arabia by phone about the latest contacts with the USA, the Kremlin reports.",
-            "link": "https://www.markets.news/headlines/3e7fdbc2-66bf-4f92-97dc-0b530116094c",
-            "pub_date": "2025-08-19 21:13:35",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Northspyre adds accounting integrations, now supporting journal entry imports & bi-directional data flows with Acumatica and Oracle JD Edwards.",
-            "id": "9bbfc339-b38e-47a4-b806-26cc149cbcc4",
-            "description": "In Atlanta, Northspyre introduced enhanced accounting integrations to optimize financial processes in real estate development. This update facilitates smoother financial workflows, enhances forecast precision, and boosts insight into project expenses. Notably, the platform now supports journal entry imports and enables two-way data exchange with Acumatica and Oracle JD Edwards EnterpriseOne. These integrations empower commercial real estate professionals to merge project and accounting data seamlessly.",
-            "link": "https://www.markets.news/headlines/9bbfc339-b38e-47a4-b806-26cc149cbcc4",
-            "pub_date": "2025-08-19 21:14:20",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"
