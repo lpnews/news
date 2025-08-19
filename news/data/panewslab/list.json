@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "798d199a-c2aa-457c-8958-bf3df85cd9f3",
+            "title": "Self Chain携手Inference Labs，共建可信AI与Web3生态",
+            "description": "PANews 8月19日消息，Self Chain宣布与Inference Labs达成合作，双方将结合无密钥安全访问与可验证AI执行技术，提升Web3中AI代理的安全性、可靠性及部署效率。\n通过集成MPC-TSS无密钥钱包，用户可实现无种子短语的便捷体验，同时保持完全自托管权限。此举降低了开发者、验证者及AI贡献者的参与门槛，并增强了Web3中AI代理的信任与管理能力。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/798d199a-c2aa-457c-8958-bf3df85cd9f3.html",
+            "pub_date": "2025-08-19 19:32:59",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "6cfc19d1-9b40-4f7d-9158-db1e7296fe97",
             "title": "区块链贷款公司Figure Technologies计划IPO，标志Token化行业逐步成熟",
             "description": "PANews 8月19日消息，区块链贷款公司Figure Technologies已提交IPO初步文件，预计将在2025年上市。该公司报告2025年上半年收入增长22%至1.91亿美元，净收入达2910万美元。\nFigure成立于2018年，利用区块链技术提供房产等领域的贷款服务，是美国最大的非银行房屋净值信贷提供商，累计处理超过160亿美元的房屋贷款。其Provenance区块链占据Token化私人信贷市场70%的份额，锁定价值超110亿美元，成为最大实物资产网络。Goldman Sachs、Jefferies和Bank of America将主导IPO，股票代码为FIGR。分析师表示，此举表明Token化行业正逐步被主流企业接受并走向成熟。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Lookonchain监测，一名来自加密投注平台Shuffle.com的用户“0x0a07”今日向Hyperliquid平台存入100万美元USDC，并开设了最大杠杆的多头仓位，涉及ETH、BTC和PUMP等资产。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/e8393a53-a2ae-4cc7-bc6a-2a5e2cc0bae6.html",
             "pub_date": "2025-08-19 17:08:31",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "55807553-7504-48ca-8b27-cc9d6ef01652",
-            "title": "由Coinbase、Uniswap等公司支持的非营利性美国创新项目启动，推动加密政策教育",
-            "description": "PANews 8月19日消息，由Coinbase、Uniswap Labs等支持的新非营利组织“美国创新项目”（AIP）于8月19日正式启动，旨在教育美国政策制定者了解加密货币和人工智能等新兴技术领域。\nAIP计划通过圆桌会议和研讨会等活动连接政策制定者与行业专家，将复杂技术趋势转化为可实施的理解。该项目获得了包括Kraken、Coinbase、国家加密货币协会、Paradigm、Solana政策研究所和数字货币集团（DCG）等多家机构的支持，并从Cedar创新基金和DCG获得了100万美元种子资金。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/55807553-7504-48ca-8b27-cc9d6ef01652.html",
-            "pub_date": "2025-08-19 17:03:57",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
