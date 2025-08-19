@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "enrx220d",
+            "title": "BTC跌破114000美元，日内下跌 1.86%",
+            "description": "PANews 8月19日消息，欧易OKX行情显示，BTC刚刚跌破114000美元，现报113991.80美元/枚，日内下跌 1.86%。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/enrx220d.html",
+            "pub_date": "2025-08-19 22:43:00",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "901eb6d4-4976-4efd-80fc-baf227d901d6",
+            "title": "glassnode：比特币后续走势或取决于机构资金流与买家信心能否恢复",
+            "description": "PANews 8月19日消息，据glassnode监测，比特币价格从上周跌破11.4万美元后反弹至12.1万美元，链上活动和衍生品市场情绪有所改善。然而，现货交易量下降以及高盈利水平表明市场需谨慎。\n期货市场中，未平仓合约在去杠杆化前一度突破统计极值，资金费率显示交易者对多头仍有需求，但信心较为脆弱。ETF流入强劲，周流入资金超过8.8亿美元，显示机构需求韧性，但价格波动下流入可持续性仍待观察。链上数据显示用户活动和手续费有所放缓，但调整后的转账量激增，表明资本流动可能与市场波动相关。\n当前市场盈利水平较高，供应盈利比例达96%，但未达到极端乐观状态，市场情绪仍显谨慎。整体来看，市场从新高回调至11.4万美元附近，ETF流入与衍生品活动活跃与链上信号疲软形成对比，后续走势或取决于机构资金流与买家信心能否恢复。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/901eb6d4-4976-4efd-80fc-baf227d901d6.html",
+            "pub_date": "2025-08-19 22:43:38",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "74faec98-b3f9-44bf-9607-620244ebc2f2",
             "title": "今日10只比特币ETF净流出约1.97亿美元BTC，9只以太坊ETF净流出约2.73亿美元ETH",
             "description": "PANews 8月19日消息，据Lookonchain监测，8月19日，比特币和以太坊ETF出现大规模净流出。10只比特币ETF净流出1,717枚BTC（约1.97亿美元），其中Grayscale（GBTC）流出722枚BTC（约8,287万美元），当前持仓为179,855枚BTC（约206.6亿美元）。\n同时，9只以太坊ETF净流出63,778枚ETH（约2.73亿美元），其中Grayscale（ETHE）流出23,427枚ETH（约1.0017亿美元），当前持仓为1,107,989枚ETH（约47.4亿美元）。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，Bullish（NYSE: BLSH）宣布通过其近期完成的首次公开募股（IPO）筹集11.5亿美元资金，并以稳定币形式接收。\n这标志着稳定币在美国IPO中的历史性应用。大部分稳定币在Solana网络上铸造，主要包括USDC和EURC，资金由Coinbase托管。Bullish CFO表示，公司利用稳定币实现快速安全的全球资金转移，并推动相关业务发展。Bullish的股票已于2025年8月14日正式在纽约证券交易所上市，代码为“BLSH”。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/69142e43-7f70-490e-8008-acec318995a3.html",
             "pub_date": "2025-08-19 20:38:22",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "of4ubsxl",
-            "title": "ETH跌破4300美元，日内下跌 1.07%",
-            "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4300美元，现报4299.01美元/枚，日内下跌 1.07%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/of4ubsxl.html",
-            "pub_date": "2025-08-19 20:32:20",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "1dd9c947-3397-4151-bd89-eba74f8dea14",
-            "title": "Two Prime与Figment合作为机构用户提供ETH、HYPE等40多种加密资产质押服务",
-            "description": "PANews 8月19日消息，投资顾问公司Two Prime宣布与Figment达成战略合作，旨在为机构客户提供比特币及40多种数字资产协议的质押奖励机会。\nTwo Prime客户可通过Figment平台访问包括Ethereum、Solana、Avalanche等协议的质押服务，而Figment客户则可利用Two Prime的定制化比特币收益策略。两家公司共同致力于提供透明、安全的解决方案，以支持机构对数字资产的收益生成需求。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/1dd9c947-3397-4151-bd89-eba74f8dea14.html",
-            "pub_date": "2025-08-19 20:21:58",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
