@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "143c2422-3b4c-4151-b57c-5e984e6c3327",
+            "title": "KindlyMD完成2亿美元可转债融资用于增持比特币",
+            "description": "PANews 8月19日消息，据Decrypt报道，KindlyMD宣布完成2亿美元可转债融资，将用于购买比特币及一般运营。该公司此前与Nakamoto Holdings合并，合并后继续以KindlyMD名义运营，并已通过PIPE方式筹集5.4亿美元。KindlyMD股票在纳斯达克交易，代码为NAKA。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/143c2422-3b4c-4151-b57c-5e984e6c3327.html",
+            "pub_date": "2025-08-19 09:22:37",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "40e137ab-724d-4167-a74e-b832e9fe4202",
             "title": "区块链贷款平台Figure在美股IPO文件中披露上半年营收达1.91亿美元",
             "description": "PANews 8月19日消息，据Reuters报道，区块链贷款平台Figure Technology Solutions在美股IPO文件中披露，2025年上半年营收达1.91亿美元，同比增长22.4%，净利润2900万美元。公司成立于2018年，已累计发放超160亿美元房屋净值贷款，计划在纳斯达克上市，代码“FIGR”，联合创始人Mike Cagney将继续掌控多数投票权。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，欧易OKX行情显示，BTC刚刚突破116000美元，现报116064.10美元/枚，日内下跌 1.84%。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/5lg82lw8.html",
             "pub_date": "2025-08-18 23:50:20",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "be00011b-8969-40ce-8f3a-ec7d094aba81",
-            "title": "Starknet已批准v0.14.0版本提案，该版本将于9月1日上线主网",
-            "description": "PANews 8月18日消息，Starknet社区已批准v0.14.0版本提案，该版本将于2025年9月1日上线主网，标志着去中心化的重要里程碑。\n更新包括多序列器架构及Tendermint共识机制、亚秒级用户体验的预确认功能，以及基于EIP-1559的费用市场。新版本将支持多序列器轮流出块并运行共识机制，同时引入交易状态“预确认”，显著提升交易处理速度。此外，费用市场将优化资源定价，最低费用设定为3 gFRI。升级预计需约15分钟停机时间。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/be00011b-8969-40ce-8f3a-ec7d094aba81.html",
-            "pub_date": "2025-08-18 23:40:47",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
