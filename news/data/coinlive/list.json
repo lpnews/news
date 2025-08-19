@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 874246,
+            "title": "Circle Gateway Launches on Mainnet for Cross-Chain Liquidity",
+            "description": "According to PANews, Circle has announced the launch of its cross-chain liquidity solution, Circle Gateway, on the mainnet. This service enables users to access a unified USDC balance across various blockchains, including Arbitrum, Avalanche, Base, Ethereum, Optimism, Polygon, and Unichain, with a response time of under 500 milliseconds.\n\nCircle Gateway is designed to assist payment service providers, exchanges, custodians, wallets, and capital efficiency optimization tools in streamlining operations and achieving unified cross-chain liquidity management. The solution is being advanced in collaboration with several partners, such as Aori, Blockradar, Cray, DaimoPay, and Dfns.\n\nFuture plans include expanding support to additional blockchains, including Arc. Previously, Circle introduced the new developer service, Circle Gateway.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874246&language=en-US",
+            "pub_date": "2025-08-19 21:07:52",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874245,
+            "title": "LM America Seeks $23 Million for Bitcoin Reserve Strategy",
+            "description": "According to Foresight News, LM America Financing Company has announced plans to raise $23 million in direct investment. The funds are intended to accelerate the company's Bitcoin reserve strategy, as reported by Zhitong Finance.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874245&language=en-US",
+            "pub_date": "2025-08-19 21:08:29",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 874240,
             "title": "Morning Minute: Solana Hits 100K TPS",
             "description": "Speed matters, and so does the timing of that 100k TPS test with SOL ETFs and TreasuryCos likely around the corner.\nsource: https://decrypt.co/335782/morning-minute-solana-hits-100k-tps",
@@ -176,26 +196,6 @@
             "description": "According to PANews, Polkadot has announced the establishment of its institutional division, Polkadot Capital Group, aimed at bridging traditional finance with Web3 infrastructure. Led by David Sedacca, the division will provide data-driven education, market insights, and ecosystem interaction support to asset management firms, banks, and capital allocators. \n\nThe services offered by Polkadot Capital Group encompass both centralized and decentralized trading infrastructure, tokenization of real-world assets (RWA), staking, and decentralized finance (DeFi). Sedacca emphasized that the team will facilitate the adoption of the Polkadot network by institutional investors through knowledge transfer and strategic partnerships, thereby supporting the evolution of market infrastructure.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874204&language=en-US",
             "pub_date": "2025-08-19 20:13:00",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874203,
-            "title": "Cardone Capital Expands Bitcoin Holdings Following Miami River Project Refinancing",
-            "description": "According to PANews, Grant Cardone, the founder and CEO of Cardone Capital, announced that the company has acquired an additional 130 bitcoins after refinancing the Miami River project. Instead of purchasing interest rate caps, Cardone Capital opted to repay debt by raising equity funds.\n\nThe Fannie debt interest rate has been fixed at 4.89%. This marks the fourth instance of the company integrating bitcoin into its real estate investments, with eight more related transactions currently in progress.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874203&language=en-US",
-            "pub_date": "2025-08-19 20:13:14",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874202,
-            "title": "Binance Introduces Institutional Switch Package for Traders",
-            "description": "According to the announcement from Binance, the platform is launching the Institutional Switch Package to facilitate the transition of institutional traders from other crypto trading platforms to Binance. This initiative aims to provide exclusive incentives, dedicated onboarding support, and access to Binance’s institutional-grade products and services. The application period for the Institutional Switch Package is open until December 31, 2025.\n\nThe package offers several benefits for new institutional clients. Traders will receive VIP 5 status for 30 days, allowing them to trade at reduced costs with up to 75% lower trading fees across Spot, Futures, and Margin markets during this period. Additionally, clients who deposit $1,000,000 in eligible assets within the first 30 days can earn a 0.5% bonus in BNB Trading Fee Rebate Vouchers, which can be used to offset trading fees across Binance products. Furthermore, the package includes a zero-interest institutional loan trial, offering loans up to $5,000,000 in notional value for 30 days without interest. Clients can also benefit from a BNB Boost Activation Bonus, which provides an approved BNB credit line with interest-free usage for 30 days.\n\nBinance has streamlined the onboarding process, enabling most new institutional clients to complete it within a week. The process involves signing up for the Institutional Switch Package, completing fast-tracked KYC/AML verification, applying for BNB Boost, integrating APIs, testing systems, and configuring dashboards. Onboarded clients gain access to Binance’s comprehensive suite of institutional trading solutions, including Spot, Futures, and Margin trading with over 2,000 pairs, up to 125x leverage, trading bots, and advanced trading tools. Access to these products and tools is subject to regional availability.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874202&language=en-US",
-            "pub_date": "2025-08-19 20:14:13",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
