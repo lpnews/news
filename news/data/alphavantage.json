@@ -4,6 +4,456 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "$1000 Invested In Popular 5 Years Ago Would Be Worth This Much Today - Popular  ( NASDAQ:BPOP ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47224056/1000-invested-in-popular-5-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250819T231518",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Popular BPOP has outperformed the market over the past 5 years by 12.21% on an annualized basis producing an average annual return of 25.5%. Currently, Popular has a market capitalization of $8.06 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.259449,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Asia Biologicals Platform Takes Aim at Adoption and Market Gaps",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224055/asia-biologicals-platform-takes-aim-at-adoption-and-market-gaps",
+            "time_published": "20250819T231508",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "A new regional initiative is being introduced to make biological agri-inputs more relevant, scalable and accessible across Southeast Asia's farming systems. Placeholder image from Stitch/Pexels royalty-free image source",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.796627"
+                }
+            ],
+            "overall_sentiment_score": 0.293211,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FTRK",
+                    "relevance_score": "0.046816",
+                    "ticker_sentiment_score": "0.087793",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Pure Wallet Delivers First Mobile Experience for Gas-Free, Internet-Free Crypto Transfers",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224052/pure-wallet-delivers-first-mobile-experience-for-gas-free-internet-free-crypto-transfers",
+            "time_published": "20250819T231335",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Pure Wallet sets a new standard for mobile crypto security, offering ISO 27001-certified, offline transactions with zero gas fees. Its proprietary blockchain enables ultra-fast, self-custodial transfers, while a successful in-app pre-sale and growing global adoption underscore its practical, ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.890401"
+                }
+            ],
+            "overall_sentiment_score": 0.214163,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.04823",
+                    "ticker_sentiment_score": "0.36743",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.04823",
+                    "ticker_sentiment_score": "0.026936",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much $1000 Invested In Digital Realty Trust 20 Years Ago Would Be Worth Today - Digital Realty Trust  ( NYSE:DLR ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223907/heres-how-much-1000-invested-in-digital-realty-trust-20-years-ago-would-be-worth-today",
+            "time_published": "20250819T230024",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Digital Realty Trust DLR has outperformed the market over the past 20 years by 2.69% on an annualized basis producing an average annual return of 11.39%. Currently, Digital Realty Trust has a market capitalization of $56.70 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DLR",
+                    "relevance_score": "0.963653",
+                    "ticker_sentiment_score": "0.385174",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Fall in Denver: Festivals, Foliage and Family Fun",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47223856/fall-in-denver-festivals-foliage-and-family-fun",
+            "time_published": "20250819T224800",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "From international sports events to arts, seasonal dining to Halloween thrills, the Mile High City has a full lineup of experiences perfect for the whole family.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.328559,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NYT",
+                    "relevance_score": "0.012415",
+                    "ticker_sentiment_score": "0.273066",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.012415",
+                    "ticker_sentiment_score": "0.107084",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.012415",
+                    "ticker_sentiment_score": "0.107084",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NDLS",
+                    "relevance_score": "0.012415",
+                    "ticker_sentiment_score": "0.059813",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XINXF",
+                    "relevance_score": "0.012415",
+                    "ticker_sentiment_score": "0.273066",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DKS",
+                    "relevance_score": "0.024826",
+                    "ticker_sentiment_score": "0.158852",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much You Would Have Made Owning Imperial Oil Stock In The Last 5 Years - Imperial Oil  ( AMEX:IMO ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223839/heres-how-much-you-would-have-made-owning-imperial-oil-stock-in-the-last-5-years",
+            "time_published": "20250819T224520",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Imperial Oil IMO has outperformed the market over the past 5 years by 23.86% on an annualized basis producing an average annual return of 37.14%. Currently, Imperial Oil has a market capitalization of $42.03 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.178979,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Star Bulk Carriers President Norton Calls Stock An Exceptional Opportunity at Current Price - Star Bulk Carriers  ( NASDAQ:SBLK ) ",
+            "url": "https://www.benzinga.com/general/travel/25/08/47223827/star-bulk-carriers-president-norton-calls-stock-an-exceptional-opportunity-at-current-price",
+            "time_published": "20250819T224323",
+            "authors": [
+                "Capital Link"
+            ],
+            "summary": "In this episode of Capital Link's Trending News Webinar Series, Star Bulk Carriers SBLK President Mr. Hamish Norton offered his insights and a strategically detailed look at how the company approaches shareholder value creation through disciplined capital allocation.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.205178,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SBLK",
+                    "relevance_score": "0.100941",
+                    "ticker_sentiment_score": "0.092928",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Kalshi Challenges DraftKings, FanDuel On Player Bets - DraftKings  ( NASDAQ:DKNG ) ",
+            "url": "https://www.benzinga.com/news/sports-betting/25/08/47223816/how-kalshi-is-shaking-up-draftkings-fanduel-this-nfl-season",
+            "time_published": "20250819T224241",
+            "authors": [
+                "Chris Katje"
+            ],
+            "summary": "Prediction markets are taking more steps to enter the market share of online sports betting companies. DraftKings and FanDuel face pressure ahead of the 2025 NFL season. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, Morgan Stanley, ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/American-Football-Sportsman-Player-On-St.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.503496"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.19398,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DKNG",
+                    "relevance_score": "0.494156",
+                    "ticker_sentiment_score": "0.205999",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.04823",
+                    "ticker_sentiment_score": "0.145846",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FLUT",
+                    "relevance_score": "0.143987",
+                    "ticker_sentiment_score": "-0.015321",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HOOD",
+                    "relevance_score": "0.143987",
+                    "ticker_sentiment_score": "0.122883",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.04823",
+                    "ticker_sentiment_score": "0.145846",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Heidmar Targets Growth with PSV Market Entry, Feeder Vessel acquisition - Heidmar Maritime Holdings  ( NASDAQ:HMR ) ",
+            "url": "https://www.benzinga.com/general/travel/25/08/47223779/heidmar-targets-growth-with-psv-market-entry-feeder-vessel-acquisition",
+            "time_published": "20250819T223631",
+            "authors": [
+                "Capital Link"
+            ],
+            "summary": "In this Capital Link Trending News Series episode, Mr. Pankaj Khanna, CEO of Heidmar Maritime Holdings HMR discussed the company's second quarter 2025 performance, recent strategic developments, and priorities for the remainder of the year.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.297345,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "CORRECTION - Bringing Advanced Vascular Diagnostics to the Western US with the SmartVascular Dx\u2122 Test",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47223683/correction-bringing-advanced-vascular-diagnostics-to-the-western-us-with-the-smartvascular-dx-test",
+            "time_published": "20250819T223031",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "IRVINE, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- MorningStar Laboratories, LLC., ( \"MSL\" or \"the Company\" ) , a leading developer of precision diagnostic tests that addresses unmet clinical needs, announced today corrections to the second paragraph of its press release under the same headline ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.16066,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HUM",
+                    "relevance_score": "0.050044",
+                    "ticker_sentiment_score": "0.1599",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.050044",
+                    "ticker_sentiment_score": "0.028986",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MORN",
+                    "relevance_score": "0.050044",
+                    "ticker_sentiment_score": "0.028986",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much $100 Invested In Labcorp Hldgs 20 Years Ago Would Be Worth Today - Labcorp Hldgs  ( NYSE:LH ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223673/heres-how-much-100-invested-in-labcorp-hldgs-20-years-ago-would-be-worth-today",
+            "time_published": "20250819T223022",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Labcorp Hldgs LH has outperformed the market over the past 20 years by 1.16% on an annualized basis producing an average annual return of 9.85%. Currently, Labcorp Hldgs has a market capitalization of $22.92 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.178979,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Why Advanced Micro Devices Stock Crumbled on Tuesday",
+            "url": "https://www.fool.com/investing/2025/08/19/why-advanced-micro-devices-stock-crumbled-on-tuesd/",
+            "time_published": "20250819T222500",
+            "authors": [
+                "Eric Volkman"
+            ],
+            "summary": "A longtime competitor is receiving a fresh investment from abroad.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F830148%2Fperson-in-a-white-lab-coat-working-with-a-circuit-board.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.955357"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.051052,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.61135",
+                    "ticker_sentiment_score": "0.171307",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.395012",
+                    "ticker_sentiment_score": "0.16532",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Evolve Announces August 2025 Distributions for Certain Evolve Funds",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47223622/evolve-announces-august-2025-distributions-for-certain-evolve-funds",
             "time_published": "20250819T222239",
@@ -604,6 +1054,488 @@
             ]
         },
         {
+            "title": "Micron  ( MU )  Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "url": "https://www.zacks.com/stock/news/2736876/micron-mu-falls-more-steeply-than-broader-market-what-investors-need-to-know",
+            "time_published": "20250819T214504",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "The latest trading day saw Micron (MU) settling at $122, representing a -1.26% change from its previous close.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default330.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.839681"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.211179,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "CrowdStrike Holdings  ( CRWD )  Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "url": "https://www.zacks.com/stock/news/2736875/crowdstrike-holdings-crwd-falls-more-steeply-than-broader-market-what-investors-need-to-know",
+            "time_published": "20250819T214504",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the most recent trading session, CrowdStrike Holdings (CRWD) closed at $418.6, indicating a -1.82% shift from the previous trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default17.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                }
+            ],
+            "overall_sentiment_score": 0.1592,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRWD",
+                    "relevance_score": "0.470894",
+                    "ticker_sentiment_score": "0.182213",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here's Why Dell Technologies  ( DELL )  Fell More Than Broader Market",
+            "url": "https://www.zacks.com/stock/news/2736877/heres-why-dell-technologies-dell-fell-more-than-broader-market",
+            "time_published": "20250819T214504",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Dell Technologies (DELL) closed the most recent trading day at $135.2, moving 2.12% from the previous trading session.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default54.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.997874"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.201434,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DELL",
+                    "relevance_score": "0.517534",
+                    "ticker_sentiment_score": "0.239418",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "High Tide Inc.  ( HITI )  Advances While Market Declines: Some Information for Investors",
+            "url": "https://www.zacks.com/stock/news/2736880/high-tide-inc-hiti-advances-while-market-declines-some-information-for-investors",
+            "time_published": "20250819T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "High Tide Inc. (HITI) closed the most recent trading day at $3.06, moving +2.68% from the previous trading session.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default151.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.938793"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.201273,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HITI",
+                    "relevance_score": "0.473208",
+                    "ticker_sentiment_score": "0.124586",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Adobe Systems  ( ADBE )  Advances While Market Declines: Some Information for Investors",
+            "url": "https://www.zacks.com/stock/news/2736881/adobe-systems-adbe-advances-while-market-declines-some-information-for-investors",
+            "time_published": "20250819T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the closing of the recent trading day, Adobe Systems (ADBE) stood at $361.03, denoting a +1.06% move from the preceding trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default58.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.160965,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ADBE",
+                    "relevance_score": "0.571686",
+                    "ticker_sentiment_score": "0.188616",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Broadcom Inc.  ( AVGO )  Dipped More Than Broader Market Today",
+            "url": "https://www.zacks.com/stock/news/2736882/why-broadcom-inc-avgo-dipped-more-than-broader-market-today",
+            "time_published": "20250819T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Broadcom Inc. (AVGO) closed the most recent trading day at $294.91, moving 3.55% from the previous trading session.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default32.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.203397,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.527969",
+                    "ticker_sentiment_score": "0.205299",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "GameStop  ( GME )  Registers a Bigger Fall Than the Market: Important Facts to Note",
+            "url": "https://www.zacks.com/stock/news/2736878/gamestop-gme-registers-a-bigger-fall-than-the-market-important-facts-to-note",
+            "time_published": "20250819T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "GameStop (GME) closed at $22.82 in the latest trading session, marking a -1.25% move from the prior day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default47.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.891286"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.160987,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GME",
+                    "relevance_score": "0.608634",
+                    "ticker_sentiment_score": "0.185552",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Alibaba  ( BABA )  Falls More Steeply Than Broader Market: What Investors Need to Know",
+            "url": "https://www.zacks.com/stock/news/2736879/alibaba-baba-falls-more-steeply-than-broader-market-what-investors-need-to-know",
+            "time_published": "20250819T214503",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Alibaba (BABA) concluded the recent trading session at $119.99, signifying a -1.16% move from its prior day's close.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default216.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.177553,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BABA",
+                    "relevance_score": "0.596978",
+                    "ticker_sentiment_score": "0.187863",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here's Why Oracle  ( ORCL )  Fell More Than Broader Market",
+            "url": "https://www.zacks.com/stock/news/2736884/heres-why-oracle-orcl-fell-more-than-broader-market",
+            "time_published": "20250819T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Oracle (ORCL) reached $234.62 at the closing of the latest trading day, reflecting a -5.8% change compared to its last close.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default190.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.928769"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": 0.195564,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.612033",
+                    "ticker_sentiment_score": "0.234133",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Snowflake Inc.  ( SNOW )  Dipped More Than Broader Market Today",
+            "url": "https://www.zacks.com/stock/news/2736886/why-snowflake-inc-snow-dipped-more-than-broader-market-today",
+            "time_published": "20250819T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the most recent trading session, Snowflake Inc. (SNOW) closed at $192.63, indicating a -2.83% shift from the previous trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default29.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.976913"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": 0.177387,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNOW",
+                    "relevance_score": "0.582526",
+                    "ticker_sentiment_score": "0.243845",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia  ( NVDA )  Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+            "url": "https://www.zacks.com/stock/news/2736883/nvidia-nvda-sees-a-more-significant-dip-than-broader-market-some-facts-to-know",
+            "time_published": "20250819T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the closing of the recent trading day, Nvidia (NVDA) stood at $175.64, denoting a -3.5% move from the preceding trading day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default221.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                }
+            ],
+            "overall_sentiment_score": 0.19364,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.535653",
+                    "ticker_sentiment_score": "0.265754",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "BlackBerry  ( BB )  Declines More Than Market: Some Information for Investors",
+            "url": "https://www.zacks.com/stock/news/2736885/blackberry-bb-declines-more-than-market-some-information-for-investors",
+            "time_published": "20250819T214502",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "In the latest trading session, BlackBerry (BB) closed at $3.66, marking a -2.4% move from the previous day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default70.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.13198,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BB",
+                    "relevance_score": "0.548633",
+                    "ticker_sentiment_score": "0.196404",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Marvell Technology  ( MRVL )  Dips More Than Broader Market: What You Should Know",
+            "url": "https://www.zacks.com/stock/news/2736887/marvell-technology-mrvl-dips-more-than-broader-market-what-you-should-know",
+            "time_published": "20250819T214501",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Marvell Technology (MRVL) closed at $72.07 in the latest trading session, marking a -6.09% move from the prior day.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default334.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986564"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.156298,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MRVL",
+                    "relevance_score": "0.548363",
+                    "ticker_sentiment_score": "0.123456",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Voyageurs National Park Celebrates Dark Skies with Labor Day Weekend 'Star Party'",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47223107/voyageurs-national-park-celebrates-dark-skies-with-labor-day-weekend-star-party",
             "time_published": "20250819T214500",
@@ -1091,950 +2023,6 @@
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
-        },
-        {
-            "title": "Enthusiast Gaming Announces Updates on Divestment of Direct Sales Business",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136068/0/en/Enthusiast-Gaming-Announces-Updates-on-Divestment-of-Direct-Sales-Business.html",
-            "time_published": "20250819T213100",
-            "authors": [
-                "Enthusiast Gaming Inc."
-            ],
-            "summary": "TORONTO, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Enthusiast Gaming Holdings Inc. ( \"Enthusiast Gaming\" or the \"Company\" ) ( TSX:EGLX ) today announced that it has entered into a binding letter of intent ( the \"Binding LOI\" ) with Vertiqal Studios Corp. ( \"VSC\" ) pursuant to an unsolicited offer from ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/779b79bd-e44f-4ecc-9857-4a28f4988467",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.132167,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VERTF",
-                    "relevance_score": "0.045224",
-                    "ticker_sentiment_score": "0.056867",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "EGLX",
-                    "relevance_score": "0.349945",
-                    "ticker_sentiment_score": "0.150891",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "If You Invested $100 In This Stock 15 Years Ago, You Would Have This Much Today - Gartner  ( NYSE:IT ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47222833/if-you-invested-100-in-this-stock-15-years-ago-you-would-have-this-much-today",
-            "time_published": "20250819T213038",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Gartner IT has outperformed the market over the past 15 years by 2.62% on an annualized basis producing an average annual return of 15.36%. Currently, Gartner has a market capitalization of $18.39 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IT",
-                    "relevance_score": "0.558244",
-                    "ticker_sentiment_score": "0.279359",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "CPI Aerostructures Reports Second Quarter and Six Month 2025 Results",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136066/0/en/CPI-Aerostructures-Reports-Second-Quarter-and-Six-Month-2025-Results.html",
-            "time_published": "20250819T213000",
-            "authors": [
-                "CPI Aerostructures",
-                "Inc."
-            ],
-            "summary": "Second Quarter 2025 vs. Second Quarter ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/b40a7d6f-6606-4a5f-bbeb-4ec1f3aaf5d7",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.890401"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.905476"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.129634,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ERJ",
-                    "relevance_score": "0.0362",
-                    "ticker_sentiment_score": "0.202918",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "BA",
-                    "relevance_score": "0.0362",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CVU",
-                    "relevance_score": "0.108303",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Centene Corporation Investors: Please contact the Portnoy Law Firm to recover your losses. September 8, 2025 Deadline to file Lead Plaintiff Motion. - Centene  ( NYSE:CNC ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222800/centene-corporation-investors-please-contact-the-portnoy-law-firm-to-recover-your-losses-september",
-            "time_published": "20250819T212823",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.650727"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.019602,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CNC",
-                    "relevance_score": "0.5341",
-                    "ticker_sentiment_score": "0.016695",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "NovaBay Pharmaceuticals Enters Into $6 Million Securities Purchase Agreement with Investor David E. Lazar - NovaBay Pharmaceuticals  ( AMEX:NBY ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222775/novabay-pharmaceuticals-enters-into-6-million-securities-purchase-agreement-with-investor-david-e-",
-            "time_published": "20250819T212532",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "EMERYVILLE, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- NovaBay\u00ae Pharmaceuticals, Inc. NBY ( \"NovaBay\" or the \"Company\" ) announces it has entered into a $6 million securities purchase agreement with private investor David E. Lazar for the purchase of the Company's non-voting convertible ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999998"
-                }
-            ],
-            "overall_sentiment_score": 0.338207,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "NovaBay Pharmaceuticals Enters Into $6 Million Securities Purchase Agreement with Investor David E. Lazar",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136064/0/en/NovaBay-Pharmaceuticals-Enters-Into-6-Million-Securities-Purchase-Agreement-with-Investor-David-E-Lazar.html",
-            "time_published": "20250819T212500",
-            "authors": [
-                "NovaBay Pharmaceuticals Inc."
-            ],
-            "summary": "Investment to support NovaBay's continued public listing and provide funding for a future strategic transaction Investment to support NovaBay's continued public listing and provide funding for a future strategic transaction ...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999975"
-                }
-            ],
-            "overall_sentiment_score": 0.362706,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Fluent Commerce Media Revenue Soars",
-            "url": "https://www.fool.com/data-news/2025/08/19/fluent-commerce-media-revenue-soars/",
-            "time_published": "20250819T212409",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Fluent ( NASDAQ:FLNT ) reported second-quarter 2025 results on August 19, with revenue of $44.7 million, down 24% year over year, and a consolidated adjusted EBITDA loss of $2.8 million. The quarter marked a pivotal phase in the company's shift toward commerce media solutions, which grew revenue ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999982"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.198839,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FLNT",
-                    "relevance_score": "0.45634",
-                    "ticker_sentiment_score": "0.100979",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Toyota Blockchain Lab Develops Mobility Network Prototype On Avalanche",
-            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47222743/toyota-blockchain-lab-proposes-mobility-orchestration-network-builds-prototype-on-avalanche",
-            "time_published": "20250819T212402",
-            "authors": [
-                "Murtuza J Merchant"
-            ],
-            "summary": "Toyota sees Avalanche-powered MON as a trust-based infrastructure enabling secure mobility collaboration without centralized intermediaries. If scaled globally, MON could become a blockchain mobility blueprint extending beyond Toyota to global transport systems.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/November-15th-2022--London-Uk--An-Invest.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.890401"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.19414,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.097854",
-                    "ticker_sentiment_score": "0.274413",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:AVAX",
-                    "relevance_score": "0.097854",
-                    "ticker_sentiment_score": "0.03546",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Fluent  ( FLNT )  Q2 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/fluent-flnt-q2-2025-earnings-call-transcript/",
-            "time_published": "20250819T212354",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Tuesday, Aug. 19, 2025 at 4:30 p.m. ETChief Executive Officer - Don PatrickContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.977154"
-                }
-            ],
-            "overall_sentiment_score": 0.278969,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FLNT",
-                    "relevance_score": "0.04303",
-                    "ticker_sentiment_score": "0.161138",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ICNB",
-                    "relevance_score": "0.007175",
-                    "ticker_sentiment_score": "0.210107",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SHOP",
-                    "relevance_score": "0.021523",
-                    "ticker_sentiment_score": "0.161884",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "New crypto advocacy group debuts at Wyoming summit",
-            "url": "https://cointelegraph.com/news/crypto-policy-group-launch-wyoming-summit",
-            "time_published": "20250819T212343",
-            "authors": [
-                "Turner Wright"
-            ],
-            "summary": "The American Innovation Project's board includes executives from the Solana Policy Institute, Blockchain Association, Paradigm, Digital Currency Group and Coinbase.",
-            "banner_image": "https://images.cointelegraph.com/cdn-cgi/image/format=auto,onerror=redirect,quality=90,width=1200/https://s3.cointelegraph.com/uploads/2025-08/0198c2f8-1831-74e6-bc56-6e641b303d6b",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.9545"
-                }
-            ],
-            "overall_sentiment_score": 0.174251,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "COIN",
-                    "relevance_score": "0.083833",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:UNI",
-                    "relevance_score": "0.083833",
-                    "ticker_sentiment_score": "-0.023752",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Stock Market Today: Intel Pops Nearly 7% After SoftBank Buys $2 Billion Stake",
-            "url": "https://www.fool.com/data-news/2025/08/19/stock-market-today-intel-pops-softbank-buy/",
-            "time_published": "20250819T212124",
-            "authors": [
-                "Daily Stock News"
-            ],
-            "summary": "Intel stock surged after news broke that SoftBank said it intends to take a $2 billion stake in the company.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/830144/intel-11th_gen-core-desktop-1.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.065426,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.42503",
-                    "ticker_sentiment_score": "-0.674553",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "INTC",
-                    "relevance_score": "0.737923",
-                    "ticker_sentiment_score": "0.345759",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SFTBF",
-                    "relevance_score": "0.42503",
-                    "ticker_sentiment_score": "-0.048658",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSM",
-                    "relevance_score": "0.42503",
-                    "ticker_sentiment_score": "-0.674553",
-                    "ticker_sentiment_label": "Bearish"
-                }
-            ]
-        },
-        {
-            "title": "XPLR Infrastructure, LP fka NextEra Energy Partners, LP Investors: Please contact the Portnoy Law Firm to recover your losses. September 8, 2025 Deadline to file Lead Plaintiff Motion. - XPLR Infr  ( NYSE:XIFR ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222662/xplr-infrastructure-lp-fka-nextera-energy-partners-lp-investors-please-contact-the-portnoy-law-fir",
-            "time_published": "20250819T211929",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.043863,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "XIFR",
-                    "relevance_score": "0.181137",
-                    "ticker_sentiment_score": "0.08896",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NEE",
-                    "relevance_score": "0.091162",
-                    "ticker_sentiment_score": "0.06432",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Toll Brothers Reports 8% Q3 Revenue Gain",
-            "url": "https://www.fool.com/data-news/2025/08/19/toll-brothers-reports-8-q3-revenue-gain/",
-            "time_published": "20250819T211729",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Toll Brothers ( NYSE:TOL ) , a leading U.S. luxury homebuilder, released its Q3 FY2025 earnings on August 19, 2025. The company reported GAAP earnings per share of $3.73, beating analyst expectations of $3.60. Revenue for the period was $2.88 billion, exceeding the $2.86 billion consensus.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.187783,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TOL",
-                    "relevance_score": "0.224903",
-                    "ticker_sentiment_score": "0.222876",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "LanzaTech Revenue Drops 48% in Q2",
-            "url": "https://www.fool.com/data-news/2025/08/19/lanzatech-revenue-drops-48-in-q2/",
-            "time_published": "20250819T211339",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "LanzaTech Global ( NASDAQ:LNZA ) , a company specializing in transforming waste carbon into low-carbon fuels and everyday materials, released its second quarter 2025 earnings on August 19, 2025. The headline news was a significant year-over-year revenue drop, as the company reported $9.1 million ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.113462,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LNZA",
-                    "relevance_score": "0.160633",
-                    "ticker_sentiment_score": "0.030618",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Apple Inc. Investors: Please contact the Portnoy Law Firm to recover your losses. August 19, 2025 Deadline to file Lead Plaintiff Motion. - Apple  ( NASDAQ:AAPL ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222498/apple-inc-investors-please-contact-the-portnoy-law-firm-to-recover-your-losses-august-19-2025-dead",
-            "time_published": "20250819T210734",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses LOS ANGELES, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- The Portnoy Law Firm advises Apple Inc. ( \"Apple\" or the \"Company\" ) AAPL investors of a class action representing investors that bought securities between ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.049053,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.717348",
-                    "ticker_sentiment_score": "0.06701",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.065866",
-                    "ticker_sentiment_score": "-0.081356",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "La-Z-Boy Q1 Results Disappoint, Stock Tumbles - La-Z-Boy  ( NYSE:LZB ) ",
-            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47222308/la-z-boy-misses-q1-earnings-revenue-estimates-issues-soft-guidance-shares-tumble",
-            "time_published": "20250819T210421",
-            "authors": [
-                "Adam Eckert"
-            ],
-            "summary": "La-Z-Boy reports first-quarter revenue of $492.22 million, missing analyst estimates of $494 million. La-Z-Boy reports first-quarter adjusted earnings of 47 cents per share, missing estimates of 55 cents per share.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Kuala-Lumpur---Circa-2019-Premium-Sofa-L.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.972476"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.181957,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.102013",
-                    "ticker_sentiment_score": "0.157508",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "LZB",
-                    "relevance_score": "0.800175",
-                    "ticker_sentiment_score": "0.28385",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.102013",
-                    "ticker_sentiment_score": "0.157508",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "WIDEOPENWEST MERGER PROBE: Kaskela Law LLC Announces Investigation into Fairness of Proposed Buyout of WideOpenWest, Inc.  ( NYSE: WOW )  Shareholders at $5.20 Per Share - WideOpenWest  ( NYSE:WOW ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222282/wideopenwest-merger-probe-kaskela-law-llc-announces-investigation-into-fairness-of-proposed-buyout",
-            "time_published": "20250819T210350",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "PHILADELPHIA, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Kaskela Law LLC is investigating the fairness of the proposed buyout of WideOpenWest, Inc. WOW shareholders at $5.20 per share to determine whether the buyout price provides investors with sufficient value for their shares.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.187828,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DBRG",
-                    "relevance_score": "0.116348",
-                    "ticker_sentiment_score": "0.078432",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WOW",
-                    "relevance_score": "0.441698",
-                    "ticker_sentiment_score": "0.264907",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "A Look Into Public Service Enterprise Inc's Price Over Earnings - Public Service Enterprise  ( NYSE:PEG ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47222264/a-look-into-public-service-enterprise-incs-price-over-earnings",
-            "time_published": "20250819T210222",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current market session, Public Service Enterprise Inc. PEG share price is at $84.59, after a 0.56% spike. Moreover, over the past month, the stock decreased by 1.40%, but in the past year, increased by 4.29%.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.996023"
-                }
-            ],
-            "overall_sentiment_score": 0.099467,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.089129",
-                    "ticker_sentiment_score": "-0.180569",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "PEG",
-                    "relevance_score": "0.262994",
-                    "ticker_sentiment_score": "0.039608",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "$1000 Invested In Marathon Petroleum 10 Years Ago Would Be Worth This Much Today - Marathon Petroleum  ( NYSE:MPC ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47222254/1000-invested-in-marathon-petroleum-10-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250819T210212",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Marathon Petroleum MPC has outperformed the market over the past 10 years by 1.07% on an annualized basis producing an average annual return of 14.15%. Currently, Marathon Petroleum has a market capitalization of $49.97 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MPC",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "iRobot Corporation Investors: Please contact the Portnoy Law Firm to recover your losses. September 5, 2025 Deadline to file Lead Plaintiff Motion. - iRobot  ( NASDAQ:IRBT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222245/irobot-corporation-investors-please-contact-the-portnoy-law-firm-to-recover-your-losses-september-",
-            "time_published": "20250819T210135",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.031678,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IRBT",
-                    "relevance_score": "0.198221",
-                    "ticker_sentiment_score": "0.107417",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Stock Market Today: Opendoor Technologies Stock Pulls Back After Last Week's Rally",
-            "url": "https://www.fool.com/data-news/2025/08/19/stock-market-today-opendoor-technologies-stock/",
-            "time_published": "20250819T210120",
-            "authors": [
-                "Daily Stock News"
-            ],
-            "summary": "Opendoor's stock cooled off Tuesday as leadership uncertainty and Wall Street skepticism tempered the retail-fueled rally sparked by its CEO's sudden exit.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/830142/opendoor-housing.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": -0.102267,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPAD",
-                    "relevance_score": "0.306963",
-                    "ticker_sentiment_score": "-0.431361",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "Z",
-                    "relevance_score": "0.306963",
-                    "ticker_sentiment_score": "-0.431361",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "OPEN",
-                    "relevance_score": "0.306963",
-                    "ticker_sentiment_score": "0.066687",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "River Valley Community Bank Strengthens Agricultural & Commercial Lending with Expanded Yuba Sutter Team",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136058/0/en/River-Valley-Community-Bank-Strengthens-Agricultural-Commercial-Lending-with-Expanded-Yuba-Sutter-Team.html",
-            "time_published": "20250819T210100",
-            "authors": [
-                "River Valley Community Bancorp"
-            ],
-            "summary": "YUBA CITY, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- River Valley Community Bancorp ( OTC Markets: RVCB ) is excited to announce the addition of key banking professionals to its Yuba Sutter market, significantly expanding the bank's ability to serve the agricultural community and small ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/4378381a-95f2-46d6-8221-d0a84b2833ee",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.230338,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "PubMatic, Inc.  ( PUBM )  Investors Who Lost Money - Contact Law Offices of Howard G. Smith About Securities Fraud Investigation - PubMatic  ( NASDAQ:PUBM ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222198/pubmatic-inc-pubm-investors-who-lost-money-contact-law-offices-of-howard-g-smith-about-securities-",
-            "time_published": "20250819T210000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "BENSALEM, Pa., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Law Offices of Howard G. Smith continues its investigation on behalf of PubMatic, Inc. ( \"PubMatic\" or the \"Company\" ) PUBM investors concerning the Company's possible violations of federal securities laws. Contact the Law Offices of ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.134432,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PUBM",
-                    "relevance_score": "0.608634",
-                    "ticker_sentiment_score": "0.204106",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "NETMARBLE'S OPEN-WORLD RPG \"THE SEVEN DEADLY SINS: ORIGIN\" KICKS OFF GLOBAL CBT REGISTRATION",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47222203/netmarbles-open-world-rpg-the-seven-deadly-sins-origin-kicks-off-global-cbt-registration",
-            "time_published": "20250819T210000",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "New Trailer Revealed During gamescom 2025 Opening Night Live SEOUL, South Korea, Aug. 19, 2025 /PRNewswire/ -- Netmarble, a leading developer and publisher of high-quality games, has officially opened global Closed Beta Test ( CBT ) registration for its upcoming open-world action RPG The Seven ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": -0.149264,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SNEJF",
-                    "relevance_score": "0.107016",
-                    "ticker_sentiment_score": "-0.110238",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.107016",
-                    "ticker_sentiment_score": "-0.069485",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Confluent, Inc.  ( CFLT )  Investors Who Lost Money - Contact Law Offices of Howard G. Smith About Securities Fraud Investigation - Confluent  ( NASDAQ:CFLT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222197/confluent-inc-cflt-investors-who-lost-money-contact-law-offices-of-howard-g-smith-about-securities",
-            "time_published": "20250819T210000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "BENSALEM, Pa., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Law Offices of Howard G. Smith continues its investigation on behalf of Confluent, Inc. ( \"Confluent\" or the \"Company\" ) CFLT investors concerning the Company's possible violations of federal securities laws. Contact the Law Offices of ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.106613,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
         }
     ]
 }
