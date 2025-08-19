@@ -4,6 +4,90 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Here's How Much $100 Invested In Exxon Mobil 5 Years Ago Would Be Worth Today - Exxon Mobil  ( NYSE:XOM ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47199241/heres-how-much-100-invested-in-exxon-mobil-5-years-ago-would-be-worth-today",
+            "time_published": "20250818T234516",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Exxon Mobil XOM has outperformed the market over the past 5 years by 7.44% on an annualized basis producing an average annual return of 21.08%. Currently, Exxon Mobil has a market capitalization of $463.42 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "$100 Invested In Cigna Group 15 Years Ago Would Be Worth This Much Today - Cigna Group  ( NYSE:CI ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47199121/100-invested-in-cigna-group-15-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250818T233024",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Cigna Group CI has outperformed the market over the past 15 years by 3.3% on an annualized basis producing an average annual return of 16.1%. Currently, Cigna Group has a market capitalization of $79.28 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.178979,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Why Voyager Technologies Stock Skyrocketed on AI News Today",
+            "url": "https://www.fool.com/investing/2025/08/18/why-voyager-technologies-stock-skyrocketed-on-ai-n/",
+            "time_published": "20250818T232200",
+            "authors": [
+                "Eric Volkman"
+            ],
+            "summary": "The space technology developer now has a piece of a potentially quite complementary tech business.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829927%2Fa-rocket-in-the-process-of-launching.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.308067,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VOYG",
+                    "relevance_score": "0.256989",
+                    "ticker_sentiment_score": "0.422499",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "Here's How Much $1000 Invested In HCA Healthcare 10 Years Ago Would Be Worth Today - HCA Healthcare  ( NYSE:HCA ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47199050/heres-how-much-1000-invested-in-hca-healthcare-10-years-ago-would-be-worth-today",
             "time_published": "20250818T231518",
@@ -214,6 +298,70 @@
             ]
         },
         {
+            "title": "AI Agents Are Taking Over Game Development: Google",
+            "url": "https://decrypt.co/335721/ai-agents-taking-over-game-development",
+            "time_published": "20250818T231010",
+            "authors": [
+                "Jason Nelson"
+            ],
+            "summary": "The vast majority of game developers are using AI agents to cut costs, speed up production, and interact with players in real time, a Google study shows.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/gaming-decrypt-style-gID_7.jpg",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.154738,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GLOB",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.080604",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Flow Capital Announces Early Repayment of Investment in a Sleep Wellness Company",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135374/0/en/Flow-Capital-Announces-Early-Repayment-of-Investment-in-a-Sleep-Wellness-Company.html",
+            "time_published": "20250818T230500",
+            "authors": [
+                "Flow Capital Corp."
+            ],
+            "summary": "TORONTO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Flow Capital Corp. ( TSXV:FW ) ( \"Flow Capital\" or the \"Company\" ) , a leading provider of flexible growth capital and alternative debt solutions, is pleased to announce a successful early repayment of principal with prepayment fees, totalling $1.76 ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/63572cfb-d095-4b87-865d-b40ab9bd1d2b",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.311433,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AHFCF",
+                    "relevance_score": "0.628473",
+                    "ticker_sentiment_score": "0.701858",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "Fabrinet Q4 FY2025 Earnings Call Transcript - Fabrinet  ( NYSE:FN ) ",
             "url": "https://www.benzinga.com/markets/earnings/25/08/47199002/fabrinet-q4-fy2025-earnings-call-transcript",
             "time_published": "20250818T230334",
@@ -301,6 +449,49 @@
                     "ticker": "CRYPTO:BTC",
                     "relevance_score": "0.060951",
                     "ticker_sentiment_score": "0.016078",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Sienna Announces Offering of $175 Million of 4.112% Series E Senior Unsecured Debentures and Closing of Previously Announced Acquisition in Greater Toronto Area",
+            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135372/0/en/Sienna-Announces-Offering-of-175-Million-of-4-112-Series-E-Senior-Unsecured-Debentures-and-Closing-of-Previously-Announced-Acquisition-in-Greater-Toronto-Area.html",
+            "time_published": "20250818T230100",
+            "authors": [
+                "Sienna Senior Living"
+            ],
+            "summary": "NOT FOR DISSEMINATION TO U.S. NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/ac969f39-0111-4903-8faa-0cdee524eb4e",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                }
+            ],
+            "overall_sentiment_score": 0.173034,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LWSCF",
+                    "relevance_score": "0.087503",
+                    "ticker_sentiment_score": "0.092261",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MORN",
+                    "relevance_score": "0.043818",
+                    "ticker_sentiment_score": "0.02882",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
@@ -501,6 +692,39 @@
             ]
         },
         {
+            "title": "Oracle: A Risky Bet in the AI Era?",
+            "url": "https://www.fool.com/investing/2025/08/18/oracle-a-risky-bet-in-the-ai-era/",
+            "time_published": "20250818T230000",
+            "authors": [
+                "Motley Fool YouTube"
+            ],
+            "summary": "Join us as we dissect Oracle's potential in the tech market. With heavy investments in AI and cloud services, is Oracle a hidden gem or a risky bet for investors?",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829046/copy-of-tmf-yt-thumbnails-2025-08-12t151536068.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": -0.120964,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.9545",
+                    "ticker_sentiment_score": "-0.246327",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
             "title": "Opthea Provides Corporate Update",
             "url": "https://www.globenewswire.com/news-release/2025/08/18/3135369/0/en/Opthea-Provides-Corporate-Update.html",
             "time_published": "20250818T230000",
@@ -530,6 +754,65 @@
                     "relevance_score": "0.243775",
                     "ticker_sentiment_score": "0.173967",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Learning From the Happiest Retirees",
+            "url": "https://www.fool.com/investing/2025/08/18/learning-from-the-happiest-retirees/",
+            "time_published": "20250818T230000",
+            "authors": [
+                "Motley Fool Staff and Robert Brokamp"
+            ],
+            "summary": "For more than a decade, financial advisor and author Wes Moss has surveyed people near and in retirement.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829650/learning-from-the-happiest-retirees.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.172582,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CMG",
+                    "relevance_score": "0.012875",
+                    "ticker_sentiment_score": "0.038483",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TOP",
+                    "relevance_score": "0.012875",
+                    "ticker_sentiment_score": "-0.079404",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KR",
+                    "relevance_score": "0.012875",
+                    "ticker_sentiment_score": "0.038483",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PG",
+                    "relevance_score": "0.012875",
+                    "ticker_sentiment_score": "0.038483",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -707,6 +990,108 @@
             ]
         },
         {
+            "title": "Ashton Kutcher, MCR Hotels, and Soho House Just Struck a $2.7 Billion Deal, and Investors Will Want to Pay Attention",
+            "url": "https://www.fool.com/investing/2025/08/18/ashton-kutcher-mcr-hotels-and-soho-house-just-stru/",
+            "time_published": "20250818T224251",
+            "authors": [
+                "John Bromels"
+            ],
+            "summary": "The agreement would provide a big payday for shareholders. Is it too late to cash in?",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829829%2Fgettyimages-1016186674-1200x800-5b2df79.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.133007,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VAC",
+                    "relevance_score": "0.059636",
+                    "ticker_sentiment_score": "-0.026011",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ABNB",
+                    "relevance_score": "0.059636",
+                    "ticker_sentiment_score": "-0.026011",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "XP XP Q2 2025 Earnings Call Transcript",
+            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/18/xp-xp-q2-2025-earnings-call-transcript/",
+            "time_published": "20250818T223351",
+            "authors": [
+                "Motley Fool Transcribing"
+            ],
+            "summary": "Image source: The Motley Fool.Aug. 18, 2025 at 5 p.m. ETChief Executive Officer - Thiago MaffraContinue reading ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Economy - Macro",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.256685,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.004774",
+                    "ticker_sentiment_score": "0.109142",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.004774",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Here's How Much $1000 Invested In ASML Holding 15 Years Ago Would Be Worth Today - ASML Holding  ( NASDAQ:ASML ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47198678/heres-how-much-1000-invested-in-asml-holding-15-years-ago-would-be-worth-today",
             "time_published": "20250818T223023",
@@ -773,6 +1158,71 @@
                     "relevance_score": "0.923969",
                     "ticker_sentiment_score": "0.399182",
                     "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "XP Inc Reports Record Q2 Profit",
+            "url": "https://www.fool.com/data-news/2025/08/18/xp-inc-reports-record-q2-profit/",
+            "time_published": "20250818T221901",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "XP ( NASDAQ:XP ) reported second quarter 2025 results on Aug. 18, 2025, delivering record net income of BRL1.321 billion, up 18% year over year, and a return on equity of 24.4%. Total client assets under management and administration reached BRL1.9 trillion, up 17% year over year, while gross ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.976913"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                }
+            ],
+            "overall_sentiment_score": 0.439901,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Why Viking Therapeutics Stock Zoomed 5% Higher Today",
+            "url": "https://www.fool.com/investing/2025/08/18/why-viking-therapeutics-stock-zoomed-5-higher-toda/",
+            "time_published": "20250818T221807",
+            "authors": [
+                "Eric Volkman"
+            ],
+            "summary": "The company is a front-runner in the race to develop an orally administered weight loss drug.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829910%2Fperson-checking-medicine-on-a-shelf-in-a-pharmacy.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.253628,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VKTX",
+                    "relevance_score": "0.249106",
+                    "ticker_sentiment_score": "0.381921",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "NVO",
+                    "relevance_score": "0.249106",
+                    "ticker_sentiment_score": "0.293387",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
@@ -1441,467 +1891,6 @@
                     "relevance_score": "0.117774",
                     "ticker_sentiment_score": "0.186035",
                     "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why Newsmax Stock Surged 15% Higher Today",
-            "url": "https://www.fool.com/investing/2025/08/18/why-newsmax-stock-surged-15-higher-today/",
-            "time_published": "20250818T214729",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "Not for the first time, the company has effectively made peace with a legal opponent.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829909%2Ftwo-people-seated-on-a-sofa-and-watching-tv.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.858979"
-                }
-            ],
-            "overall_sentiment_score": 0.110751,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Here's How Much $100 Invested In Ingersoll Rand 5 Years Ago Would Be Worth Today - Ingersoll Rand  ( NYSE:IR ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198212/heres-how-much-100-invested-in-ingersoll-rand-5-years-ago-would-be-worth-today",
-            "time_published": "20250818T214521",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Ingersoll Rand IR has outperformed the market over the past 5 years by 4.21% on an annualized basis producing an average annual return of 17.85%. Currently, Ingersoll Rand has a market capitalization of $31.36 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IR",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Synopsys  ( SNPS )  Rises As Market Takes a Dip: Key Facts",
-            "url": "https://www.zacks.com/stock/news/2731709/synopsys-snps-rises-as-market-takes-a-dip-key-facts",
-            "time_published": "20250818T214503",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the most recent trading session, Synopsys (SNPS) closed at $625.33, indicating a +1.2% shift from the previous trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default166.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.961735"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.183046,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SNPS",
-                    "relevance_score": "0.459624",
-                    "ticker_sentiment_score": "0.142799",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "DocuSign  ( DOCU )  Ascends While Market Falls: Some Facts to Note",
-            "url": "https://www.zacks.com/stock/news/2731713/docusign-docu-ascends-while-market-falls-some-facts-to-note",
-            "time_published": "20250818T214502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the closing of the recent trading day, DocuSign (DOCU) stood at $71.7, denoting a +1.13% move from the preceding trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default128.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.983783"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.213504,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DOCU",
-                    "relevance_score": "0.520477",
-                    "ticker_sentiment_score": "0.332564",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "NIO Inc.  ( NIO )  Advances While Market Declines: Some Information for Investors",
-            "url": "https://www.zacks.com/stock/news/2731712/nio-inc-nio-advances-while-market-declines-some-information-for-investors",
-            "time_published": "20250818T214502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "NIO Inc. (NIO) concluded the recent trading session at $4.87, signifying a +1.25% move from its prior day's close.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default22.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.891286"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.199524,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NIO",
-                    "relevance_score": "0.558244",
-                    "ticker_sentiment_score": "0.174495",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why the Market Dipped But Nutanix  ( NTNX )  Gained Today",
-            "url": "https://www.zacks.com/stock/news/2731714/why-the-market-dipped-but-nutanix-ntnx-gained-today",
-            "time_published": "20250818T214502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the closing of the recent trading day, Nutanix (NTNX) stood at $69.46, denoting a +1.14% move from the preceding trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default238.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.983783"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.193284,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NTNX",
-                    "relevance_score": "0.661658",
-                    "ticker_sentiment_score": "0.34038",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Abercrombie & Fitch  ( ANF )  Increases Despite Market Slip: Here's What You Need to Know",
-            "url": "https://www.zacks.com/stock/news/2731710/abercrombie-fitch-anf-increases-despite-market-slip-heres-what-you-need-to-know",
-            "time_published": "20250818T214502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the closing of the recent trading day, Abercrombie & Fitch (ANF) stood at $95.69, denoting a +1.99% move from the preceding trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default39.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.976913"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                }
-            ],
-            "overall_sentiment_score": 0.161104,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ANF",
-                    "relevance_score": "0.586141",
-                    "ticker_sentiment_score": "0.130651",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Chewy  ( CHWY )  Ascends While Market Falls: Some Facts to Note",
-            "url": "https://www.zacks.com/stock/news/2731711/chewy-chwy-ascends-while-market-falls-some-facts-to-note",
-            "time_published": "20250818T214502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the latest trading session, Chewy (CHWY) closed at $40.95, marking a +1.14% move from the previous day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default221.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.976913"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.189985,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CHWY",
-                    "relevance_score": "0.553265",
-                    "ticker_sentiment_score": "0.27129",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Solana Handles 100K Transactions Per Second in Test Run: Here's Why It Matters",
-            "url": "https://decrypt.co/335705/solana-handles-100k-transactions-per-second-test-run",
-            "time_published": "20250818T214319",
-            "authors": [
-                "Logan Hitchcock"
-            ],
-            "summary": "Solana achieved a major accomplishment over the weekend, processing a massive amount of transactions per second. Here's how it went down.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/solana-price-up-decrypt-style-01-gID_7.png",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.226847,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.070935",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.070935",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Waldencast Announces Strong Progress on Business Priorities for H1 2025 and Initiatives to Drive Transformation",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135351/0/en/Waldencast-Announces-Strong-Progress-on-Business-Priorities-for-H1-2025-and-Initiatives-to-Drive-Transformation.html",
-            "time_published": "20250818T214300",
-            "authors": [
-                "Waldencast plc."
-            ],
-            "summary": "Obagi Medical delivers H1 2025 double-digit growth in its Core Strategic Channels. Novaestiq Acquisition Doubles the Brand's Addressable Market in the U.S.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/b627cdd5-09af-4bd4-8b16-25f629cf422e",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.333491,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NKE",
-                    "relevance_score": "0.03784",
-                    "ticker_sentiment_score": "0.013571",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WALD",
-                    "relevance_score": "0.100676",
-                    "ticker_sentiment_score": "0.094894",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ULTA",
-                    "relevance_score": "0.063025",
-                    "ticker_sentiment_score": "0.263494",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DKS",
-                    "relevance_score": "0.012618",
-                    "ticker_sentiment_score": "0.011703",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "DRVN",
-                    "relevance_score": "0.012618",
-                    "ticker_sentiment_score": "0.166366",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "CasinoTop10.net Names Crown Coins Casino 'Best Low Deposit Casino' in 2025 Report",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198165/casinotop10-net-names-crown-coins-casino-best-low-deposit-casino-in-2025-report",
-            "time_published": "20250818T213926",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "CasinoTop10.net, a trusted source for online casino reviews, today announced the results of its 2025 minimum deposit casino study. Crown Coins Casino was recognized as the \"Best Low Deposit Casino\" for its affordable entry point, wide selection of games, and responsible play measures.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.503364,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MA",
-                    "relevance_score": "0.02493",
-                    "ticker_sentiment_score": "0.255696",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Blink Charging  ( BLNK )  Reports Q2 Loss, Tops Revenue Estimates",
-            "url": "https://www.zacks.com/stock/news/2731678/blink-charging-blnk-reports-q2-loss-tops-revenue-estimates",
-            "time_published": "20250818T213501",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Blink Charging (BLNK) delivered earnings and revenue surprises of -52.94% and +24.50%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default40.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999892"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.093957,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BLNK",
-                    "relevance_score": "0.393977",
-                    "ticker_sentiment_score": "0.046064",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ZM",
-                    "relevance_score": "0.2035",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         }
