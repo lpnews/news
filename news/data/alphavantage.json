@@ -4,6 +4,214 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Traction Uranium Corp. Appoints Paul Sparkes as Director - Traction Uranium  ( OTC:TRCTF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47199482/traction-uranium-corp-appoints-paul-sparkes-as-director",
+            "time_published": "20250819T002116",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "CALGARY, Alberta, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Traction Uranium Corp. TRAC TRCTF ( FRA: Z1K ) ( the \"Company\" or \"Traction\" ) is pleased to announce the appointment of Paul Sparkes as Director of the Company.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.245078,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "APETF",
+                    "relevance_score": "0.077845",
+                    "ticker_sentiment_score": "0.024501",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Traction Uranium Corp. Appoints Paul Sparkes as Director",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135380/0/en/Traction-Uranium-Corp-Appoints-Paul-Sparkes-as-Director.html",
+            "time_published": "20250819T002100",
+            "authors": [
+                "Traction Uranium Corp."
+            ],
+            "summary": "CALGARY, Alberta, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Traction Uranium Corp. ( CSE: TRAC ) ( OTC: TRCTF ) ( FRA: Z1K ) ( the \"Company\" or \"Traction\" ) is pleased to announce the appointment of Paul Sparkes as Director of the Company.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/25a8efdb-ab41-4309-b816-9f25cc01f9c3",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": 0.237297,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "APETF",
+                    "relevance_score": "0.078354",
+                    "ticker_sentiment_score": "0.024523",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BTCS to pay out loyalty in ETH to deter 'predatory short-sellers'",
+            "url": "https://cointelegraph.com/news/btcs-inc-pay-ethereum-dividend-loyalty-payment",
+            "time_published": "20250819T002021",
+            "authors": [
+                "Brayden Lindrea"
+            ],
+            "summary": "Bitcoin mining-turned Ethereum firm BTCS Inc said it will be the first public company to issue an Ether dividend.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bfab-82b1-7acd-b918-de462d7a0827",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.219309,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SBET",
+                    "relevance_score": "0.11983",
+                    "ticker_sentiment_score": "0.214805",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BTCS",
+                    "relevance_score": "0.634282",
+                    "ticker_sentiment_score": "0.246033",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.11983",
+                    "ticker_sentiment_score": "0.059778",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.236972",
+                    "ticker_sentiment_score": "0.171566",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.965189",
+                    "ticker_sentiment_score": "0.435387",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:AAVE",
+                    "relevance_score": "0.11983",
+                    "ticker_sentiment_score": "-0.107485",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Asia-Pacific markets mostly fall as investors assess outcome of Trump-Zelenskyy meeting",
+            "url": "https://www.cnbc.com/2025/08/19/asia-stock-markets-today-live-updates-nikkei-225-asx-200-kospi-hang-seng-csi-300-sensex-nifty-50html.html",
+            "time_published": "20250819T001743",
+            "authors": [],
+            "summary": "Investors are also looking ahead to the U.S. Federal Reserve Chair Jerome Powell's annual speech at the central bank's summit in Jackson Hole, Wyoming.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.01658,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.306945",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.306945",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Alibaba's Qwen 3 AI coding model gains on Claude Sonnet 4 in popularity",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3322264/alibabas-ai-coding-model-qwen-3-coder-soars-popularity-challenging-claude-sonnet-4",
+            "time_published": "20250819T000020",
+            "authors": [
+                "Ben Jiang"
+            ],
+            "summary": "Alibaba Group Holding's artificial intelligence coding model Qwen 3 Coder has been gaining popularity globally amid intensified competition in the AI-assisted coding sector, according to data from a third-party agency.",
+            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/18/8dd275fd-5962-4212-b938-d1a8b477e8a4_b2d22797.jpg?itok=U728o2Zx&v=1755519934",
+            "source": "South China Morning Post",
+            "category_within_source": "Business",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.266963,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BABA",
+                    "relevance_score": "0.227007",
+                    "ticker_sentiment_score": "0.345933",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SZIHF",
+                    "relevance_score": "0.114682",
+                    "ticker_sentiment_score": "0.091079",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TCTZF",
+                    "relevance_score": "0.227007",
+                    "ticker_sentiment_score": "0.121128",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BIDU",
+                    "relevance_score": "0.227007",
+                    "ticker_sentiment_score": "0.121128",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Here's How Much $100 Invested In Exxon Mobil 5 Years Ago Would Be Worth Today - Exxon Mobil  ( NYSE:XOM ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47199241/heres-how-much-100-invested-in-exxon-mobil-5-years-ago-would-be-worth-today",
             "time_published": "20250818T234516",
@@ -1535,7 +1743,7 @@
                 "Zacks Equity Research"
             ],
             "summary": "Core & Main (CNM) closed the most recent trading day at $64.83, moving +1.11% from the previous trading session.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default89.jpg",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default82.jpg",
             "source": "Zacks Commentary",
             "category_within_source": "n/a",
             "source_domain": "www.zacks.com",
@@ -1626,234 +1834,6 @@
             "overall_sentiment_score": 0.157349,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
-        },
-        {
-            "title": "Agora, Inc. Reports Second Quarter 2025 Financial Results - Agora  ( NASDAQ:API ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198276/agora-inc-reports-second-quarter-2025-financial-results",
-            "time_published": "20250818T220000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SANTA CLARA, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Agora, Inc. API ( the \"Company\" ) , a pioneer and leader in conversational AI and real-time engagement technology, today announced its unaudited financial results for the second quarter ended June 30, 2025.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999822"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999995"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.237932,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ISHM",
-                    "relevance_score": "0.017471",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "API",
-                    "relevance_score": "0.338582",
-                    "ticker_sentiment_score": "0.25197",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Why TeraWulf Stock Soared Again Today",
-            "url": "https://www.fool.com/investing/2025/08/18/why-terawulf-stock-soared-today/",
-            "time_published": "20250818T220000",
-            "authors": [
-                "Johnny Rice"
-            ],
-            "summary": "The massive investments in AI data centers continue.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829908%2Fgettyimages-1295808919-1200x800-5b2df79.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.127898,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WULF",
-                    "relevance_score": "0.900307",
-                    "ticker_sentiment_score": "0.22161",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.416844",
-                    "ticker_sentiment_score": "0.420941",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.145145",
-                    "ticker_sentiment_score": "0.142022",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Agora, Inc. Reports Second Quarter 2025 Financial Results",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135360/0/en/Agora-Inc-Reports-Second-Quarter-2025-Financial-Results.html",
-            "time_published": "20250818T220000",
-            "authors": [
-                "Agora",
-                "Inc."
-            ],
-            "summary": "SANTA CLARA, Calif., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Agora, Inc. ( NASDAQ: API ) ( the \"Company\" ) , a pioneer and leader in conversational AI and real-time engagement technology, today announced its unaudited financial results for the second quarter ended June 30, 2025.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/92917d35-53f4-4a8e-9307-28df2b643d28",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.99676"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999999"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.244279,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APG",
-                    "relevance_score": "0.017638",
-                    "ticker_sentiment_score": "0.06615",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ISHM",
-                    "relevance_score": "0.017638",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "API",
-                    "relevance_score": "0.276452",
-                    "ticker_sentiment_score": "0.219591",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Capricor Therapeutics, Inc. Investors: Please contact the Portnoy Law Firm to recover your losses. September 15, 2025 Deadline to file Lead Plaintiff Motion - Capricor Therapeutics  ( NASDAQ:CAPR ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198266/capricor-therapeutics-inc-investors-please-contact-the-portnoy-law-firm-to-recover-your-losses-sep",
-            "time_published": "20250818T215731",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": -0.103459,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CAPR",
-                    "relevance_score": "0.155451",
-                    "ticker_sentiment_score": "0.090638",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Robbins LLP Reminds Sarepta Therapeutics, Inc. Stockholders of the Pending Lead Plaintiff Deadline in the Securities Class Action Against SRPT - Sarepta Therapeutics  ( NASDAQ:SRPT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198262/robbins-llp-reminds-sarepta-therapeutics-inc-stockholders-of-the-pending-lead-plaintiff-deadline-i",
-            "time_published": "20250818T215602",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SAN DIEGO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Robbins LLP reminds stockholders that a class action was filed on behalf of investors who purchased or otherwise acquired Sarepta Therapeutics, Inc. SRPT securities between June 22, 2023 and June 24, 2025.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.031743,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SRPT",
-                    "relevance_score": "0.389889",
-                    "ticker_sentiment_score": "0.16087",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
         }
     ]
 }

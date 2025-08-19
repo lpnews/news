@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "26d40b45-aad1-46bc-8668-402a38a7d7f8",
+            "title": "日元稳定币JPYC将支持Ethereum、Avalanche、Polygon三条链发行",
+            "description": "PANews 8月19日消息，据PR TIMES报道，JPYC株式会社已获日本关东财务局注册成为“资金转账服务提供商”，成为国内首家可发行与日元1:1挂钩稳定币的机构。JPYC稳定币将以日元为储备资产，支持Ethereum、Avalanche、Polygon三条链发行，用户可实现日元与JPYC的兑换与赎回。JPYC与传统加密货币区分，旨在提升数字金融支付与Web3应用场景。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/26d40b45-aad1-46bc-8668-402a38a7d7f8.html",
+            "pub_date": "2025-08-19 08:59:26",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "89783bcd-d56e-4e30-992e-26f00d1f9aef",
             "title": "特朗普政府称将讨论收购英特尔10%的股份",
             "description": "PANews 8月19日消息，据一位白宫官员和其他知情人士透露，特朗普政府正在讨论收购英特尔(INTC.O)约10%的股份，此举可能使美国成为这家陷入困境的芯片制造商的最大股东。知情人士表示，联邦政府正在考虑对英特尔进行潜在投资，这将涉及将该公司从《美国芯片与科学法案》获得的部分或全部拨款转换为股权。英特尔此前已被安排获得109亿美元的《芯片法案》拨款，用于商业和军事生产。这个数字大致足以支付目标持股。以英特尔目前的市值计算，该芯片制造商10%的股份价值约105亿美元。知情人士说，股权的确切规模，以及白宫是否选择推进该计划，仍在变动之中。\n据金十报道，软银集团与英特尔(INTC.O)签署20亿美元投资协议。软银将以每股23美元的价格购买英特尔普通股。英特尔(INTC.O)发言人表示：软银的投资将通过英特尔发行普通股的方式进行。根据英特尔周一收盘时的市值计算，这将相当于不到2%的股权比例。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，Coinbase宣布现已面向美国交易者开放SOL和XRP永续合约交易，支持高达5倍杠杆，无需每月到期。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/3b00a2b5-e960-4415-9ef3-0852f0b257b9.html",
             "pub_date": "2025-08-18 23:45:10",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "4eafd604-6a1d-4561-91ef-890fd9f45b39",
-            "title": "Gnosis Chain提议支付1万美元漏洞披露赏金",
-            "description": "PANews 8月18日消息，Gnosis Chain核心团队提议向发现共识漏洞的研究员支付一次性赏金1万美元。据提案GIP-132介绍，该漏洞由cergyk于2025年2月25日披露，可能导致链分裂。问题已于3月17日通过Nethermind的更新修复。若漏洞被利用，将导致Nethermind和Erigon处理交易方式不一致，进而引发链分叉。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/4eafd604-6a1d-4561-91ef-890fd9f45b39.html",
-            "pub_date": "2025-08-18 23:35:40",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
