@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "0cfb011c-c895-421f-84ce-8d4f37f0a0e9",
+            "title": "一巨鲸地址抛售3075枚ETH，仍持有15708枚ETH",
+            "description": "PANews 8月19日消息，据Onchain Lens报道，一巨鲸以4310美元价格出售3075枚ETH，套现1325万美元DAI，当前该地址仍持有15708枚ETH，价值约6782万美元，或将进一步出售。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/0cfb011c-c895-421f-84ce-8d4f37f0a0e9.html",
+            "pub_date": "2025-08-19 08:37:35",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "e7db46ce-dd5b-47b9-aac4-f62856e09d44",
+            "title": "旧金山联储提供新方法监测美国经济衰退情况",
+            "description": "PANews 8月19日消息，旧金山联储的研究人员提出了一种新的衰退预警指标，为经济学家评估美国是否可能陷入衰退提供了更多工具。这一名为劳动市场压力指标（Labor Market Stress Indicator, LMSI） 的工具，通过统计各州失业率较过去12个月最低水平上升至少0.5个百分点的州数，揭示劳动市场的地域差异。研究报告指出：“每当有30个或更多州同时出现加速上升的失业率时，全国经济几乎总会陷入衰退。LMSI方法透明——仅统计失业率加速上升的州——易于解读，同时提供了关于经济压力地域分布的宝贵见解。”",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/e7db46ce-dd5b-47b9-aac4-f62856e09d44.html",
+            "pub_date": "2025-08-19 08:39:09",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "5e4ce5fa-84e2-4e56-80bf-0ea0d9d57e34",
             "title": "特朗普：开始安排普泽会，地点待定",
             "description": "PANews 8月19日消息，美国总统特朗普在社交媒体上表示，在白宫会议期间，其与欧洲领导人讨论了对乌克兰的安全保证，这些保证将由欧洲各国在与美国的协调下提供。特朗普称，会议结束后，其与普京通了电话，并开始安排普京和泽连斯基之间的会晤，地点待定。该会晤结束后，将举行三边会谈，即俄乌两国总统加上其本人。副总统万斯、国务卿鲁比奥和特使威特科夫正在与俄罗斯和乌克兰进行协调。\n消息人士称，美国希望在8月底前促成普京与泽连斯基的会晤。德国总理默茨表示，会晤将在两周内进行。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月18日消息，Space and Time宣布与a16z合作，采用Dory多项式承诺方案加速Jolt开发。Dory作为高性能零知识协议的标准实现，为Proof of SQL和Jolt提供支持。a16z近期公布Jolt性能提升6倍，得益于“Twist and Shout”内存校验技术与Space and Time的Dory实现。Dory方案优化了大数据集验证，适用于高吞吐量零知识系统。\nSpace and Time将继续与a16z及Make Infinite合作，为社区贡献优化实现，助力开发者构建高效零知识协议。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/04753daa-d5ae-43d8-bcfd-f4d1229771e9.html",
             "pub_date": "2025-08-18 23:20:32",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "c20bd198-de03-4ff7-b0ee-cdbc88b28553",
-            "title": "CryptoQuant：币安过去1个月新代币日交易量最高达11亿美元",
-            "description": "PANews 8月18日消息，据CryptoQuant数据显示，2025年币安在新代币现货交易量中占据领先地位，累计交易量达1330亿美元，占市场份额34%。过去一个月，其新代币日交易量最高达11亿美元，并在7月10日达到峰值，占市场份额54%。HTX、Bybit和MEXC紧随其后，分别录得380亿、350亿和340亿美元交易量。统计包含今年上市19至31种新代币的交易所，热门代币包括BIO、AIXBT、CGPT等。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/c20bd198-de03-4ff7-b0ee-cdbc88b28553.html",
-            "pub_date": "2025-08-18 23:24:25",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "7726de5c-f814-492f-8b3a-ed19dffdd030",
-            "title": "某巨鲸斥资505万美元买入AERO，均价1.40美元",
-            "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸地址（0x41d开头）以1.40美元的价格购买了359万枚AERO，总计耗费505万美元USDC。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/7726de5c-f814-492f-8b3a-ed19dffdd030.html",
-            "pub_date": "2025-08-18 23:11:09",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
