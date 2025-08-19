@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "782ed543-7cc0-4efa-b57e-280e95a5c59e",
+            "title": "某巨鲸持有3亿美元SOL和ETH多单，持仓浮盈近2000万美元",
+            "description": "PANews 8月19日消息，据ai_9684xtpa监测，Hyperliquid平台顶级交易员The White Whale当前通过六个地址持有价值约3亿美元的仓位，包括530,925.04枚SOL的多单和55,358.87枚ETH的多单。\n截至目前，这些仓位共计浮盈1989.5万美元，且为ETH本周大幅回撤后的盈亏情况，之前盈利更为可观。此外，其单个地址0xb8b...d67d2在Hyperliquid的30日盈亏排行榜上排名第三。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/782ed543-7cc0-4efa-b57e-280e95a5c59e.html",
+            "pub_date": "2025-08-19 20:41:06",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "69142e43-7f70-490e-8008-acec318995a3",
             "title": "Bullish IPO募集资金11.5亿美元，用于发行稳定币",
             "description": "PANews 8月19日消息，Bullish（NYSE: BLSH）宣布通过其近期完成的首次公开募股（IPO）筹集11.5亿美元资金，并以稳定币形式接收。\n这标志着稳定币在美国IPO中的历史性应用。大部分稳定币在Solana网络上铸造，主要包括USDC和EURC，资金由Coinbase托管。Bullish CFO表示，公司利用稳定币实现快速安全的全球资金转移，并推动相关业务发展。Bullish的股票已于2025年8月14日正式在纽约证券交易所上市，代码为“BLSH”。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，币安宣布其Alpha平台将于北京时间8月21日首发AriaAI（ARIA）。符合条件的用户可在交易开启后，通过Alpha Events页面使用Alpha Points领取空投奖励。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/9abce014-a8e1-47d1-a73e-ffa69678c15f.html",
             "pub_date": "2025-08-19 18:31:25",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "96a5ebda-a5ab-4254-84c2-f355e2f17c7b",
-            "title": "Gate 已上线 ALL 综合指数永续合约交易",
-            "description": "PANews 8月19日消息，官方公告，Gate 已于 8 月 19 日 18:00 (UTC+8) 上线 ALL 综合指数永续合约交易（USDT结算），支持 1-20 倍杠杆。\n据悉，Gate ALL 综合指数定期每周选取 Gate 合约市场中约 500 个 USDT 交易对作为成分标的，采用选取市场的实时指数价格加权计算，并于每日 16:00 (UTC+8) 例行进行成分再平衡，以确保各成分对指数的贡献均等。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/96a5ebda-a5ab-4254-84c2-f355e2f17c7b.html",
-            "pub_date": "2025-08-19 18:32:53",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
