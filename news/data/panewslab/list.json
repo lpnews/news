@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": "e786a75f-b3e8-4000-a71a-83e1006386ec",
+            "title": "Bitlayer携手Kamino和Orca将YBTC引入Solana生态",
+            "description": "PANews 8月19日消息，Bitcoin DeFi项目Bitlayer与Kamino Finance和Orca合作，将其比特币支持的代币YBTC集成至Solana生态系统。YBTC与BTC以1:1挂钩，旨在实现去中心化的比特币转账并为持币者提供收益机会。通过Kamino的自动化收益金库，Solana用户可获得优化的BTC收益，同时通过Orca的流动性市场享受无滑点交易体验。\n此外，用户可随时通过跨链操作赎回原生BTC。Bitlayer还与Sui、Base和Cardano等网络建立合作，并推出限时激励计划，奖励参与者使用其跨链功能。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/e786a75f-b3e8-4000-a71a-83e1006386ec.html",
+            "pub_date": "2025-08-19 17:05:31",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "5799e54a-fad7-4383-9cb6-09e10d053df9",
+            "title": "Bitget AI 交易助手 GetAgent 已全面开放，支持三档智能模式",
+            "description": "PANews 8月19日消息，Bitget 自主研发的全能加密交易 AI 助手「GetAgent」已正式全面开放使用，并推出免费、Plus 与 Ultra 三档服务，适配不同用户群体的交易需求。此前该工具处于体验阶段时，已有约 25,000名用户排队申请邀请码等待试用。为庆祝正式上线，现推出限时体验分享活动。所有用户均可参与，通过分享使用体验，即有机会赢取 30 天 Plus 会员免费体验权益。\n在权益设置上，免费档采用零门槛模式，所有用户均可使用，支持 Top50 热门币种 K 线分析及合约交易策略推荐等基础功能。Plus 会员则面向交易 VIP1-3 级用户、优质代理商开放，或通过每月支付 5 BGB 开通；值得注意的是，早期参与用户可获赠 1 个月免费体验资格，该档位包含日 10 次提问额度、个性化交易策略定制、一键自然语言下单及全市场深度分析等进阶服务，助力用户提升交易决策效率。Ultra 会员则聚焦高频交易者及专业投资者，VIP4-7 级用户可免费获取，或支付月费 25 BGB 开通，提供日 50 次提问额度、高峰期优先访问及内测新功能抢先体验等专属权益。\n据了解，GetAgent 核心功能已实现多维度升级：支持通过自然语言定制交易策略及下单，提供资产优化建议；整合市场洞察、个性日报、币种推荐、链上数据、社媒舆情等 5 大类 50 余种交易工具，形成一站式服务闭环；具备成长型分析能力，可持续学习用户投资习惯，实现更精准的风险提示；同时覆盖币种分析、现货及 OnChain 交易、持仓分析等全流程操作，减少用户跨平台切换需求。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/5799e54a-fad7-4383-9cb6-09e10d053df9.html",
+            "pub_date": "2025-08-19 17:08:09",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "e8393a53-a2ae-4cc7-bc6a-2a5e2cc0bae6",
+            "title": "某用户在Hyperliquid存入100万USDC，杠杆做多ETH、BTC和PUMP等资产",
+            "description": "PANews 8月19日消息，据Lookonchain监测，一名来自加密投注平台Shuffle.com的用户“0x0a07”今日向Hyperliquid平台存入100万美元USDC，并开设了最大杠杆的多头仓位，涉及ETH、BTC和PUMP等资产。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/e8393a53-a2ae-4cc7-bc6a-2a5e2cc0bae6.html",
+            "pub_date": "2025-08-19 17:08:31",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "55807553-7504-48ca-8b27-cc9d6ef01652",
             "title": "由Coinbase、Uniswap等公司支持的非营利性美国创新项目启动，推动加密政策教育",
             "description": "PANews 8月19日消息，由Coinbase、Uniswap Labs等支持的新非营利组织“美国创新项目”（AIP）于8月19日正式启动，旨在教育美国政策制定者了解加密货币和人工智能等新兴技术领域。\nAIP计划通过圆桌会议和研讨会等活动连接政策制定者与行业专家，将复杂技术趋势转化为可实施的理解。该项目获得了包括Kraken、Coinbase、国家加密货币协会、Paradigm、Solana政策研究所和数字货币集团（DCG）等多家机构的支持，并从Cedar创新基金和DCG获得了100万美元种子资金。",
@@ -166,36 +196,6 @@
             "description": "PANews 8月19日消息，据Onchain Lens报道，一巨鲸地址再次自Binance提取361,118枚LINK（约877万美元），过去四天累计从该平台提取129万枚LINK，合计价值约3100万美元。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/032e4336-2cb7-4c8e-affa-f1b7fdef91cc.html",
             "pub_date": "2025-08-19 13:09:00",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "93ece3dd-c1ce-4ca5-afe0-8779854d35a2",
-            "title": "香港设立数字资产反洗钱专业委员会，慢雾、圆币等参与",
-            "description": "PANews 8月19日消息，据港媒信报报道，非营利组织香港数字资产反洗钱专业委员会（DAAMC）宣布在香港虚拟资产行业协会支持下设立，慢雾、圆币等参与，该组织致力于通过促进受规管金融机构的协作，制定和推广反洗钱及打击恐怖主义融资（AML/CFT）标准与实践。DAAMC将响应香港金融管理局（HKMA）发布的《反洗钱及反恐怖主义融资指引（适用于持牌稳定币发行人）》，并探索研究全球正在形成的与链上身份验证等相关的行业合规标准。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/93ece3dd-c1ce-4ca5-afe0-8779854d35a2.html",
-            "pub_date": "2025-08-19 13:13:28",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "f8e66733-f41c-4ba5-a3a7-dca2502e3771",
-            "title": "摩根士丹利：AI或为美股增值16万亿美元，90%岗位受影响",
-            "description": "PANews 8月19日消息，摩根士丹利最新报告称，AI技术有望为标普500指数带来13-16万亿美元市值增长，最高增幅达29%。自主决策型AI及人形机器人将推动生产力提升，并可能影响90%现有工作岗位，促使劳动力技能升级或转型。消费品、零售、房地产及运输等行业预计受益最大。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/f8e66733-f41c-4ba5-a3a7-dca2502e3771.html",
-            "pub_date": "2025-08-19 13:05:16",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "002c5acf-cf5f-42b6-b18c-8296bb9adaf7",
-            "title": "以太坊现货 ETF 昨日总净流出 1.97 亿美元，为历史第二高",
-            "description": "PANews 8月19日消息，据 SoSoValue 数据，昨日（美东时间 8 月 18 日）以太坊现货 ETF 总净流出 1.97 亿美元。昨日单日净流出最多的以太坊现货 ETF 为贝莱德（Blackrock） ETF ETHA，单日净流出为 8716.43 万美元，目前 ETHA 历史总净流入达 120.78 亿美元。其次为富达（Fidelity） ETF FETH，单日净流出为 7840.25 万美元，目前 FETH 历史总净流入达 26.58 亿美元。\n截至发稿前，以太坊现货 ETF 总资产净值为 277.45 亿美元，ETF 净资产比率（市值较以太坊总市值占比）达 5.34%，历史累计净流入已达 124.71 亿美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/002c5acf-cf5f-42b6-b18c-8296bb9adaf7.html",
-            "pub_date": "2025-08-19 12:42:07",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
