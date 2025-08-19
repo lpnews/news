@@ -1,6 +1,15 @@
 {
     "data": [
         {
+            "title": "苹果有一批高管正排队退休，最晚明年至少有一位高管离职",
+            "description": "<article class=\"wire-content article-style\"><p><span>品玩8月19日讯，据财联社报道，苹果公司有一批高管正在等待退休，因为公司希望分批安排他们的离职。</span></p><p><span>去年夏天，苹果宣布首席财务官卢卡·马埃斯特里将离职。今年夏天，苹果公司宣布，其长期首席运营官杰夫·威廉姆斯将离职。苹果公司高层还有更多高管将离职，预计明年至少还会有另一位高管离职，甚至可能更早。</span></p><figure class=\"image\"><img alt=\"\" height=\"864\" src=\"https://cdn.pingwest.com/portal/2025/08/19/C4DPNDxB3dABf5zfs328Y4Dfa58P5dWk.png?x-oss-process=style/article-body\" title=\"\" width=\"1536\"/></figure></article>",
+            "link": "https://www.pingwest.com/w/306952",
+            "pub_date": "2025-08-19 11:10:35",
+            "source": "pingwest_status",
+            "kind": 1,
+            "language": "zh-CN"
+        },
+        {
             "title": "阿里开源多模态深度研究智能体 WebWatcher，性能超越 GPT-4o",
             "description": "<article class=\"wire-content article-style\"><p>品玩8月18日讯，据阿里通义千问官方消息，阿里巴巴自然语言处理团队宣布推出 WebWatcher，这是首个开源的多模态深度研究智能体，旨在突破现有闭源系统和开源智能体在多模态深度研究领域的局限性。</p><p>目前，闭源系统如 OpenAI 的 DeepResearch 在文本深度研究方面表现出色，但难以处理图像、图表等多模态内容。而开源智能体一类专注文本检索，无法处理图像；另一类视觉智能体则缺乏跨模态推理和多工具协同能力。</p><p>WebWatcher 整合了网页浏览、图像搜索、代码解释器、内部 OCR 等多种工具，具备视觉理解、逻辑推理、知识调用、工具调度、自我验证能力，能处理复杂多模态任务。</p><p>其技术方案涵盖数据构建到训练优化全链路。通过随机游走收集跨模态知识链，引入信息模糊化技术，并将复杂问题样本扩展为多模态版本，增强跨模态理解。在训练上，采用 Action-Observation 驱动的轨迹生成方法，结合监督微调与强化学习，提升复杂环境决策能力。</p><p>为验证能力，团队提出 BrowseComp-VL 基准测试。实验显示，WebWatcher 在复杂推理、信息检索、知识整合、信息聚合等四大核心领域，全面领先主流开源与闭源多模态大模型。在人类终极考试（HLE-VL）基准中，WebWatcher 的 Pass@1 分数达 13.6%，远超 GPT-4o 的 9.8% 。</p><figure class=\"image\"><img alt=\"\" height=\"659\" src=\"https://cdn.pingwest.com/portal/2025/08/18/94QTef48WPaET56tekj5BtpREGXHF6Rr.png?x-oss-process=style/article-body\" title=\"\" width=\"800\"/></figure></article>",
             "link": "https://www.pingwest.com/w/306939",
@@ -77,15 +86,6 @@
             "description": "<article class=\"wire-content article-style\"><p>品玩8月18日讯，OpenAI 对 ChatGPT 的语音模式进行了优化升级，在其网页应用设置中新增了 “语音速度（voice speed）” 功能。</p><p>用户能够通过滑动条便捷地控制 ChatGPT 语音输出的速度，范围从最低的 0.5 倍速到最高的 2.0 倍速，可满足不同用户在语速方面的个性化需求。</p><p>同时，OpenAI 还引入了 “用户指令（custom instruction prefix）” 功能。这一功能允许用户自行设置特定的指令前缀，之后 ChatGPT 在语音交互过程中会自动识别并遵循该指令，避免用户反复输入相同指令，使对话流程更加简洁高效。</p><p>除了对语音模式的改进，OpenAI 还对模型选择器进行了升级。全新的模型选择器为用户提供了更多样化的选择，其中包括不同模式的 GPT-5 模型，如高精度（high precision）、快速（fast）和自动（automatic）模式，以满足用户在不同场景下对模型响应的需求。此外，付费用户的 GPT-4 使用权限也已恢复，他们能够依据自身需求灵活切换不同的模型版本。</p><figure class=\"image\"><img alt=\"\" height=\"2800\" src=\"https://cdn.pingwest.com/portal/2025/08/18/RfP2HRNSje4tKkCPpx43p6DXtkaCHTER.jpg?x-oss-process=style/article-body\" title=\"\" width=\"3200\"/></figure></article>",
             "link": "https://www.pingwest.com/w/306923",
             "pub_date": "2025-08-18 11:00:39",
-            "source": "pingwest_status",
-            "kind": 1,
-            "language": "zh-CN"
-        },
-        {
-            "title": "智元机器人全系产品正式开售 开启人机共生新时代",
-            "description": "<article class=\"wire-content article-style\"><p>品玩8月18日讯，据智元机器人官方消息，智元机器人全系产品在智元商城（agibotmall.com）及京东商城同步开售，涵盖远征 A2、灵犀 X2、精灵 G1、OmniHand 灵巧手、绝尘 C5、四足机器人 D1 六大产品线，标志着其向全面商业化迈出关键一步。</p><p>远征 A2 作为智慧服务载体，分旗舰版与青春版，可实现展厅讲解、文娱商演等功能；灵犀 X2 系列侧重情感交互，含青春版、探索版、旗舰版，覆盖演艺、科研等场景；精灵 G1 为科研教育通用机器人，提供丰富开发工具。</p><p>OmniHand 2025 灵巧手分灵动款与专业款，适配交互服务与精细作业；D1 四足机器人具备强运控能力，适用于巡逻、巡检等场景；绝尘 C5 为全域清洁机器人，清洁效率达 1980m²/h。所有产品均支持场景定制化开发，用户可通过官方渠道获取详情。</p><figure class=\"image\"><img alt=\"\" height=\"471\" src=\"https://cdn.pingwest.com/portal/2025/08/18/3A4d63k4NTsH2a7t757CQ4SmDEMRhjAf.png?x-oss-process=style/article-body\" title=\"\" width=\"780\"/></figure></article>",
-            "link": "https://www.pingwest.com/w/306922",
-            "pub_date": "2025-08-18 10:40:37",
             "source": "pingwest_status",
             "kind": 1,
             "language": "zh-CN"
