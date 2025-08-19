@@ -3,6 +3,41 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429425274408579,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429425274408579,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755587507471,
+                    "widgetTitle": "\u767e\u5ea6\u641c\u7d22\u63a5\u5165\u8377\u5170\u56fd\u7acb\u535a\u7269\u9986\u3001\u643a\u7a0b\u3001\u540c\u7a0b\u7b49MCP",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u767e\u5ea6\u641c\u7d22\u5f00\u653e\u5e73\u53f0\u6b63\u5f0f\u63a5\u5165\u8377\u5170\u56fd\u7acb\u535a\u7269\u9986\u3001\u643a\u7a0b\u95e8\u7968\u3001\u540c\u7a0b\u673a\u7968\u548c\u706b\u8f66\u7968MCP\u3002\u636e\u4e86\u89e3\uff0c\u767e\u5ea6\u641c\u7d22\u5f00\u653e\u5e73\u53f0\u2014MCP \u5e7f\u573a\uff0c\u5df2\u6536\u5f55\u8d852.2\u4e07MCP server\uff0c\u6db5\u76d6\u6548\u7387\u5de5\u5177\u3001\u5929\u6c14\u5730\u7406\u4f4d\u7f6e\u3001\u5185\u5bb9\u751f\u6210\u7b49\u529f\u80fd\u5206\u7c7b\uff0c\u662f\u5168\u56fd\u6700\u5927\u3001\u6536\u5f55\u6700\u5168\u7684MCP\u641c\u7d22\u5f00\u653e\u5e73\u53f0\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429425274408579",
+                "siteId": 1
+            },
+            {
+                "itemId": 3429424521825673,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429424521825673,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755587461537,
+                    "widgetTitle": "\u9547\u6c5f\u4f4e\u7a7a\u4ea7\u6295\u516c\u53f8\u6ce8\u518c\u8d44\u672c\u589e\u81f3\u7ea627.2\u4ebf",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u7231\u4f01\u67e5App\u663e\u793a\uff0c\u8fd1\u65e5\uff0c\u9547\u6c5f\u4f4e\u7a7a\u4ea7\u4e1a\u6295\u8d44\u6709\u9650\u516c\u53f8\u53d1\u751f\u5de5\u5546\u53d8\u66f4\uff0c\u65b0\u589e\u5929\u6d25\u878d\u82cf\u601d\u4f01\u4e1a\u7ba1\u7406\u4e2d\u5fc3\uff08\u6709\u9650\u5408\u4f19\uff09\u4e3a\u80a1\u4e1c\uff0c\u540c\u65f6\uff0c\u6ce8\u518c\u8d44\u672c\u753120\u4ebf\u4eba\u6c11\u5e01\u589e\u81f3\u7ea627.2\u4ebf\u4eba\u6c11\u5e01\u3002\u8be5\u516c\u53f8\u6210\u7acb\u4e8e2015\u5e74\uff0c\u6cd5\u5b9a\u4ee3\u8868\u4eba\u4e3a\u97e6\u5efa\u680b\uff0c\u7ecf\u8425\u8303\u56f4\u5305\u62ec\u6c11\u7528\u822a\u7a7a\u6750\u6599\u9500\u552e\u3001\u822a\u7a7a\u5546\u52a1\u670d\u52a1\u3001\u822a\u7a7a\u8fd0\u8425\u652f\u6301\u670d\u52a1\u7b49\u3002",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Faiqicha.baidu.com%2Fcompany_detail_45801840855163",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429424521825673",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429415244484228,
                 "itemType": 20,
                 "templateMaterial": {
@@ -327,45 +362,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429305543347845",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429298531257992,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429298531257992,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755579771683,
-                    "widgetTitle": "\u673a\u6784\uff1a\u9884\u4f302025\u5e74\u5168\u7403\u6298\u53e0\u624b\u673a\u94f0\u94fe\u5e02\u573a\u4ea7\u503c\u5c06\u8fbe12\u4ebf\u7f8e\u5143",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u636eTrendForce\u96c6\u90a6\u54a8\u8be2\uff0c\u5728\u5e02\u573a\u9884\u671fApple\uff08\u82f9\u679c\uff09\u4e8e2026\u5e74\u4e0b\u534a\u5e74\u63a8\u51fa\u6298\u53e0\u4ea7\u54c1\u7684\u5e26\u52a8\u4e0b\uff0c\u5c06\u52a9\u529b\u6298\u53e0\u624b\u673a\u6e17\u900f\u7387\u4ece2025\u5e74\u76841.6%\u63d0\u5347\u81f32027\u5e74\u76843%\u4ee5\u4e0a\u3002Samsung\uff08\u4e09\u661f\uff09\u4e8e2023\u5e74\u8d77\u5728Galaxy Z Fold 5\u4e0eFlip\u7cfb\u5217\u4e2d\u6539\u91c7\u6c34\u6ef4\u578b\u94f0\u94fe\uff0c\u4ee5\u6539\u5584\u6298\u53e0\u5e73\u6574\u5ea6\u4e0e\u8010\u4e45\u6027\uff0c\u5e76\u964d\u4f4e\u6298\u75d5\u611f\u3002\u6b64\u8bbe\u8ba1\u8fc5\u901f\u6210\u4e3a\u4e1a\u754c\u4e3b\u6d41\uff0c\u4e0d\u4ec5\u63d0\u5347\u94f0\u94fe\u5728\u6574\u673a\u4ef7\u503c\u4e2d\u7684\u5360\u6bd4\uff0c\u4e5f\u5e26\u52a8\u5e02\u573a\u89c4\u6a21\u7a33\u6b65\u6269\u5927\uff0c\u9884\u4f302025\u5e74\u5168\u7403\u6298\u53e0\u624b\u673a\u94f0\u94fe\u5e02\u573a\u4ea7\u503c\u5c06\u8fbe12\u4ebf\u7f8e\u5143\uff0c\u76ee\u524d\u94f0\u94fe\u5728\u5355\u673aBOM(\u7269\u6599\u6e05\u5355)\u4e2d\u6210\u672c\u5360\u6bd4\u7ea6\u4e3a5%-8%\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FR7OyOnrugt8Dmx6h49Kl8Q",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429298531257992",
-                "siteId": 1
-            },
-            {
-                "itemId": 3429285614390657,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429285614390657,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755578983300,
-                    "widgetTitle": "\u57ce\u53d1\u73af\u5883\uff1a\u4ea4\u6613\u5546\u534f\u4f1a\u51b3\u5b9a\u63a5\u53d7\u516c\u53f8\u8d85\u77ed\u671f\u878d\u8d44\u5238\u6ce8\u518c",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u57ce\u53d1\u73af\u5883\u516c\u544a\uff0c\u8fd1\u65e5\uff0c\u4ea4\u6613\u5546\u534f\u4f1a\u51b3\u5b9a\u63a5\u53d7\u516c\u53f8\u8d85\u77ed\u671f\u878d\u8d44\u5238\u6ce8\u518c\u3002\u516c\u53f8\u8d85\u77ed\u671f\u878d\u8d44\u5238\u6ce8\u518c\u91d1\u989d\u4e3a20\u4ebf\u5143\uff0c\u6ce8\u518c\u989d\u5ea6\u81ea\u6ce8\u518c\u901a\u77e5\u4e66\u843d\u6b3e\u4e4b\u65e5\u8d772\u5e74\u5185\u6709\u6548\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=http%3A%2F%2Fstatic.cninfo.com.cn%2Ffinalpage%2F2025-08-19%2F1224513068.pdf",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429285614390657",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NDE1MjQ0NDg0MjI4LCJsYXN0SWQiOjM0MjkyODU2MTQzOTA2NTcsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4Njg5NTI5MywibGFzdENyZWF0ZVRpbWUiOjE3NTU1Nzg5ODMzMDAsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5NDI1Mjc0NDA4NTc5LCJsYXN0SWQiOjM0MjkzMDU1NDMzNDc4NDUsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4NzUwNzQ3MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1ODAxOTk2NjcsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
