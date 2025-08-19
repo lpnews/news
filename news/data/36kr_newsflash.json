@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429613431377540,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429613431377540,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755598991661,
+                    "widgetTitle": "\u673a\u6784\u4eca\u65e5\u629b\u552e\u5317\u7eac\u79d1\u6280\u7b4921\u80a1\uff0c\u4e70\u5165\u817e\u9f99\u80a1\u4efd3.44\u4ebf\u5143",
+                    "widgetContent": "\u76d8\u540e\u6570\u636e\u663e\u793a\uff0c8\u670819\u65e5\u9f99\u864e\u699c\u4e2d\uff0c\u517143\u53ea\u4e2a\u80a1\u51fa\u73b0\u4e86\u673a\u6784\u7684\u8eab\u5f71\uff0c22\u53ea\u80a1\u7968\u5448\u73b0\u673a\u6784\u51c0\u4e70\u5165\uff0c21\u53ea\u80a1\u7968\u5448\u73b0\u673a\u6784\u51c0\u5356\u51fa\u3002\u5f53\u5929\u673a\u6784\u51c0\u4e70\u5165\u524d\u4e09\u7684\u80a1\u7968\u5206\u522b\u662f\u817e\u9f99\u80a1\u4efd\u3001\u5927\u667a\u6167\u3001\u5357\u98ce\u80a1\u4efd\uff0c\u51c0\u4e70\u5165\u91d1\u989d\u5206\u522b\u662f3.44\u4ebf\u5143\u30013.42\u4ebf\u5143\u30011.84\u4ebf\u5143\u3002\u5f53\u5929\u673a\u6784\u51c0\u5356\u51fa\u524d\u4e09\u7684\u80a1\u7968\u5206\u522b\u662f\u5317\u7eac\u79d1\u6280\u3001\u822a\u5929\u79d1\u6280\u3001\u4e2d\u6052\u7535\u6c14\uff0c\u51c0\u6d41\u51fa\u91d1\u989d\u5206\u522b\u662f1\u4ebf\u5143\u30019848\u4e07\u5143\u30019671\u4e07\u5143\u3002\uff08\u7b2c\u4e00\u8d22\u7ecf\uff09",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.yicai.com%2Fbrief%2F102781628.html",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429613431377540",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429607606832515,
                 "itemType": 20,
                 "templateMaterial": {
@@ -381,27 +399,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429505616825987",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429493920075139,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429493920075139,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755591697270,
-                    "widgetTitle": "\u9a6c\u65af\u514b\u7684\u5b5f\u83f2\u65af\u8d85\u7b97\u96c6\u7fa4\u7531200\u591a\u4e2aMegapack\u50a8\u80fd\u7cfb\u7edf\u4f9b\u7535\uff0c\u9884\u8ba1\u603b\u6295\u8d44\u5c06\u8fbe400\u4ebf\u7f8e\u5143",
-                    "widgetContent": "\u636e\u62a5\u9053\uff0c\u8d85\u8fc7208\u4e2a\u7279\u65af\u62c9Megapack\u50a8\u80fd\u7cfb\u7edf\u6b63\u5728\u4e3a\u9a6c\u65af\u514b\u7684\u4eba\u5de5\u667a\u80fd\u521d\u521b\u516c\u53f8xAI\u5728\u5b5f\u83f2\u65af\u7684\u201c\u5de8\u50cf1\u201d\u8d85\u7b97\u96c6\u7fa4\u63d0\u4f9b\u7535\u529b\uff0c\u8be5\u8d85\u7b97\u96c6\u7fa4\u652f\u6301\u8be5\u516c\u53f8\u7684\u4eba\u5de5\u667a\u80fd\u6a21\u578bGrok\uff0c\u9884\u8ba1\u603b\u6295\u8d44\u5c06\u8fbe400\u4ebf\u7f8e\u5143\u3002\u636e\u5b5f\u83f2\u65af\u5f53\u5730\u7535\u89c6\u53f0Action News 5\u5468\u4e8c\u62a5\u9053\uff0cxAI\u5728\u5b5f\u83f2\u65af\u7684\u8d85\u7b97\u96c6\u7fa4\u7684\u603b\u6295\u8d44\u7ea6\u4e3a300\u4ebf\u81f3400\u4ebf\u7f8e\u5143\u3002\u8be5\u62a5\u9053\u8fd8\u79f0\uff0c\u8be5\u516c\u53f8\u8ba1\u5212\u57289\u6708\u4efd\u7834\u571f\u52a8\u5de5\u4e00\u4e2a500\u82f1\u4ea9\u7684\u592a\u9633\u80fd\u53d1\u7535\u573a\u3002\uff08\u65b0\u6d6a\u8d22\u7ecf\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Ffinance.sina.com.cn%2Fstock%2Fusstock%2Fc%2F2025-08-19%2Fdoc-infmpctc2621503.shtml",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429493920075139",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NjA3NjA2ODMyNTE1LCJsYXN0SWQiOjM0Mjk0OTM5MjAwNzUxMzksImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU5ODYzNjE1OSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTE2OTcyNzAsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5NjEzNDMxMzc3NTQwLCJsYXN0SWQiOjM0Mjk1MDU2MTY4MjU5ODcsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU5ODk5MTY2MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTI0MTExODMsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
