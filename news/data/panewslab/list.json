@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "2271e17e-0e59-484a-99c6-523158c90e06",
+            "title": "瑞典加密交易公司Safello将推出实物支持的TAO ETP",
+            "description": "PANews 8月19日消息，据Marketscreener报道，瑞典加密交易公司Safello宣布将推出欧洲市场首只实物支持的TAO交易所交易产品（ETP），该ETP拟在瑞士证券交易所SIX Swiss Exchange、巴黎和阿姆斯特丹泛欧交易所以及德意志交易所Xetra上市，为机构和散户投资者提供对Bittensor原生代币TAO的投资机会。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/2271e17e-0e59-484a-99c6-523158c90e06.html",
+            "pub_date": "2025-08-19 16:00:23",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "55f73921-f0d3-4f53-a9b7-7e5ad2196f29",
             "title": "XT Exchange回应：正在进行系统升级，用户资金安全",
             "description": "PANews 8月19日消息，加密货币交易所XT Exchange宣布正在进行系统升级，旨在提升服务与交易体验。官方表示团队正加速恢复全部服务，用户资金安全无虞。遇到问题可通过support@xt.com或指定表单反馈。\n此前部分用户反映因系统问题导致BTC贷款订单被强制清算，要求平台赔偿或恢复订单。经查看官网页面，代币价格显示明显异常。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Lookonchain报道，受市场下跌影响，Hyperliquid交易员General Gordon James遭部分头寸清算，累计亏损约430万美元。目前其持有3,770枚ETH（约1,580万美元）和4,592枚SOL（约81.6万美元）。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/2a1c6d28-8b4b-44ae-b074-1bf8623899a6.html",
             "pub_date": "2025-08-19 12:21:55",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "ibaee7h4",
-            "title": "ETH跌破4200美元，日内下跌 3.47%",
-            "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4200美元，现报4195.08美元/枚，日内下跌 3.47%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/ibaee7h4.html",
-            "pub_date": "2025-08-19 12:09:10",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
