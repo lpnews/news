@@ -33,6 +33,39 @@
             ]
         },
         {
+            "title": "Dubai Humanitarian: Powerful New Documentary Reveals World's Largest Humanitarian Logistics Hub",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47202682/dubai-humanitarian-powerful-new-documentary-reveals-worlds-largest-humanitarian-logistics-hub",
+            "time_published": "20250819T090000",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "- 'Coming Together: The Dubai Humanitarian Story' provides behind-the-scenes look inside the heart of global disaster response facility - Launches on World Humanitarian Day, 19 August 2025 - First six months of 2025 saw $48.8m humanitarian aid distributed from Dubai Humanitarian, reflected in ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.162909,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.038592",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "South Korea orders exchanges to halt crypto lending services",
             "url": "https://cointelegraph.com/news/south-korea-crypto-lending-ban-guidelines",
             "time_published": "20250819T085214",
@@ -452,6 +485,36 @@
             "ticker_sentiment": []
         },
         {
+            "title": "Is XRP Overvalued?",
+            "url": "https://www.fool.com/investing/2025/08/19/is-xrp-overvalued/",
+            "time_published": "20250819T083000",
+            "authors": [
+                "Alex Carchidi"
+            ],
+            "summary": "It's always worth considering the basis for what makes an investment valuable.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F828942%2Ftrader-investor-chart-stock-finance-wall-street-broker-phone.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.235586,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Home Depot Gears Up For Q2 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts - Home Depot  ( NYSE:HD ) ",
             "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47202463/home-depot-gears-up-for-q2-print-here-are-the-recent-forecast-changes-from-wal",
             "time_published": "20250819T082853",
@@ -485,6 +548,43 @@
                     "relevance_score": "0.392537",
                     "ticker_sentiment_score": "0.283781",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "1 Magnificent Growth Stock Down 20% to Buy and Hold Forever",
+            "url": "https://www.fool.com/investing/2025/08/19/1-magnificent-growth-stock-down-20-to-buy-and-hold/",
+            "time_published": "20250819T082500",
+            "authors": [
+                "Josh Kohn-Lindquist"
+            ],
+            "summary": "After nearly quadrupling in value over the last two years, Sprouts Farmers Market offers investors market-beating potential, despite its recent dip.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829260%2Fgettyimages-1345199734.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.818451"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.30771,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SFM",
+                    "relevance_score": "0.346365",
+                    "ticker_sentiment_score": "0.428756",
+                    "ticker_sentiment_label": "Bullish"
                 }
             ]
         },
@@ -577,6 +677,140 @@
             "ticker_sentiment": []
         },
         {
+            "title": "Here's Why Berkshire Hathaway Stock Is a Buy Before November",
+            "url": "https://www.fool.com/investing/2025/08/19/why-berkshire-hathaway-stock-buy-before-november/",
+            "time_published": "20250819T082000",
+            "authors": [
+                "Leo Sun"
+            ],
+            "summary": "Warren Buffett is retiring, but his company should keep growing.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829611%2Fwarren-buffett.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.5855"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.838487"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.215604,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AXP",
+                    "relevance_score": "0.063763",
+                    "ticker_sentiment_score": "0.151719",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.063763",
+                    "ticker_sentiment_score": "0.151719",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "KO",
+                    "relevance_score": "0.063763",
+                    "ticker_sentiment_score": "0.151719",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BRK-A",
+                    "relevance_score": "0.251032",
+                    "ticker_sentiment_score": "0.338078",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Should Social Security Cuts Change Your Filing Strategy?",
+            "url": "https://www.fool.com/retirement/2025/08/19/should-social-security-cuts-change-your-filing-str/",
+            "time_published": "20250819T081800",
+            "authors": [
+                "Maurie Backman"
+            ],
+            "summary": "Benefit cuts may be on the horizon, and it's important to understand what that means for you.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F828807%2Fsenior-woman-documents-gettyimages-1446916058.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.208088,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Serve Robotics Stock Is Down 55% Since Nvidia Made This Surprising Move. Should You Buy the Dip, or Run for the Hills?",
+            "url": "https://www.fool.com/investing/2025/08/19/serve-robotics-stock-down-55-nvidia-move-buy-dip/",
+            "time_published": "20250819T081700",
+            "authors": [
+                "Anthony Di Pizio"
+            ],
+            "summary": "Serve Robotics could deliver explosive revenue growth next year, but that doesn't mean its stock is a buy right now.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829676%2Fa-pair-of-autonomous-food-delivery-robots-waiting-on-the-sidewalk.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999822"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999701"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.106822,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SERV",
+                    "relevance_score": "0.13873",
+                    "ticker_sentiment_score": "0.117583",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.316555",
+                    "ticker_sentiment_score": "0.189872",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "0.184246",
+                    "ticker_sentiment_score": "0.12797",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Tesla Insiders Have Unloaded More Than 50% Equity In Elon Musk's EV Giant Over The Last Year: Report - BYD  ( OTC:BYDDF ) , BYD  ( OTC:BYDDY ) ",
             "url": "https://www.benzinga.com/markets/tech/25/08/47202427/tesla-insiders-have-unloaded-more-than-50-equity-in-elon-musks-ev-giant-over-the-last-year-report",
             "time_published": "20250819T081617",
@@ -614,6 +848,99 @@
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
+        },
+        {
+            "title": "5 Monster Stocks to Hold for the Next 5 Years",
+            "url": "https://www.fool.com/investing/2025/08/19/5-monster-stocks-to-hold-for-the-next-5-years/",
+            "time_published": "20250819T081500",
+            "authors": [
+                "Geoffrey Seiler"
+            ],
+            "summary": "Growth stocks look poised to continue to lead the market higher.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829560%2Fgettyimages-2042772547.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.918141"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.35661,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TGT",
+                    "relevance_score": "0.039811",
+                    "ticker_sentiment_score": "0.098989",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.119038",
+                    "ticker_sentiment_score": "0.18073",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BROS",
+                    "relevance_score": "0.158259",
+                    "ticker_sentiment_score": "0.189337",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DG",
+                    "relevance_score": "0.039811",
+                    "ticker_sentiment_score": "0.098989",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.235442",
+                    "ticker_sentiment_score": "0.365451",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.079524",
+                    "ticker_sentiment_score": "0.157938",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why I Continue Piling Into These 2 High-Yielding ETFs for Passive Income",
+            "url": "https://www.fool.com/investing/2025/08/19/why-i-continue-piling-into-these-2-high-yielding-e/",
+            "time_published": "20250819T081100",
+            "authors": [
+                "Matt DiLallo"
+            ],
+            "summary": "These ETFs make it easy for me to boost my passive income.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829800%2Fa-small-chalk-board-with-passive-income-written-out-in-near-stacks-of-100-bills.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.512601,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
         },
         {
             "title": "Arm Taps Amazon AI Veteran To Drive In-House Chip Push, Challenge Nvidia And AMD: Report - Advanced Micro Devices  ( NASDAQ:AMD ) , Amazon.com  ( NASDAQ:AMZN ) ",
@@ -825,6 +1152,140 @@
             ]
         },
         {
+            "title": "There Is a 83% Chance the Federal Reserve Cuts Interest Rates in September. Doing So Would be Nearly Unprecedented.",
+            "url": "https://www.fool.com/investing/2025/08/19/chance-federal-reserve-cut-interest-rate-september/",
+            "time_published": "20250819T080500",
+            "authors": [
+                "Bram Berkowitz"
+            ],
+            "summary": "Traders are pricing in a high likelihood that the Federal Reserve will lower interest rates next month.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829287%2Fpeople-computer-1.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.999998"
+                }
+            ],
+            "overall_sentiment_score": -0.132904,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "2 Top Dividend Stocks to Buy in August",
+            "url": "https://www.fool.com/investing/2025/08/19/2-top-dividend-stocks-to-buy-in-august/",
+            "time_published": "20250819T080500",
+            "authors": [
+                "John Ballard"
+            ],
+            "summary": "These classic consumer brands could deposit cash in your account for the rest of your life.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829205%2Fstock-market-graph-smartphone-hundred-dollar-bills-money.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.990999"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999981"
+                }
+            ],
+            "overall_sentiment_score": 0.351603,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KO",
+                    "relevance_score": "0.295273",
+                    "ticker_sentiment_score": "0.383776",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "HSY",
+                    "relevance_score": "0.295273",
+                    "ticker_sentiment_score": "0.23881",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FOREX:GBP",
+                    "relevance_score": "0.050359",
+                    "ticker_sentiment_score": "0.20834",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Billionaires Buy a Brilliant Vanguard Index Fund That Could Turn $500 Per Month Into $442,400 With Help From the \"Magnificent Seven\" Stocks",
+            "url": "https://www.fool.com/investing/2025/08/19/billionaires-buy-vanguard-index-fund-500-to-442400/",
+            "time_published": "20250819T080400",
+            "authors": [
+                "Trevor Jennewine"
+            ],
+            "summary": "This Vanguard index fund is heavily invested in the \"Magnificent Seven\" stocks, a group that includes Nvidia, Microsoft, Apple, Amazon, Meta Platforms, Alphabet, and Tesla.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829797%2Fbull-market-2.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.96136"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.9545"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.423341,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.205981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.205981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.205981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.076602",
+                    "ticker_sentiment_score": "0.205981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "HTX Kicks Off \"Weekly Check-in & Win\" Event with Exciting Prizes, Including the New Apple Watch Series 10",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47202381/htx-kicks-off-weekly-check-in-win-event-with-exciting-prizes-including-the-new-apple-watch-series-",
             "time_published": "20250819T080354",
@@ -949,6 +1410,122 @@
             "overall_sentiment_score": 0.160819,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
+        },
+        {
+            "title": "This Formerly High-Flying Cryptocurrency Has the Potential to Become the New Bitcoin, According to Tom Lee of Fundstrat",
+            "url": "https://www.fool.com/investing/2025/08/19/this-formerly-high-flying-cryptocurrency-has-the-p/",
+            "time_published": "20250819T080000",
+            "authors": [
+                "Adam Spatacco"
+            ],
+            "summary": "Tom Lee of Fundstrat sees Ethereum as a cryptocurrency with Bitcoin-style potential.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F825286%2Fethereum-virtual-money-getty-71317.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.990678"
+                }
+            ],
+            "overall_sentiment_score": 0.314673,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.057215",
+                    "ticker_sentiment_score": "0.182993",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CSCO",
+                    "relevance_score": "0.057215",
+                    "ticker_sentiment_score": "0.182993",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FOREX:USD",
+                    "relevance_score": "0.057215",
+                    "ticker_sentiment_score": "0.147976",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.434142",
+                    "ticker_sentiment_score": "0.334526",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.749166",
+                    "ticker_sentiment_score": "0.503089",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "This Pure-Play Artificial Intelligence  ( AI )  Stock Is Up 140% This Year but Trades at an Unsustainable Level, According to Famed Short-Seller Andrew Left",
+            "url": "https://www.fool.com/investing/2025/08/19/pure-play-artificial-intelligence-ai-stock-short/",
+            "time_published": "20250819T080000",
+            "authors": [
+                "Bram Berkowitz"
+            ],
+            "summary": "Many large artificial intelligence stocks trade at meteoric valuations.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829461%2Fai-pic-1.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.938793"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.242907,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.055751",
+                    "ticker_sentiment_score": "0.147072",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.11123",
+                    "ticker_sentiment_score": "0.078032",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
         },
         {
             "title": "Waste Management Market Set to Reach $1598.1 billion by 2029 Globally, at a CAGR of 5.6%, says MarketsandMarkets\u2122",
@@ -1590,636 +2167,6 @@
                     "relevance_score": "0.596349",
                     "ticker_sentiment_score": "0.257885",
                     "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Dr. Austin Morales Joins NewHydrogen Team to Help Drive ThermoLoop\u2122 Development",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135433/0/en/Dr-Austin-Morales-Joins-NewHydrogen-Team-to-Help-Drive-ThermoLoop-Development.html",
-            "time_published": "20250819T073000",
-            "authors": [
-                "NewHydrogen",
-                "Inc."
-            ],
-            "summary": "Dr. Morales brings expertise in dynamic reactor operation and advanced catalytic processes ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/a8022b5b-f0f7-416d-baf4-953e4db35884",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": 0.27135,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.043579",
-                    "ticker_sentiment_score": "0.078895",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Famous Short-Seller Jim Chanos Just Laid Out His Bearish Take On CoreWeave: Should Shareholders Worry?",
-            "url": "https://www.fool.com/investing/2025/08/19/famous-short-seller-jim-chanos-just-laid-out-his-b/",
-            "time_published": "20250819T073000",
-            "authors": [
-                "Billy Duberstein"
-            ],
-            "summary": "The short-seller who called the Enron fraud has a pessimistic take on 2025's hottest IPO.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829718%2Fgettyimages-1480633240-2.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.204518,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRWV",
-                    "relevance_score": "0.719159",
-                    "ticker_sentiment_score": "0.357093",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.193619",
-                    "ticker_sentiment_score": "0.189846",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Dr. Austin Morales Joins NewHydrogen Team to Help Drive ThermoLoop\u2122 Development",
-            "url": "https://markets.businessinsider.com/news/stocks/dr-austin-morales-joins-newhydrogen-team-to-help-drive-thermoloop-development-1035052382",
-            "time_published": "20250819T073000",
-            "authors": [
-                "markets.businessinsider.com"
-            ],
-            "summary": "Santa Clarita, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- NewHydrogen, Inc. ( OTCQB:NEWH ) , the developer of ThermoLoop\u2122, a breakthrough technology that uses water and heat rather than electricity to produce the world's cheapest clean hydrogen, today announced that Dr. Austin Morales has ...",
-            "banner_image": "https://ml.globenewswire.com/media/a8022b5b-f0f7-416d-baf4-953e4db35884/small/newhydrogen-logo-png.png",
-            "source": "Business Insider",
-            "category_within_source": "RSS",
-            "source_domain": "markets.businessinsider.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": 0.27135,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.043579",
-                    "ticker_sentiment_score": "0.078895",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Warren Buffett's Berkshire Hathaway Just Exited Its Stake in T-Mobile and Loaded Up on an Artificial Intelligence  ( AI )  Infrastructure Stock That's Risen 7,850% Since Its IPO",
-            "url": "https://www.fool.com/investing/2025/08/19/warren-buffetts-berkshire-hathaway-just-exited-its/",
-            "time_published": "20250819T072700",
-            "authors": [
-                "Bram Berkowitz"
-            ],
-            "summary": "Berkshire Hathaway recently disclosed its equity holdings at the end of the second quarter.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829576%2Fbuffett17-tmf.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980922"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.904684"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.18379,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BRK-A",
-                    "relevance_score": "0.116067",
-                    "ticker_sentiment_score": "0.085897",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NUE",
-                    "relevance_score": "0.488777",
-                    "ticker_sentiment_score": "0.176333",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "EQS-News: New Substantial Shareholder",
-            "url": "https://markets.businessinsider.com/news/stocks/eqs-news-new-substantial-shareholder-1035052338",
-            "time_published": "20250819T072004",
-            "authors": [
-                "markets.businessinsider.com"
-            ],
-            "summary": "EQS-News: Guardian Metal Resources plc / Key word ( s ) : Miscellaneous",
-            "banner_image": "https://eqs-cockpit.com/cgi-bin/fncls.ssp?fn=show_t_gif&amp;application_id=2185546&amp;application_name=news&amp;site_id=finanzen_net~~~8d7ed4e1-85a7-4f44-b2b8-12469c02be5a",
-            "source": "Business Insider",
-            "category_within_source": "RSS",
-            "source_domain": "markets.businessinsider.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.196093,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRML",
-                    "relevance_score": "0.099066",
-                    "ticker_sentiment_score": "0.104034",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "3 Absurdly Cheap Dividend Growth Stocks That Yield More Than 4%",
-            "url": "https://www.fool.com/investing/2025/08/19/3-absurdly-cheap-dividend-growth-stocks-that-yield/",
-            "time_published": "20250819T071800",
-            "authors": [
-                "Matt DiLallo"
-            ],
-            "summary": "This trio offers growth and income at a value price.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829124%2Fstacks-of-coins-next-to-a-calculator-and-a-chart-showing-an-up-arrow.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.99793"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.257146,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BIPC",
-                    "relevance_score": "0.214462",
-                    "ticker_sentiment_score": "0.217721",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ET",
-                    "relevance_score": "0.266246",
-                    "ticker_sentiment_score": "0.243523",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "S&P Reaffirms US Credit Rating Amid 'Meaningful Tariff Revenue,' But Says Fed Independence Key To Long-Term Outlook",
-            "url": "https://www.benzinga.com/markets/macro-economic-events/25/08/47202036/sp-reaffirms-us-credit-rating-amid-meaningful-tariff-revenue-but-says-fed-independe",
-            "time_published": "20250819T071656",
-            "authors": [
-                "Namrata Sen"
-            ],
-            "summary": "S&P Global has reaffirmed the 'AA+' credit rating for the U.S. The decision is largely based on the anticipated tariff revenue that is expected to counterbalance the fiscal impact of President Donald Trump's latest tax-cut and spending bill. ArrivedBuy shares of homes and vacation rentals for as ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Safe-haven-Currency-For-Investment--Fina.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.116192,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MCO",
-                    "relevance_score": "0.074001",
-                    "ticker_sentiment_score": "0.054551",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SPGI",
-                    "relevance_score": "0.074001",
-                    "ticker_sentiment_score": "0.067513",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Should You Forget Sirius XM? This Stock Has Made Far More Millionaires.",
-            "url": "https://www.fool.com/investing/2025/08/19/forget-siriusxm-stock-made-more-millionaires/",
-            "time_published": "20250819T070900",
-            "authors": [
-                "Neil Patel"
-            ],
-            "summary": "The satellite radio operator hasn't worked out well in recent years for its shareholders.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829566%2Finvestor-looking-at-phone-and-laptop-charts.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.891286"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.248901,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.062271",
-                    "ticker_sentiment_score": "-0.024138",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.062271",
-                    "ticker_sentiment_score": "-0.024138",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SIRI",
-                    "relevance_score": "0.565345",
-                    "ticker_sentiment_score": "0.377531",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "SPOT",
-                    "relevance_score": "0.062271",
-                    "ticker_sentiment_score": "-0.024138",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AMZN",
-                    "relevance_score": "0.518022",
-                    "ticker_sentiment_score": "0.441253",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "BRK-A",
-                    "relevance_score": "0.062271",
-                    "ticker_sentiment_score": "0.282474",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "CMS  ( 867.HK, 8A8.SG )  Reports Growth in Revenue and Profit for H1 2025, Strategic Transformation Unlocks New Drivers",
-            "url": "https://markets.businessinsider.com/news/stocks/cms-867-hk-8a8-sg-reports-growth-in-revenue-and-profit-for-h1-2025-strategic-transformation-unlocks-new-drivers-1035052381",
-            "time_published": "20250819T070818",
-            "authors": [
-                "markets.businessinsider.com"
-            ],
-            "summary": "CMS (867.HK, 8A8.SG) Reports Growth in Revenue and Profit for H1 2025, Strategic Transformation Unlocks New Drivers ...",
-            "banner_image": "https://markets.businessinsider.com/Images/FacebookIcon.jpg",
-            "source": "Business Insider",
-            "category_within_source": "RSS",
-            "source_domain": "markets.businessinsider.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.955357"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.354886,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BICEF",
-                    "relevance_score": "0.02671",
-                    "ticker_sentiment_score": "0.35274",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "SPXCF",
-                    "relevance_score": "0.02671",
-                    "ticker_sentiment_score": "0.064002",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NHPEF",
-                    "relevance_score": "0.02671",
-                    "ticker_sentiment_score": "0.141818",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SZIHF",
-                    "relevance_score": "0.02671",
-                    "ticker_sentiment_score": "0.092643",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BNXYF",
-                    "relevance_score": "0.02671",
-                    "ticker_sentiment_score": "0.269341",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "CMS  ( 867.HK, 8A8.SG )  Reports Growth in Revenue and Profit for H1 2025, Strategic Transformation Unlocks New Drivers",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135432/0/en/CMS-867-HK-8A8-SG-Reports-Growth-in-Revenue-and-Profit-for-H1-2025-Strategic-Transformation-Unlocks-New-Drivers.html",
-            "time_published": "20250819T070800",
-            "authors": [
-                "China Medical System Holdings Ltd."
-            ],
-            "summary": "SHENZHEN, CHINA, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- On 18 August, China Medical System Holdings Limited ( \"CMS\" or the \"Company\" ) announced its interim results for the six months ended 30 June 2025 ( the \"Reporting Period\" ) , with both revenue and profit recording year-on-year growth, ...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.955357"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.315928,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BICEF",
-                    "relevance_score": "0.022772",
-                    "ticker_sentiment_score": "0.348606",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SPXCF",
-                    "relevance_score": "0.022772",
-                    "ticker_sentiment_score": "0.062519",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NHPEF",
-                    "relevance_score": "0.022772",
-                    "ticker_sentiment_score": "0.139079",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SZIHF",
-                    "relevance_score": "0.022772",
-                    "ticker_sentiment_score": "0.090689",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BNXYF",
-                    "relevance_score": "0.022772",
-                    "ticker_sentiment_score": "0.265395",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Billionaire David Tepper Nearly 6X'd Appaloosa's Stake in Nvidia and Completely Dumped This Trillion-Dollar Artificial Intelligence  ( AI )  Stock",
-            "url": "https://www.fool.com/investing/2025/08/19/billionaire-david-tepper-6x-stake-nvidia-ai-stock/",
-            "time_published": "20250819T070600",
-            "authors": [
-                "Sean Williams"
-            ],
-            "summary": "Appaloosa's billionaire boss reversed course in the second quarter by becoming a big-time buyer of Nvidia stock and a seller of the hottest AI-networking company.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829669%2Fmoney-manager-stock-chart-reflection-glasses-laptop-buy-sell-getty.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.977154"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.211423,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.363388",
-                    "ticker_sentiment_score": "0.212128",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AVGO",
-                    "relevance_score": "0.306198",
-                    "ticker_sentiment_score": "0.115552",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Prediction: This Unstoppable Stock Will Join Nvidia, Microsoft, Apple, Amazon, and Alphabet in the $2 Trillion Club by 2028",
-            "url": "https://www.fool.com/investing/2025/08/19/predition-unstoppable-stock-that-could-join-nvidia/",
-            "time_published": "20250819T070200",
-            "authors": [
-                "Danny Vena"
-            ],
-            "summary": "Semiconductors underpin the artificial intelligence (AI) revolution, and this company is already ringing the cash register.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829045%2Fa-closeup-of-a-person-reviewing-graphs-across-multiple-large-computer-monitors.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.986714"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.29917,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.11123",
-                    "ticker_sentiment_score": "0.161716",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.166169",
-                    "ticker_sentiment_score": "0.199181",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "FTRK",
-                    "relevance_score": "0.055751",
-                    "ticker_sentiment_score": "0.162999",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AMD",
-                    "relevance_score": "0.11123",
-                    "ticker_sentiment_score": "0.150926",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ARM",
-                    "relevance_score": "0.11123",
-                    "ticker_sentiment_score": "0.150926",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AMZN",
-                    "relevance_score": "0.055751",
-                    "ticker_sentiment_score": "0.151997",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "TSM",
-                    "relevance_score": "0.166169",
-                    "ticker_sentiment_score": "0.187038",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Hong Kong's London Metal Exchange warehouses key for China: Paul Chan",
-            "url": "https://www.scmp.com/business/commodities/article/3322342/hong-kong-benefit-joining-london-metal-exchanges-warehouse-network-paul-chan",
-            "time_published": "20250819T070015",
-            "authors": [
-                "Cao Li"
-            ],
-            "summary": "Hong Kong has taken a significant step in developing a commodities ecosystem by joining the London Metal Exchange's (LSE) global network of storage and delivery, according to Financial Secretary Paul Chan Mo-po. At Tuesday's launch of two of the eight warehouse facilities in the city certified by ...",
-            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/d8/images/canvas/2025/08/19/d9d244ee-194c-492d-af59-4b62a0893e8f_fc9d9760.jpg",
-            "source": "South China Morning Post",
-            "category_within_source": "Business",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.191276,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "HKXCF",
-                    "relevance_score": "0.073773",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         }
