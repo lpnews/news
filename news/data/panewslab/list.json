@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "7d01fb3b-2977-4732-a782-41ebdfd7be28",
+            "title": "OpenAI在印度推出ChatGPT Go订阅服务",
+            "description": "PANews 8月19日消息，OpenAI副总裁Nick Turley宣布在印度上线ChatGPT Go新订阅层，用户可享受10倍消息额度、图片生成、文件上传及2倍记忆扩展，月费为399卢比，并支持UPI支付及卢比计价，后续将根据反馈拓展至其他国家。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/7d01fb3b-2977-4732-a782-41ebdfd7be28.html",
+            "pub_date": "2025-08-19 09:37:42",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "441c2767-7330-49e7-836a-7f1c5e581a78",
             "title": "标普维持美国AA+/A-1+主权评级；前景展望维持稳定",
             "description": "PANews 8月19日消息，标普维持美国AA+/A-1+主权评级；前景展望维持稳定。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，据The Block消息，比特币矿企TeraWulf计划通过发行2031年到期的可转债筹资4亿美元，用于支持数据中心扩展及相关交易。云计算提供商Fluidstack扩展其在Lake Mariner园区的租赁规模至160兆瓦，谷歌为其提供3.2亿美元融资支持，并将其在TeraWulf的持股比例提升至14%。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/dbc9903a-1f00-4550-9c8a-aea4b6aca927.html",
             "pub_date": "2025-08-19 00:02:33",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "4151cb71-cfe7-45de-b7d7-aa3b70481e18",
-            "title": "Circle收购Malachite推动Arc区块链测试网上线",
-            "description": "PANews 8月18日消息，据Informal Systems消息，其高性能BFT共识引擎Malachite已被Circle收购，用于支持新开源Layer-1区块链网络Arc的推出，Arc专注于稳定币金融，预计今年晚些时候上线测试网。Malachite采用Tendermint算法，模块化设计提升了性能、可靠性和安全性，并保持开源以促进行业创新。部分Informal团队成员将加入Circle推动Arc开发，Informal将继续支持其他Malachite应用及区块链技术发展。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/4151cb71-cfe7-45de-b7d7-aa3b70481e18.html",
-            "pub_date": "2025-08-18 23:57:48",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
