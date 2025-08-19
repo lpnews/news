@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "93ece3dd-c1ce-4ca5-afe0-8779854d35a2",
+            "title": "香港设立数字资产反洗钱专业委员会，慢雾、圆币等参与",
+            "description": "PANews 8月19日消息，据港媒信报报道，非营利组织香港数字资产反洗钱专业委员会（DAAMC）宣布在香港虚拟资产行业协会支持下设立，慢雾、圆币等参与，该组织致力于通过促进受规管金融机构的协作，制定和推广反洗钱及打击恐怖主义融资（AML/CFT）标准与实践。DAAMC将响应香港金融管理局（HKMA）发布的《反洗钱及反恐怖主义融资指引（适用于持牌稳定币发行人）》，并探索研究全球正在形成的与链上身份验证等相关的行业合规标准。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/93ece3dd-c1ce-4ca5-afe0-8779854d35a2.html",
+            "pub_date": "2025-08-19 13:13:28",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "f8e66733-f41c-4ba5-a3a7-dca2502e3771",
             "title": "摩根士丹利：AI或为美股增值16万亿美元，90%岗位受影响",
             "description": "PANews 8月19日消息，摩根士丹利最新报告称，AI技术有望为标普500指数带来13-16万亿美元市值增长，最高增幅达29%。自主决策型AI及人形机器人将推动生产力提升，并可能影响90%现有工作岗位，促使劳动力技能升级或转型。消费品、零售、房地产及运输等行业预计受益最大。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，稳定币协议Cap已正式上线以太坊主网，推出cUSD与stcUSD两款稳定币产品。用户可通过USDC铸造cUSD并获得原生积分“Caps”。协议由运营者与再质押者共同维护，所有闲置USDC将部署至Aave赚取基础收益，stcUSD已在Pendle上线，cUSD价格由Chainlink预言机提供。IMC Trading、Edge Capital、Susquehanna Crypto等机构成为首批协议利益相关方。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/692e7abb-3685-4691-bd9d-b51d5f34cc8f.html",
             "pub_date": "2025-08-19 10:58:59",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "de843af2-4cb4-4712-be85-41fd81490947",
-            "title": "数据：超 90% 处于以太坊 L1 的 OKB 完成换链",
-            "description": "PANews 8月19日消息，据官方消息及链上数据，有超过90%处于以太坊L1的OKB完成换链。本次OKB换链，是OKX履行其在8月13日公告中“原生Gas代币 - OKB经济模型升级”的一部分。\n后续OKB将以新的跨链模式于多链存在，并作为X Layer原生Gas代币。\n据悉，X Layer 二层网络是一个高度灵活的全球化链上生态系统，连接了欧易和以太坊社区，其愿景是让万物上链。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/de843af2-4cb4-4712-be85-41fd81490947.html",
-            "pub_date": "2025-08-19 10:53:49",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
