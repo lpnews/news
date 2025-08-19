@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "f32399fb-9751-4d29-8617-8e2e2a79ffeb",
+            "title": "美国财长贝森特将与11位美联储主席候选人会面",
+            "description": "PANews 8月19日消息，美国财长贝森特表示，将与11位美联储主席候选人会面，并计划在劳动节前后展开相关讨论。他评价美联储候选人为“一群了不起的人”。\n此前消息，特朗普考虑11位候选人接任美联储主席，包括David Zervos和Rick Rieder。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/f32399fb-9751-4d29-8617-8e2e2a79ffeb.html",
+            "pub_date": "2025-08-19 19:50:05",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "6801a6b0-4c38-45ce-8a91-324c7d67f7f1",
             "title": "专注于Solana的机器智能平台LYS Labs完成总额400万美元的融资",
             "description": "PANews 8月19日消息，专注于Solana区块链的机器智能平台LYS Labs宣布完成总额400万美元的融资，其中包括200万美元天使轮和200万美元种子轮资金，用于构建Solana区块链的机器智能层。该公司致力于将非结构化区块链数据转化为可操作的洞察，为AI驱动的代理提供原生链上操作能力。\n目前LYS Labs已推出低延迟开发者门户，并在测试网中为用户提供结构化数据服务，其AI助手Solexys已吸引超200名用户。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，高盛全球银行和市场首席战略官乔希·希夫林表示，在美联储几乎确定会在9月降息的背景下，五年期美债是他“最喜欢的交易”。\n他指出，当前收益率处于3%至4%区间的五年期国债不仅估值吸引力较高，还具备在风险市场走弱时提供保护的特性。截至8月19日，五年期美债收益率为3.85%，较年初大幅下降，反映市场对宽松政策的预期。希夫林预计，美联储将在下月会议上降息25个基点，并可能开启一个延续至2026年的宽松周期。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/0b3d3682-3a35-415e-bdcd-85fc29af59bc.html",
             "pub_date": "2025-08-19 17:28:20",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e786a75f-b3e8-4000-a71a-83e1006386ec",
-            "title": "Bitlayer携手Kamino和Orca将YBTC引入Solana生态",
-            "description": "PANews 8月19日消息，Bitcoin DeFi项目Bitlayer与Kamino Finance和Orca合作，将其比特币支持的代币YBTC集成至Solana生态系统。YBTC与BTC以1:1挂钩，旨在实现去中心化的比特币转账并为持币者提供收益机会。通过Kamino的自动化收益金库，Solana用户可获得优化的BTC收益，同时通过Orca的流动性市场享受无滑点交易体验。\n此外，用户可随时通过跨链操作赎回原生BTC。Bitlayer还与Sui、Base和Cardano等网络建立合作，并推出限时激励计划，奖励参与者使用其跨链功能。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e786a75f-b3e8-4000-a71a-83e1006386ec.html",
-            "pub_date": "2025-08-19 17:05:31",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
