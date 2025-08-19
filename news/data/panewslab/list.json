@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "40e137ab-724d-4167-a74e-b832e9fe4202",
+            "title": "区块链贷款平台Figure在美股IPO文件中披露上半年营收达1.91亿美元",
+            "description": "PANews 8月19日消息，据Reuters报道，区块链贷款平台Figure Technology Solutions在美股IPO文件中披露，2025年上半年营收达1.91亿美元，同比增长22.4%，净利润2900万美元。公司成立于2018年，已累计发放超160亿美元房屋净值贷款，计划在纳斯达克上市，代码“FIGR”，联合创始人Mike Cagney将继续掌控多数投票权。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/40e137ab-724d-4167-a74e-b832e9fe4202.html",
+            "pub_date": "2025-08-19 09:07:42",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "26d40b45-aad1-46bc-8668-402a38a7d7f8",
             "title": "日元稳定币JPYC将支持Ethereum、Avalanche、Polygon三条链发行",
             "description": "PANews 8月19日消息，据PR TIMES报道，JPYC株式会社已获日本关东财务局注册成为“资金转账服务提供商”，成为国内首家可发行与日元1:1挂钩稳定币的机构。JPYC稳定币将以日元为储备资产，支持Ethereum、Avalanche、Polygon三条链发行，用户可实现日元与JPYC的兑换与赎回。JPYC与传统加密货币区分，旨在提升数字金融支付与Web3应用场景。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，Starknet社区已批准v0.14.0版本提案，该版本将于2025年9月1日上线主网，标志着去中心化的重要里程碑。\n更新包括多序列器架构及Tendermint共识机制、亚秒级用户体验的预确认功能，以及基于EIP-1559的费用市场。新版本将支持多序列器轮流出块并运行共识机制，同时引入交易状态“预确认”，显著提升交易处理速度。此外，费用市场将优化资源定价，最低费用设定为3 gFRI。升级预计需约15分钟停机时间。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/be00011b-8969-40ce-8f3a-ec7d094aba81.html",
             "pub_date": "2025-08-18 23:40:47",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "3b00a2b5-e960-4415-9ef3-0852f0b257b9",
-            "title": "Coinbase已向美国交易者开放SOL和XRP永续合约交易",
-            "description": "PANews 8月18日消息，Coinbase宣布现已面向美国交易者开放SOL和XRP永续合约交易，支持高达5倍杠杆，无需每月到期。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/3b00a2b5-e960-4415-9ef3-0852f0b257b9.html",
-            "pub_date": "2025-08-18 23:45:10",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
