@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "79f6bada-a176-4be2-9a85-d78ecdb21533",
+            "title": "Tether任命前白宫加密委员会执行主任Bo Hines为战略顾问",
+            "description": "PANews 8月19日消息，据Tether消息，全球最大数字资产公司Tether宣布任命Bo Hines为战略顾问，负责数字资产及美国市场战略。Hines此前曾担任特朗普政府时期白宫加密委员会执行主任，将立即上任，协助Tether推进美国市场扩张及核心战略。他在公共政策、法律及私营领域经验丰富，曾推动稳定币监管框架、政府与区块链行业合作等创新举措。Tether CEO Paolo Ardoino表示，此次任命彰显公司在美国市场的深耕与投资承诺，目前已在美国生态系统投资近50亿美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/79f6bada-a176-4be2-9a85-d78ecdb21533.html",
+            "pub_date": "2025-08-19 18:28:54",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "6a973384-76ec-4ee1-b5eb-a736ba0909a2",
             "title": "SingularityNET推出AGI动机系统框架MetaMo",
             "description": "PANews 8月19日消息，SingularityNET发布了MetaMo，一个用于通用人工智能（AGI）动机系统的统一正式框架。该框架结合了范畴论、泛函分析和拓扑学，为能够自我修改并进化自身目标和驱动的开放式智能体提供支持。MetaMo旨在指导设计稳定且适应性强的AGI系统，使其能够安全地进行渐进式自我改进，在多智能体社区中成为可信赖的协作者，并通过并行子智能体实现扩展性。\n官方表示，MetaMo将为设计稳定且适应性强的AGI系统提供指导，并通过在线研究助手实例展示其概念应用。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，截止今日，上海市新增4款已完成登记的生成式人工智能服务，累计已完成105款生成式人工智能服务登记。已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面标明所取得的上线编号。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/0f7e845b-3b0d-4578-bc05-22fd1a4c3ff9.html",
             "pub_date": "2025-08-19 15:18:48",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "38e96313-182e-488a-ade6-76a46586935e",
-            "title": "Hyperliquid TOP20仓位浮亏占比高达85%，仅3个地址浮盈",
-            "description": "PANews 8月19日消息，据Ai姨统计，Hyperliquid交易所TOP20仓位中仅3个位于浮盈，其余85%为浮亏。即便统计范围扩大至TOP100仓位，浮盈地址也仅有34个。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/38e96313-182e-488a-ade6-76a46586935e.html",
-            "pub_date": "2025-08-19 14:54:15",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
