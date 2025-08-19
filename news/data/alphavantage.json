@@ -4,6 +4,481 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Evolve Announces August 2025 Distributions for Certain Evolve Funds",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47223622/evolve-announces-august-2025-distributions-for-certain-evolve-funds",
+            "time_published": "20250819T222239",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "TORONTO , Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Evolve Funds Group Inc. ( \"Evolve\" ) is pleased to announce the distribution amounts per unit ( the \"Distributions\" ) for certain funds ( the \"Evolve Funds\" ) , as indicated in the table below.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999997"
+                }
+            ],
+            "overall_sentiment_score": 0.050513,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.031864",
+                    "ticker_sentiment_score": "0.171623",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.031864",
+                    "ticker_sentiment_score": "0.171623",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SPGI",
+                    "relevance_score": "0.031864",
+                    "ticker_sentiment_score": "0.042469",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "OMNIQ Improves Margins and Sharpens Cost Structure in First Half of 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136077/0/en/OMNIQ-Improves-Margins-and-Sharpens-Cost-Structure-in-First-Half-of-2025.html",
+            "time_published": "20250819T222200",
+            "authors": [
+                "OMNIQ Corp."
+            ],
+            "summary": "OMNIQ announced today the financial results of the second quarter 2025, showing a strong financial turnaround in the first half.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/ee1293de-5e6e-442d-adc1-742b2c98505c",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.95493"
+                }
+            ],
+            "overall_sentiment_score": 0.228622,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Who Needs 280 Bitcoin Domain Names? Massive BTC Bundle Goes Up for Auction",
+            "url": "https://decrypt.co/335905/who-needs-280-bitcoin-domain-names-massive-btc-bundle-auction",
+            "time_published": "20250819T221801",
+            "authors": [
+                "Logan Hitchcock"
+            ],
+            "summary": "Auction house Lloyds is offering a bundle of over 280 Bitcoin domain names, including some it believes are tied to early developers.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-decrypt-style-25-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": 0.222565,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.783279",
+                    "ticker_sentiment_score": "0.330722",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.140076",
+                    "ticker_sentiment_score": "0.271731",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Vivakor Resets Record Date of Special Dividend of Adapti, Inc. Shares for September 5, 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136075/0/en/Vivakor-Resets-Record-Date-of-Special-Dividend-of-Adapti-Inc-Shares-for-September-5-2025.html",
+            "time_published": "20250819T221800",
+            "authors": [
+                "Vivakor",
+                "Inc."
+            ],
+            "summary": "Dallas, TX, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Vivakor, Inc. ( Nasdaq: VIVK ) ( \"Vivakor\" or the \"Company\" ) , an integrated provider of energy transportation, storage, reuse, and remediation services, today announced it would reset the record date of the previously-announced special dividend ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/89ffdbcd-dcbe-45fc-805d-bece68fff440",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.875462"
+                }
+            ],
+            "overall_sentiment_score": 0.136221,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VIVK",
+                    "relevance_score": "0.475918",
+                    "ticker_sentiment_score": "0.17339",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ADTI",
+                    "relevance_score": "0.271777",
+                    "ticker_sentiment_score": "0.256315",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Amber International Is First Asian Listed Firm To Launch On-Chain Shares Under AMBRx Symbol - Amber International  ( NASDAQ:AMBR ) ",
+            "url": "https://www.benzinga.com/markets/asia/25/08/47223582/amber-international-is-first-asian-listed-firm-to-launch-on-chain-shares-under-ambrx-symbol",
+            "time_published": "20250819T221754",
+            "authors": [
+                "Bamboo Works"
+            ],
+            "summary": "Amber International Holding Ltd. AMBR has become the first Asia-based public company to offer its stock on-chain, trading as AMBRx on the solana blockchain, CEO Wayne Huo confirmed on Tuesday during a live webinar hosted on Futubull by Futu.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/brief-finance-v3-1-8.png?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": 0.177694,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FUTU",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.035989",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.035989",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.332802",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.108425",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.154455",
+                    "ticker_sentiment_score": "0.108425",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "$1000 Invested In Delta Air Lines 5 Years Ago Would Be Worth This Much Today - Delta Air Lines  ( NYSE:DAL ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223565/1000-invested-in-delta-air-lines-5-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250819T221519",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Delta Air Lines DAL has outperformed the market over the past 5 years by 1.93% on an annualized basis producing an average annual return of 15.21%. Currently, Delta Air Lines has a market capitalization of $39.37 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DAL",
+                    "relevance_score": "0.963653",
+                    "ticker_sentiment_score": "0.385174",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Blockchain native protocols get creative in crypto treasury arms race",
+            "url": "https://cointelegraph.com/news/chainlink-cardano-wlf-trump-crypto-protocol-reserve",
+            "time_published": "20250819T220605",
+            "authors": [
+                "Nate Kostar"
+            ],
+            "summary": "The latest wave of crypto treasuries shows protocols exploring creative strategies to sustain token growth.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c44b-533c-7cc0-adc9-12af9cd3590a",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.955357"
+                }
+            ],
+            "overall_sentiment_score": 0.194325,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ALTS",
+                    "relevance_score": "0.048919",
+                    "ticker_sentiment_score": "0.176834",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.048919",
+                    "ticker_sentiment_score": "0.062603",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:LINK",
+                    "relevance_score": "0.574866",
+                    "ticker_sentiment_score": "0.137221",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ADA",
+                    "relevance_score": "0.193852",
+                    "ticker_sentiment_score": "0.096508",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Meta Breaks Up AI Lab as Part of Superintelligence Push",
+            "url": "https://decrypt.co/335902/meta-breaks-up-ai-lab-part-superintelligence-push",
+            "time_published": "20250819T220447",
+            "authors": [
+                "Jason Nelson"
+            ],
+            "summary": "The shake-up follows Meta's $14 billion investment in Scale AI and aggressive hiring spree earlier this year.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/meta-logo-decrypt-style-1-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.160416,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NYT",
+                    "relevance_score": "0.09989",
+                    "ticker_sentiment_score": "0.089026",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.09989",
+                    "ticker_sentiment_score": "-0.020713",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "P/E Ratio Insights for Ingersoll Rand - Ingersoll Rand  ( NYSE:IR ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223192/pe-ratio-insights-for-ingersoll-rand",
+            "time_published": "20250819T220027",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In the current market session, Ingersoll Rand Inc. IR price is at $79.84, after a 1.20% increase. However, over the past month, the stock decreased by 6.55%, and in the past year, by 12.42%. Shareholders might be interested in knowing whether the stock is undervalued, even if the company is ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.980922"
+                }
+            ],
+            "overall_sentiment_score": 0.247957,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OPTGF",
+                    "relevance_score": "0.077845",
+                    "ticker_sentiment_score": "-0.176741",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "IR",
+                    "relevance_score": "0.304114",
+                    "ticker_sentiment_score": "0.163915",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Here's How Much You Would Have Made Owning First Solar Stock In The Last 10 Years - First Solar  ( NASDAQ:FSLR ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47223190/heres-how-much-you-would-have-made-owning-first-solar-stock-in-the-last-10-years",
+            "time_published": "20250819T220020",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "First Solar FSLR has outperformed the market over the past 10 years by 3.8% on an annualized basis producing an average annual return of 16.87%. Currently, First Solar has a market capitalization of $22.53 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FSLR",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Government of Canada invests $275,000 in the MUTEK Festival",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47223189/government-of-canada-invests-275-000-in-the-mutek-festival",
+            "time_published": "20250819T220000",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "MONTR\u00c9AL, Aug. 19, 2025 /CNW/ - Canadian identity and culture drive innovation, economic growth and national pride. Supporting events that celebrate Canada's cultural diversity strengthens communities by bringing people together and providing a platform to share our stories, heritage and ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.608763,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Vivos Therapeutics Unveils New Model",
+            "url": "https://www.fool.com/data-news/2025/08/19/vivos-therapeutics-unveils-new-model/",
+            "time_published": "20250819T215544",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Vivos Therapeutics ( NASDAQ:VVOS ) reported second quarter 2025 results on August 20, 2025, marking a pivotal shift from its legacy dentist-focused model to a direct, patient-centric sleep center strategy. Revenue declined 6% year over year to $3.8 million, but the recent acquisition of the Sleep ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.995077"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.249342,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VVOS",
+                    "relevance_score": "0.573213",
+                    "ticker_sentiment_score": "0.366961",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "Alphabet Class C Shares Close 0.6% Higher After Key Trading Signal, Defying S&P 500's Down Day - Alphabet  ( NASDAQ:GOOG ) ",
             "url": "https://www.benzinga.com/markets/equities/25/08/47223152/alphabet-class-c-shares-close-0-6-higher-after-key-trading-signal-defying-s-p-500s-down-day",
             "time_published": "20250819T215407",
@@ -33,6 +508,51 @@
                     "relevance_score": "0.40348",
                     "ticker_sentiment_score": "0.291745",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Nvidia Slides Despite Bullish Analyst Revisions",
+            "url": "https://www.fool.com/data-news/2025/08/19/stock-market-today-nvidia-slides-analyst/",
+            "time_published": "20250819T214921",
+            "authors": [
+                "Daily Stock News"
+            ],
+            "summary": "Nvidia tumbled more than 3% today, but Wall Street isn't flinching as analysts hike their price targets.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/830174/nvidia-drive-platform-for-hyundai.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.154171,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.358152",
+                    "ticker_sentiment_score": "0.047332",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.755086",
+                    "ticker_sentiment_score": "0.40797",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.358152",
+                    "ticker_sentiment_score": "0.047332",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -153,6 +673,88 @@
                     "ticker": "GOOG",
                     "relevance_score": "0.138464",
                     "ticker_sentiment_score": "0.160347",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cpi Aerostructures Reports 27% Q2 Drop",
+            "url": "https://www.fool.com/data-news/2025/08/19/cpi-aerostructures-reports-27-q2-drop/",
+            "time_published": "20250819T213912",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Cpi Aerostructures ( NYSEMKT:CVU ) , an aerospace and defense manufacturing specialist supplying complex aircraft parts to large contractors and the U.S. Department of Defense, released its results for the second quarter of fiscal 2025 on August 19, 2025.",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.024371,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LMT",
+                    "relevance_score": "0.048621",
+                    "ticker_sentiment_score": "0.054338",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BA",
+                    "relevance_score": "0.048621",
+                    "ticker_sentiment_score": "0.054338",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CVU",
+                    "relevance_score": "0.285526",
+                    "ticker_sentiment_score": "-0.012958",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Keysight Q3 Revenue Jumps on AI Demand",
+            "url": "https://www.fool.com/data-news/2025/08/19/keysight-q3-revenue-jumps-on-ai-demand/",
+            "time_published": "20250819T213727",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Keysight Technologies ( NYSE:KEYS ) reported its third quarter 2025 earnings on August 19, delivering revenue of $1.35 billion ( up 11% year-over-year ) and non-GAAP EPS of $1.72, both above the high end of guidance. Orders grew 7% year-over-year, and management raised full-year guidance, now ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999996"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.288539,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "KEYS",
+                    "relevance_score": "0.21686",
+                    "ticker_sentiment_score": "0.27148",
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
@@ -1433,530 +2035,6 @@
             "overall_sentiment_score": 0.106613,
             "overall_sentiment_label": "Neutral",
             "ticker_sentiment": []
-        },
-        {
-            "title": "Fluent Posts 121% CMS Jump in Fiscal Q2",
-            "url": "https://www.fool.com/data-news/2025/08/19/fluent-posts-121-cms-jump-in-fiscal-q2/",
-            "time_published": "20250819T205740",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Fluent ( NASDAQ:FLNT ) , a digital advertising and performance marketing company, released its earnings results for the second quarter of fiscal 2025 on August 19, 2025. The most significant news in the release was the rapid expansion of its Commerce Media Solutions segment, which now comprises ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.228871,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FLNT",
-                    "relevance_score": "0.241284",
-                    "ticker_sentiment_score": "0.226619",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SHOP",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.152547",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Toll Brothers Q3 Sales Rise 6%, Beat Revenue, EPS Estimates - Toll Brothers  ( NYSE:TOL ) ",
-            "url": "https://www.benzinga.com/markets/earnings/25/08/47222125/toll-brothers-home-sales-up-6-in-q3-luxury-homebuilder-beats-revenue-eps-estimates-despite-conti",
-            "time_published": "20250819T205439",
-            "authors": [
-                "Adam Eckert"
-            ],
-            "summary": "Toll Brothers reports third-quarter revenue of $2.95 billion, beating the consensus estimate of $2.85 billion. The homebuilder reports third-quarter earnings of $3.73 per share, beating analyst estimates of $3.59 per share. Get the exact trades and sectors to target before August's biggest ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Toll-Brothers-Toll-Brothers-Tesoro-Highl.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.891286"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.128041,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TOL",
-                    "relevance_score": "0.885652",
-                    "ticker_sentiment_score": "0.178317",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Capital One Financial Corporation Investors: Company Investigated by the Portnoy Law Firm - Capital One Finl  ( NYSE:COF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47222101/capital-one-financial-corporation-investors-company-investigated-by-the-portnoy-law-firm",
-            "time_published": "20250819T205219",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.055409,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "COF",
-                    "relevance_score": "0.203215",
-                    "ticker_sentiment_score": "-0.034411",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Dogecoin and XRP Are Bleeding: Where's the Bottom?",
-            "url": "https://decrypt.co/335885/dogecoin-xrp-price-bleeding-when-bottom-analysis",
-            "time_published": "20250819T205135",
-            "authors": [
-                "Jose Antonio Lanz"
-            ],
-            "summary": "Are markets taking a breather after a hot summer or are we entering trend reversal territory? Here's what the charts suggest.",
-            "banner_image": "https://img.decrypt.co/insecure/rs:fit:3840:0:0:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/DOGEUSD_2025-08-19_15-43-18.png@webp",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.684621"
-                }
-            ],
-            "overall_sentiment_score": -0.170292,
-            "overall_sentiment_label": "Somewhat-Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.034039",
-                    "ticker_sentiment_score": "-0.101307",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:DOGE",
-                    "relevance_score": "0.330433",
-                    "ticker_sentiment_score": "-0.082767",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "West Red Lake Gold Announces Filing of NI 43-101 Preliminary Economic Assessment Technical Report for the Rowan Project",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136051/0/en/West-Red-Lake-Gold-Announces-Filing-of-NI-43-101-Preliminary-Economic-Assessment-Technical-Report-for-the-Rowan-Project.html",
-            "time_published": "20250819T204800",
-            "authors": [
-                "West Red Lake Gold Mines Ltd."
-            ],
-            "summary": "West Red Lake Gold announces the filing of the technical report for the Rowan Project Preliminary Economic Assessment.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/473a02b4-c5e1-40bd-98e8-ecaec58ceab6/figure-17.png",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.074195,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "RLGMF",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.164424",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MALRF",
-                    "relevance_score": "0.077593",
-                    "ticker_sentiment_score": "-0.095304",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Ellington Credit Q1 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/ellington-credit-q1-2025-earnings-call-transcript/",
-            "time_published": "20250819T204646",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Wednesday, May 21, 2025 at 11 a.m. ETChief Executive Officer - Larry PennContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.196218,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MORN",
-                    "relevance_score": "0.007674",
-                    "ticker_sentiment_score": "-0.069967",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BNXYF",
-                    "relevance_score": "0.015348",
-                    "ticker_sentiment_score": "0.092275",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "La-Z-Boy Reports 24% Profit Drop in Q1",
-            "url": "https://www.fool.com/data-news/2025/08/19/la-z-boy-reports-24-profit-drop-in-q1/",
-            "time_published": "20250819T204558",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "La-Z-Boy ( NYSE:LZB ) , the furniture manufacturer and retailer best known for its recliners and home furnishings, released results for its fiscal first quarter 2026 on August 19, 2025. GAAP revenue was $492 million in Q1 FY2026, slightly ahead of the $490.6 million analyst consensus, but missed ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999864"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.113015,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LZB",
-                    "relevance_score": "0.327366",
-                    "ticker_sentiment_score": "0.118787",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much You Would Have Made Owning Allstate Stock In The Last 5 Years - Allstate  ( NYSE:ALL ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47221985/heres-how-much-you-would-have-made-owning-allstate-stock-in-the-last-5-years",
-            "time_published": "20250819T204517",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Allstate ALL has outperformed the market over the past 5 years by 3.95% on an annualized basis producing an average annual return of 17.23%. Currently, Allstate has a market capitalization of $55.44 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "EARN Reports Results",
-            "url": "https://www.fool.com/data-news/2025/08/19/earn-reports-results/",
-            "time_published": "20250819T204503",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Ellington Credit Company ( NYSE:EARN ) reported its first quarter 2025 earnings on May 7, 2025, highlighting a net loss of $0.23 per share in calendar Q1 2025 and adjusted distributable earnings ( ADE ) of $0.26 per share, with a strategic shift to CLO ( Collateralized Loan Obligation ) ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.904684"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.918141"
-                }
-            ],
-            "overall_sentiment_score": 0.233045,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Six Flags Entertainment Corporation Investors: Company Investigated by the Portnoy Law Firm - Six Flags Entertainment  ( NYSE:FUN ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221978/six-flags-entertainment-corporation-investors-company-investigated-by-the-portnoy-law-firm",
-            "time_published": "20250819T204455",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": -0.004909,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Kirby McInerney LLP Announces Investigation Against National Grid plc on Behalf of Investors - National Grid  ( NYSE:NGG ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221942/kirby-mcinerney-llp-announces-investigation-against-national-grid-plc-on-behalf-of-investors",
-            "time_published": "20250819T204245",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- The law firm of Kirby McInerney LLP is investigating potential claims against National Grid USA Service Company, Inc. ( \"National Grid\" or the \"Company\" ) NGG. The investigation concerns whether National Grid and/or certain of its officers have ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.069959,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NGG",
-                    "relevance_score": "0.639128",
-                    "ticker_sentiment_score": "0.051895",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Kandi Technologies Gross Margin Soars",
-            "url": "https://www.fool.com/data-news/2025/08/19/kandi-technologies-gross-margin-soars/",
-            "time_published": "20250819T203742",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Kandi Technologies Group ( NASDAQ:KNDI ) reported its first half 2025 earnings on August 19, 2025, with net revenue of $36.3 million. Net revenue decreased by 39.3% compared to the same period in 2024, but gross margin rose to 45.2%, up from 31.7% in the same period of 2024.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999355"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.248231,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "KNDI",
-                    "relevance_score": "0.176502",
-                    "ticker_sentiment_score": "0.075812",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Avoya Travel Celebrates Top Advisors at 2025 Million Dollar Showcase",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221861/avoya-travel-celebrates-top-advisors-at-2025-million-dollar-showcase",
-            "time_published": "20250819T203706",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "FT. LAUDERDALE, Fla., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Avoya Travel\u00ae, one of the travel industry's most innovative brands, has successfully wrapped the 2025 Million Dollar Showcase, held for the second consecutive year at the Waldorf Astoria Orlando.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.436643,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "RCL",
-                    "relevance_score": "0.063425",
-                    "ticker_sentiment_score": "0.185771",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Keysight Revenue Jumps 11% in Fiscal Q3",
-            "url": "https://www.fool.com/data-news/2025/08/19/keysight-revenue-jumps-11-in-fiscal-q3/",
-            "time_published": "20250819T203604",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Keysight Technologies ( NYSE:KEYS ) , a leading provider of electronic design and test solutions, released its third-quarter fiscal 2025 results on August 19, 2025. The company reported GAAP revenue of $1.35 billion for Q3 FY2025, beating analyst expectations by $32 million, and delivered ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.295549,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "KEYS",
-                    "relevance_score": "0.172713",
-                    "ticker_sentiment_score": "0.190881",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "PetMed Express, Inc. Investors: Company Investigated by the Portnoy Law Firm - PetMed Express  ( NASDAQ:PETS ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221825/petmed-express-inc-investors-company-investigated-by-the-portnoy-law-firm",
-            "time_published": "20250819T203509",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Investors can contact the law firm at no cost to learn more about recovering their losses LOS ANGELES, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- The Portnoy Law Firm advises PetMed Express, Inc. ( \"PetMed Express\" or \"the Company\" ) PETS investors that the firm has initiated an investigation into ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.03381,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PETS",
-                    "relevance_score": "0.43789",
-                    "ticker_sentiment_score": "-0.061954",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "0IJU",
-                    "relevance_score": "0.115232",
-                    "ticker_sentiment_score": "-0.024179",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
         }
     ]
 }
