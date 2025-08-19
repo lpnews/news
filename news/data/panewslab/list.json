@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "2d6fd9cc-2add-4908-a512-1c449c41d8fd",
+            "title": "Hyperliquid主网支持多报价资产现货交易，HYPE/USDT对已部署",
+            "description": "PANews 8月19日消息，据公告，Hyperliquid主网已激活多报价资产现货交易功能，USDT0团队完成部署并自动上线HYPE/USDT交易对。HIP-1资产部署可自主选择首个报价资产，后续现货对部署将采用独立荷兰拍卖机制，未来将支持更多报价资产。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/2d6fd9cc-2add-4908-a512-1c449c41d8fd.html",
+            "pub_date": "2025-08-19 14:18:49",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "32d4456d-f07b-44e4-be68-afd6258c9107",
             "title": "币安 Alpha 现已上线 BAS",
             "description": "PANews 8月19日消息，币安APP页面显示，币安 Alpha 现已上线 BAS。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，标普：预计美国2025年和2026年的平均年实际GDP增长率将分别放缓至1.7%和1.6%。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/fa2cb87e-cd6f-4a2d-9bba-6a079601fede.html",
             "pub_date": "2025-08-19 11:38:15",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "2b78f9f5-978a-4813-914a-4dc9e8fe20d7",
-            "title": "Bithumb将上线BIO Protocol (BIO)",
-            "description": "PANews 8月19日消息，韩国加密货币交易所Bithumb将于今日17:00（当地时间）上线Bio Protocol（BIO）韩元交易对，支持Ethereum网络。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/2b78f9f5-978a-4813-914a-4dc9e8fe20d7.html",
-            "pub_date": "2025-08-19 11:31:07",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
