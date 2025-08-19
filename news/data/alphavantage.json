@@ -4,6 +4,432 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Robinson Helicopter Company Offers New Trade-In Program for Current Robinson Helicopter Owners",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47202671/robinson-helicopter-company-offers-new-trade-in-program-for-current-robinson-helicopter-owners",
+            "time_published": "20250819T090000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "TORRANCE, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Robinson Helicopter Company ( RHC ) , the world's leading manufacturer of civil helicopters, now offers a new Trade-In Program for current Robinson helicopter owners, designed to make it simpler and even more affordable to move into an ...",
+            "banner_image": "https://ml.globenewswire.com/media/0f65c335-d79f-413b-bf07-bfaf934980af/small/robinson-black-letters-yellow-rotors-logo-2025-png.png?optimize=medium&dpr=2&auto=webp&width=384",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.320165,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GRMN",
+                    "relevance_score": "0.088799",
+                    "ticker_sentiment_score": "0.211783",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "South Korea orders exchanges to halt crypto lending services",
+            "url": "https://cointelegraph.com/news/south-korea-crypto-lending-ban-guidelines",
+            "time_published": "20250819T085214",
+            "authors": [
+                "Ezra Reguerra"
+            ],
+            "summary": "South Korea's financial regulator ordered crypto exchanges to halt new crypto lending services as thousands of users suffered forced liquidations.",
+            "banner_image": "https://images.cointelegraph.com/cdn-cgi/image/format=auto,onerror=redirect,quality=90,width=1200/https://s3.cointelegraph.com/uploads/2025-07/01983636-8067-70e7-a631-5f3990a1f36a",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": -0.129932,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TOP",
+                    "relevance_score": "0.106541",
+                    "ticker_sentiment_score": "-0.011584",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FOREX:KRW",
+                    "relevance_score": "0.106541",
+                    "ticker_sentiment_score": "-0.130479",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:USDT",
+                    "relevance_score": "0.211191",
+                    "ticker_sentiment_score": "-0.400598",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Vidsoul Integrates Kling AI, Offering a Seamless, All-in-One AI Video Creation Experience",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47202651/vidsoul-integrates-kling-ai-offering-a-seamless-all-in-one-ai-video-creation-experience",
+            "time_published": "20250819T084855",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "HONG KONG, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Vidsoul, the rapidly growing all-in-one AI video & image creation platform, today announced the full integration of Kling AI, the groundbreaking new video generation model from Kuaishou.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.418821,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.041828",
+                    "ticker_sentiment_score": "0.214645",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Top Wall Street Forecasters Revamp Viking Holdings Expectations Ahead Of Q2 Earnings - Viking Holdings  ( NYSE:VIK ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47202642/top-wall-street-forecasters-revamp-viking-holdings-expectations-ahead-of-q2-ea",
+            "time_published": "20250819T084812",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "Viking Holdings Ltd VIK will release earnings results for the second quarter, before the opening bell on Tuesday, Aug. 19. Analysts expect the Pembroke, Bermuda-based company to report quarterly earnings at $1.00 per share, up from 89 cents per share in the year-ago period.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Crypto-Trader-Investor-Broker-Using-Smar.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.714479"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.87644"
+                }
+            ],
+            "overall_sentiment_score": 0.120811,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VIK",
+                    "relevance_score": "0.540042",
+                    "ticker_sentiment_score": "0.259392",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.117486",
+                    "ticker_sentiment_score": "0.07843",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.117486",
+                    "ticker_sentiment_score": "0.091949",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia's Reign At Risk? Dylan Patel Says Google's TPU, Amazon's Trainium Could Outshine GPUs If Sold To Public - Apple  ( NASDAQ:AAPL ) , Amazon.com  ( NASDAQ:AMZN ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47202594/nvidias-reign-at-risk-dylan-patel-says-googles-tpu-amazons-trainium-could-outshine-gpus-if-sold-",
+            "time_published": "20250819T083848",
+            "authors": [
+                "Kaustubh Bagalkote"
+            ],
+            "summary": "Nvidia Corp. NVDA faces pressure from custom silicon competitors as tech giants scale up alternative artificial intelligence chip production, according to SemiAnalysis founder Dylan Patel. ArrivedBuy shares of homes and vacation rentals for as little as $100. Get Started",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Nvidia_0.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.183212,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.480536",
+                    "ticker_sentiment_score": "0.104873",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.2872",
+                    "ticker_sentiment_score": "0.006511",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.146025",
+                    "ticker_sentiment_score": "-0.147541",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.217508",
+                    "ticker_sentiment_score": "0.14767",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "US Stocks Settle Mixed: Investor Sentiment Improves Slightly, Fear Index Remains In 'Greed' Zone - Keysight Techs  ( NYSE:KEYS ) , Home Depot  ( NYSE:HD ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47202583/us-stocks-settle-mixed-investor-sentiment-improves-slightly-fear-index-remains-in-greed-zone",
+            "time_published": "20250819T083556",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "The CNN Money Fear and Greed index showed some improvement in the overall market sentiment, while the index remained in the \"Greed\" zone on Monday.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Fear-and-Greed.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.2"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.796627"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.2"
+                }
+            ],
+            "overall_sentiment_score": -0.062823,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TOL",
+                    "relevance_score": "0.146469",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WBD",
+                    "relevance_score": "0.073546",
+                    "ticker_sentiment_score": "-0.154648",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HD",
+                    "relevance_score": "0.146469",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "RSKD",
+                    "relevance_score": "0.146469",
+                    "ticker_sentiment_score": "-0.062449",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.073546",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KEYS",
+                    "relevance_score": "0.146469",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Dan Ives Disagrees With Sam Altman For Saying AI Is In A Bubble: 'The Next Two To Three Years Will Be A Tech Bull Market' - CrowdStrike Holdings  ( NASDAQ:CRWD ) , Adobe  ( NASDAQ:ADBE ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47202573/dan-ives-disagrees-with-sam-altman-for-saying-ai-is-in-a-bubble-the-next-two-to-three-years-will",
+            "time_published": "20250819T083442",
+            "authors": [
+                "Rishabh Mishra"
+            ],
+            "summary": "While OpenAI CEO Sam Altman is warning of an artificial intelligence ( AI ) bubble, Wedbush Securities analyst Dan Ives is pushing back, forecasting a sustained tech bull market driven by what he calls the \"fourth industrial revolution.\"",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Sam-Altman-OpenAI-Shutterstock.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.961735"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.09999,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ADBE",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CYBR",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GEV",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.004097",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "RBLX",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.004097",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRWD",
+                    "relevance_score": "0.158519",
+                    "ticker_sentiment_score": "0.004097",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.079656",
+                    "ticker_sentiment_score": "0.142821",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "BTCS Stock Surges 10% As Company Launches First-Ever Blockchain Dividend, Paying Shareholders Directly In Ethereum - BitMine Immersion Techs  ( AMEX:BMNR ) ",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47202474/btcs-stock-surges-10-as-company-launches-first-ever-blockchain-dividend-paying-shareholders",
+            "time_published": "20250819T083014",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "BTCS Inc. BTCS shares jumped 10% in Monday's regular trading after the blockchain technology company announced a blockchain dividend in Ethereum ETH/USD, a first for publicly traded companies. BTCS is facing resistance from sellers. Watch the momentum here.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Hand-Holding-A-Silver-Ethereum-eth-Crypt.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.503496"
+                }
+            ],
+            "overall_sentiment_score": 0.214093,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BMNR",
+                    "relevance_score": "0.192694",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SSTK",
+                    "relevance_score": "0.097062",
+                    "ticker_sentiment_score": "0.354014",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BTCS",
+                    "relevance_score": "0.535653",
+                    "ticker_sentiment_score": "0.273517",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.097062",
+                    "ticker_sentiment_score": "0.273833",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.856646",
+                    "ticker_sentiment_score": "0.348289",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Opinion | Trump's trade war could push Asia to pivot more towards home",
             "url": "https://www.scmp.com/opinion/asia-opinion/article/3322236/trumps-trade-war-could-push-asia-pivot-more-towards-home",
             "time_published": "20250819T083010",
@@ -24,6 +450,43 @@
             "overall_sentiment_score": 0.126051,
             "overall_sentiment_label": "Neutral",
             "ticker_sentiment": []
+        },
+        {
+            "title": "Home Depot Gears Up For Q2 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts - Home Depot  ( NYSE:HD ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47202463/home-depot-gears-up-for-q2-print-here-are-the-recent-forecast-changes-from-wal",
+            "time_published": "20250819T082853",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "The Home Depot, Inc. HD will release earnings results for the second quarter, before the opening bell on Tuesday, Aug. 19. Analysts expect the home improvement retailer to report quarterly earnings at $4.69 per share, up from $4.60 per share in the year-ago period.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Home-Depot.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.818451"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.972756"
+                }
+            ],
+            "overall_sentiment_score": 0.207196,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HD",
+                    "relevance_score": "0.392537",
+                    "ticker_sentiment_score": "0.283781",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
         },
         {
             "title": "Form 8.5  ( EPT/RI )  - Ricardo plc",
@@ -438,6 +901,32 @@
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
+        },
+        {
+            "title": "Man Group PLC : Form 8.3 - American Axle & Manufacturing Holdings, Inc.",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135444/0/en/Man-Group-PLC-Form-8-3-American-Axle-Manufacturing-Holdings-Inc.html",
+            "time_published": "20250819T080100",
+            "authors": [
+                "Man Group PLC"
+            ],
+            "summary": "FORM ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/91104804-f792-492b-830c-0b7f53193a71",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.495866"
+                }
+            ],
+            "overall_sentiment_score": 0.23066,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
         },
         {
             "title": "Form 8.5  ( EPT/RI )  - Apax Global Alpha Limited",
@@ -1730,381 +2219,6 @@
                     "ticker": "HKXCF",
                     "relevance_score": "0.073773",
                     "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Key Milestone in the Decarbonization Journey: Belimo's Climate Targets validated by the Science Based Targets initiative  ( SBTi ) ",
-            "url": "https://markets.businessinsider.com/news/stocks/key-milestone-in-the-decarbonization-journey-belimo-s-climate-targets-validated-by-the-science-based-targets-initiative-sbti-1035052313",
-            "time_published": "20250819T070014",
-            "authors": [
-                "markets.businessinsider.com"
-            ],
-            "summary": "Key Milestone in the Decarbonization Journey: Belimo's Climate Targets validated by the Science Based Targets initiative ...",
-            "banner_image": "https://eqs-cockpit.com/cgi-bin/fncls.ssp?fn=show_t_gif&amp;application_id=2185540&amp;application_name=news&amp;site_id=finanzen_net~~~8d7ed4e1-85a7-4f44-b2b8-12469c02be5a",
-            "source": "Business Insider",
-            "category_within_source": "RSS",
-            "source_domain": "markets.businessinsider.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.352605,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Jackbit Rewards New Casino Players with 100 No-Wager Free Spins",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47201859/jackbit-rewards-new-casino-players-with-100-no-wager-free-spins",
-            "time_published": "20250819T070000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Jackbit crypto casino, operated by Ryker B.V., has been recognized for its lightning fast payout in 2025. The recognition highlights a growing demand among users for faster fund access, reduced processing times, and dependable payout systems.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.308191,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MA",
-                    "relevance_score": "0.0378",
-                    "ticker_sentiment_score": "0.001976",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.0378",
-                    "ticker_sentiment_score": "0.001976",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.0378",
-                    "ticker_sentiment_score": "0.252737",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.113062",
-                    "ticker_sentiment_score": "0.070516",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.113062",
-                    "ticker_sentiment_score": "0.070516",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:DOGE",
-                    "relevance_score": "0.075516",
-                    "ticker_sentiment_score": "0.062577",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:USDT",
-                    "relevance_score": "0.0378",
-                    "ticker_sentiment_score": "0.059379",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:LTC",
-                    "relevance_score": "0.075516",
-                    "ticker_sentiment_score": "0.062577",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Ross Gerber Calls Michael Saylor's Bitcoin Approach 'Crazy Bad Math' For Investors, Predicts It Can 'Nuke' BTC If Things Go Wrong - Strategy  ( NASDAQ:MSTR ) ",
-            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47201847/ross-gerber-calls-michael-saylors-bitcoin-approach-crazy-bad-math-for-investors-predicts-it",
-            "time_published": "20250819T065711",
-            "authors": [
-                "Aniket Verma"
-            ],
-            "summary": "Veteran investor Ross Gerber slammed companies like Strategy Inc. MSTR for selling stock to the public to purchase Bitcoin BTC/USD, warning that such an approach could \"nuke\" the cryptocurrency. MSTR shares are showing limited movement. Check out the latest moves here.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Apex--North-Carolina---April-23-2025-Str.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999995"
-                }
-            ],
-            "overall_sentiment_score": 0.031543,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.076115",
-                    "ticker_sentiment_score": "0.261979",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.964439",
-                    "ticker_sentiment_score": "-0.07797",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Toobit and Brand Ambassador Chris Sharma Unveil New Brand Video 'The Ascent'",
-            "url": "https://markets.businessinsider.com/news/stocks/toobit-and-brand-ambassador-chris-sharma-unveil-new-brand-video-the-ascent-1035052307",
-            "time_published": "20250819T063938",
-            "authors": [
-                "markets.businessinsider.com"
-            ],
-            "summary": "Toobit and Brand Ambassador Chris Sharma Unveil New Brand Video \"The Ascent\" ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/d5369a86-8b25-40a5-9146-eaf1f8104e2d/photo-2025-08-19-11-04-14.jpg",
-            "source": "Business Insider",
-            "category_within_source": "RSS",
-            "source_domain": "markets.businessinsider.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                }
-            ],
-            "overall_sentiment_score": 0.30387,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Toobit and Brand Ambassador Chris Sharma Unveil New Brand Video \"The Ascent\"",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47201797/toobit-and-brand-ambassador-chris-sharma-unveil-new-brand-video-the-ascent",
-            "time_published": "20250819T063938",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "GEORGE TOWN, Cayman Islands, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Toobit, the award-winning global cryptocurrency exchange, today releases its new brand video featuring world-renowned climber and brand ambassador, Chris Sharma.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.290312,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Tesla's 208 Megapacks Power xAI's Colossus 1 Supercomputer-Musk's AI Giant To Invest Over $40 Billion To Train Grok - Tesla  ( NASDAQ:TSLA ) ",
-            "url": "https://www.benzinga.com/markets/tech/25/08/47201783/teslas-208-megapacks-power-xais-colossus-1-supercomputer-musks-ai-giant-to-invest-over-40-billion-to",
-            "time_published": "20250819T063559",
-            "authors": [
-                "Badar Shaikh"
-            ],
-            "summary": "Over 208 Tesla Inc. TSLA Megapacks Power Elon Musk's artificial intelligence company, xAI's Memphis Colossus 1 Supercomputer site, which supports the company's artificial intelligence model Grok amid a $40 billion investment.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Grok-Logo-Displayed-On-A-Smartphone-With.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.135428,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SSNLF",
-                    "relevance_score": "0.18602",
-                    "ticker_sentiment_score": "0.15673",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.18602",
-                    "ticker_sentiment_score": "0.077722",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.443626",
-                    "ticker_sentiment_score": "0.347028",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "PSIX",
-                    "relevance_score": "0.093653",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "OpenAI bets on cheapest ChatGPT plan at $4.6, starting in India",
-            "url": "https://www.cnbc.com/2025/08/19/openai-chases-growth-india-with-cheapest-plan-at-chatgpt-plan-at-399-rupees-global-rollout.html",
-            "time_published": "20250819T063007",
-            "authors": [],
-            "summary": "OpenAI has launched a subscription plan for users in India, priced at just 399 rupees ($4.57) per month, its most affordable offering yet.",
-            "banner_image": null,
-            "source": "CNBC",
-            "category_within_source": "Top News",
-            "source_domain": "www.cnbc.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.111369,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.151539",
-                    "ticker_sentiment_score": "-0.086666",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Syensqo - Participation notification by BlackRock Inc.",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135425/0/en/Syensqo-Participation-notification-by-BlackRock-Inc.html",
-            "time_published": "20250819T063000",
-            "authors": [
-                "Syensqo SA"
-            ],
-            "summary": "Participation notification by BlackRock Inc.",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/580c265c-48dc-4c96-b0d2-782304bfb832",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Economy - Macro",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.241083,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SVYSF",
-                    "relevance_score": "0.09186",
-                    "ticker_sentiment_score": "0.334567",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "GOGL - Golden Ocean and CMB.TECH - Last Day of Trading in Golden Ocean shares",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135426/0/en/GOGL-Golden-Ocean-and-CMB-TECH-Last-Day-of-Trading-in-Golden-Ocean-shares.html",
-            "time_published": "20250819T063000",
-            "authors": [
-                "Golden Ocean Group Limited"
-            ],
-            "summary": "HAMILTON, Bermuda, 19 August 2025 - Reference is made to the stock exchange announcement on 18 August 2025 by Golden Ocean Group Limited ( NASDAQ: GOGL & Euronext Oslo B\u00f8rs: GOGL ) ( \"Golden Ocean\" ) relating to the key dates for completion of the merger between Golden Ocean and CMB.TECH NV ( ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/78933c9e-97a1-4a5c-871b-be3cac74166c",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.77141"
-                }
-            ],
-            "overall_sentiment_score": 0.146993,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOGL",
-                    "relevance_score": "0.993614",
-                    "ticker_sentiment_score": "0.268763",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "3D-printed housing firm adopts Bitcoin, NFTs in blockchain pivot",
-            "url": "https://cointelegraph.com/news/lib-work-japan-bitcoin-nft-3d-printed-housing",
-            "time_published": "20250819T062449",
-            "authors": [
-                "Stephen Katte"
-            ],
-            "summary": "Lib Work Co. is dipping its toes into Bitcoin, a month after using NFTs for the first time to tokenize the designs of one of its 3D printed houses.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c0f5-614c-7bc4-b569-e587c082b7cd",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.890401"
-                }
-            ],
-            "overall_sentiment_score": 0.144012,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FOREX:JPY",
-                    "relevance_score": "0.084722",
-                    "ticker_sentiment_score": "-0.086287",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.543535",
-                    "ticker_sentiment_score": "0.090191",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
