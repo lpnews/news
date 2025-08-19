@@ -4,6 +4,382 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Ross Gerber Calls Michael Saylor's Bitcoin Approach 'Crazy Bad Math' For Investors, Predicts It Can 'Nuke' BTC If Things Go Wrong - Strategy  ( NASDAQ:MSTR ) ",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47201847/ross-gerber-calls-michael-saylors-bitcoin-approach-crazy-bad-math-for-investors-predicts-it",
+            "time_published": "20250819T065711",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "Veteran investor Ross Gerber slammed companies like Strategy Inc. MSTR for selling stock to the public to purchase Bitcoin BTC/USD, warning that such an approach could \"nuke\" the cryptocurrency. MSTR shares are showing limited movement. Check out the latest moves here.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Apex--North-Carolina---April-23-2025-Str.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999995"
+                }
+            ],
+            "overall_sentiment_score": 0.031543,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.076115",
+                    "ticker_sentiment_score": "0.261979",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.964439",
+                    "ticker_sentiment_score": "-0.07797",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Toobit and Brand Ambassador Chris Sharma Unveil New Brand Video \"The Ascent\"",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47201797/toobit-and-brand-ambassador-chris-sharma-unveil-new-brand-video-the-ascent",
+            "time_published": "20250819T063938",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "GEORGE TOWN, Cayman Islands, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Toobit, the award-winning global cryptocurrency exchange, today releases its new brand video featuring world-renowned climber and brand ambassador, Chris Sharma.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.413559"
+                }
+            ],
+            "overall_sentiment_score": 0.290312,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Tesla's 208 Megapacks Power xAI's Colossus 1 Supercomputer-Musk's AI Giant To Invest Over $40 Billion To Train Grok - Tesla  ( NASDAQ:TSLA ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47201783/teslas-208-megapacks-power-xais-colossus-1-supercomputer-musks-ai-giant-to-invest-over-40-billion-to",
+            "time_published": "20250819T063559",
+            "authors": [
+                "Badar Shaikh"
+            ],
+            "summary": "Over 208 Tesla Inc. TSLA Megapacks Power Elon Musk's artificial intelligence company, xAI's Memphis Colossus 1 Supercomputer site, which supports the company's artificial intelligence model Grok amid a $40 billion investment.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Grok-Logo-Displayed-On-A-Smartphone-With.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.135428,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SSNLF",
+                    "relevance_score": "0.18602",
+                    "ticker_sentiment_score": "0.15673",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.18602",
+                    "ticker_sentiment_score": "0.077722",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.443626",
+                    "ticker_sentiment_score": "0.347028",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PSIX",
+                    "relevance_score": "0.093653",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "OpenAI bets on cheapest ChatGPT plan at $4.6, starting in India",
+            "url": "https://www.cnbc.com/2025/08/19/openai-chases-growth-india-with-cheapest-plan-at-chatgpt-plan-at-399-rupees-global-rollout.html",
+            "time_published": "20250819T063007",
+            "authors": [],
+            "summary": "OpenAI has launched a subscription plan for users in India, priced at just 399 rupees ($4.57) per month, its most affordable offering yet.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.111369,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.151539",
+                    "ticker_sentiment_score": "-0.086666",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Syensqo - Participation notification by BlackRock Inc.",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135425/0/en/Syensqo-Participation-notification-by-BlackRock-Inc.html",
+            "time_published": "20250819T063000",
+            "authors": [
+                "Syensqo SA"
+            ],
+            "summary": "Participation notification by BlackRock Inc.",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/580c265c-48dc-4c96-b0d2-782304bfb832",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Economy - Macro",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.241083,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SVYSF",
+                    "relevance_score": "0.09186",
+                    "ticker_sentiment_score": "0.334567",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "GOGL - Golden Ocean and CMB.TECH - Last Day of Trading in Golden Ocean shares",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135426/0/en/GOGL-Golden-Ocean-and-CMB-TECH-Last-Day-of-Trading-in-Golden-Ocean-shares.html",
+            "time_published": "20250819T063000",
+            "authors": [
+                "Golden Ocean Group Limited"
+            ],
+            "summary": "HAMILTON, Bermuda, 19 August 2025 - Reference is made to the stock exchange announcement on 18 August 2025 by Golden Ocean Group Limited ( NASDAQ: GOGL & Euronext Oslo B\u00f8rs: GOGL ) ( \"Golden Ocean\" ) relating to the key dates for completion of the merger between Golden Ocean and CMB.TECH NV ( ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/78933c9e-97a1-4a5c-871b-be3cac74166c",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                }
+            ],
+            "overall_sentiment_score": 0.146993,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOGL",
+                    "relevance_score": "0.993614",
+                    "ticker_sentiment_score": "0.268763",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "3D-printed housing firm adopts Bitcoin, NFTs in blockchain pivot",
+            "url": "https://cointelegraph.com/news/lib-work-japan-bitcoin-nft-3d-printed-housing",
+            "time_published": "20250819T062449",
+            "authors": [
+                "Stephen Katte"
+            ],
+            "summary": "Lib Work Co. is dipping its toes into Bitcoin, a month after using NFTs for the first time to tokenize the designs of one of its 3D printed houses.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c0f5-614c-7bc4-b569-e587c082b7cd",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.890401"
+                }
+            ],
+            "overall_sentiment_score": 0.144012,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FOREX:JPY",
+                    "relevance_score": "0.084722",
+                    "ticker_sentiment_score": "-0.086287",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.543535",
+                    "ticker_sentiment_score": "0.090191",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Crypto-based lender Figure Technology files to go public in US",
+            "url": "https://cointelegraph.com/news/figure-technology-files-nasdaq-ipo-in-us",
+            "time_published": "20250819T062051",
+            "authors": [
+                "Jesse Coghlan"
+            ],
+            "summary": "The blockchain lending company Figure Technology has filed to go public on the Nasdaq, days after announcing it had confidentially lodged its application with regulators.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c0f6-5654-7d99-8cee-90e2c5774c13",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.769861"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.744043"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.983605"
+                }
+            ],
+            "overall_sentiment_score": 0.187172,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "JEF",
+                    "relevance_score": "0.091162",
+                    "ticker_sentiment_score": "0.135289",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.091162",
+                    "ticker_sentiment_score": "0.135289",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.091162",
+                    "ticker_sentiment_score": "0.135289",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRCL",
+                    "relevance_score": "0.091162",
+                    "ticker_sentiment_score": "0.154142",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Faraday Future retreats 7% after sharing Q2 results, crypto plan",
+            "url": "https://cointelegraph.com/news/faraday-future-retreats-7-after-sharing-q2-results-crypto-plan",
+            "time_published": "20250819T062000",
+            "authors": [
+                "Tarang Khaitan"
+            ],
+            "summary": "Despite the company posting a loss for the second quarter, the management remains optimistic for the second half of the year.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c0f2-a3c2-7999-b7aa-0da6ff455147",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": 0.163397,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BMNR",
+                    "relevance_score": "0.09989",
+                    "ticker_sentiment_score": "0.10946",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FFAI",
+                    "relevance_score": "0.293506",
+                    "ticker_sentiment_score": "-0.037512",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.09989",
+                    "ticker_sentiment_score": "-0.011019",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.384397",
+                    "ticker_sentiment_score": "0.321249",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.384397",
+                    "ticker_sentiment_score": "0.270468",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "MSNBC Drops Iconic Peacock Logo, Will Rebrand As 'MS Now' As Network Splits From NBC News - Microsoft  ( NASDAQ:MSFT ) , Comcast  ( NASDAQ:CMCSA ) ",
             "url": "https://www.benzinga.com/news/entertainment/25/08/47201533/msnbc-drops-iconic-peacock-logo-will-rebrand-as-ms-now-as-network-splits-from-nbc-news",
             "time_published": "20250819T061920",
@@ -207,6 +583,28 @@
             ]
         },
         {
+            "title": "Transaction in Own Shares",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135417/0/en/Transaction-in-Own-Shares.html",
+            "time_published": "20250819T060000",
+            "authors": [
+                "Foresight Group Holdings Limited"
+            ],
+            "summary": "LEI: 213800NNT42FFIZB1T09 19 August ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/3216d9ef-0209-4b18-aa00-ee756fc55dde",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                }
+            ],
+            "overall_sentiment_score": 0.559124,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "MT H\u00f8jgaard Holding A/S: Consolidation and strengthening of order portfolio in Q2",
             "url": "https://www.globenewswire.com/news-release/2025/08/19/3135419/0/en/MT-H%C3%B8jgaard-Holding-A-S-Consolidation-and-strengthening-of-order-portfolio-in-Q2.html",
             "time_published": "20250819T060000",
@@ -229,6 +627,30 @@
             "ticker_sentiment": []
         },
         {
+            "title": "Falcon Oil & Gas Ltd. - Investor Q&A",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47201365/falcon-oil-gas-ltd-investor-q-a",
+            "time_published": "20250819T060000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "19 August 2025 - Falcon Oil & Gas Ltd.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.119981,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FOLGF",
+                    "relevance_score": "0.70749",
+                    "ticker_sentiment_score": "0.421301",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "DEAL HOLDINGS LAUNCHES FAB GROUP, THE REGION'S NEW CULINARY AND LIFESTYLE FORCE",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47201391/deal-holdings-launches-fab-group-the-regions-new-culinary-and-lifestyle-force",
             "time_published": "20250819T060000",
@@ -249,6 +671,39 @@
             "overall_sentiment_score": 0.467495,
             "overall_sentiment_label": "Bullish",
             "ticker_sentiment": []
+        },
+        {
+            "title": "Transaction in own shares",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135418/0/en/Transaction-in-own-shares.html",
+            "time_published": "20250819T060000",
+            "authors": [
+                "OSB GROUP PLC"
+            ],
+            "summary": "OSB GROUP PLC ISIN: GB00BLDRH36019 August ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/0aaaee3e-26ac-4abf-b60a-e49fa58770b5",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.130134,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.407844",
+                    "ticker_sentiment_score": "0.039716",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
         },
         {
             "title": "Cloudera Acquires Taikun to Deliver Cloud Experience to Data Anywhere for AI Everywhere",
@@ -320,6 +775,28 @@
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
+        },
+        {
+            "title": "Transaction in Own Shares",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135416/0/en/Transaction-in-Own-Shares.html",
+            "time_published": "20250819T060000",
+            "authors": [
+                "ICG Enterprise Trust Plc"
+            ],
+            "summary": "ICG Enterprise Trust plc ( the \"Company\" ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/bc026eae-47d9-429d-897d-f9b96970de4d",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.427149,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
         },
         {
             "title": "NBPE - Transaction in Own Shares",
@@ -1323,629 +1800,6 @@
                     "relevance_score": "0.09186",
                     "ticker_sentiment_score": "0.176378",
                     "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Munjal Auto Industries appoints Nitin Bachchavat as CFO",
-            "url": "https://cfo.economictimes.indiatimes.com/news/leadership/munjal-auto-industries-announces-nitin-bachchavat-as-new-cfo/123377729",
-            "time_published": "20250819T042927",
-            "authors": [
-                "ETCFO Staff",
-                "ETCFO"
-            ],
-            "summary": "Bachchavat will succeed Brham Prakash Yadav, who will step down from the CFO role on October 15, 2025.",
-            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123377729,imgsize-56670,width-1200,height=627,overlay-etcfo,resizemode-75/leadership/munjal-auto-industries-announces-nitin-bachchavat-as-new-cfo.jpg",
-            "source": "Economic Times",
-            "category_within_source": "Top Stories",
-            "source_domain": "cfo.economictimes.indiatimes.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.171316,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Scott Bessent Says Genius Act 'Essential' To Secure US 'Leadership' In Digital Assets, Says It Will Boost Dollar Access For Billions",
-            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47200772/scott-bessent-says-genius-act-essential-to-secure-us-leadership-in-digital-assets-says-it-w",
-            "time_published": "20250819T042547",
-            "authors": [
-                "Aniket Verma"
-            ],
-            "summary": "Treasury Secretary Scott Bessent backed the implementation of the GENIUS Act on Monday, also known as the stablecoin bill, citing its potential to secure \"American leadership\" in digital assets. Speculate on price movements, claim up to $200 in bonuses, and start with risk-free paper trading with ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/January-16--2025---Washington-Dc-The-Sen.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.928139"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.230425,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.111488",
-                    "ticker_sentiment_score": "0.285676",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:USDT",
-                    "relevance_score": "0.111488",
-                    "ticker_sentiment_score": "-0.016807",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Bitcoin bull and billionaire files for $250M SPAC targeting DeFi, AI",
-            "url": "https://cointelegraph.com/news/billionaire-chamath-palihapitiya-files-250m-spac-targeting-defi-ai",
-            "time_published": "20250819T042242",
-            "authors": [
-                "Brayden Lindrea"
-            ],
-            "summary": "Bitcoiner Chamath Palihapitiya filed documents to raise $250 million for American Exceptionalism, a prospective SPAC focused on the DeFi, AI, energy, and defense sectors.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c08a-31f3-79d9-a033-626b13746729",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": 0.145454,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SOFI",
-                    "relevance_score": "0.090816",
-                    "ticker_sentiment_score": "0.189662",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "COIN",
-                    "relevance_score": "0.090816",
-                    "ticker_sentiment_score": "0.282214",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRCL",
-                    "relevance_score": "0.090816",
-                    "ticker_sentiment_score": "0.212765",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.18046",
-                    "ticker_sentiment_score": "0.143165",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "SuperCom Net Income Jumps 80 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/19/supercom-net-income-jumps-80-percent/",
-            "time_published": "20250819T040955",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "SuperCom ( NASDAQ:SPCB ) highlighted a gross margin expanded by 9.5 percentage points to 59.1% from the prior year period and an 80% YoY increase in first-half GAAP net income to $5.3 million, despite a Revenue declined 4.8% to $7.14 million from the prior year period.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.955357"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.333865,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SPCB",
-                    "relevance_score": "0.343279",
-                    "ticker_sentiment_score": "0.211937",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "SuperCom  ( SPCB )  Q2 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/supercom-spcb-q2-2025-earnings-call-transcript/",
-            "time_published": "20250819T040902",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Thursday, August 14, 2025 at 10:00 a.m. ETPresident and Chief Executive Officer - Ordan TrabelsiContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.929393"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": 0.330631,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SPCB",
-                    "relevance_score": "0.138464",
-                    "ticker_sentiment_score": "0.227135",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Predicting the Next Rule Breaker Buyout",
-            "url": "https://www.fool.com/investing/2025/08/19/predicting-the-next-rule-breaker-buyout/",
-            "time_published": "20250819T040800",
-            "authors": [
-                "Motley Fool Staff"
-            ],
-            "summary": "Having a stock you own get acquired at a premium feels good at first, but what about the long-term gains that will be left behind when your chips are off the table?",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829653/predicting-the-next-rule-breaker-buyout.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.796627"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.170253,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ROKU",
-                    "relevance_score": "0.064247",
-                    "ticker_sentiment_score": "0.098312",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.087691",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.120152",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "STAA",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.147435",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NKE",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.006708",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PFE",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.005818",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.021436",
-                    "ticker_sentiment_score": "0.072751",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SHOP",
-                    "relevance_score": "0.021436",
-                    "ticker_sentiment_score": "0.023034",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "VKTX",
-                    "relevance_score": "0.021436",
-                    "ticker_sentiment_score": "0.044996",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.15971",
-                    "ticker_sentiment_score": "0.115405",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SBUX",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.022906",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ALC",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.147435",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CCZ",
-                    "relevance_score": "0.021436",
-                    "ticker_sentiment_score": "0.072751",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CMG",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.022906",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AMZN",
-                    "relevance_score": "0.010719",
-                    "ticker_sentiment_score": "0.087691",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WMT",
-                    "relevance_score": "0.021436",
-                    "ticker_sentiment_score": "0.065525",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "'SPAC King' Chamath Palihapitiya Returns With $250 Million 'American Exceptionalism' Deal Targeting AI, Energy, Defense - Clover Health Investments  ( NASDAQ:CLOV ) , Opendoor Technologies  ( NASDAQ:OPEN ) ",
-            "url": "https://www.benzinga.com/markets/equities/25/08/47200730/spac-king-chamath-palihapitiya-returns-with-250-million-american-exceptionalism-deal-targeting-a",
-            "time_published": "20250819T040732",
-            "authors": [
-                "Kaustubh Bagalkote"
-            ],
-            "summary": "Venture capitalist Chamath Palihapitiya, once dubbed the \"SPAC King,\" is returning to Wall Street with a new blank-check deal. American Exceptionalism Acquisition Corp. filed a Form S-1 on Monday with the U.S. Securities and Exchange Commission, seeking to raise $250 million through an initial ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Chamath-Palihapitiya.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.858979"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.207094,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SOFI",
-                    "relevance_score": "0.155954",
-                    "ticker_sentiment_score": "-0.032609",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SPCE",
-                    "relevance_score": "0.155954",
-                    "ticker_sentiment_score": "-0.032609",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CLOV",
-                    "relevance_score": "0.155954",
-                    "ticker_sentiment_score": "-0.032609",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "OPEN",
-                    "relevance_score": "0.155954",
-                    "ticker_sentiment_score": "-0.032609",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Tesla's revamped Model Y aimed at regaining mainland market share from rivals",
-            "url": "https://www.scmp.com/business/china-business/article/3322308/tesla-launches-revamped-model-y-china-bid-regain-market-share-nio-li-auto",
-            "time_published": "20250819T040019",
-            "authors": [
-                "Daniel Ren"
-            ],
-            "summary": "Tesla China has priced its six-seat Model Y variant about 30 per cent higher than its basic edition and has started accepting orders from customers who prefer spacious, long-range electric vehicles (EVs) for family use.",
-            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/wide_landscape/public/d8/video/thumbnail/2025/03/21/CLEAN---thumbnail_3.jpg?itok=3acOejZ7",
-            "source": "South China Morning Post",
-            "category_within_source": "Companies",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.056506,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "XIACY",
-                    "relevance_score": "0.075397",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "LI",
-                    "relevance_score": "0.075397",
-                    "ticker_sentiment_score": "-0.091903",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.294977",
-                    "ticker_sentiment_score": "0.172515",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Development finance could fill the gaps left by cuts in aid programmes",
-            "url": "https://www.ft.com/content/cf1c6b1e-f88d-4498-bfa7-aefde4936762",
-            "time_published": "20250819T040007",
-            "authors": [
-                "Aanu Adeoye"
-            ],
-            "summary": "DFIs can provide an essential source of financing for businesses shut out by private capital in their home countries ...",
-            "banner_image": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F64f007c3-5749-41b0-8432-00731b8eeb98.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
-            "source": "Financial Times",
-            "category_within_source": "Companies",
-            "source_domain": "www.ft.com",
-            "topics": [
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.989041"
-                }
-            ],
-            "overall_sentiment_score": 0.0744,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Italian and French bonds meet in the middle",
-            "url": "https://www.ft.com/content/146a19b1-58e1-4f0c-a6ad-f168af27173c",
-            "time_published": "20250819T040000",
-            "authors": [],
-            "summary": "Anxiety grows over France's public finances just as Rome improves its standing with bondholders ...",
-            "banner_image": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fnext-video-editor-images.s3.ap-northeast-1.amazonaws.com%2F71f0d2ba-3432-4013-b9dd-b9060ec1bb3b?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
-            "source": "Financial Times",
-            "category_within_source": "Markets",
-            "source_domain": "www.ft.com",
-            "topics": [],
-            "overall_sentiment_score": 0.231682,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SFTBF",
-                    "relevance_score": "0.417995",
-                    "ticker_sentiment_score": "0.465173",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Preface launches \"Just Start\" AI learning initiative: Hong Kong's first AI-Q Test debuts, with over 30 organisations including Google, Microsoft and Meta joining forces to promote AI for all",
-            "url": "https://www.scmp.com/presented/business/topics/ai-learning-initiative/article/3321947/preface-launches-just-start-ai-learning-initiative-hong-kongs-first-ai-q-test-debuts-over-30",
-            "time_published": "20250819T035908",
-            "authors": [
-                "Advertising partner"
-            ],
-            "summary": "[The content of this article has been produced by our advertising partner.] In an era where artificial intelligence defines competitive advantage, Hong Kong faces a critical choice: adapt collectively or risk obsolescence.",
-            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/styles/660w/public/d8/images/2025/08/15/Copy-of-SC200944.JPG?itok=4kDDS8nT",
-            "source": "South China Morning Post",
-            "category_within_source": "Business",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.218927,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.104228",
-                    "ticker_sentiment_score": "0.145505",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SSNLF",
-                    "relevance_score": "0.052226",
-                    "ticker_sentiment_score": "0.141556",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.104228",
-                    "ticker_sentiment_score": "0.145505",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SCBFF",
-                    "relevance_score": "0.155786",
-                    "ticker_sentiment_score": "0.173733",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Texas judge backs Logan Paul's bid to escape CryptoZoo lawsuit",
-            "url": "https://cointelegraph.com/news/cryptozoo-buyers-not-tied-logal-paul-nft-project-collapse-judge",
-            "time_published": "20250819T035223",
-            "authors": [
-                "Jesse Coghlan"
-            ],
-            "summary": "A US judge says Logan Paul's bid to toss a suit over the collapse of CryptoZoo should be allowed, but a class group should also get the chance to update their claims.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c05b-cb49-7837-a5ae-73b1f2236685",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": -0.186536,
-            "overall_sentiment_label": "Somewhat-Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.152983",
-                    "ticker_sentiment_score": "0.142625",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Allianz Life Hack Reportedly Exposes 1.1 Million Customers As US Cyberattack Wave Escalates With Microsoft And UnitedHealth Breaches - Microsoft  ( NASDAQ:MSFT ) , UnitedHealth Group  ( NYSE:UNH ) ",
-            "url": "https://www.benzinga.com/markets/tech/25/08/47200599/allianz-life-hack-reportedly-exposes-1-1-million-customers-as-us-cyberattack-wave-escalates-with-mic",
-            "time_published": "20250819T035054",
-            "authors": [
-                "Ananya Gairola"
-            ],
-            "summary": "A cyberattack on Allianz Life has reportedly exposed the personal data of 1.1 million people, adding to a string of high-profile breaches impacting U.S. companies, including Microsoft Corporation MSFT and UnitedHealth Group Inc. UNH.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Digital-Crime-By-An-Anonymous-Hacker.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": -0.329927,
-            "overall_sentiment_label": "Somewhat-Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.34729",
-                    "ticker_sentiment_score": "-0.246874",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "ALIZF",
-                    "relevance_score": "0.63188",
-                    "ticker_sentiment_score": "-0.364745",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "UNH",
-                    "relevance_score": "0.451494",
-                    "ticker_sentiment_score": "-0.474619",
-                    "ticker_sentiment_label": "Bearish"
                 }
             ]
         }
