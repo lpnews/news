@@ -4,6 +4,148 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Cathie Wood's 'Apocalypse Squad' Play? Ark Scoops Up $14.2 Million Worth Of Robinhood Stock - ARK Autonomous Technology & Robotics ETF  ( BATS:ARKQ ) , ARK Innovation ETF  ( BATS:ARKK ) ",
+            "url": "https://www.benzinga.com/etfs/broad-u-s-equity-etfs/25/08/47199945/cathie-woods-apocalypse-squad-play-ark-scoops-up-14-2-million-worth-of-robinhood-stock",
+            "time_published": "20250819T014148",
+            "authors": [
+                "Shivdeep Dhaliwal"
+            ],
+            "summary": "Ark Invest, led by Cathie Wood, executed notable trades on Monday, focusing on Robinhood Markets Inc. HOOD and Deere & Co. DE. ArrivedBuy shares of homes and vacation rentals for as little as $100. Get Started Interactive BrokersTrade global markets with low costs and pro-level tools at ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Cathie-Wood-Just-Dropped-12-9-Million-On.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.967645"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.305948,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BEAM",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.344201",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DE",
+                    "relevance_score": "0.301315",
+                    "ticker_sentiment_score": "0.394559",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "WGS",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.215252",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRSP",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.344201",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TWST",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.344201",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "HOOD",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.135144",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.077094",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NTLA",
+                    "relevance_score": "0.15347",
+                    "ticker_sentiment_score": "0.344201",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SEC Punts on Trump Media Bitcoin and Ethereum ETF Decision, Plus XRP and Dogecoin Funds",
+            "url": "https://decrypt.co/335695/sec-punts-trump-media-bitcoin-ethereum-etf-decision-xrp-dogecoin",
+            "time_published": "20250819T013104",
+            "authors": [
+                "James Rubin"
+            ],
+            "summary": "The SEC has delayed decisions on several crypto ETFs, including one proposed by Donald Trump's media company to track Bitcoin and Ethereum.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/etf-decrypt-style-01-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.928139"
+                }
+            ],
+            "overall_sentiment_score": 0.159508,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.253866",
+                    "ticker_sentiment_score": "0.276251",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.334008",
+                    "ticker_sentiment_score": "0.342674",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:DOGE",
+                    "relevance_score": "0.170878",
+                    "ticker_sentiment_score": "-0.118586",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:LTC",
+                    "relevance_score": "0.085936",
+                    "ticker_sentiment_score": "-0.048196",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Claude Can Now Rage-Quit Your AI Conversation-For Its Own Mental Health",
             "url": "https://decrypt.co/335732/claude-rage-quit-conversation-own-mental-health",
             "time_published": "20250819T010102",
@@ -343,6 +485,65 @@
             "overall_sentiment_score": 0.178979,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
+        },
+        {
+            "title": "Buy, Hold, or Fade the Recent Rally in UnitedHealth Group  ( UNH )  Stock?",
+            "url": "https://www.zacks.com/stock/news/2732063/buy-hold-or-fade-the-recent-rally-in-unitedhealth-group-unh-stock",
+            "time_published": "20250818T233000",
+            "authors": [
+                "Shaun Pruitt"
+            ],
+            "summary": "UnitedHealth Group (UNH) stock is still down 40% YTD but has surged more than +20% this month following reports that Warren Buffett, and other billionaire hedge fund managers have taken a stake in the company.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/articles/main/08/116260.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.938793"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.796627"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.019428,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OXY",
+                    "relevance_score": "0.165598",
+                    "ticker_sentiment_score": "0.058843",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.165598",
+                    "ticker_sentiment_score": "0.058843",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "UNH",
+                    "relevance_score": "0.825817",
+                    "ticker_sentiment_score": "0.074213",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BRK-A",
+                    "relevance_score": "0.083251",
+                    "ticker_sentiment_score": "-0.048982",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
         },
         {
             "title": "Why Voyager Technologies Stock Skyrocketed on AI News Today",
@@ -1749,95 +1950,6 @@
                     "ticker_sentiment_label": "Bullish"
                 }
             ]
-        },
-        {
-            "title": "P/E Ratio Insights for Amazon.com - Amazon.com  ( NASDAQ:AMZN ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198280/pe-ratio-insights-for-amazon-com",
-            "time_published": "20250818T220026",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current session, the stock is trading at $231.26, after a 0.10% spike. Over the past month, Amazon.com Inc. AMZN stock increased by 1.77%, and in the past year, by 29.41%.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.998356"
-                }
-            ],
-            "overall_sentiment_score": 0.169701,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "SentinelOne  ( S )  Advances While Market Declines: Some Information for Investors",
-            "url": "https://www.zacks.com/stock/news/2731795/sentinelone-s-advances-while-market-declines-some-information-for-investors",
-            "time_published": "20250818T220002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the latest trading session, SentinelOne (S) closed at $17.01, marking a +1.25% move from the previous day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default68.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.858979"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.19039,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "S",
-                    "relevance_score": "0.448316",
-                    "ticker_sentiment_score": "0.223394",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Core & Main  ( CNM )  Increases Despite Market Slip: Here's What You Need to Know",
-            "url": "https://www.zacks.com/stock/news/2731825/core-main-cnm-increases-despite-market-slip-heres-what-you-need-to-know",
-            "time_published": "20250818T220001",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Core & Main (CNM) closed the most recent trading day at $64.83, moving +1.11% from the previous trading session.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default289.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.95493"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.194165,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
         }
     ]
 }
