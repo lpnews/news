@@ -4,6 +4,276 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Laser Photonics Stock Surges 72% After Hours Following Strong Q2 Earnings Beat And Strategic Growth Initiatives - Laser Photonics  ( NASDAQ:LASE ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47200499/laser-photonics-stock-surges-72-after-hours-following-strong-q2-earnings-beat-and-strategic-grow",
+            "time_published": "20250819T032010",
+            "authors": [
+                "Mohd Haider"
+            ],
+            "summary": "Laser Photonics Corporation LASE soared 71.91% in after-hours trading to $4.23 on Monday, following its second-quarter earnings report, which showed a 317% year-over-year revenue increase. The stock had closed regular trading at $2.46, up 6.82% for the day, according to Benzinga Pro data.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Young-Business-Man-Trader-Analyst-Lookin.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Mergers",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.988915"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.990999"
+                }
+            ],
+            "overall_sentiment_score": 0.248735,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LASE",
+                    "relevance_score": "0.510302",
+                    "ticker_sentiment_score": "0.160842",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Illinois governor blasts Trump's 'crypto bros' in new bill signing",
+            "url": "https://cointelegraph.com/news/illinois-governor-slams-trump-crypto-bros-signs-two-new-crypto-bills",
+            "time_published": "20250819T030856",
+            "authors": [
+                "Martin Young"
+            ],
+            "summary": "Illinois enacts first-in-Midwest crypto consumer protections, requiring exchange oversight and capping ATM fees at 18%.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c043-cf84-7b51-b804-51e9f2bb4a07",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.016893,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.324139",
+                    "ticker_sentiment_score": "0.072506",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Ukraine's $150 Billion Commitment To Buy US Weapons Could Hand RTX, Lockheed And Northrop Billions - Lockheed Martin  ( NYSE:LMT ) , iShares U.S. Aerospace & Defense ETF  ( BATS:ITA ) ",
+            "url": "https://www.benzinga.com/markets/macro-economic-events/25/08/47200389/ukraines-150-billion-commitment-to-buy-us-weapons-could-hand-rtx-lockheed-and-north",
+            "time_published": "20250819T025545",
+            "authors": [
+                "Vishaal Sanjay"
+            ],
+            "summary": "Ukraine is reportedly promising to buy $100 billion worth of American weapons, financed by Europe, in return for a security guarantee by the U.S.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Delivery-Of-Weapons-From-Usa-To-Ukraine-.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.311142,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LMT",
+                    "relevance_score": "0.213048",
+                    "ticker_sentiment_score": "0.224981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NOC",
+                    "relevance_score": "0.213048",
+                    "ticker_sentiment_score": "0.056007",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "RTX",
+                    "relevance_score": "0.213048",
+                    "ticker_sentiment_score": "0.224981",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "GST reforms will buoy consumption, but govt faces Rs 1 lakh crore annual hit to revenues",
+            "url": "https://cfo.economictimes.indiatimes.com/news/economy/indias-gst-reforms-to-boost-consumption-despite-revenue-hit-of-rs-1-lakh-crore/123376173",
+            "time_published": "20250819T025507",
+            "authors": [
+                "ETCFO",
+                "ETCFO Research"
+            ],
+            "summary": "For households, cheaper mass-market and aspirational goods, coupled with a simpler tax structure, could provide tangible relief at the checkout counter, just in time for the festive season in October 2025.",
+            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123376173,imgsize-18692,width-1200,height=627,overlay-etcfo,resizemode-75/economy/indias-gst-reforms-to-boost-consumption-despite-revenue-hit-of-rs-1-lakh-crore.jpg",
+            "source": "Economic Times",
+            "category_within_source": "Economy",
+            "source_domain": "cfo.economictimes.indiatimes.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.167483,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Foxconn shifts focus away from iPhones as AI servers drive growth",
+            "url": "https://www.scmp.com/tech/big-tech/article/3322298/foxconn-shifts-focus-away-apple-ai-servers-drive-growth-taiwan-tech-sector",
+            "time_published": "20250819T024507",
+            "authors": [
+                "Reuters"
+            ],
+            "summary": "Taiwan's Foxconn, which rose to become a global tech manufacturing juggernaut by assembling millions of iPhones, can now say its main business is no longer Apple as it takes advantage of the artificial intelligence boom to diversify its income.",
+            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/d8/images/canvas/2025/08/19/4c7b2b30-f95c-49f4-a441-85611c58b634_ea02fa03.jpg",
+            "source": "South China Morning Post",
+            "category_within_source": "Companies",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.87644"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.135576,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.211652",
+                    "ticker_sentiment_score": "0.086359",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "QUCCF",
+                    "relevance_score": "0.053509",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "INTC, PANW, GDRX, APLD, DUOL: 5 Trending Stocks Today - Applied Digital  ( NASDAQ:APLD ) , Duolingo  ( NASDAQ:DUOL ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47200366/intel-palo-alto-networks-goodrx-applied-digital-and-duolingo-why-these-5-stocks-are-on-investors",
+            "time_published": "20250819T024145",
+            "authors": [
+                "Shivdeep Dhaliwal"
+            ],
+            "summary": "The stock market presented a mixed picture on Friday, with the S&P 500 and the Dow Jones Industrial Average indices closing lower. Dow Jones closed slightly lower, falling 0.08% to 44,911.82. The S&P 500 was mostly unchanged, down 0.01%, to 6,449.15. The Nasdaq edged up 0.03% to 21,629.77.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Business-Man-Trader-Broker-Analyst-Inves.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999701"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.25"
+                }
+            ],
+            "overall_sentiment_score": 0.125164,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GDRX",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.035196",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.0475",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.040437",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVO",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.035196",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.040437",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "DUOL",
+                    "relevance_score": "0.135729",
+                    "ticker_sentiment_score": "0.043066",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PANW",
+                    "relevance_score": "0.068112",
+                    "ticker_sentiment_score": "0.055574",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Bitcoin at 'mild danger zone' as BTC investors eye profit-taking",
             "url": "https://cointelegraph.com/news/bitcoin-price-danger-zone-consolidation-profit-takers-analysts",
             "time_published": "20250819T022315",
@@ -1802,251 +2072,6 @@
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
-        },
-        {
-            "title": "CHARTER  ( CHTR )  ALERT: Bragar Eagel & Squire, P.C. Announces that a Class Action Lawsuit Has Been Filed Against Charter Communications, Inc. and Encourages Investors to Contact the Firm - Charter Communications  ( NASDAQ:CHTR ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198886/charter-chtr-alert-bragar-eagel-squire-p-c-announces-that-a-class-action-lawsuit-has-been-filed-ag",
-            "time_published": "20250818T225200",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Bragar Eagel & Squire, P.C. Litigation Partner Brandon Walker Encourages Investors Who Suffered Losses In Charter ( CHTR ) To Contact Him Directly To Discuss Their Options",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.684621"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": -0.014524,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CHTR",
-                    "relevance_score": "0.661658",
-                    "ticker_sentiment_score": "-0.13802",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.063594",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Ashton Kutcher, MCR Hotels, and Soho House Just Struck a $2.7 Billion Deal, and Investors Will Want to Pay Attention",
-            "url": "https://www.fool.com/investing/2025/08/18/ashton-kutcher-mcr-hotels-and-soho-house-just-stru/",
-            "time_published": "20250818T224251",
-            "authors": [
-                "John Bromels"
-            ],
-            "summary": "The agreement would provide a big payday for shareholders. Is it too late to cash in?",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829829%2Fgettyimages-1016186674-1200x800-5b2df79.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.682689"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.133007,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VAC",
-                    "relevance_score": "0.059636",
-                    "ticker_sentiment_score": "-0.026011",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ABNB",
-                    "relevance_score": "0.059636",
-                    "ticker_sentiment_score": "-0.026011",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "XP XP Q2 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/18/xp-xp-q2-2025-earnings-call-transcript/",
-            "time_published": "20250818T223351",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Aug. 18, 2025 at 5 p.m. ETChief Executive Officer - Thiago MaffraContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.576289"
-                },
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Economy - Macro",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.256685,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BAC",
-                    "relevance_score": "0.004774",
-                    "ticker_sentiment_score": "0.109142",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.004774",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $1000 Invested In ASML Holding 15 Years Ago Would Be Worth Today - ASML Holding  ( NASDAQ:ASML ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198678/heres-how-much-1000-invested-in-asml-holding-15-years-ago-would-be-worth-today",
-            "time_published": "20250818T223023",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "ASML Holding ASML has outperformed the market over the past 15 years by 9.97% on an annualized basis producing an average annual return of 22.78%. Currently, ASML Holding has a market capitalization of $292.93 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ASML",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "3 Apple Product Announcements Beyond The iPhone That Could Make An Impact - Apple  ( NASDAQ:AAPL ) ",
-            "url": "https://www.benzinga.com/trading-ideas/long-ideas/25/08/47198660/apple-stock-to-end-2025-on-a-high-note-3-product-announcements-to-watch-and-its-not-the-",
-            "time_published": "20250818T222747",
-            "authors": [
-                "Chris Katje"
-            ],
-            "summary": "Apple investors and analysts are eagerly awaiting the release of the iPhone 17 later this year. A look at some smaller Apple products that could get updates and boost monetization opportunities. Get more market-moving news first with AI-powered analysis that turns noise into opportunity.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Apple.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.236125,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AAPL",
-                    "relevance_score": "0.923969",
-                    "ticker_sentiment_score": "0.399182",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "XP Inc Reports Record Q2 Profit",
-            "url": "https://www.fool.com/data-news/2025/08/18/xp-inc-reports-record-q2-profit/",
-            "time_published": "20250818T221901",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "XP ( NASDAQ:XP ) reported second quarter 2025 results on Aug. 18, 2025, delivering record net income of BRL1.321 billion, up 18% year over year, and a return on equity of 24.4%. Total client assets under management and administration reached BRL1.9 trillion, up 17% year over year, while gross ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.976913"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.929393"
-                }
-            ],
-            "overall_sentiment_score": 0.439901,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
         }
     ]
 }
