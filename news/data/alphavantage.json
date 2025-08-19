@@ -87,6 +87,53 @@
             ]
         },
         {
+            "title": "New crypto advocacy group debuts at Wyoming summit",
+            "url": "https://cointelegraph.com/news/crypto-policy-group-launch-wyoming-summit",
+            "time_published": "20250819T212343",
+            "authors": [
+                "Turner Wright"
+            ],
+            "summary": "The American Innovation Project's board includes executives from the Solana Policy Institute, Blockchain Association, Paradigm, Digital Currency Group and Coinbase.",
+            "banner_image": "https://images.cointelegraph.com/cdn-cgi/image/format=auto,onerror=redirect,quality=90,width=1200/https://s3.cointelegraph.com/uploads/2025-08/0198c2f8-1831-74e6-bc56-6e641b303d6b",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.9545"
+                }
+            ],
+            "overall_sentiment_score": 0.174251,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.083833",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:UNI",
+                    "relevance_score": "0.083833",
+                    "ticker_sentiment_score": "-0.023752",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "XPLR Infrastructure, LP fka NextEra Energy Partners, LP Investors: Please contact the Portnoy Law Firm to recover your losses. September 8, 2025 Deadline to file Lead Plaintiff Motion. - XPLR Infr  ( NYSE:XIFR ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47222662/xplr-infrastructure-lp-fka-nextera-energy-partners-lp-investors-please-contact-the-portnoy-law-fir",
             "time_published": "20250819T211929",
@@ -169,6 +216,59 @@
             ]
         },
         {
+            "title": "La-Z-Boy Q1 Results Disappoint, Stock Tumbles - La-Z-Boy  ( NYSE:LZB ) ",
+            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47222308/la-z-boy-misses-q1-earnings-revenue-estimates-issues-soft-guidance-shares-tumble",
+            "time_published": "20250819T210421",
+            "authors": [
+                "Adam Eckert"
+            ],
+            "summary": "La-Z-Boy reports first-quarter revenue of $492.22 million, missing analyst estimates of $494 million. La-Z-Boy reports first-quarter adjusted earnings of 47 cents per share, missing estimates of 55 cents per share.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Kuala-Lumpur---Circa-2019-Premium-Sofa-L.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.972476"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.181957,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.102013",
+                    "ticker_sentiment_score": "0.157508",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LZB",
+                    "relevance_score": "0.800175",
+                    "ticker_sentiment_score": "0.28385",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.102013",
+                    "ticker_sentiment_score": "0.157508",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "WIDEOPENWEST MERGER PROBE: Kaskela Law LLC Announces Investigation into Fairness of Proposed Buyout of WideOpenWest, Inc.  ( NYSE: WOW )  Shareholders at $5.20 Per Share - WideOpenWest  ( NYSE:WOW ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47222282/wideopenwest-merger-probe-kaskela-law-llc-announces-investigation-into-fairness-of-proposed-buyout",
             "time_published": "20250819T210350",
@@ -212,6 +312,82 @@
                     "relevance_score": "0.441698",
                     "ticker_sentiment_score": "0.264907",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "A Look Into Public Service Enterprise Inc's Price Over Earnings - Public Service Enterprise  ( NYSE:PEG ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47222264/a-look-into-public-service-enterprise-incs-price-over-earnings",
+            "time_published": "20250819T210222",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "In the current market session, Public Service Enterprise Inc. PEG share price is at $84.59, after a 0.56% spike. Moreover, over the past month, the stock decreased by 1.40%, but in the past year, increased by 4.29%.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.996023"
+                }
+            ],
+            "overall_sentiment_score": 0.099467,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OPTGF",
+                    "relevance_score": "0.089129",
+                    "ticker_sentiment_score": "-0.180569",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "PEG",
+                    "relevance_score": "0.262994",
+                    "ticker_sentiment_score": "0.039608",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "$1000 Invested In Marathon Petroleum 10 Years Ago Would Be Worth This Much Today - Marathon Petroleum  ( NYSE:MPC ) ",
+            "url": "https://www.benzinga.com/insights/news/25/08/47222254/1000-invested-in-marathon-petroleum-10-years-ago-would-be-worth-this-much-today",
+            "time_published": "20250819T210212",
+            "authors": [
+                "Benzinga Insights"
+            ],
+            "summary": "Marathon Petroleum MPC has outperformed the market over the past 10 years by 1.07% on an annualized basis producing an average annual return of 14.15%. Currently, Marathon Petroleum has a market capitalization of $49.97 billion.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MPC",
+                    "relevance_score": "0.967875",
+                    "ticker_sentiment_score": "0.385622",
+                    "ticker_sentiment_label": "Bullish"
                 }
             ]
         },
@@ -369,6 +545,49 @@
             "ticker_sentiment": []
         },
         {
+            "title": "Fluent Posts 121% CMS Jump in Fiscal Q2",
+            "url": "https://www.fool.com/data-news/2025/08/19/fluent-posts-121-cms-jump-in-fiscal-q2/",
+            "time_published": "20250819T205740",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Fluent ( NASDAQ:FLNT ) , a digital advertising and performance marketing company, released its earnings results for the second quarter of fiscal 2025 on August 19, 2025. The most significant news in the release was the rapid expansion of its Commerce Media Solutions segment, which now comprises ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.228871,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FLNT",
+                    "relevance_score": "0.241284",
+                    "ticker_sentiment_score": "0.226619",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SHOP",
+                    "relevance_score": "0.040829",
+                    "ticker_sentiment_score": "0.152547",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Toll Brothers Q3 Sales Rise 6%, Beat Revenue, EPS Estimates - Toll Brothers  ( NYSE:TOL ) ",
             "url": "https://www.benzinga.com/markets/earnings/25/08/47222125/toll-brothers-home-sales-up-6-in-q3-luxury-homebuilder-beats-revenue-eps-estimates-despite-conti",
             "time_published": "20250819T205439",
@@ -513,6 +732,98 @@
             ]
         },
         {
+            "title": "Ellington Credit Q1 2025 Earnings Call Transcript",
+            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/ellington-credit-q1-2025-earnings-call-transcript/",
+            "time_published": "20250819T204646",
+            "authors": [
+                "Motley Fool Transcribing"
+            ],
+            "summary": "Image source: The Motley Fool.Wednesday, May 21, 2025 at 11 a.m. ETChief Executive Officer - Larry PennContinue reading ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.196218,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MORN",
+                    "relevance_score": "0.007674",
+                    "ticker_sentiment_score": "-0.069967",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BNXYF",
+                    "relevance_score": "0.015348",
+                    "ticker_sentiment_score": "0.092275",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "La-Z-Boy Reports 24% Profit Drop in Q1",
+            "url": "https://www.fool.com/data-news/2025/08/19/la-z-boy-reports-24-profit-drop-in-q1/",
+            "time_published": "20250819T204558",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "La-Z-Boy ( NYSE:LZB ) , the furniture manufacturer and retailer best known for its recliners and home furnishings, released results for its fiscal first quarter 2026 on August 19, 2025. GAAP revenue was $492 million in Q1 FY2026, slightly ahead of the $490.6 million analyst consensus, but missed ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999864"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.113015,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LZB",
+                    "relevance_score": "0.327366",
+                    "ticker_sentiment_score": "0.118787",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Here's How Much You Would Have Made Owning Allstate Stock In The Last 5 Years - Allstate  ( NYSE:ALL ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47221985/heres-how-much-you-would-have-made-owning-allstate-stock-in-the-last-5-years",
             "time_published": "20250819T204517",
@@ -531,6 +842,32 @@
                 }
             ],
             "overall_sentiment_score": 0.181243,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "EARN Reports Results",
+            "url": "https://www.fool.com/data-news/2025/08/19/earn-reports-results/",
+            "time_published": "20250819T204503",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Ellington Credit Company ( NYSE:EARN ) reported its first quarter 2025 earnings on May 7, 2025, highlighting a net loss of $0.23 per share in calendar Q1 2025 and adjusted distributable earnings ( ADE ) of $0.26 per share, with a strategic shift to CLO ( Collateralized Loan Obligation ) ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.904684"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.918141"
+                }
+            ],
+            "overall_sentiment_score": 0.233045,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
         },
@@ -1392,285 +1729,6 @@
                     "ticker": "NVO",
                     "relevance_score": "0.224903",
                     "ticker_sentiment_score": "0.010369",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "RxSight, Inc. Sued for Securities Law Violations - Investors Should Contact Levi & Korsinsky for More Information - RXST - RxSight  ( NASDAQ:RXST ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221098/rxsight-inc-sued-for-securities-law-violations-investors-should-contact-levi-korsinsky-for-more-in",
-            "time_published": "20250819T201500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Levi & Korsinsky, LLP notifies investors in RxSight, Inc. ( \"RxSight, Inc.\" or the \"Company\" ) RXST of a class action securities lawsuit.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": -0.009814,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "RXST",
-                    "relevance_score": "0.610572",
-                    "ticker_sentiment_score": "-0.155508",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                }
-            ]
-        },
-        {
-            "title": "Chemung Financial Corporation Announces Dividend Increase",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136036/23119/en/Chemung-Financial-Corporation-Announces-Dividend-Increase.html",
-            "time_published": "20250819T201500",
-            "authors": [
-                "Chemung Financial Corp"
-            ],
-            "summary": "ELMIRA, N.Y., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Chemung Financial Corporation ( Nasdaq: CHMG ) announced today that its Board of Directors has approved a dividend increase of $0.02 per share, equal to a quarterly cash dividend of $0.34 per share, payable on October 1, 2025 to common stock ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/4b16d4f9-3cc7-4aad-9de0-ee243c19ef0d",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.28135,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CHMG",
-                    "relevance_score": "0.747807",
-                    "ticker_sentiment_score": "0.461548",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Matthews International Announces Retirement Plans of CFO Steven F. Nicola and Appointment of Daniel E. Stopar as Successor",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136032/12919/en/Matthews-International-Announces-Retirement-Plans-of-CFO-Steven-F-Nicola-and-Appointment-of-Daniel-E-Stopar-as-Successor.html",
-            "time_published": "20250819T201500",
-            "authors": [
-                "Matthews International Corporation"
-            ],
-            "summary": "PITTSBURGH, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Matthews International Corporation ( NASDAQ GSM: MATW ) ( \"Matthews\" or the \"Company\" ) today announced that Steven F. Nicola, Chief Financial Officer and Treasurer, has advised the Company's Board of Directors ( the \"Board\" ) of his plans to retire ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/08d14724-d159-49fc-a2ea-72a8f1ca1661",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.427606,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MATW",
-                    "relevance_score": "0.678673",
-                    "ticker_sentiment_score": "0.617339",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "La-Z-Boy Incorporated Reports First Quarter Results; Led By Retail And Wholesale Delivered Sales Growth And Wholesale Margin Expansion; Retail Written Sales Up 5%",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136035/0/en/La-Z-Boy-Incorporated-Reports-First-Quarter-Results-Led-By-Retail-And-Wholesale-Delivered-Sales-Growth-And-Wholesale-Margin-Expansion-Retail-Written-Sales-Up-5.html",
-            "time_published": "20250819T201500",
-            "authors": [
-                "La-Z-Boy Incorporated"
-            ],
-            "summary": "Fiscal 2026 First Quarter Highlights: ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/b10140b2-ef6b-4cfb-b35f-fb09f01dac59",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.99393"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.174182,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LZB",
-                    "relevance_score": "0.309973",
-                    "ticker_sentiment_score": "0.171526",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Orion Energy Systems, Inc. Announces 1-For-10 Reverse Stock Split",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136031/0/en/Orion-Energy-Systems-Inc-Announces-1-For-10-Reverse-Stock-Split.html",
-            "time_published": "20250819T201500",
-            "authors": [
-                "Orion Energy Systems",
-                "Inc."
-            ],
-            "summary": "OESX: Orion Energy Systems, Inc. Announced a 1-for-10 Reverse Stock Split to Comply with the NASDAQ Minimum Bid Price Requirement for its Stock.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/6471a37e-b78c-454b-bbbc-889a7e73e74d",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.231351,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MTW",
-                    "relevance_score": "0.046363",
-                    "ticker_sentiment_score": "0.066892",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "OESX",
-                    "relevance_score": "0.183895",
-                    "ticker_sentiment_score": "0.099302",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Matthews International Announces Retirement Plans of CFO Steven F. Nicola and Appointment of Daniel E. Stopar as Successor - Matthews International  ( NASDAQ:MATW ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47221094/matthews-international-announces-retirement-plans-of-cfo-steven-f-nicola-and-appointment-of-daniel",
-            "time_published": "20250819T201500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "PITTSBURGH, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Matthews International Corporation ( NASDAQ GSM: MATW ) ( \"Matthews\" or the \"Company\" ) today announced that Steven F.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.401009,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MATW",
-                    "relevance_score": "0.771557",
-                    "ticker_sentiment_score": "0.622742",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "LanzaTech Reports Second Quarter 2025 Financial Results",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136034/0/en/LanzaTech-Reports-Second-Quarter-2025-Financial-Results.html",
-            "time_published": "20250819T201500",
-            "authors": [
-                "LanzaTech Inc."
-            ],
-            "summary": "Continued Focus on Operational Execution and Strategic Transformation Continued Focus on Operational Execution and Strategic Transformation ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/c87b6427-878e-4ae5-b085-9c4de88460f1",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999499"
-                }
-            ],
-            "overall_sentiment_score": 0.144461,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LNZA",
-                    "relevance_score": "0.080525",
-                    "ticker_sentiment_score": "0.125041",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "PERMIAN BASIN ROYALTY TRUST ANNOUNCES SETTLEMENT OF BLACKBEARD LITIGATION - Permian Basin Royalty Tr  ( NYSE:PBT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47221112/permian-basin-royalty-trust-announces-settlement-of-blackbeard-litigation",
-            "time_published": "20250819T201500",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "DALLAS, Aug. 19, 2025 /PRNewswire/ -- Argent Trust Company, as Trustee of the Permian Basin Royalty Trust PBT ( \"Permian\" or the \"Trust\" ) today announced that it has reached a settlement agreement in connection with its litigation against Blackbeard Operating, LLC ( \"Blackbeard\" ) , the ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.294075,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PBT",
-                    "relevance_score": "0.142144",
-                    "ticker_sentiment_score": "0.147977",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
