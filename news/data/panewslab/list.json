@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "692e7abb-3685-4691-bd9d-b51d5f34cc8f",
+            "title": "稳定币协议Cap上线以太坊主网，推出cUSD与stcUSD两款稳定币产品",
+            "description": "PANews 8月19日消息，稳定币协议Cap已正式上线以太坊主网，推出cUSD与stcUSD两款稳定币产品。用户可通过USDC铸造cUSD并获得原生积分“Caps”。协议由运营者与再质押者共同维护，所有闲置USDC将部署至Aave赚取基础收益，stcUSD已在Pendle上线，cUSD价格由Chainlink预言机提供。IMC Trading、Edge Capital、Susquehanna Crypto等机构成为首批协议利益相关方。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/692e7abb-3685-4691-bd9d-b51d5f34cc8f.html",
+            "pub_date": "2025-08-19 10:58:59",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "de843af2-4cb4-4712-be85-41fd81490947",
             "title": "数据：超 90% 处于以太坊 L1 的 OKB 完成换链",
             "description": "PANews 8月19日消息，据官方消息及链上数据，有超过90%处于以太坊L1的OKB完成换链。本次OKB换链，是OKX履行其在8月13日公告中“原生Gas代币 - OKB经济模型升级”的一部分。\n后续OKB将以新的跨链模式于多链存在，并作为X Layer原生Gas代币。\n据悉，X Layer 二层网络是一个高度灵活的全球化链上生态系统，连接了欧易和以太坊社区，其愿景是让万物上链。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据一位白宫官员和其他知情人士透露，特朗普政府正在讨论收购英特尔(INTC.O)约10%的股份，此举可能使美国成为这家陷入困境的芯片制造商的最大股东。知情人士表示，联邦政府正在考虑对英特尔进行潜在投资，这将涉及将该公司从《美国芯片与科学法案》获得的部分或全部拨款转换为股权。英特尔此前已被安排获得109亿美元的《芯片法案》拨款，用于商业和军事生产。这个数字大致足以支付目标持股。以英特尔目前的市值计算，该芯片制造商10%的股份价值约105亿美元。知情人士说，股权的确切规模，以及白宫是否选择推进该计划，仍在变动之中。\n据金十报道，软银集团与英特尔(INTC.O)签署20亿美元投资协议。软银将以每股23美元的价格购买英特尔普通股。英特尔(INTC.O)发言人表示：软银的投资将通过英特尔发行普通股的方式进行。根据英特尔周一收盘时的市值计算，这将相当于不到2%的股权比例。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/89783bcd-d56e-4e30-992e-26f00d1f9aef.html",
             "pub_date": "2025-08-19 08:52:50",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "5287b3ba-9b6e-4166-9e2b-740e41eec23a",
-            "title": "美财政部就GENIUS法案征集稳定币监管创新意见",
-            "description": "PANews 8月19日消息，美国财政部根据GENIUS法案要求，公开征集金融机构在检测数字资产非法活动方面的创新方法，包括API、人工智能、数字身份验证和区块链监控等。公众需在10月17日前（60天内）提交意见，内容将用于评估工具有效性、成本、隐私及网络安全等。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/5287b3ba-9b6e-4166-9e2b-740e41eec23a.html",
-            "pub_date": "2025-08-19 08:45:23",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
