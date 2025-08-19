@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "5287b3ba-9b6e-4166-9e2b-740e41eec23a",
+            "title": "美财政部就GENIUS法案征集稳定币监管创新意见",
+            "description": "PANews 8月19日消息，美国财政部根据GENIUS法案要求，公开征集金融机构在检测数字资产非法活动方面的创新方法，包括API、人工智能、数字身份验证和区块链监控等。公众需在10月17日前（60天内）提交意见，内容将用于评估工具有效性、成本、隐私及网络安全等。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/5287b3ba-9b6e-4166-9e2b-740e41eec23a.html",
+            "pub_date": "2025-08-19 08:45:23",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0cfb011c-c895-421f-84ce-8d4f37f0a0e9",
             "title": "一巨鲸地址抛售3075枚ETH，仍持有15708枚ETH",
             "description": "PANews 8月19日消息，据Onchain Lens报道，一巨鲸以4310美元价格出售3075枚ETH，套现1325万美元DAI，当前该地址仍持有15708枚ETH，价值约6782万美元，或将进一步出售。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，Coinglass数据显示，过去24小时加密货币市场全网合约爆仓5.88亿美元，其中多单爆仓8427.42万美元，空单爆仓5.04亿美元。BTC爆仓总金额1.30亿美元，ETH爆仓总金额2.39亿美元。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/hsbn79xf.html",
             "pub_date": "2025-08-18 23:30:01",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "04753daa-d5ae-43d8-bcfd-f4d1229771e9",
-            "title": "Space and Time与a16z合作提升Jolt性能",
-            "description": "PANews 8月18日消息，Space and Time宣布与a16z合作，采用Dory多项式承诺方案加速Jolt开发。Dory作为高性能零知识协议的标准实现，为Proof of SQL和Jolt提供支持。a16z近期公布Jolt性能提升6倍，得益于“Twist and Shout”内存校验技术与Space and Time的Dory实现。Dory方案优化了大数据集验证，适用于高吞吐量零知识系统。\nSpace and Time将继续与a16z及Make Infinite合作，为社区贡献优化实现，助力开发者构建高效零知识协议。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/04753daa-d5ae-43d8-bcfd-f4d1229771e9.html",
-            "pub_date": "2025-08-18 23:20:32",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
