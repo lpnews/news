@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": "7acd697e-78b4-4b3a-8897-5f9a1edfa8fb",
+            "title": "Chamath Palihapitiya重返SPAC市场，拟募资2.5亿美元",
+            "description": "PANews 8月19日消息，据Bloomberg报道，前Facebook高管（亿万富翁）Chamath Palihapitiya时隔近三年再度发起SPAC，旗下American Exceptionalism Acquisition Corp. A已递交2.5亿美元IPO申请，计划在纽交所上市，聚焦能源、人工智能、加密货币及国防领域。新SPAC无认股权证，创始人股份仅在股价较发行价上涨50%时归属。AEXA Sponsor LLC将以175万美元认购17.5万股A类股份。Palihapitiya警告散户投资风险，称仅SoFi Technologies Inc.交易价高于发行价，其余SPAC平均亏损达75%。本次发行由Banco Santander SA主承销，股票代码为AEXA。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/7acd697e-78b4-4b3a-8897-5f9a1edfa8fb.html",
+            "pub_date": "2025-08-19 08:21:00",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "e8m9kmcn",
+            "title": "ETH跌破4300美元，日内下跌 1.18%",
+            "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4300美元，现报4294.40美元/枚，日内下跌 1.18%。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/e8m9kmcn.html",
+            "pub_date": "2025-08-19 08:23:10",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "0bba573e-1c8c-41fd-9e75-6c67407a1a90",
+            "title": "中金：美联储在降息决策上将保持谨慎，不会大幅降息",
+            "description": "PANews 8月19日消息，中金研报表示，近期市场对美联储降息的定价大幅提升，美联储内部分歧加剧，既有赞同降息也有主张观望的声音。美国总统特朗普和财政部长贝森特等人也在向美联储施压，呼吁大幅度降低利率。但我们认为，现实条件并不支持大幅降息，当前美国面临的最大风险是“类滞胀”，而降息并不能解决这一矛盾。货币政策仍应以稳定通胀（预期）为核心，而非追求短期增长或屈从于政治压力。因此我们判断，美联储在降息决策上将保持谨慎，不会大幅宽松。就业放缓与通胀粘性并存，货币政策路径的变数将大大提升。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/0bba573e-1c8c-41fd-9e75-6c67407a1a90.html",
+            "pub_date": "2025-08-19 08:24:59",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "9c5c7f1a-79b2-4ea2-a192-8b86ad1ef260",
             "title": "SEC再度推迟Truth Social及多只加密ETF审批",
             "description": "PANews 8月19日消息，据The Block报道，SEC已将Truth Social比特币与以太坊ETF的决定推迟至10月8日，并于本周一例行延后CoinShares Litecoin ETF、CoinShares XRP ETF及21Shares Core XRP ETF的审批，相关XRP信托及21Shares Core Ethereum ETF质押提案亦被延后。SEC称需更多时间审议相关规则变更及所涉问题。",
@@ -166,36 +196,6 @@
             "description": "PANews 8月18日消息，据Onchain Lens监测，一巨鲸在Hyperliquid平台存入400万美元USDC，并以3倍杠杆做空HYPE。同时，该地址还设置了一笔价值250万美元的TWAP订单，用于现货市场购买HYPE。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/c0f3dcd1-db60-4a28-a74b-84ce7d3b3c8c.html",
             "pub_date": "2025-08-18 22:59:36",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "847c1895-6f7f-4760-8711-9e52265a9719",
-            "title": "杰富瑞投资银行上调比特币矿企Core Scientific目标价至22美元",
-            "description": "PANews 8月18日消息，Jefferies（杰富瑞投资银行）发布报告称，比特币矿企Core Scientific（CORZ）与CoreWeave的拟议合并面临估值偏离问题，若CoreWeave股价持续低迷，可能导致股东拒绝交易。报告将CORZ目标价从16美元上调至22美元，以反映收购影响。\n此外，若CoreWeave股价未在投票前回升，或需重新谈判交易条款，包括提高交换比例或引入价格保护机制。CORZ当前股价约为14.40美元，较目标价仍有显著上涨空间。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/847c1895-6f7f-4760-8711-9e52265a9719.html",
-            "pub_date": "2025-08-18 22:55:01",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "8ee770f2-dd00-4cc3-99ae-2d20071fa416",
-            "title": "过去一周机构购入47亿美元ETH，稳定币市值增加67.2亿美元",
-            "description": "PANews 8月18日消息，据Lookonchain报告，过去一周机构资本大量涌入，共购入价值47亿美元的以太坊（ETH），稳定币市值增加67.2亿美元，其中以太坊上的USDT和USDC增长44.6亿美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/8ee770f2-dd00-4cc3-99ae-2d20071fa416.html",
-            "pub_date": "2025-08-18 22:46:35",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "2c8572fe-284d-486d-b3c4-4e54ad0a9cdc",
-            "title": "地址0x4EB于3小时前疑似加仓11.13万枚LINK，价值约276万美元",
-            "description": "PANews 8月18日消息，地址0x4EB...3d5aF于3小时前疑似建仓11.13万枚LINK，价值约276万美元。目前该地址持有104.4万枚LINK，总价值约2464万美元，平均买入价23.6美元，浮盈约109.3万美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/2c8572fe-284d-486d-b3c4-4e54ad0a9cdc.html",
-            "pub_date": "2025-08-18 22:43:21",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
