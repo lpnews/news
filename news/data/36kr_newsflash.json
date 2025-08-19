@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429675606429059,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429675606429059,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755602786525,
+                    "widgetTitle": "\u987a\u4e30\u63a7\u80a1\uff1a7\u6708\u901f\u8fd0\u7269\u6d41\u4e1a\u52a1\u3001\u4f9b\u5e94\u94fe\u53ca\u56fd\u9645\u4e1a\u52a1\u5408\u8ba1\u6536\u5165248.47\u4ebf\u5143",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u987a\u4e30\u63a7\u80a1\u53d1\u5e03\u516c\u544a\uff0c7\u6708\u901f\u8fd0\u7269\u6d41\u4e1a\u52a1\u3001\u4f9b\u5e94\u94fe\u53ca\u56fd\u9645\u4e1a\u52a1\u5408\u8ba1\u6536\u5165\u4e3a248.47\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f9.95%\u3002",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=http%3A%2F%2Fstatic.cninfo.com.cn%2Ffinalpage%2F2025-08-20%2F1224518046.PDF",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429675606429059",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429671314902657,
                 "itemType": 20,
                 "templateMaterial": {
@@ -370,27 +388,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429574550589058",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429565457075847,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429565457075847,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755596063542,
-                    "widgetTitle": "\u5c0f\u7c73\uff1a\u4e8c\u5b63\u5ea6\u667a\u80fd\u7535\u52a8\u6c7d\u8f66\u6536\u5165206\u4ebf\u5143",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5c0f\u7c73\u53d1\u5e032025\u5e74\u4e8c\u5b63\u5ea6\u8d22\u62a5\uff0c\u8d22\u62a5\u663e\u793a\uff0c\u4e8c\u5b63\u5ea6\u667a\u80fd\u7535\u52a8\u6c7d\u8f66\u53caAI\u7b49\u521b\u65b0\u4e1a\u52a1\u5206\u90e8\u6536\u5165\u4e3a213\u4ebf\u5143\uff0c\u5176\u4e2d\uff0c\u667a\u80fd\u7535\u52a8\u6c7d\u8f66\u6536\u5165\u4e3a206\u4ebf\u5143\uff0c\u5176\u4ed6\u76f8\u5173\u4e1a\u52a1\u6536\u5165\u4e3a6\u4ebf\u5143\u3002\u672c\u5b63\u5ea6\uff0c\u667a\u80fd\u7535\u52a8\u6c7d\u8f66\u53caAI\u7b49\u521b\u65b0\u4e1a\u52a1\u5206\u90e8\u6bdb\u5229\u7387\u4e3a26.4%\u30022025\u5e74\u7b2c\u4e8c\u5b63\u5ea6\uff0c\u667a\u80fd\u7535\u52a8\u6c7d\u8f66\u53caAI\u7b49\u521b\u65b0\u4e1a\u52a1\u5206\u90e8\u7ecf\u8425\u4e8f\u635f\u4e3a3\u4ebf\u5143\u30022025\u5e74\u7b2c\u4e8c\u5b63\u5ea6\u4ea4\u4ed8\u65b0\u8f66\u8fbe81302\u8f86\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww1.hkexnews.hk%2Flistedco%2Flistconews%2Fsehk%2F2025%2F0819%2F2025081900869_c.pdf",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429565457075847",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NjcxMzE0OTAyNjU3LCJsYXN0SWQiOjM0Mjk1NjU0NTcwNzU4NDcsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTYwMjUyNDU5MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTYwNjM1NDIsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5Njc1NjA2NDI5MDU5LCJsYXN0SWQiOjM0Mjk1NzQ1NTA1ODkwNTgsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTYwMjc4NjUyNSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTY2MTg1NjYsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
