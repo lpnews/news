@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 874401,
+            "title": "Significant Ethereum Transfer Linked to BitMine",
+            "description": "According to BlockBeats, Onchain Lens monitoring has revealed that three newly created wallets received 52,475 ETH from BitGo within the past 20 minutes. The transaction, valued at approximately $220.44 million, is likely associated with BitMine.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874401&language=en-US",
+            "pub_date": "2025-08-20 00:03:34",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 874394,
             "title": "Ethereum Outshining Bitcoin Again as Crucial Metric Flips Bullish",
             "description": "Ethereum has jumped against Bitcoin in sustained push to reclaim its ATH\nsource: https://u.today/ethereum-outshining-bitcoin-again-as-crucial-metric-flips-bullish",
@@ -186,16 +196,6 @@
             "description": "According to CoinShares’ latest Digital Asset Fund Flows Weekly Report, inflows into crypto-products were $3. 75 billion last week, the fourth-largest on record. Unsurprisingly, Ethereum was the standout after attracting the majority of capital with record-breaking inflows. Solana and XRP also experienced impressive demand, resulting in both cryptocurrencies receiving inflows exceeding 10% of the year-to-date total flows\nsource: https://www.newsbtc.com/news/ethereum/ethereum-leads-billion-inflows/",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874352&language=en-US",
             "pub_date": "2025-08-19 23:00:36",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874366,
-            "title": "Ethereum Whale Faces Significant Losses Amid Leveraged Positions",
-            "description": "According to BlockBeats, a major Ethereum investor is experiencing substantial losses due to leveraged positions. The whale, who utilized a 15x leverage to go long on Ethereum with a $125,000 rolling position, is currently facing an unrealized loss of $2.675 million. Additionally, a separate 25x leveraged long position on Ethereum is showing an unrealized loss of $678,000. The total unrealized losses for these positions amount to $3.353 million.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874366&language=en-US",
-            "pub_date": "2025-08-19 23:03:33",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
