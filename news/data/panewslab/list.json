@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "0f74939d-a3f9-4842-8ee6-3cfdfcc550ec",
+            "title": "1inch上线Solana与EVM链跨链兑换功能",
+            "description": "PANews 8月19日消息，1inch推出Solana与多个EVM链（如以太坊、Polygon等）之间的原生跨链兑换功能，无需依赖跨链桥，用户可直接在两种链间兑换资产，减少资金转移的复杂性并提升安全性。该功能通过1inch的dApp、钱包和Fusion+ API提供服务，并内置防止恶意提取价值（MEV）的保护机制。\n传统跨链桥常因技术漏洞遭黑客攻击，而1inch的新功能通过直接兑换解决了这一问题，同时改善了Solana与EVM链间的流动性分散。开发者可以将这一功能集成到新项目中，普通用户则可通过手机或浏览器方便使用。1inch计划未来支持更多区块链，提高跨链互通性。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/0f74939d-a3f9-4842-8ee6-3cfdfcc550ec.html",
+            "pub_date": "2025-08-19 22:00:36",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "e1131b80-f255-49f9-aef0-992e8b2199d0",
             "title": "Gate US再获两州牌照：持牌总数达28 ，合规运营覆盖38州",
             "description": "PANews 8月19日消息，据 Gate US 官网最新消息，该平台近日已获批在美国田纳西州（Tennessee）和特拉华州（Delaware）的两州牌照。截至目前，Gate US 已累计获得 28 张牌照，覆盖 38 个州的合规运营，包括伊利诺伊州、俄亥俄州、密歇根州、北卡罗来纳州、佐治亚州以及亚利桑那州等。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，美国财长贝森特表示，将与11位美联储主席候选人会面，并计划在劳动节前后展开相关讨论。他评价美联储候选人为“一群了不起的人”。\n此前消息，特朗普考虑11位候选人接任美联储主席，包括David Zervos和Rick Rieder。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/f32399fb-9751-4d29-8617-8e2e2a79ffeb.html",
             "pub_date": "2025-08-19 19:50:05",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "6801a6b0-4c38-45ce-8a91-324c7d67f7f1",
-            "title": "专注于Solana的机器智能平台LYS Labs完成总额400万美元的融资",
-            "description": "PANews 8月19日消息，专注于Solana区块链的机器智能平台LYS Labs宣布完成总额400万美元的融资，其中包括200万美元天使轮和200万美元种子轮资金，用于构建Solana区块链的机器智能层。该公司致力于将非结构化区块链数据转化为可操作的洞察，为AI驱动的代理提供原生链上操作能力。\n目前LYS Labs已推出低延迟开发者门户，并在测试网中为用户提供结构化数据服务，其AI助手Solexys已吸引超200名用户。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/6801a6b0-4c38-45ce-8a91-324c7d67f7f1.html",
-            "pub_date": "2025-08-19 19:43:09",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
