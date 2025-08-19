@@ -210,6 +210,65 @@
             ]
         },
         {
+            "title": "Why Is Walgreens Stock Gaining Tuesday? - Walgreens Boots Alliance  ( NASDAQ:WBA ) ",
+            "url": "https://www.benzinga.com/news/health-care/25/08/47211033/walgreens-grows-specialty-pharmacy-network-to-meet-rising-demand-for-complex-therapies",
+            "time_published": "20250819T144119",
+            "authors": [
+                "Nabaparna Bhattacharya"
+            ],
+            "summary": "Walgreens Specialty Pharmacy adds HIV, dermatitis, and cancer drugs in 2025. Independence from PBMs enables wider partnerships across healthcare. Get more market-moving news first with AI-powered analysis that turns noise into opportunity. Walgreens Boots Alliance, Inc.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Santa-Clarita--Ca--Usa-2024-Sept--14--Wa.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.977154"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.260005,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GILD",
+                    "relevance_score": "0.129516",
+                    "ticker_sentiment_score": "0.043176",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.064973",
+                    "ticker_sentiment_score": "0.222566",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OPTGF",
+                    "relevance_score": "0.064973",
+                    "ticker_sentiment_score": "-0.174339",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "WBA",
+                    "relevance_score": "0.255641",
+                    "ticker_sentiment_score": "0.312779",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Xunlei Rediscovers Its 'Thunder' With Return To Video Roots - Xunlei  ( NASDAQ:XNET ) ",
             "url": "https://www.benzinga.com/markets/equities/25/08/47210921/xunlei-rediscovers-its-thunder-with-return-to-video-roots",
             "time_published": "20250819T143841",
@@ -425,6 +484,195 @@
             "ticker_sentiment": []
         },
         {
+            "title": "ACV Expands Its No Reserve Sale to Four Days a Week-Driving 10+ Bidders per Car and More Activity on Every Unit",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135847/0/en/ACV-Expands-Its-No-Reserve-Sale-to-Four-Days-a-Week-Driving-10-Bidders-per-Car-and-More-Activity-on-Every-Unit.html",
+            "time_published": "20250819T143600",
+            "authors": [
+                "ACV"
+            ],
+            "summary": "ACV's No Reserve Sale now runs 4 days a week, driving 10+ bidders per car, 35+ bids per auction, and 85% of vehicles selling above offer.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/a7ddf032-430f-41a5-b79f-a552685c7572",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [],
+            "overall_sentiment_score": 0.232492,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ACVA",
+                    "relevance_score": "0.171282",
+                    "ticker_sentiment_score": "0.177622",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "PRESS RELEASE: Golden Ocean SGM results",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135845/0/en/PRESS-RELEASE-Golden-Ocean-SGM-results.html",
+            "time_published": "20250819T143300",
+            "authors": [
+                "CMB.TECH"
+            ],
+            "summary": "Antwerp, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- CMB.TECH NV ( NYSE: CMBT & Euronext Brussels: CMBT ) ( \"CMB.TECH\" ) notes that Golden Ocean Group Limited ( NASDAQ: GOGL & Euronext Oslo B\u00f8rs: GOGL ) ( \"Golden Ocean\" ) has announced that it held a Special General Meeting ( \"Golden Ocean SGM\" ) of the ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/828c9df2-803e-4550-8dc1-a9d8e26ae1cc",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.744043"
+                }
+            ],
+            "overall_sentiment_score": 0.090659,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOGL",
+                    "relevance_score": "0.546745",
+                    "ticker_sentiment_score": "0.170777",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:XCP",
+                    "relevance_score": "0.037387",
+                    "ticker_sentiment_score": "0.010906",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Viking  ( VIK )  Q2 2025 Earnings Call Transcript",
+            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/viking-vik-q2-2025-earnings-call-transcript/",
+            "time_published": "20250819T143244",
+            "authors": [
+                "Motley Fool Transcribing"
+            ],
+            "summary": "Image source: The Motley Fool.Tuesday, August 19, 2025 at 8 a.m. ETChairman and Chief Executive Officer - Tor HagenContinue reading ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.262829,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VIK",
+                    "relevance_score": "0.12897",
+                    "ticker_sentiment_score": "0.146908",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "C",
+                    "relevance_score": "0.009252",
+                    "ticker_sentiment_score": "0.073629",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BAC",
+                    "relevance_score": "0.004626",
+                    "ticker_sentiment_score": "0.101354",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.004626",
+                    "ticker_sentiment_score": "0.101354",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SVNDF",
+                    "relevance_score": "0.004626",
+                    "ticker_sentiment_score": "0.14554",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.004626",
+                    "ticker_sentiment_score": "0.101354",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FOREX:EUR",
+                    "relevance_score": "0.064697",
+                    "ticker_sentiment_score": "0.011068",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Banking lobby fights to change GENIUS Act: Is it too late?",
+            "url": "https://cointelegraph.com/news/banking-lobby-change-genius-act",
+            "time_published": "20250819T143240",
+            "authors": [
+                "Aaron Wood"
+            ],
+            "summary": "The Banking Policy Institute wants lawmakers to further fine-tune the GENIUS Act to prevent any possibility of interest-bearing stablecoins.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198a1b9-6d99-7658-a3d8-f4c1d6e0bc62",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.999973"
+                }
+            ],
+            "overall_sentiment_score": 0.167929,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.036532",
+                    "ticker_sentiment_score": "0.067531",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Amer Sports Boosts Forecast As Tariff Impact Stays 'Negligible' - Amer Sports  ( NYSE:AS ) ",
             "url": "https://www.benzinga.com/markets/earnings/25/08/47210476/amer-sports-boosts-forecast-as-tariff-impact-stays-negligible",
             "time_published": "20250819T143046",
@@ -460,6 +708,43 @@
                     "relevance_score": "0.238718",
                     "ticker_sentiment_score": "-0.065089",
                     "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Meet the Monster Stock That Continues to Crush the Market",
+            "url": "https://www.fool.com/investing/2025/08/19/the-monster-stock-that-continues-to-crush-the/",
+            "time_published": "20250819T143046",
+            "authors": [
+                "Rick Orford"
+            ],
+            "summary": "Discover why this company's silence could be the most bullish signal yet -- and the hidden catalyst that could ignite the next big rally.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/825044/gettyimages-1390220550-1200x675-128554e.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.049503,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.605266",
+                    "ticker_sentiment_score": "-0.326721",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
                 }
             ]
         },
@@ -595,6 +880,43 @@
             ]
         },
         {
+            "title": "Home Depot Q2 Sales Rise to 45.3 Billion",
+            "url": "https://www.fool.com/data-news/2025/08/19/home-depot-q2-sales-rise-to-453-billion/",
+            "time_published": "20250819T142730",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Home Depot ( NYSE:HD ) reported earnings for the fiscal second quarter ended Aug. 4, 2025, on August 19, 2025, with total sales of $45.3 billion, up 4.9% year-over-year, and U.S. same-store sales ( comps ) increased 1.4%. Adjusted diluted earnings per share reached $4.68, remaining broadly flat ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.769861"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.296672,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HD",
+                    "relevance_score": "0.265859",
+                    "ticker_sentiment_score": "0.314874",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Retail Investors Level Up: Building DIY Trading Bots With Workflow Automation",
             "url": "https://www.benzinga.com/fintech/25/08/47210352/retail-investors-level-up-building-diy-trading-bots-with-workflow-automation",
             "time_published": "20250819T142724",
@@ -617,6 +939,93 @@
                 }
             ],
             "overall_sentiment_score": 0.260456,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Viking Holdings Q2 Revenue Up 18 Percent",
+            "url": "https://www.fool.com/data-news/2025/08/19/viking-holdings-q2-revenue-up-18-percent/",
+            "time_published": "20250819T142710",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Viking Holdings ( NYSE:VIK ) reported second-quarter 2025 earnings on August 19, 2025, achieving 18.5% year-over-year revenue growth to $1.9 billion, an adjusted EBITDA increase of 28.5% to $633 million, net income of $439 million, up nearly $280 million from Q2 2024.",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.928769"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                }
+            ],
+            "overall_sentiment_score": 0.140093,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VIK",
+                    "relevance_score": "0.306007",
+                    "ticker_sentiment_score": "0.282443",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FOREX:EUR",
+                    "relevance_score": "0.306007",
+                    "ticker_sentiment_score": "-0.015494",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "3 Stocks to Buy That Could Explode Soon",
+            "url": "https://www.fool.com/investing/2025/08/19/3-stocks-to-buy-that-could-explode-soon/",
+            "time_published": "20250819T142703",
+            "authors": [
+                "Neil Rozenbaum"
+            ],
+            "summary": "Here are three stocks to buy now that could offer investors upside in the long term.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829950/gettyimages-1213370681.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.219501,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Billionaire Investors Warren Buffett, Bill Ackman, and Others Have Been Buying These Stocks",
+            "url": "https://www.fool.com/investing/2025/08/19/billionaire-investors-warren-buffett-bill-ackman-a/",
+            "time_published": "20250819T142422",
+            "authors": [
+                "Neil Rozenbaum"
+            ],
+            "summary": "Every quarter, we get to see what the best of the best have bought and sold.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829949/gettyimages-1088813672.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.324426,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
         },
@@ -722,6 +1131,28 @@
             "ticker_sentiment": []
         },
         {
+            "title": "Premier Beats Earnings Targets",
+            "url": "https://www.fool.com/data-news/2025/08/19/premier-beats-earnings-targets/",
+            "time_published": "20250819T141901",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Premier ( NASDAQ:PINC ) reported fourth quarter and full-year 2025 results on August 19, 2025, with revenue of $986 million and adjusted EPS of $1.54, both exceeding guidance. The company's Supply Chain Services segment drove margin outperformance, while Performance Services is positioned for ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999896"
+                }
+            ],
+            "overall_sentiment_score": 0.409363,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Strolid and Frontline Group Redefine the Contact Center Through Virtualized Conversations",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47210068/strolid-and-frontline-group-redefine-the-contact-center-through-virtualized-conversations",
             "time_published": "20250819T141700",
@@ -784,6 +1215,63 @@
                     "relevance_score": "0.971845",
                     "ticker_sentiment_score": "0.386039",
                     "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "A New Era of Investing: Can These ETFs Outperform the Market?",
+            "url": "https://www.fool.com/investing/2025/08/19/a-new-era-of-investing-can-these-etfs-outperform/",
+            "time_published": "20250819T141500",
+            "authors": [
+                "Stefon Walters"
+            ],
+            "summary": "Investing in ETFs doesn't mean you have to sacrifice return potential.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F828131%2Fgettyimages-2151613981.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.287371,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.132368",
+                    "ticker_sentiment_score": "0.168895",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.066414",
+                    "ticker_sentiment_score": "0.101775",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.066414",
+                    "ticker_sentiment_score": "-0.015184",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -977,6 +1465,39 @@
             ]
         },
         {
+            "title": "2 Growth Stocks to Buy Before Summer Ends",
+            "url": "https://www.fool.com/investing/2025/08/19/2-growth-stocks-to-buy-before-summer-ends/",
+            "time_published": "20250819T141131",
+            "authors": [
+                "Neil Rozenbaum"
+            ],
+            "summary": "Here are two stocks to buy now that could offer investors upside in the short and long terms.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829948/gettyimages-1213370681.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.22397,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "DUOL",
+                    "relevance_score": "0.866386",
+                    "ticker_sentiment_score": "0.672083",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "General Motors To Rally Around 16%? Here Are 10 Top Analyst Forecasts For Tuesday - The Campbell's  ( NASDAQ:CPB ) , Franklin Covey  ( NYSE:FC ) ",
             "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47209878/general-motors-to-rally-around-16-here-are-10-top-analyst-forecasts-for-tuesda",
             "time_published": "20250819T141049",
@@ -1088,6 +1609,47 @@
             ]
         },
         {
+            "title": "Opera Reports 30 Percent Revenue Growth",
+            "url": "https://www.fool.com/data-news/2025/08/19/opera-reports-30-percent-revenue-growth/",
+            "time_published": "20250819T140803",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Opera ( NASDAQ:OPRA ) reported its fiscal second quarter 2025 ( period ended June 30, 2025 ) results on August 19, 2025, delivering 30% year-over-year revenue growth, far surpassing guidance, with adjusted EBITDA of $32 million and an updated annual revenue outlook of $585 million to $597 ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.997405"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.255386,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "OPRA",
+                    "relevance_score": "0.478198",
+                    "ticker_sentiment_score": "0.235298",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Newman-Dailey Resort Properties Launches \"Fall is for Foodies\" Package Available with Destin Beach Vacation Rentals",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47209771/newman-dailey-resort-properties-launches-fall-is-for-foodies-package-available-with-destin-beach-v",
             "time_published": "20250819T140800",
@@ -1119,6 +1681,67 @@
                     "relevance_score": "0.034381",
                     "ticker_sentiment_score": "0.235626",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "3 Reasons to Buy Polkadot Before 2026",
+            "url": "https://www.fool.com/investing/2025/08/19/3-reasons-to-buy-polkadot-before-2026/",
+            "time_published": "20250819T140700",
+            "authors": [
+                "Anders Bylund"
+            ],
+            "summary": "Wondering if Polkadot deserves a spot in your portfolio? See why this coin could be poised for a breakout in 2026.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829784%2Fpolkadot-official-tokensassets.png&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.838487"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                }
+            ],
+            "overall_sentiment_score": 0.251282,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.047749",
+                    "ticker_sentiment_score": "0.105523",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.189298",
+                    "ticker_sentiment_score": "0.070175",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.095327",
+                    "ticker_sentiment_score": "-0.00109",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:UNI",
+                    "relevance_score": "0.047749",
+                    "ticker_sentiment_score": "0.24284",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:KSM",
+                    "relevance_score": "0.047749",
+                    "ticker_sentiment_score": "0.123788",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -1499,539 +2122,6 @@
                     "ticker": "WFC",
                     "relevance_score": "0.054483",
                     "ticker_sentiment_score": "0.034987",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "MP Materials Options Trading: A Deep Dive into Market Sentiment - MP Materials  ( NYSE:MP ) ",
-            "url": "https://www.benzinga.com/insights/options/25/08/47209330/mp-materials-options-trading-a-deep-dive-into-market-sentiment",
-            "time_published": "20250819T140209",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Whales with a lot of money to spend have taken a noticeably bearish stance on MP Materials. Looking at options history for MP Materials MP we detected 13 trades. If we consider the specifics of each trade, it is accurate to state that 30% of the investors opened trades with bullish expectations ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.990999"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.181895,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MP",
-                    "relevance_score": "0.633079",
-                    "ticker_sentiment_score": "0.189059",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CCORF",
-                    "relevance_score": "0.059935",
-                    "ticker_sentiment_score": "0.075012",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.059935",
-                    "ticker_sentiment_score": "-0.174023",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.059935",
-                    "ticker_sentiment_score": "0.075012",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "'No Tax On Tips' Sounds Great - But Workers Warn It May Be 'Too Good To Be True'",
-            "url": "https://www.benzinga.com/news/topics/25/08/47209281/no-tax-on-tips-sounds-great-but-workers-warn-it-may-be-too-good-to-be-true",
-            "time_published": "20250819T140108",
-            "authors": [
-                "Kaili Killpack"
-            ],
-            "summary": "A new federal tax break promises to put more money in the pockets of tipped workers, but some in the service industry say they're cautious about celebrating just yet. ArrivedBuy shares of homes and vacation rentals for as little as $100. Get Started",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Employee-Holding-Tablet-For-Tip-Payment-.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                }
-            ],
-            "overall_sentiment_score": 0.128325,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.05339",
-                    "ticker_sentiment_score": "-0.173733",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "EBAY",
-                    "relevance_score": "0.05339",
-                    "ticker_sentiment_score": "0.0408",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "UBER",
-                    "relevance_score": "0.05339",
-                    "ticker_sentiment_score": "0.0408",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Is the Market Bullish or Bearish on PotlatchDeltic? - PotlatchDeltic  ( NASDAQ:PCH ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47209210/is-the-market-bullish-or-bearish-on-potlatchdeltic",
-            "time_published": "20250819T140041",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "PotlatchDeltic's PCH short percent of float has risen 20.49% since its last report. The company recently reported that it has 1.32 million shares sold short, which is 2.47% of all regular shares that are available for trading.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.271689,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "PCH",
-                    "relevance_score": "0.217834",
-                    "ticker_sentiment_score": "0.154952",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Peering Into SINTX Technologies's Recent Short Interest - SINTX Technologies  ( NASDAQ:SINT ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47209193/peering-into-sintx-technologiess-recent-short-interest",
-            "time_published": "20250819T140035",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "SINTX Technologies's SINT short percent of float has fallen 27.73% since its last report. The company recently reported that it has 200 thousand shares sold short, which is 8.0% of all regular shares that are available for trading.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.24597,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SINT",
-                    "relevance_score": "0.214937",
-                    "ticker_sentiment_score": "0.081032",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Is WR Berkley Gaining or Losing Market Support? - WR Berkley  ( NYSE:WRB ) ",
-            "url": "https://www.benzinga.com/insights/short-sellers/25/08/47209184/is-wr-berkley-gaining-or-losing-market-support",
-            "time_published": "20250819T140029",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "WR Berkley's WRB short percent of float has risen 42.48% since its last report. The company recently reported that it has 6.52 million shares sold short, which is 2.18% of all regular shares that are available for trading. Based on its trading volume, it would take traders 2.59 days to cover ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                }
-            ],
-            "overall_sentiment_score": 0.2694,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "P/E Ratio Insights for NL Industries - NL Industries  ( NYSE:NL ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47209179/pe-ratio-insights-for-nl-industries",
-            "time_published": "20250819T140023",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current session, NL Industries Inc. NL is trading at $6.12, after a 2.00% decrease. Over the past month, the stock fell by 4.30%, and in the past year, by 6.36%. With performance like this, long-term shareholders are more likely to start looking into the company's price-to-earnings ratio.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.614606"
-                },
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.996023"
-                }
-            ],
-            "overall_sentiment_score": 0.118238,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.082677",
-                    "ticker_sentiment_score": "-0.178194",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "NL",
-                    "relevance_score": "0.244518",
-                    "ticker_sentiment_score": "-0.106518",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $100 Invested In Mastercard 15 Years Ago Would Be Worth Today - Mastercard  ( NYSE:MA ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47209172/heres-how-much-100-invested-in-mastercard-15-years-ago-would-be-worth-today",
-            "time_published": "20250819T140019",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Mastercard MA has outperformed the market over the past 15 years by 12.24% on an annualized basis producing an average annual return of 25.01%. Currently, Mastercard has a market capitalization of $530.15 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MA",
-                    "relevance_score": "0.535653",
-                    "ticker_sentiment_score": "0.273073",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "F1 Business Summit to be Held During Las Vegas Grand Prix Weekend on Thursday, November 20 at Wynn Las Vegas",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47209176/f1-business-summit-to-be-held-during-las-vegas-grand-prix-weekend-on-thursday-november-20-at-wynn-",
-            "time_published": "20250819T140000",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "Three Registration Packages, which include Paddock Club\u2122 Rooftop Tickets, Go On Sale Friday, August 22 at 10 a.m. PDT",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.293701,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AXP",
-                    "relevance_score": "0.046363",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GLP",
-                    "relevance_score": "0.046363",
-                    "ticker_sentiment_score": "0.125467",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Stingray Launches Six New Channels on The Roku Channel",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135827/0/en/Stingray-Launches-Six-New-Channels-on-The-Roku-Channel.html",
-            "time_published": "20250819T140000",
-            "authors": [
-                "Stingray Group Inc."
-            ],
-            "summary": "MONTREAL, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Stingray ( TSX: RAY. A. RAY.B ) , an industry leader in music and video content distribution, business services, and advertising solutions, today announced the launch of six new free ad-supported streaming television ( FAST ) channels on The Roku ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/49232d0d-61fd-4c44-bea8-7f846e291a6e",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.423988,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SSNLF",
-                    "relevance_score": "0.062926",
-                    "ticker_sentiment_score": "0.166146",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ROKU",
-                    "relevance_score": "0.472338",
-                    "ticker_sentiment_score": "0.513186",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "MediaRadar Brings Social Media Marketing Intelligence to the Canadian Market",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47209151/mediaradar-brings-social-media-marketing-intelligence-to-the-canadian-market",
-            "time_published": "20250819T140000",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "Marketing Intelligence Leader Provides Canadian Advertisers with Competitive Intelligence Solutions Spanning Canada's Largest Social Media Networks",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.449369,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.31006",
-                    "ticker_sentiment_score": "0.474811",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Memorial Hermann to Offer Home Infusion Therapy for Patients with Chronic Conditions",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47209115/memorial-hermann-to-offer-home-infusion-therapy-for-patients-with-chronic-conditions",
-            "time_published": "20250819T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "HOUSTON, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Memorial Hermann Health System - a nonprofit health system committed to creating healthier Houston communities - has established a services agreement with KabaFusion to provide home infusion therapy for patients with chronic conditions and for those ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.36789,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NVO",
-                    "relevance_score": "0.199447",
-                    "ticker_sentiment_score": "0.192678",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "What's Going on With The Trade Desk Stock, and Is It a Buy on the Dip?",
-            "url": "https://www.fool.com/investing/2025/08/19/whats-going-on-with-the-trade-desk-stock-and-is-it/",
-            "time_published": "20250819T140000",
-            "authors": [
-                "CFA",
-                "Parkev Tatevosian"
-            ],
-            "summary": "Investors are concerned about the impact of competition on its business.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829825/data-analysis-financial-stock-market-quant-woman.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": -0.403444,
-            "overall_sentiment_label": "Bearish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TTD",
-                    "relevance_score": "0.524949",
-                    "ticker_sentiment_score": "-0.525633",
-                    "ticker_sentiment_label": "Bearish"
-                }
-            ]
-        },
-        {
-            "title": "Live Oak Ventures Participates in Financing of Cascading AI, Inc. - Live Oak Bancshares  ( NYSE:LOB ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47209093/live-oak-ventures-participates-in-financing-of-cascading-ai-inc",
-            "time_published": "20250819T140000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "WILMINGTON, N.C., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Live Oak Ventures, the investment arm of Live Oak Bancshares, Inc., has announced an investment in Cascading AI, Inc. ( Casca ) , a loan application and origination platform using responsible artificial intelligence.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.962106"
-                }
-            ],
-            "overall_sentiment_score": 0.294378,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WMGTF",
-                    "relevance_score": "0.094762",
-                    "ticker_sentiment_score": "0.130141",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "LOB",
-                    "relevance_score": "0.279015",
-                    "ticker_sentiment_score": "0.24603",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "1 Reason Wall Street Is Obsessed With Taiwan Semiconductor Manufacturing Stock",
-            "url": "https://www.fool.com/investing/2025/08/19/1-reason-wall-street-is-obsessed-with-taiwan-semi/",
-            "time_published": "20250819T140000",
-            "authors": [
-                "Stefon Walters"
-            ],
-            "summary": "Where there's a commanding market share, there's Wall Street.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829535/taiwan-semiconductor-tsmc-building-with-tsmc-logo-in-front_tsmc.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.204592,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TSM",
-                    "relevance_score": "0.265378",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "1inch launches Solana-to-EVM crosschain swaps without bridges",
-            "url": "https://cointelegraph.com/news/1inch-solana-evm-crosschain-swaps-no-bridges",
-            "time_published": "20250819T140000",
-            "authors": [
-                "Ezra Reguerra"
-            ],
-            "summary": "1inch co-founder Sergej Kunz told Cointelegraph that in two to three years, there may be a multichain DeFi stack that allows liquidity to flow freely between networks.",
-            "banner_image": "https://images.cointelegraph.com/cdn-cgi/image/format=auto,onerror=redirect,quality=90,width=1200/https://s3.cointelegraph.com/uploads/2025-08/0198c189-f1e9-7954-94cc-6360b04b4138",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.186864,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APG",
-                    "relevance_score": "0.074926",
-                    "ticker_sentiment_score": "0.129319",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.074926",
-                    "ticker_sentiment_score": "0.096909",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
