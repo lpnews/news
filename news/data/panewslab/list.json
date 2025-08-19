@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "910e0eec-24f7-40e3-a689-de9fa07dd363",
+            "title": "Valantis收购Hyperliquid第二大流动质押平台StakedHYPE",
+            "description": "PANews 8月19日消息，去中心化交易协议Valantis宣布收购Hyperliquid区块链上第二大流动质押平台StakedHYPE，具体交易金额未披露。StakedHYPE的运营与开发将移交至Valantis Labs管理，其创始人Addison Spiegel将担任Valantis顾问。\nStakedHYPE总锁仓价值（TVL）超过2亿美元，仅次于Kinetiq，是Hyperliquid生态的重要组成部分。此前，Valantis已推出针对stHYPE和kHYPE的专属交易平台，目前两者的TVL总计约7000万美元，累计交易量超过5亿美元。\n未来，Valantis计划增强stHYPE代币的去中心化属性，深化与其DEX及Hyperliquid生态的整合，并将stHYPE发展为广泛的流动性网络。此次交易已完成，双方数周前开始具体谈判。Valantis背后投资方包括Kraken Ventures与Figment Capital等。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/910e0eec-24f7-40e3-a689-de9fa07dd363.html",
+            "pub_date": "2025-08-19 22:06:56",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "b9c5cf63-b85c-4f6f-898c-cdbac224da6d",
+            "title": "Thumzup拟全股票收购Dogehash，布局Dogecoin及Litecoin矿业",
+            "description": "PANews 8月19日消息，由特朗普家族支持的社交媒体公司Thumzup宣布将以全股票交易方式收购专注于狗狗币和莱特币挖矿的工业级区块链矿企Dogehash Technologies。此次收购是其进军加密货币矿业的战略举措之一。Dogehash目前在北美运营2500台Scrypt ASIC矿机，主要使用可再生能源，并计划进一步扩展矿机规模。\nThumzup于7月通过普通股发行筹集了5000万美元资金，用于购买BTC、ETH、DOGE、LTC和XRP等资产，同时支持加密货币挖矿业务的发展。\n根据协议，Dogehash股东将以30.7百万股Thumzup股票交换其全部股份。合并后的公司将更名为“Dogehash Technologies Holdings, Inc.”，并以新代码“XDOG”在纳斯达克交易，预计交易将在年底前完成。\nThumzup表示，合并后的公司将成为全球领先的狗狗币挖矿平台，同时通过DogeOS生态系统中的DeFi产品质押狗狗币Layer-2基础设施，提升矿工收益并放大区块奖励之外的收益。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/b9c5cf63-b85c-4f6f-898c-cdbac224da6d.html",
+            "pub_date": "2025-08-19 22:10:21",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "59d039d1-ecdf-4191-9d4d-ea0e7ebee350",
             "title": "SkyBridge Capital计划在Avalanche上实现3亿美元资产代币化",
             "description": "PANews 8月19日消息，Anthony Scaramucci旗下投资公司SkyBridge Capital宣布计划将约3亿美元资产代币化，并部署至Avalanche区块链。这笔资金占SkyBridge管理资产的约10%，包括专注于比特币等非证券加密货币的基金及其他投资组合基金。代币化将通过合作伙伴Tokeny完成。\nSkyBridge此举顺应了金融巨头如BlackRock和Franklin Templeton等近期在区块链上的资产代币化趋势。\nAvalanche网络目前拥有近20亿美元资产，SkyBridge希望通过此次代币化推动传统金融与区块链技术的融合，同时展示区块链在成本节约方面的优势。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，纳斯达克上市公司KindlyMD宣布通过其全资子公司Nakamoto Holdings收购5,743.91枚比特币，总持有量增至5,764.91枚。\n这是公司完成与Nakamoto合并后的首次比特币购买，交易金额约6.79亿美元，平均价格为每枚比特币118,204.88美元。KindlyMD首席执行官David Bailey表示，此举体现了公司对比特币作为企业和机构终极储备资产的信念，并计划长期积累至100万枚比特币，以推动全球金融新时代。\n此前消息，KindlyMD完成2亿美元可转债融资用于增持比特币。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/d92eb5e3-c5e0-4024-a85b-c8ab4829e44e.html",
             "pub_date": "2025-08-19 20:09:16",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "076dfb05-b43f-481a-9355-d9aef7b99f84",
-            "title": "Polkadot推出机构部门Polkadot Capital Group连接华尔街与Web3",
-            "description": "PANews 8月19日消息，Polkadot宣布成立机构部门Polkadot Capital Group，旨在连接传统金融与Web3基础设施。该部门由David Sedacca领导，将为资产管理公司、银行及资本分配者提供数据驱动的教育、市场洞察和生态系统互动支持。其服务涵盖中心化与去中心化交易基础设施、真实资产（RWA）代币化、质押及去中心化金融（DeFi）。Sedacca表示，团队将通过知识传递推动机构投资者采用Polkadot网络，并建立战略合作伙伴关系，助力市场基础设施演进。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/076dfb05-b43f-481a-9355-d9aef7b99f84.html",
-            "pub_date": "2025-08-19 20:01:42",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "d7c59cd8-7bae-4aa5-a748-b0e7f41894d3",
-            "title": "Robinhood上线SUI现货交易",
-            "description": "PANews 8月19日消息，据官方公告，Robinhood现已上线SUI现货交易。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/d7c59cd8-7bae-4aa5-a748-b0e7f41894d3.html",
-            "pub_date": "2025-08-19 19:59:03",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
