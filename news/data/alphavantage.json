@@ -276,6 +276,49 @@
             ]
         },
         {
+            "title": "authID AUID Q2 2025 Earnings Call Transcript",
+            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/authid-auid-q2-2025-earnings-call-transcript/",
+            "time_published": "20250819T182424",
+            "authors": [
+                "Motley Fool Transcribing"
+            ],
+            "summary": "Image source: The Motley Fool.Thursday, August 14, 2025 at 5 p.m. ETChief Executive Officer - Rhon DaguroContinue reading ...",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.918141"
+                }
+            ],
+            "overall_sentiment_score": 0.216354,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AUID",
+                    "relevance_score": "0.07305",
+                    "ticker_sentiment_score": "0.074052",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BNXYF",
+                    "relevance_score": "0.01045",
+                    "ticker_sentiment_score": "0.049772",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "'Stranger Things' creators, the Duffer Brothers, ink 4-year deal with Paramount Skydance",
             "url": "https://www.cnbc.com/2025/08/19/stranger-things-duffer-brothers-paramount-skydance.html",
             "time_published": "20250819T182358",
@@ -451,6 +494,39 @@
             "overall_sentiment_score": 0.223436,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
+        },
+        {
+            "title": "Research Solutions Reports Earnings",
+            "url": "https://www.fool.com/data-news/2025/08/19/research-solutions-reports-earnings/",
+            "time_published": "20250819T180910",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Research Solutions ( NASDAQ:RSSS ) , a software and content access provider focused on streamlining scientific and technical research, released its preliminary fourth-quarter and fiscal 2025 earnings on August 19, 2025.",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.272624,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RSSS",
+                    "relevance_score": "0.291842",
+                    "ticker_sentiment_score": "0.299305",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
         },
         {
             "title": "Why Is Amer Sports Stock Falling Tuesday? - Amer Sports  ( NYSE:AS ) ",
@@ -875,6 +951,43 @@
                     "relevance_score": "0.217834",
                     "ticker_sentiment_score": "0.154952",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cingulate Posts Wider Loss in Q2",
+            "url": "https://www.fool.com/data-news/2025/08/19/cingulate-posts-wider-loss-in-q2/",
+            "time_published": "20250819T175836",
+            "authors": [
+                "JesterAI"
+            ],
+            "summary": "Cingulate ( NASDAQ:CING ) , a biopharmaceutical company focused initially on ADHD and anxiety, released its second-quarter results on August 19, 2025. The company's most noteworthy milestone was the submission of its NDA to the U.S.",
+            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.967645"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.13944,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CING",
+                    "relevance_score": "0.402761",
+                    "ticker_sentiment_score": "0.134397",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -2177,191 +2290,6 @@
                     "ticker": "MP",
                     "relevance_score": "0.244109",
                     "ticker_sentiment_score": "0.06146",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Nasdaq Down Over 300 Points; Medtronic Posts Upbeat Earnings - Laser Photonics  ( NASDAQ:LASE ) , Gaxos.AI  ( NASDAQ:GXAI ) ",
-            "url": "https://www.benzinga.com/markets/market-summary/25/08/47216215/nasdaq-down-over-300-points-medtronic-posts-upbeat-earnings",
-            "time_published": "20250819T171117",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "U.S. stocks traded lower midway through trading, with the Nasdaq Composite falling more than 1.5% on Tuesday. The Dow traded down 0.12% to 44,859.42 while the NASDAQ fell 1.53% to 21,298.54. The S&P 500 also fell, dropping, 0.68% to 6,405.48. Real estate shares jumped by 1.5% on Tuesday.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Nasdaq-Inscription-Next-To-Us-Dollars--T.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.87644"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.947132"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.188735,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SFL",
-                    "relevance_score": "0.121343",
-                    "ticker_sentiment_score": "-0.109204",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "VKTX",
-                    "relevance_score": "0.181137",
-                    "ticker_sentiment_score": "0.07025",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "LASE",
-                    "relevance_score": "0.121343",
-                    "ticker_sentiment_score": "0.330594",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "MDT",
-                    "relevance_score": "0.239895",
-                    "ticker_sentiment_score": "0.360149",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.060848",
-                    "ticker_sentiment_score": "-0.174053",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "PLYM",
-                    "relevance_score": "0.121343",
-                    "ticker_sentiment_score": "0.171128",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Mastercard in a Spree to Boost Cross-Border Payments in the UAE",
-            "url": "https://www.zacks.com/stock/news/2736243/mastercard-in-a-spree-to-boost-cross-border-payments-in-the-uae",
-            "time_published": "20250819T171100",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "MA teams with Worldpay and Zand to fast-track secure, card-based cross-border payouts across the UAE using Mastercard Move.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/articles/main/15/497.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.405648,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MA",
-                    "relevance_score": "0.509589",
-                    "ticker_sentiment_score": "0.616782",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "PYPL",
-                    "relevance_score": "0.269776",
-                    "ticker_sentiment_score": "0.166482",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "V",
-                    "relevance_score": "0.269776",
-                    "ticker_sentiment_score": "0.131394",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Adecoagro AGRO Q2 2025 Earnings Call Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/adecoagro-agro-q2-2025-earnings-call-transcript/",
-            "time_published": "20250819T171017",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Tuesday, Aug. 19, 2025 at 10 a.m. ETChief Executive Officer - Mariano BoschContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.576289"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.137064,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BAC",
-                    "relevance_score": "0.006329",
-                    "ticker_sentiment_score": "0.107145",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AGRO",
-                    "relevance_score": "0.018985",
-                    "ticker_sentiment_score": "0.130325",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "FOREX:BRL",
-                    "relevance_score": "0.012658",
-                    "ticker_sentiment_score": "-0.011346",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "FOREX:USD",
-                    "relevance_score": "0.031637",
-                    "ticker_sentiment_score": "-0.012519",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.044281",
-                    "ticker_sentiment_score": "0.136078",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
