@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "81431e4b-c938-4a74-8159-0f9783f9c788",
+            "title": "某巨鲸地址在ETH价格测试4200美元关口时被清算907.7枚WETH",
+            "description": "PANews 8月19日消息，据PeckShieldAlert报道，ETH价格测试4200美元关口时，地址0xbf2b…15bd因持仓被清算，涉及907.7枚WETH（约390万美元）。该地址目前仍供应633.6枚WETH和21.3枚WBTC，借入稳定币总额约360万美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/81431e4b-c938-4a74-8159-0f9783f9c788.html",
+            "pub_date": "2025-08-19 11:58:43",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "ad5fdea5-1282-49ec-b502-793bfe1439e5",
             "title": "Coinbase完成定期维护，服务已全面恢复",
             "description": "PANews 8月19日消息，Coinbase宣布已完成计划内维护，所有服务现已恢复。此前维护期间，BTC、LTC、BCH、ZEC、DASH等币种的发送与接收，以及以太坊和以太坊经典网络上的ERC-20和ETH转账均出现延迟。\n此前报道，Coinbase将于8月18日进行系统维护。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Ai 姨监测，合约玩家三小时前加仓，目前ETH多单持仓共34,121.49枚，约1.46亿美元，均为滚仓状态。地址0xd076…27bb持仓23,368.54枚，开仓价$4,315.19，清算价$4,177.68，剩余123美元空间；地址0x5f72…da67持仓10,752.94枚，开仓价$4,334.1，清算价$4,256.3，剩余43美元空间。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/fe21d5fa-3acf-4e53-8b4f-500e6094a677.html",
             "pub_date": "2025-08-19 10:01:20",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "hbb3z4wo",
-            "title": "行情：CFX日内涨幅4.13%，INJ日内跌幅3.56%",
-            "description": "PANews 8月19日消息，据欧易OKX行情显示，日内涨幅排名靠前的几个代币为：CFX现报0.178美元，日内涨幅4.13%；GLM现报0.262美元，日内涨幅2.74%；CRO现报0.149美元，日内涨幅1.70%；ADA现报0.928美元，日内涨幅1.16%；XRP现报3.0506美元，日内涨幅1.15%。\n此外，日内跌幅排名靠前的几个代币为：INJ现报14.074美元，日内跌幅3.56%；ZK现报0.0639美元，日内跌幅3.08%；TON现报3.282美元，日内跌幅2.12%；LPT现报6.295美元，日内跌幅1.95%；RPL现报7.235美元，日内跌幅1.91%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/hbb3z4wo.html",
-            "pub_date": "2025-08-19 10:00:00",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"

@@ -4,6 +4,28 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Hong Kong prime property sees 14% price drop: Knight Frank",
+            "url": "https://www.scmp.com/business/article/3322309/global-prime-property-prices-cool-hong-kong-leads-decline-knight-frank-says",
+            "time_published": "20250819T033008",
+            "authors": [
+                "Cheryl Arcibal"
+            ],
+            "summary": "Prime residential prices are cooling globally, with Hong Kong performing the worst, according to the latest study by Knight Frank. In a survey of 46 cities worldwide, Hong Kong ranked last with a 14.3 per cent decline in prices in the second quarter compared with the same period last year.",
+            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/d8/images/canvas/2025/08/19/3d2db3a4-5301-40cb-b2fc-11393f2e09ea_db3f4322.jpg",
+            "source": "South China Morning Post",
+            "category_within_source": "Business",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.682689"
+                }
+            ],
+            "overall_sentiment_score": 0.014586,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Laser Photonics Stock Surges 72% After Hours Following Strong Q2 Earnings Beat And Strategic Growth Initiatives - Laser Photonics  ( NASDAQ:LASE ) ",
             "url": "https://www.benzinga.com/markets/equities/25/08/47200499/laser-photonics-stock-surges-72-after-hours-following-strong-q2-earnings-beat-and-strategic-grow",
             "time_published": "20250819T032010",
@@ -2039,39 +2061,6 @@
             "overall_sentiment_score": 0.275254,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
-        },
-        {
-            "title": "Class Action Filed Against Altimmune, Inc. - Investors with Losses Encouraged to Contact Johnson Fistel - Altimmune  ( NASDAQ:ALT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198888/class-action-filed-against-altimmune-inc-investors-with-losses-encouraged-to-contact-johnson-fiste",
-            "time_published": "20250818T225241",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SAN DIEGO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Shareholder rights law firm Johnson Fistel, PLLP, announces that a class action lawsuit has been filed on behalf of investors who purchased securities of Altimmune, Inc. ( \"Altimmune\" ) ALT between August 10, 2023 and June 25, 2025, inclusive ( the ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.967645"
-                }
-            ],
-            "overall_sentiment_score": 0.162519,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ALT",
-                    "relevance_score": "0.397098",
-                    "ticker_sentiment_score": "0.058524",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
         }
     ]
 }
