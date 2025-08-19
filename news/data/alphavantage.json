@@ -4,6 +4,141 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "40/2025\u30fbTrifork Group AG and key employees divest 51% of Trifork Security A/S to Wingmen Solutions ApS",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135387/0/en/40-2025-Trifork-Group-AG-and-key-employees-divest-51-of-Trifork-Security-A-S-to-Wingmen-Solutions-ApS.html",
+            "time_published": "20250819T045800",
+            "authors": [
+                "Trifork Group AG"
+            ],
+            "summary": "Company announcement no. 40 / 2025Schindellegi, Switzerland - 19 August ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/6b9ce300-46ec-4af4-85f4-42c2bfc29c79",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.332305,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRWD",
+                    "relevance_score": "0.052685",
+                    "ticker_sentiment_score": "0.129873",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "European markets set to open higher amid positive reaction to Trump-Zelenskyy talks",
+            "url": "https://www.cnbc.com/2025/08/19/european-markets-on-aug-19-stoxx-600-ftse-dax-trump-talks-fed.html",
+            "time_published": "20250819T045536",
+            "authors": [],
+            "summary": "European stocks are expected to open broadly higher on Tuesday as global markets reacted positively to the latest U.S.-Ukraine talks.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": -0.00474,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Fujitsu signs new licensing agreement with Palantir",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47201000/fujitsu-signs-new-licensing-agreement-with-palantir",
+            "time_published": "20250819T043300",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "KAWASAKI, Japan, Aug. 19, 2025 /PRNewswire/ -- Fujitsu today announced the signing of a new licensing agreement with Palantir Technologies Japan for the Palantir Artificial Intelligence Platform ( Palantir AIP ) , a software that supports the integration of generative AI into business operations.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.355713,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FJTSF",
+                    "relevance_score": "0.795641",
+                    "ticker_sentiment_score": "0.596517",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "PLTR",
+                    "relevance_score": "0.09186",
+                    "ticker_sentiment_score": "0.176378",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Scott Bessent Says Genius Act 'Essential' To Secure US 'Leadership' In Digital Assets, Says It Will Boost Dollar Access For Billions",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47200772/scott-bessent-says-genius-act-essential-to-secure-us-leadership-in-digital-assets-says-it-w",
+            "time_published": "20250819T042547",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "Treasury Secretary Scott Bessent backed the implementation of the GENIUS Act on Monday, also known as the stablecoin bill, citing its potential to secure \"American leadership\" in digital assets. Speculate on price movements, claim up to $200 in bonuses, and start with risk-free paper trading with ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/January-16--2025---Washington-Dc-The-Sen.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.928139"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.230425,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "0.285676",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:USDT",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.016807",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Bitcoin bull and billionaire files for $250M SPAC targeting DeFi, AI",
             "url": "https://cointelegraph.com/news/billionaire-chamath-palihapitiya-files-250m-spac-targeting-defi-ai",
             "time_published": "20250819T042242",
@@ -126,6 +261,47 @@
                     "relevance_score": "0.155954",
                     "ticker_sentiment_score": "-0.032609",
                     "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Tesla's revamped Model Y aimed at regaining mainland market share from rivals",
+            "url": "https://www.scmp.com/business/china-business/article/3322308/tesla-launches-revamped-model-y-china-bid-regain-market-share-nio-li-auto",
+            "time_published": "20250819T040019",
+            "authors": [
+                "Daniel Ren"
+            ],
+            "summary": "Tesla China has priced its six-seat Model Y variant about 30 per cent higher than its basic edition and has started accepting orders from customers who prefer spacious, long-range electric vehicles (EVs) for family use.",
+            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/wide_landscape/public/d8/video/thumbnail/2025/03/21/CLEAN---thumbnail_3.jpg?itok=3acOejZ7",
+            "source": "South China Morning Post",
+            "category_within_source": "Companies",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.056506,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "XIACY",
+                    "relevance_score": "0.075397",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "LI",
+                    "relevance_score": "0.075397",
+                    "ticker_sentiment_score": "-0.091903",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.294977",
+                    "ticker_sentiment_score": "0.172515",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
@@ -456,6 +632,29 @@
             ]
         },
         {
+            "title": "How will GST reforms impact Indian stock market and key industries?",
+            "url": "https://cfo.economictimes.indiatimes.com/news/tax-legal-accounting/how-will-gst-reforms-impact-indian-stock-market-and-key-industries/123376502",
+            "time_published": "20250819T031330",
+            "authors": [
+                "Kairavi Lukka",
+                "ETCFO"
+            ],
+            "summary": "Indian stock market anticipates GST simplification, potentially benefiting autos, cement, consumer goods, retail, hotels, and financials. Auto sector, especially two-wheelers, could see increased demand due to lower tax rates and potential RBI rate cuts.",
+            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123376502,imgsize-83354,width-1200,height=627,overlay-etcfo,resizemode-75/tax-legal-accounting/how-will-gst-reforms-impact-indian-stock-market-and-key-industries.jpg",
+            "source": "Economic Times",
+            "category_within_source": "Top Stories",
+            "source_domain": "cfo.economictimes.indiatimes.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                }
+            ],
+            "overall_sentiment_score": 0.233357,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "'Make in India' need not transform into 'Make all that India needs': Former RBI Guv D Subbarao",
             "url": "https://cfo.economictimes.indiatimes.com/news/economy/make-in-india-need-not-transform-into-make-all-that-india-needs-former-rbi-guv-d-subbarao/123376422",
             "time_published": "20250819T030928",
@@ -506,6 +705,39 @@
                     "ticker": "CRYPTO:BTC",
                     "relevance_score": "0.324139",
                     "ticker_sentiment_score": "0.072506",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Commerce, industry min mulls further FDI regime easing, more tax benefits for startups: Official",
+            "url": "https://cfo.economictimes.indiatimes.com/news/policy/commerce-industry-min-mulls-further-fdi-regime-easing-more-tax-benefits-for-startups-official/123376239",
+            "time_published": "20250819T025909",
+            "authors": [
+                "ETCFO"
+            ],
+            "summary": "The commerce and industry ministry is formulating a 100-day reform agenda to accelerate India's development, focusing on FDI liberalization, eased investment norms for neighboring countries, and tax benefits for startups.",
+            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123376239,imgsize-36042,width-1200,height=627,overlay-etcfo,resizemode-75/policy/commerce-industry-min-mulls-further-fdi-regime-easing-more-tax-benefits-for-startups-official.jpg",
+            "source": "Economic Times",
+            "category_within_source": "Top Stories",
+            "source_domain": "cfo.economictimes.indiatimes.com",
+            "topics": [
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.29674,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FTRK",
+                    "relevance_score": "0.073321",
+                    "ticker_sentiment_score": "0.0",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
@@ -1870,287 +2102,6 @@
                     "relevance_score": "0.190417",
                     "ticker_sentiment_score": "0.481066",
                     "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "AI Agents Are Taking Over Game Development: Google",
-            "url": "https://decrypt.co/335721/ai-agents-taking-over-game-development",
-            "time_published": "20250818T231010",
-            "authors": [
-                "Jason Nelson"
-            ],
-            "summary": "The vast majority of game developers are using AI agents to cut costs, speed up production, and interact with players in real time, a Google study shows.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/gaming-decrypt-style-gID_7.jpg",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.154738,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GLOB",
-                    "relevance_score": "0.076602",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.076602",
-                    "ticker_sentiment_score": "0.080604",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Flow Capital Announces Early Repayment of Investment in a Sleep Wellness Company",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135374/0/en/Flow-Capital-Announces-Early-Repayment-of-Investment-in-a-Sleep-Wellness-Company.html",
-            "time_published": "20250818T230500",
-            "authors": [
-                "Flow Capital Corp."
-            ],
-            "summary": "TORONTO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Flow Capital Corp. ( TSXV:FW ) ( \"Flow Capital\" or the \"Company\" ) , a leading provider of flexible growth capital and alternative debt solutions, is pleased to announce a successful early repayment of principal with prepayment fees, totalling $1.76 ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/63572cfb-d095-4b87-865d-b40ab9bd1d2b",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.311433,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AHFCF",
-                    "relevance_score": "0.628473",
-                    "ticker_sentiment_score": "0.701858",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Fabrinet Q4 FY2025 Earnings Call Transcript - Fabrinet  ( NYSE:FN ) ",
-            "url": "https://www.benzinga.com/markets/earnings/25/08/47199002/fabrinet-q4-fy2025-earnings-call-transcript",
-            "time_published": "20250818T230334",
-            "authors": [
-                "Erica Kollmann"
-            ],
-            "summary": "Fabrinet FN reported its fourth-quarter financial results after Monday's closing bell. Below are the transcripts from the fourth quarter earnings call. FN is encountering selling pressure. Get the market research here.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Fabrinet.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999174"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.280966,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FN",
-                    "relevance_score": "0.03642",
-                    "ticker_sentiment_score": "0.114781",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.006072",
-                    "ticker_sentiment_score": "0.12311",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TTLTF",
-                    "relevance_score": "0.006072",
-                    "ticker_sentiment_score": "0.157556",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "TeraWulf Inc. Announces Upsize and Pricing of $850 Million Convertible Notes Offering - TeraWulf  ( NASDAQ:WULF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198989/terawulf-inc-announces-upsize-and-pricing-of-850-million-convertible-notes-offering",
-            "time_published": "20250818T230122",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "EASTON, Md., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- TeraWulf Inc. WULF ( \"TeraWulf\" or the \"Company\" ) , a leading owner and operator of vertically integrated, predominantly zero-carbon digital infrastructure, today announced the upsize and pricing of its offering of $850 million aggregate principal ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.163957,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WULF",
-                    "relevance_score": "0.181439",
-                    "ticker_sentiment_score": "0.04199",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.060951",
-                    "ticker_sentiment_score": "0.016078",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Sienna Announces Offering of $175 Million of 4.112% Series E Senior Unsecured Debentures and Closing of Previously Announced Acquisition in Greater Toronto Area",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135372/0/en/Sienna-Announces-Offering-of-175-Million-of-4-112-Series-E-Senior-Unsecured-Debentures-and-Closing-of-Previously-Announced-Acquisition-in-Greater-Toronto-Area.html",
-            "time_published": "20250818T230100",
-            "authors": [
-                "Sienna Senior Living"
-            ],
-            "summary": "NOT FOR DISSEMINATION TO U.S. NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/ac969f39-0111-4903-8faa-0cdee524eb4e",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                }
-            ],
-            "overall_sentiment_score": 0.173034,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LWSCF",
-                    "relevance_score": "0.087503",
-                    "ticker_sentiment_score": "0.092261",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MORN",
-                    "relevance_score": "0.043818",
-                    "ticker_sentiment_score": "0.02882",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "TeraWulf Inc. Announces Upsize and Pricing of $850 Million Convertible Notes Offering",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135373/0/en/TeraWulf-Inc-Announces-Upsize-and-Pricing-of-850-Million-Convertible-Notes-Offering.html",
-            "time_published": "20250818T230100",
-            "authors": [
-                "Terawulf Inc."
-            ],
-            "summary": "EASTON, Md., Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- TeraWulf Inc. ( Nasdaq: WULF ) ( \"TeraWulf\" or the \"Company\" ) , a leading owner and operator of vertically integrated, predominantly zero-carbon digital infrastructure, today announced the upsize and pricing of its offering of $850 million ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/6c3313b8-becc-419c-918e-1f19edf5b4fa",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.166428,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "WULF",
-                    "relevance_score": "0.184834",
-                    "ticker_sentiment_score": "0.047115",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.06211",
-                    "ticker_sentiment_score": "0.017111",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Sienna Announces Offering of $175 Million of 4.112% Series E Senior Unsecured Debentures and Closing of Previously Announced Acquisition in Greater Toronto Area",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198985/sienna-announces-offering-of-175-million-of-4-112-series-e-senior-unsecured-debentures-and-closing",
-            "time_published": "20250818T230100",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NOT FOR DISSEMINATION TO U.S. NEWS WIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES MARKHAM, Ontario, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Sienna Senior Living Inc. ( \"Sienna\" or the \"Company\" ) SIA announced today that it has agreed to issue $175 million aggregate principal amount of ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.858979"
-                }
-            ],
-            "overall_sentiment_score": 0.150187,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LWSCF",
-                    "relevance_score": "0.085629",
-                    "ticker_sentiment_score": "0.088641",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MORN",
-                    "relevance_score": "0.042876",
-                    "ticker_sentiment_score": "0.026779",
-                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         }
