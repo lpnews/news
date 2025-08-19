@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "title": "中电控股 (00002) 有1宗大手成交  涉资2,830.24万元",
+            "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;\n\n股份名称：    中电控股 (00002)\n大手宗数：    1宗\n价格：        66.05元\n数量：        42.85万\n涉资：        2,830.24万元\n\n\n时间           价格          数量            涉资\n--------------------------------------------------\n13:28:12     66.050       428,500      28,302,425\n\n\n*大手成交：成交金额大於两千万港币\n</span>\n</div>",
+            "pub_date": "2025-08-19 13:50:29",
+            "link": "https://www.infocastfn.com/fn/ajax/news/newsDetail?newsId=4554622&locale=zh_CN",
+            "source": "infocastfn",
+            "kind": 2,
+            "language": "zh-CN",
+            "id": "4554622"
+        },
+        {
             "title": "华虹半导体 (01347) 有1宗大手成交  涉资2,274.65万元",
             "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;\n\n股份名称：    华虹半导体 (01347)\n大手宗数：    1宗\n价格：        46.90元\n数量：        48.5万\n涉资：        2,274.65万元\n\n\n时间           价格          数量            涉资\n--------------------------------------------------\n13:18:43     46.900       485,000      22,746,500\n\n\n*大手成交：成交金额大於两千万港币\n</span>\n</div>",
             "pub_date": "2025-08-19 13:40:30",
@@ -89,16 +99,6 @@
             "kind": 2,
             "language": "zh-CN",
             "id": "4554575"
-        },
-        {
-            "title": "吉利汽车 (00175) 有2宗大手成交  涉资5,765.12万元",
-            "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;\n\n股份名称：    吉利汽车 (00175)\n大手宗数：    2宗\n价格：        20.10 - 20.30元\n数量：        285.8万\n涉资：        5,765.12万元\n\n\n时间           价格          数量            涉资\n--------------------------------------------------\n13:00:36     20.100     1,831,000      36,803,100\n13:02:57     20.300     1,027,000      20,848,100\n\n\n*大手成交：成交金额大於两千万港币\n</span>\n</div>",
-            "pub_date": "2025-08-19 13:20:34",
-            "link": "https://www.infocastfn.com/fn/ajax/news/newsDetail?newsId=4554585&locale=zh_CN",
-            "source": "infocastfn",
-            "kind": 2,
-            "language": "zh-CN",
-            "id": "4554585"
         }
     ]
 }
