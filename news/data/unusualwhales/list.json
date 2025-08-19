@@ -1,6 +1,66 @@
 {
     "data": [
         {
+            "title": "",
+            "id": "0104742e-cb5b-4ef5-a4cb-163fd4727260",
+            "description": "Bernstein ups target price on Palo Alto Networks to $207 from $204.",
+            "link": "https://www.markets.news/headlines/0104742e-cb5b-4ef5-a4cb-163fd4727260",
+            "pub_date": "2025-08-19 14:50:57",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "1bae78db-2f6d-4010-9ec2-34d78f203e12",
+            "description": "China's Wang Tells India's NSA Doval That Recent Setbacks Are Not in the Best Interests of Both Nations.",
+            "link": "https://www.markets.news/headlines/1bae78db-2f6d-4010-9ec2-34d78f203e12",
+            "pub_date": "2025-08-19 14:52:45",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "b5bc3218-0228-4d4c-a930-822ee21c61c0",
+            "description": "China's Wang Told India's NSA Doval That Modi-Xi 2024 Meeting Gave Boost For Proper Boundary Settlement",
+            "link": "https://www.markets.news/headlines/b5bc3218-0228-4d4c-a930-822ee21c61c0",
+            "pub_date": "2025-08-19 14:52:45",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Tineco introduces FLOOR ONE S7 Stretch Steam, using 140 °C steam without chemicals to clean floors.",
+            "id": "c4243b88-abcf-4656-9a9c-6891c561430e",
+            "description": "In Paris, Tineco, a leading provider of smart cleaning solutions, introduces the new FLOOR ONE S7 Stretch Steam. This innovative vacuum mop integrates 140°C steam power with advanced flexibility and intelligent features. Specifically engineered for contemporary homes, this device offers chemical-free floor cleaning and disinfection through steam alone. Its eco-friendly and efficient design promotes a healthy living environment, making it an ideal companion for daily household cleaning.",
+            "link": "https://www.markets.news/headlines/c4243b88-abcf-4656-9a9c-6891c561430e",
+            "pub_date": "2025-08-19 14:54:32",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "3437f0f9-baf7-4a85-b338-3c1439c64def",
+            "description": "NVIDIA States It Is Considering Various Products To Be Ready To Compete As Permitted By Governments",
+            "link": "https://www.markets.news/headlines/3437f0f9-baf7-4a85-b338-3c1439c64def",
+            "pub_date": "2025-08-19 14:55:29",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "45cf1563-4260-481d-a43d-6e9775cff5e1",
+            "description": "NVIDIA Plans to Send New Chip Samples to Chinese Clients for Testing as Soon as Next Month, Sources Say",
+            "link": "https://www.markets.news/headlines/45cf1563-4260-481d-a43d-6e9775cff5e1",
+            "pub_date": "2025-08-19 14:55:29",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "NVIDIA enhances GeForce NOW with Blackwell architecture, new RTX 5080 GPUs, AI features, and a bigger game library for boosted graphics and performance.",
             "id": "4b28a9f9-a644-47d7-a8f3-80a8a0384986",
             "description": "NVIDIA has recently launched its latest Blackwell architecture on GeForce NOW, incorporating cutting-edge RTX 5080 GPUs and AI capabilities. This move aims to bolster cloud gaming experiences by expanding the game library and offering enhanced graphics and performance. Users can expect a significant upgrade with the addition of these features, providing a more immersive and seamless gaming experience.",
@@ -136,66 +196,6 @@
             "description": "NVIDIA has introduced a new AI model designed for Project G-Assist, aimed at improving the functionality of RTX GPUs with 6GB of VRAM. The latest enhancements also feature a particle system for RTX Remix. This move signifies the company's commitment to advancing AI technology and optimizing performance for users with compatible GPUs.",
             "link": "https://www.markets.news/headlines/2fdb5c67-407f-4325-a164-2c1a8a0c7262",
             "pub_date": "2025-08-19 14:25:58",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Japanese 3D-printed housing company explores Bitcoin, NFTs in blockchain shift. Utilized NFTs for house designs.",
-            "id": "67470352-d494-45b7-ab0f-f42f1b778335",
-            "description": "After recently venturing into non-fungible tokens (NFTs) by tokenizing the designs of a 3D printed house, Lib Work Co. has now decided to explore Bitcoin. This move comes just a month after the company's initial foray into NFTs. The company's decision to delve into Bitcoin signifies its growing interest in cryptocurrency and digital assets. This strategic shift showcases Lib Work Co.'s willingness to adapt to the changing landscape of the digital economy. This transition highlights the company's innovative approach as it navigates the world of blockchain technology.",
-            "link": "https://www.markets.news/headlines/67470352-d494-45b7-ab0f-f42f1b778335",
-            "pub_date": "2025-08-19 14:28:27",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "272a2e99-4174-4819-b451-2cf9688585ba",
-            "description": "Australia’s ASX 200 index finishes down 0.7% at 8,896.20 points.",
-            "link": "https://www.markets.news/headlines/272a2e99-4174-4819-b451-2cf9688585ba",
-            "pub_date": "2025-08-19 14:21:46",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Techbros Electronic Recycling opens first AI-integrated e-waste facility in Southwest, R2v3-certified.",
-            "id": "3d3d1404-b6f2-4ad8-a300-0782cfe2ebf6",
-            "description": "In a revolutionary development in electronics recycling, Techbros Electronic Recycling unveiled the Southwest's inaugural fully AI-integrated, R2v3-certified ITAD and e-waste processing plant in Scottsdale, Arizona on August 19, 2025. This facility is setting a new standard in the industry by utilizing advanced technology for efficient and environmentally conscious disposal of IT assets. This marks a significant step forward in promoting sustainable practices, with Techbros leading the way in incorporating cutting-edge solutions.",
-            "link": "https://www.markets.news/headlines/3d3d1404-b6f2-4ad8-a300-0782cfe2ebf6",
-            "pub_date": "2025-08-19 14:25:16",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Sinch expands RCS coverage to all Tier 1 US carriers, strengthening market position. ATLANTA and STOCKHOLM, Aug. 18, 2025",
-            "id": "ce60e7c6-78f3-4b96-ba0b-b0425155776a",
-            "description": " Leveraging its expertise in U.S. and global marketing campaigns, Sinch is now offering brands full RCS coverage in its biggest market just in time for the holiday shopping season. The company, headquartered in Atlanta and Stockholm, announced this development on August 18, 2025. Sinch AB (publ) (XSTO: SINCH) is leading the industry with comprehensive reach in the realm of Rich Communication Services (RCS), a vital platform for modern brand communication. This move signifies a significant step forward for Sinch, showcasing their dedication to enhancing customer engagement and marketing strategies.",
-            "link": "https://www.markets.news/headlines/ce60e7c6-78f3-4b96-ba0b-b0425155776a",
-            "pub_date": "2025-08-19 14:25:18",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Figure Technology, a crypto lender, files for public listing on Nasdaq after submitting application to regulators.",
-            "id": "5aa22569-fce1-4d65-a32f-c0b2698a4610",
-            "description": "Figure Technology, a company specializing in blockchain lending, has recently filed for an initial public offering on the Nasdaq. This move comes shortly after the company disclosed that it had submitted its application confidentially to regulators.",
-            "link": "https://www.markets.news/headlines/5aa22569-fce1-4d65-a32f-c0b2698a4610",
-            "pub_date": "2025-08-19 14:25:22",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Faraday Future's stock dips 7% post Q2 results and crypto strategy announcement. Losses reported, but optimism for H2 persists.",
-            "id": "ffabddb2-76d7-48a6-b489-581fcf926e2b",
-            "description": "The company reported a loss in the second quarter, but management is positive about the outlook for the rest of the year.",
-            "link": "https://www.markets.news/headlines/ffabddb2-76d7-48a6-b489-581fcf926e2b",
-            "pub_date": "2025-08-19 14:25:23",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"
