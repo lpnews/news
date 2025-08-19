@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "a3f2d7ac-4970-4feb-8c03-3b45aed63fbd",
+            "title": "SharpLink增持143,593枚ETH，总持仓达740,760枚",
+            "description": "PANews 8月19日消息，SharpLink宣布以平均价格约4,648美元增持143,593枚ETH，总持仓达到740,760枚。截至2025年8月17日，公司通过ATM和直接发行筹集资金5.37亿美元，自6月2日以来的质押奖励累计达1,388枚ETH，ETH集中度提升94%至3.87。此外，公司尚有超过8,400万美元现金待部署。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/a3f2d7ac-4970-4feb-8c03-3b45aed63fbd.html",
+            "pub_date": "2025-08-19 20:11:19",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "d92eb5e3-c5e0-4024-a85b-c8ab4829e44e",
             "title": "KindlyMD收购5,744枚比特币扩展Nakamoto比特币储备",
             "description": "PANews 8月19日消息，纳斯达克上市公司KindlyMD宣布通过其全资子公司Nakamoto Holdings收购5,743.91枚比特币，总持有量增至5,764.91枚。\n这是公司完成与Nakamoto合并后的首次比特币购买，交易金额约6.79亿美元，平均价格为每枚比特币118,204.88美元。KindlyMD首席执行官David Bailey表示，此举体现了公司对比特币作为企业和机构终极储备资产的信念，并计划长期积累至100万枚比特币，以推动全球金融新时代。\n此前消息，KindlyMD完成2亿美元可转债融资用于增持比特币。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Decrypt消息，美国伊利诺伊州州长J.B. Pritzker签署《数字资产与消费者保护法案》（SB1797）和《数字资产自助终端法案》（SB2319），成为中西部首个实施全面加密货币用户保护措施的州。新法赋予州监管机构监督交易所和钱包提供商的权力，同时要求企业采取网络安全和反欺诈措施，并设定消费者服务标准。\n此外，SB2319规定加密货币ATM运营商需注册、交易手续费上限为18%、新用户每日交易限额为2500美元，并向诈骗受害者提供全额退款。部分条款立即生效，企业需在2027年7月1日前完成注册。州长批评特朗普政府放任加密行业制定联邦政策，并强调州立法对投资者和消费者的保护。数据显示，2024年伊利诺伊州居民因加密货币诈骗损失达2.72亿美元，相关投诉数量居全美第五。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/7f92d121-2c94-4021-a056-a89523f2edfd.html",
             "pub_date": "2025-08-19 18:22:02",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "1699890d-dab3-4c44-a55f-1f5dad8a47f2",
-            "title": "Starknet将于9月1日迈向去中心化排序的重要阶段，下一重点是SNIP-33提案",
-            "description": "PANews 8月19日消息，据StarkWare消息，Starknet将于9月1日迈向去中心化排序的重要阶段，下一步重点是网络验证的去中心化。\nSNIP-33提案详细阐述了Starknet去中心化验证的初步计划，包括技术挑战、验证节点成本控制及奖励分配机制等核心内容。该提案强调，验证节点成本不超过每月1000美元，同时保持网络性能稳定。社区可参与讨论并提出建议，最终目标是为Starknet v0.15的全面去中心化铺平道路。\n此前消息，Starknet已批准v0.14.0版本提案，该版本将于9月1日上线主网。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/1699890d-dab3-4c44-a55f-1f5dad8a47f2.html",
-            "pub_date": "2025-08-19 18:15:03",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
