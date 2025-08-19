@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "1699890d-dab3-4c44-a55f-1f5dad8a47f2",
+            "title": "Starknet将于9月1日迈向去中心化排序的重要阶段，下一重点是SNIP-33提案",
+            "description": "PANews 8月19日消息，据StarkWare消息，Starknet将于9月1日迈向去中心化排序的重要阶段，下一步重点是网络验证的去中心化。\nSNIP-33提案详细阐述了Starknet去中心化验证的初步计划，包括技术挑战、验证节点成本控制及奖励分配机制等核心内容。该提案强调，验证节点成本不超过每月1000美元，同时保持网络性能稳定。社区可参与讨论并提出建议，最终目标是为Starknet v0.15的全面去中心化铺平道路。\n此前消息，Starknet已批准v0.14.0版本提案，该版本将于9月1日上线主网。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/1699890d-dab3-4c44-a55f-1f5dad8a47f2.html",
+            "pub_date": "2025-08-19 18:15:03",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "ad6cb874-4481-4700-af8a-151e97d74b24",
             "title": "Greeks.Live：BTC走势分歧，重点关注11.2万-13万区间",
             "description": "PANews 8月19日消息，据Greeks.Live中文社区每日简报，市场对BTC走势存在分歧。一些交易者认为BTC走势偏弱，可能再次下探；另一些则认为多头清算接近尾声，期待反弹。\n当前市场重点关注11.2万-13万区间，交易者普遍采用双卖策略应对价格震荡。技术分析显示，BTC仍在震荡区间内运行，后续可能回调至12.5-万13万区间。期权交易方面，主要在11.2万-12万美元区间采取双卖策略，等待明确的卖点信号出现。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据公告，Hyperliquid主网已激活多报价资产现货交易功能，USDT0团队完成部署并自动上线HYPE/USDT交易对。HIP-1资产部署可自主选择首个报价资产，后续现货对部署将采用独立荷兰拍卖机制，未来将支持更多报价资产。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/2d6fd9cc-2add-4908-a512-1c449c41d8fd.html",
             "pub_date": "2025-08-19 14:18:49",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "32d4456d-f07b-44e4-be68-afd6258c9107",
-            "title": "币安 Alpha 现已上线 BAS",
-            "description": "PANews 8月19日消息，币安APP页面显示，币安 Alpha 现已上线 BAS。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/32d4456d-f07b-44e4-be68-afd6258c9107.html",
-            "pub_date": "2025-08-19 14:11:40",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
