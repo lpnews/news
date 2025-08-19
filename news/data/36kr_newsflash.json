@@ -3,6 +3,23 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429348391194247,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429348391194247,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755582814892,
+                    "widgetTitle": "\u6caa\u6df1\u4e24\u5e02\u6210\u4ea4\u989d\u7a81\u78342\u4e07\u4ebf\u5143",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u622a\u81f3\u53d1\u7a3f\uff0c\u6caa\u6df1\u4e24\u5e02\u6210\u4ea4\u989d\u7a81\u78342\u4e07\u4ebf\u5143\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429348391194247",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429337779687049,
                 "itemType": 20,
                 "templateMaterial": {
@@ -343,27 +360,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429161586937473",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429161049132681,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429161049132681,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755571380440,
-                    "widgetTitle": "\u300a\u4e0a\u6d77\u5e02\u52a0\u5feb\u63a8\u52a8\u201cAI+\u5236\u9020\u201d\u53d1\u5c55\u7684\u5b9e\u65bd\u65b9\u6848\u300b\u53d1\u5e03 \u5b9e\u65bd\u201c\u6a21\u5851\u7533\u57ce\u00b7AI+\u5236\u9020\u201d\u884c\u52a8",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u4e0a\u6d77\u5e02\u7ecf\u6d4e\u548c\u4fe1\u606f\u5316\u59d4\u5458\u4f1a\u3001\u4e0a\u6d77\u5e02\u53d1\u5c55\u548c\u6539\u9769\u59d4\u5458\u4f1a\u3001\u4e0a\u6d77\u5e02\u56fd\u6709\u8d44\u4ea7\u76d1\u7763\u7ba1\u7406\u59d4\u5458\u4f1a19\u65e5\u53d1\u5e03\u300a\u4e0a\u6d77\u5e02\u52a0\u5feb\u63a8\u52a8\u201cAI+\u5236\u9020\u201d\u53d1\u5c55\u7684\u5b9e\u65bd\u65b9\u6848\u300b\u3002\u5176\u4e2d\u63d0\u51fa\uff0c\u5b9e\u65bd\u201c\u6a21\u5851\u7533\u57ce\u00b7AI+\u5236\u9020\u201d\u884c\u52a8\uff0c\u63a8\u52a8\u4eba\u5de5\u667a\u80fd\u6280\u672f\u4e0e\u5236\u9020\u4e1a\u6df1\u5ea6\u878d\u5408\uff0c\u52a0\u5feb\u8d4b\u80fd\u65b0\u578b\u5de5\u4e1a\u5316\uff0c\u5f62\u6210\u65b0\u8d28\u751f\u4ea7\u529b\u3002\u901a\u8fc7\u4e09\u5e74\u65f6\u95f4\u52aa\u529b\uff0c\u672c\u5e02\u5236\u9020\u4e1a\u667a\u80fd\u5316\u53d1\u5c55\u6c34\u5e73\u8fdb\u4e00\u6b65\u63d0\u5347\uff0c\u5728\u8bed\u6599\u3001\u6a21\u578b\u3001\u5e73\u53f0\u3001\u573a\u666f\u7b49\u9886\u57df\u5f62\u6210\u4e00\u6279\u521b\u65b0\u6210\u679c\u3002",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fsheitc.sh.gov.cn%2Fcyfz%2F20250819%2F809aa8a70f8643b383a2e8d4714762f6.html",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429161049132681",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5MzM3Nzc5Njg3MDQ5LCJsYXN0SWQiOjM0MjkxNjEwNDkxMzI2ODEsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4MjE2NzIxNywibGFzdENyZWF0ZVRpbWUiOjE3NTU1NzEzODA0NDAsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5MzQ4MzkxMTk0MjQ3LCJsYXN0SWQiOjM0MjkxNjE1ODY5Mzc0NzMsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU4MjgxNDg5MiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1NzE0MTMyNjUsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
