@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "bb5aa1c5-bc68-4877-8159-dcc988187b84",
+            "title": "CoinGecko高层人事调整，任命新CEO、总裁及CTO",
+            "description": "PANews 8月19日消息，据CoinGecko公告，Bobby Ong被任命为CEO，原CEO TM Lee转任总裁，Cedric Chan出任CTO。Bobby Ong将负责公司整体战略和运营，TM Lee将推进产品愿景及创新研发，Cedric Chan将主导技术路线和基础设施升级。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/bb5aa1c5-bc68-4877-8159-dcc988187b84.html",
+            "pub_date": "2025-08-19 10:05:44",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "25e9272a-0585-43b8-a9b1-7ced81cc3d38",
+            "title": "ETH Strategy宣布与Ether.Fi达成质押合作",
+            "description": "PANews 8月19日消息，据ETH Strategy官方博客，ETH Strategy宣布与DeFi质押协议Ether.Fi合作，将部分STRAT金库资金部署至Ether.Fi进行ETH再质押。Ether.Fi目前TVL超120亿美元，推出首个基于EigenLayer的流动性再质押代币eETH。此次合作旨在通过链上透明持仓和收据凭证，实现可验证的金库收益，并计划后续接入更多DeFi协议以分散收益来源。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/25e9272a-0585-43b8-a9b1-7ced81cc3d38.html",
+            "pub_date": "2025-08-19 10:07:20",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "fe21d5fa-3acf-4e53-8b4f-500e6094a677",
             "title": "某滚仓巨鲸三小时前加仓ETH多单，持仓已达1.46亿美元",
             "description": "PANews 8月19日消息，据Ai 姨监测，合约玩家三小时前加仓，目前ETH多单持仓共34,121.49枚，约1.46亿美元，均为滚仓状态。地址0xd076…27bb持仓23,368.54枚，开仓价$4,315.19，清算价$4,177.68，剩余123美元空间；地址0x5f72…da67持仓10,752.94枚，开仓价$4,334.1，清算价$4,256.3，剩余43美元空间。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，据Bloomberg报道，前Facebook高管（亿万富翁）Chamath Palihapitiya时隔近三年再度发起SPAC，旗下American Exceptionalism Acquisition Corp. A已递交2.5亿美元IPO申请，计划在纽交所上市，聚焦能源、人工智能、加密货币及国防领域。新SPAC无认股权证，创始人股份仅在股价较发行价上涨50%时归属。AEXA Sponsor LLC将以175万美元认购17.5万股A类股份。Palihapitiya警告散户投资风险，称仅SoFi Technologies Inc.交易价高于发行价，其余SPAC平均亏损达75%。本次发行由Banco Santander SA主承销，股票代码为AEXA。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/7acd697e-78b4-4b3a-8897-5f9a1edfa8fb.html",
             "pub_date": "2025-08-19 08:21:00",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e8m9kmcn",
-            "title": "ETH跌破4300美元，日内下跌 1.18%",
-            "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4300美元，现报4294.40美元/枚，日内下跌 1.18%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e8m9kmcn.html",
-            "pub_date": "2025-08-19 08:23:10",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "0bba573e-1c8c-41fd-9e75-6c67407a1a90",
-            "title": "中金：美联储在降息决策上将保持谨慎，不会大幅降息",
-            "description": "PANews 8月19日消息，中金研报表示，近期市场对美联储降息的定价大幅提升，美联储内部分歧加剧，既有赞同降息也有主张观望的声音。美国总统特朗普和财政部长贝森特等人也在向美联储施压，呼吁大幅度降低利率。但我们认为，现实条件并不支持大幅降息，当前美国面临的最大风险是“类滞胀”，而降息并不能解决这一矛盾。货币政策仍应以稳定通胀（预期）为核心，而非追求短期增长或屈从于政治压力。因此我们判断，美联储在降息决策上将保持谨慎，不会大幅宽松。就业放缓与通胀粘性并存，货币政策路径的变数将大大提升。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/0bba573e-1c8c-41fd-9e75-6c67407a1a90.html",
-            "pub_date": "2025-08-19 08:24:59",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
