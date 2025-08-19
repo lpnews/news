@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "59d039d1-ecdf-4191-9d4d-ea0e7ebee350",
+            "title": "SkyBridge Capital计划在Avalanche上实现3亿美元资产代币化",
+            "description": "PANews 8月19日消息，Anthony Scaramucci旗下投资公司SkyBridge Capital宣布计划将约3亿美元资产代币化，并部署至Avalanche区块链。这笔资金占SkyBridge管理资产的约10%，包括专注于比特币等非证券加密货币的基金及其他投资组合基金。代币化将通过合作伙伴Tokeny完成。\nSkyBridge此举顺应了金融巨头如BlackRock和Franklin Templeton等近期在区块链上的资产代币化趋势。\nAvalanche网络目前拥有近20亿美元资产，SkyBridge希望通过此次代币化推动传统金融与区块链技术的融合，同时展示区块链在成本节约方面的优势。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/59d039d1-ecdf-4191-9d4d-ea0e7ebee350.html",
+            "pub_date": "2025-08-19 22:02:50",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "a692e638-edbe-45f7-937c-f74def4bc060",
+            "title": "Nubila计划深化AI与DePIN技术堆栈，自收购BloomSky以来已与IoTeX、Monad等合作",
+            "description": "PANews 8月19日消息，自 2024 年 9 月收购 BloomSky 以来，Nubila 在分销与生态建设上进入快车道：硬件与节点销售从北美、欧洲快速扩展至亚洲与全球过去一年，Nubila 还携手 Helium Deploy、Depin House、Levitate Lab、NOVYX Tech 等合作伙伴，加速拓展全球渠道。\n生态层面，Nubila 与 Monad、Solayer、UXLink、Nillion、Iotex、Vechain & VeBetterDAO 等建立深度合作，推动数据计算、支付、社交、质押与治理的全方位落地。\n同时，基于 AI 的气象智能已进入农业、物流、能源等关键行业：智能灌溉节水 30–50%，无人机配送更安全高效，光伏电站预测精度提升 25%。Caila AI 助手也将气象数据延伸至 Kalshi 与 Polymarket 等预测市场与金融衍生品，释放更大价值。\n展望未来，Nubila 将继续扩大产业级应用，深化 AI x DePIN 堆栈，打造全球气象与物理数据的核心基础设施，并进一步挖掘基于天气的预测市场 TradeFi，推动从 WeatherFi 向 MachineFi 与 TradeFi 的跃迁。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/a692e638-edbe-45f7-937c-f74def4bc060.html",
+            "pub_date": "2025-08-19 22:04:12",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0f74939d-a3f9-4842-8ee6-3cfdfcc550ec",
             "title": "1inch上线Solana与EVM链跨链兑换功能",
             "description": "PANews 8月19日消息，1inch推出Solana与多个EVM链（如以太坊、Polygon等）之间的原生跨链兑换功能，无需依赖跨链桥，用户可直接在两种链间兑换资产，减少资金转移的复杂性并提升安全性。该功能通过1inch的dApp、钱包和Fusion+ API提供服务，并内置防止恶意提取价值（MEV）的保护机制。\n传统跨链桥常因技术漏洞遭黑客攻击，而1inch的新功能通过直接兑换解决了这一问题，同时改善了Solana与EVM链间的流动性分散。开发者可以将这一功能集成到新项目中，普通用户则可通过手机或浏览器方便使用。1inch计划未来支持更多区块链，提高跨链互通性。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，据官方公告，Robinhood现已上线SUI现货交易。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/d7c59cd8-7bae-4aa5-a748-b0e7f41894d3.html",
             "pub_date": "2025-08-19 19:59:03",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "b54c648d-51ee-4df9-9421-67ca2b08d427",
-            "title": "Cardone Capital购入130枚比特币用于房地产投资",
-            "description": "PANews 8月19日消息，Cardone Capital创始人兼首席执行官Grant Cardone透露，Cardone Capital在完成迈阿密河项目再融资后新增130枚比特币，并通过筹集股权资金偿还债务，而非购买利率上限。\nFannie债务利率已锁定在4.89%。这是该公司第四次将比特币纳入房地产投资，目前还有8项相关交易正在推进中。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/b54c648d-51ee-4df9-9421-67ca2b08d427.html",
-            "pub_date": "2025-08-19 19:54:14",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "f32399fb-9751-4d29-8617-8e2e2a79ffeb",
-            "title": "美国财长贝森特将与11位美联储主席候选人会面",
-            "description": "PANews 8月19日消息，美国财长贝森特表示，将与11位美联储主席候选人会面，并计划在劳动节前后展开相关讨论。他评价美联储候选人为“一群了不起的人”。\n此前消息，特朗普考虑11位候选人接任美联储主席，包括David Zervos和Rick Rieder。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/f32399fb-9751-4d29-8617-8e2e2a79ffeb.html",
-            "pub_date": "2025-08-19 19:50:05",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
