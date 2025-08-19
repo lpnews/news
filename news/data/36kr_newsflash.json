@@ -3,6 +3,27 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429583833058694,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429583833058694,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755597185123,
+                    "widgetTitle": "\u5409\u6bd4\u7279\uff1a\u4e0a\u534a\u5e74\u51c0\u5229\u6da66.45\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f24.5%",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5409\u6bd4\u7279\u62ab\u97322025\u5e74\u534a\u5e74\u62a5\uff0c\u516c\u53f8\u4e0a\u534a\u5e74\u5b9e\u73b0\u8425\u4e1a\u6536\u516525.18\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f28.49%\uff1b\u5f52\u6bcd\u51c0\u5229\u6da6\u4e3a6.45\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f24.5%\u3002\u57fa\u672c\u6bcf\u80a1\u6536\u76ca8.95\u5143\u3002\u516c\u53f8\u62df\u5411\u5168\u4f53\u80a1\u4e1c\u6bcf10\u80a1\u6d3e\u53d1\u73b0\u91d1\u7ea2\u522966\u5143\uff08\u542b\u7a0e\uff09\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0,
+                    "relevantProject": {
+                        "projectUrlRoute": "https://36kr.com/project/1678340843140098",
+                        "projectName": "\u5409\u6bd4\u7279"
+                    }
+                },
+                "route": "detail_newsflash?itemId=3429583833058694",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429574550589058,
                 "itemType": 20,
                 "templateMaterial": {
@@ -47,7 +68,7 @@
                     "widgetImage": "",
                     "publishTime": 1755595681488,
                     "widgetTitle": "\u5c0f\u7c73\uff1a\u4e8c\u5b63\u5ea6\u8425\u65361160\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f30.5%",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5c0f\u7c73\u53d1\u5e032025\u5e74\u4e8c\u5b63\u5ea6\u8d22\u62a5\u3002\u8d22\u62a5\u663e\u793a\uff0c\u4e8c\u5b63\u5ea6\u8425\u65361160\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f30.5%\uff1b\u7ecf\u8c03\u6574\u51c0\u5229\u6da6\u4e3a108\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f75.4%\u3002\u7b2c\u4e8c\u5b63\u5ea6\uff0c\u5c0f\u7c73\u7814\u53d1\u5f00\u652f\u8fbe\u523078\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f41.2%\u3002",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5c0f\u7c73\u53d1\u5e032025\u5e74\u4e8c\u5b63\u5ea6\u8d22\u62a5\u3002\u8d22\u62a5\u663e\u793a\uff0c\u4e8c\u5b63\u5ea6\u8425\u65361160\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f30.5%\uff1b\u7ecf\u8c03\u6574\u51c0\u5229\u6da6\u4e3a108\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f75.4%\u3002\u4e8c\u5b63\u5ea6\uff0c\u624b\u673a\u00d7AIoT\u5206\u90e8\u6536\u5165947\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f14.8%\uff1bIoT\u4e0e\u751f\u6d3b\u6d88\u8d39\u4ea7\u54c1\u6536\u5165387\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f44.7%\uff0c\u667a\u80fd\u5927\u5bb6\u7535\u6536\u5165\u540c\u6bd4\u589e66.2%\uff1b\u4e92\u8054\u7f51\u670d\u52a1\u6536\u516591\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f10.1%\u3002\u7b2c\u4e8c\u5b63\u5ea6\uff0c\u5c0f\u7c73\u7814\u53d1\u5f00\u652f\u8fbe\u523078\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f41.2%\u3002",
                     "hasRed": 0,
                     "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww1.hkexnews.hk%2Flistedco%2Flistconews%2Fsehk%2F2025%2F0819%2F2025081900869_c.pdf",
                     "statComment": 0,
@@ -373,27 +394,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429466756025985",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429459995659906,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429459995659906,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755589626688,
-                    "widgetTitle": "Arm\u6311\u6218\u82f1\u4f1f\u8fbe\uff1f\u4f20\u8058\u8bf7\u4e9a\u9a6c\u900aAI\u82af\u7247\u4e13\u5bb6\u5f00\u53d1\u81ea\u7814\u82af\u7247",
-                    "widgetContent": "\u636e\u77e5\u60c5\u4eba\u58eb\u900f\u9732\uff0cArm Holdings\u5df2\u8058\u8bf7\u4e9a\u9a6c\u900a\u4eba\u5de5\u667a\u80fd\u82af\u7247\u603b\u76d1Rami Sinno\u53c2\u4e0e\u5176\u81ea\u4e3b\u5b8c\u6574\u82af\u7247\u5f00\u53d1\u8ba1\u5212\u3002Sinno\u6b64\u524d\u8d1f\u8d23\u4e9a\u9a6c\u900a\u81ea\u7814AI\u82af\u7247Trainium\u548cInferentia\u7684\u7814\u53d1\uff0c\u8fd9\u4e24\u6b3e\u82af\u7247\u4e13\u95e8\u7528\u4e8e\u6784\u5efa\u548c\u8fd0\u884c\u5927\u578bAI\u5e94\u7528\u7a0b\u5e8f\u3002\uff08\u667a\u901a\u8d22\u7ecf\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.zhitongcaijing.com%2Fcontent%2Fdetail%2F1331431.html",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429459995659906",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NTc0NTUwNTg5MDU4LCJsYXN0SWQiOjM0Mjk0NTk5OTU2NTk5MDYsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU5NjYxODU2NiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1ODk2MjY2ODgsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5NTgzODMzMDU4Njk0LCJsYXN0SWQiOjM0Mjk0NjY3NTYwMjU5ODUsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU5NzE4NTEyMywibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTAwMzkzMDgsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
