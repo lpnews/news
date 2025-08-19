@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "74faec98-b3f9-44bf-9607-620244ebc2f2",
+            "title": "今日10只比特币ETF净流出约1.97亿美元BTC，9只以太坊ETF净流出约2.73亿美元ETH",
+            "description": "PANews 8月19日消息，据Lookonchain监测，8月19日，比特币和以太坊ETF出现大规模净流出。10只比特币ETF净流出1,717枚BTC（约1.97亿美元），其中Grayscale（GBTC）流出722枚BTC（约8,287万美元），当前持仓为179,855枚BTC（约206.6亿美元）。\n同时，9只以太坊ETF净流出63,778枚ETH（约2.73亿美元），其中Grayscale（ETHE）流出23,427枚ETH（约1.0017亿美元），当前持仓为1,107,989枚ETH（约47.4亿美元）。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/74faec98-b3f9-44bf-9607-620244ebc2f2.html",
+            "pub_date": "2025-08-19 22:31:25",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "65158746-45c4-4f16-b451-6e8a021a496b",
             "title": "西班牙对DeFi投资者征收1050万美元补税，因加密贷款被认定为资本收益",
             "description": "PANews 8月19日消息，据当地媒体报道，一位西班牙DeFi投资者因使用加密资产抵押贷款被税务机关要求缴纳约1050万美元的补税。西班牙税务局将该行为认定为资本收益，尽管投资者并未出售资产或实现利润。\n报道称，该投资者此前已申报所有加密货币交易并缴纳了584万美元税款，但三年后税务机关对其通过DeFi协议抵押资产以获得贷款的行为征税。税务顾问表示，这种解读缺乏经济和法律依据，与西班牙及欧盟法律中对资本收益的定义相违背。\n西班牙税务局将稳定币贷款及向DeFi协议（如Beefy或Tarot）转移代币的行为视为应税事件，此举引发争议。根据西班牙个人所得税法第33条，资本收益需体现实际经济利益及净资产变化。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，投资顾问公司Two Prime宣布与Figment达成战略合作，旨在为机构客户提供比特币及40多种数字资产协议的质押奖励机会。\nTwo Prime客户可通过Figment平台访问包括Ethereum、Solana、Avalanche等协议的质押服务，而Figment客户则可利用Two Prime的定制化比特币收益策略。两家公司共同致力于提供透明、安全的解决方案，以支持机构对数字资产的收益生成需求。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/1dd9c947-3397-4151-bd89-eba74f8dea14.html",
             "pub_date": "2025-08-19 20:21:58",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "a3f2d7ac-4970-4feb-8c03-3b45aed63fbd",
-            "title": "SharpLink增持143,593枚ETH，总持仓达740,760枚",
-            "description": "PANews 8月19日消息，SharpLink宣布以平均价格约4,648美元增持143,593枚ETH，总持仓达到740,760枚。截至2025年8月17日，公司通过ATM和直接发行筹集资金5.37亿美元，自6月2日以来的质押奖励累计达1,388枚ETH，ETH集中度提升94%至3.87。此外，公司尚有超过8,400万美元现金待部署。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/a3f2d7ac-4970-4feb-8c03-3b45aed63fbd.html",
-            "pub_date": "2025-08-19 20:11:19",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
