@@ -3,6 +3,45 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429689302421120,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429689302421120,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755603622462,
+                    "widgetTitle": "\u5965\u7279\u66fc\uff1a\u7f8e\u56fd\u4f4e\u4f30\u4e2d\u56fdAI\u5a01\u80c1\uff0cDeepSeek\u548cKimi\u52a0\u901fOpenAI\u5f00\u6e90",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0cOpenAI\u521b\u59cb\u4eba\u5c71\u59c6\u00b7\u5965\u7279\u66fc\u65e5\u524d\u63a5\u53d7\u91c7\u8bbf\u65f6\u8868\u793a\uff0c\u7f8e\u56fd\u4f4e\u4f30\u4e86\u4e2d\u56fd\u4e0b\u4e00\u4ee3\u4eba\u5de5\u667a\u80fd\u7684\u5a01\u80c1\uff0c\u5355\u9760\u82af\u7247\u7ba1\u5236\u4e0d\u662f\u4e00\u4e2a\u6709\u6548\u7684\u89e3\u51b3\u65b9\u6848\u3002\u5965\u7279\u66fc\u8fd8\u8868\u793a\uff0c\u6765\u81ea\u4e2d\u56fd\u6a21\u578b\u7684\u7ade\u4e89\uff0c\u5c24\u5176\u50cfDeepSeek\u548cKimi K2\u8fd9\u6837\u7684\u6a21\u578b\uff0c\u662fOpenAI\u6700\u8fd1\u51b3\u5b9a\u53d1\u5e03\u5f00\u6e90\u6a21\u578b\u7684\u56e0\u7d20\uff0c\u4ed6\u8ba4\u4e3a\u5728\u63a8\u7406\u80fd\u529b\u65b9\u9762\uff0c\u4e2d\u56fd\u53ef\u4ee5\u53d1\u5c55\u66f4\u5feb\uff0c\u5e76\u4e3a\u6b64\u611f\u5230\u62c5\u5fe7\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429689302421120",
+                "siteId": 1
+            },
+            {
+                "itemId": 3429688935288451,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429688935288451,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755603600054,
+                    "widgetTitle": "\u200b\u534e\u4e1c\u533b\u836f\uff1a\u4e0a\u534a\u5e74\u51c0\u5229\u6da6\u540c\u6bd4\u589e\u957f7.01%\uff0c\u62df10\u6d3e3.5\u5143",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u534e\u4e1c\u533b\u836f\u62ab\u97322025\u5e74\u534a\u5e74\u62a5\uff0c\u516c\u53f8\u4e0a\u534a\u5e74\u5b9e\u73b0\u8425\u4e1a\u6536\u5165216.75\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f3.39%\uff1b\u5f52\u6bcd\u51c0\u5229\u6da618.15\u4ebf\u5143\uff0c\u540c\u6bd4\u589e\u957f7.01%\uff1b\u57fa\u672c\u6bcf\u80a1\u6536\u76ca1.03\u5143\u3002\u516c\u53f8\u62df\u6bcf10\u80a1\u6d3e\u53d1\u73b0\u91d1\u7ea2\u52293.5\u5143\uff08\u542b\u7a0e\uff09\u3002",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=http%3A%2F%2Fstatic.cninfo.com.cn%2Ffinalpage%2F2025-08-20%2F1224517594.pdf",
+                    "statComment": 0,
+                    "hasRelevant": 0,
+                    "relevantProject": {
+                        "projectUrlRoute": "https://36kr.com/project/1678319305389062",
+                        "projectName": "\u534e\u4e1c\u533b\u836f"
+                    }
+                },
+                "route": "detail_newsflash?itemId=3429688935288451",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429680967454086,
                 "itemType": 20,
                 "templateMaterial": {
@@ -348,45 +387,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429600451431816",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429592179592578,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429592179592578,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755597694555,
-                    "widgetTitle": "\u8f6f\u94f6\u4e0e\u82f1\u7279\u5c14\u5c31\u6536\u8d2d\u5408\u540c\u82af\u7247\u5236\u9020\u4e1a\u52a1\u5c55\u5f00\u8c08\u5224",
-                    "widgetContent": "\u636e\u62a5\u9053\uff0c\u8f6f\u94f6\u4e0e\u82f1\u7279\u5c14\u5c31\u6536\u8d2d\u5408\u540c\u82af\u7247\u5236\u9020\u4e1a\u52a1\u5c55\u5f00\u8c08\u5224\u3002\uff08\u7b2c\u4e00\u8d22\u7ecf\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.yicai.com%2Fbrief%2F102781575.html",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429592179592578",
-                "siteId": 1
-            },
-            {
-                "itemId": 3429588896255625,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429588896255625,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755597494156,
-                    "widgetTitle": "\u52a0\u5bc6\u8d27\u5e01\u4ea4\u6613\u6240Figure\u62df\u5728\u7f8e\u4e0a\u5e02",
-                    "widgetContent": "\u52a0\u5bc6\u8d27\u5e01\u4ea4\u6613\u6240\u521d\u521b\u516c\u53f8Figure Technology Solutions\u62df\u7eb3\u65af\u7279\u4ea4\u6613\u6240\u4e0a\u5e02\uff0c\u4ea4\u6613\u4ee3\u7801\u4e3aFIGR\u3002\u9ad8\u76db\u3001\u5bcc\u745e\u53ca\u7f8e\u56fd\u94f6\u884c\u62c5\u4efb\u627f\u9500\u5546\u3002\u6709\u6d88\u606f\u6307\u8ba1\u5212\u96c6\u8d445\u4ebf\u81f310\u4ebf\u7f8e\u5143\u3002\uff08\u8d22\u8054\u793e\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.cls.cn%2Fdetail%2F2119492",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429588896255625",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5NjgwOTY3NDU0MDg2LCJsYXN0SWQiOjM0Mjk1ODg4OTYyNTU2MjUsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTYwMzExMzczNiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTc0OTQxNTYsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5Njg5MzAyNDIxMTIwLCJsYXN0SWQiOjM0Mjk2MDA0NTE0MzE4MTYsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTYwMzYyMjQ2MiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1OTgxOTk0MjgsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }

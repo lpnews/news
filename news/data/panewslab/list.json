@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "827c2af1-f286-461f-8317-c7aaf07cdfb2",
+            "title": "Bitwise高管：美国401(k)计划或推动比特币2025年底涨至20万美元",
+            "description": "PANews 8月19日消息，Bitwise欧洲研究负责人André Dragosch表示，美国401(k)退休计划纳入加密货币或将成为比特币采用的里程碑，释放数千亿美元新资本，预计到2025年底比特币价格可能突破20万美元。\n此前，美国前总统特朗普于8月7日签署行政令，允许美国民众通过401(k)退休计划投资数字资产。Dragosch指出，这一发展对比特币价格的影响可能超过2024年1月美国现货比特币ETF的批准。若401(k)行业规模达12.2万亿美元，1%的保守配置即可带来约1220亿美元资金流入。随着美联储可能降息及退休计划经理秋季开始投资比特币ETF，比特币价格有望创历史新高。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/827c2af1-f286-461f-8317-c7aaf07cdfb2.html",
+            "pub_date": "2025-08-19 19:37:12",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "798d199a-c2aa-457c-8958-bf3df85cd9f3",
             "title": "Self Chain携手Inference Labs，共建可信AI与Web3生态",
             "description": "PANews 8月19日消息，Self Chain宣布与Inference Labs达成合作，双方将结合无密钥安全访问与可验证AI执行技术，提升Web3中AI代理的安全性、可靠性及部署效率。\n通过集成MPC-TSS无密钥钱包，用户可实现无种子短语的便捷体验，同时保持完全自托管权限。此举降低了开发者、验证者及AI贡献者的参与门槛，并增强了Web3中AI代理的信任与管理能力。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，Bitget 自主研发的全能加密交易 AI 助手「GetAgent」已正式全面开放使用，并推出免费、Plus 与 Ultra 三档服务，适配不同用户群体的交易需求。此前该工具处于体验阶段时，已有约 25,000名用户排队申请邀请码等待试用。为庆祝正式上线，现推出限时体验分享活动。所有用户均可参与，通过分享使用体验，即有机会赢取 30 天 Plus 会员免费体验权益。\n在权益设置上，免费档采用零门槛模式，所有用户均可使用，支持 Top50 热门币种 K 线分析及合约交易策略推荐等基础功能。Plus 会员则面向交易 VIP1-3 级用户、优质代理商开放，或通过每月支付 5 BGB 开通；值得注意的是，早期参与用户可获赠 1 个月免费体验资格，该档位包含日 10 次提问额度、个性化交易策略定制、一键自然语言下单及全市场深度分析等进阶服务，助力用户提升交易决策效率。Ultra 会员则聚焦高频交易者及专业投资者，VIP4-7 级用户可免费获取，或支付月费 25 BGB 开通，提供日 50 次提问额度、高峰期优先访问及内测新功能抢先体验等专属权益。\n据了解，GetAgent 核心功能已实现多维度升级：支持通过自然语言定制交易策略及下单，提供资产优化建议；整合市场洞察、个性日报、币种推荐、链上数据、社媒舆情等 5 大类 50 余种交易工具，形成一站式服务闭环；具备成长型分析能力，可持续学习用户投资习惯，实现更精准的风险提示；同时覆盖币种分析、现货及 OnChain 交易、持仓分析等全流程操作，减少用户跨平台切换需求。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/5799e54a-fad7-4383-9cb6-09e10d053df9.html",
             "pub_date": "2025-08-19 17:08:09",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e8393a53-a2ae-4cc7-bc6a-2a5e2cc0bae6",
-            "title": "某用户在Hyperliquid存入100万USDC，杠杆做多ETH、BTC和PUMP等资产",
-            "description": "PANews 8月19日消息，据Lookonchain监测，一名来自加密投注平台Shuffle.com的用户“0x0a07”今日向Hyperliquid平台存入100万美元USDC，并开设了最大杠杆的多头仓位，涉及ETH、BTC和PUMP等资产。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e8393a53-a2ae-4cc7-bc6a-2a5e2cc0bae6.html",
-            "pub_date": "2025-08-19 17:08:31",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
