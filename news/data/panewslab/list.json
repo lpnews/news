@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "e929f681-63d3-46a5-a151-cd885cf1c04c",
+            "title": "黄立成ETH清算价为3081美元，多头累计浮亏1035万美元",
+            "description": "PANews 8月19日消息，据Ai姨监测，黄立成（麻吉老哥）的ETH清算价为3081美元，仍有较大操作空间。他已将止盈止损区间调整至4242美元至4800美元。受近期市场下跌影响，其BTC、ETH、HYPE和PUMP多头仓位累计浮亏达1035万美元，部分ETH多头仓位已触发止损。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/e929f681-63d3-46a5-a151-cd885cf1c04c.html",
+            "pub_date": "2025-08-19 23:26:38",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "hxd7newb",
+            "title": "过去24小时全网合约爆仓3.79亿美元，主爆空单",
+            "description": "PANews 8月19日消息，Coinglass数据显示，过去24小时加密货币市场全网合约爆仓3.79亿美元，其中多单爆仓8827.03万美元，空单爆仓2.90亿美元。BTC爆仓总金额8250.68万美元，ETH爆仓总金额1.37亿美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/hxd7newb.html",
+            "pub_date": "2025-08-19 23:30:01",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "58a6b78b-3ed8-49f7-8a18-c8c028304317",
             "title": "2个与机构关联的钱包25分钟前买入9044枚ETH，价值约3800万美元",
             "description": "PANews 8月19日消息，据Lookonchain监测，尽管市场下跌，机构仍在持续买入ETH。约25分钟前，两个与机构关联的钱包0x50A5和0x9bdB从FalconX接收了9,044枚ETH，价值约3,800万美元。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，TRON DAO宣布与MetaMask合作，TRON将直接接入MetaMask钱包。未来，用户可以通过MetaMask直接使用TRON资产，体验更便捷的跨链操作。TRON在亚洲、南美、非洲和欧洲有广泛布局，此次合作将帮助更多用户轻松接触区块链技术。双方还将联合推广，推动去中心化技术的全球普及，更多细节将在未来公布。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/483046d0-3008-4a49-9e64-d19ccd0e976e.html",
             "pub_date": "2025-08-19 21:19:46",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "10d730f9-2914-43b7-9f0c-f0c300ee7147",
-            "title": "LM Funding America融资2300万美元扩展BTC储备，目前持有150枚BTC",
-            "description": "PANews 8月19日消息，纳斯达克上市公司LM Funding America（NASDAQ: LMFA）通过1260万美元的注册直接发行和1040万美元的私募融资，共筹得2300万美元。资金将主要用于扩大比特币储备。\n目前，公司持有150枚比特币，并拥有26兆瓦自有挖矿产能。近期，LMFA宣布收购密西西比州Columbus的11兆瓦矿场，挖矿业务已实现运营利润，持续为比特币储备贡献，同时抵消上市公司运营成本。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/10d730f9-2914-43b7-9f0c-f0c300ee7147.html",
-            "pub_date": "2025-08-19 21:11:46",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "b8afeba2-dd76-43d6-8d68-0ddcf51b51ff",
-            "title": "Glassnode：BTC期权买盘集中于12.4万至13万美元区间，累计净买盘达4100万美元",
-            "description": "PANews 8月19日消息，据Glassnode监测，比特币（BTC）期权市场出现新的净看涨买盘热区，124,000至130,000美元区间累计净买盘达4100万美元。同时，低于现货价格的看跌需求较弱。近期市场定位暗示比特币价格可能向120,000至130,000美元区间靠拢，而非进一步下行。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/b8afeba2-dd76-43d6-8d68-0ddcf51b51ff.html",
-            "pub_date": "2025-08-19 21:15:16",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
