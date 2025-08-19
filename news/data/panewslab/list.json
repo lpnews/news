@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "c5babc16-53e8-4ecd-92c8-95b4e1a6a8a4",
+            "title": "加密交易所LBank疑似已启动赴美上市计划",
+            "description": "PANews 8月19日消息，据加密KOL@_FORAB披露，某二三线交易所（配图显示为LBank）已启动赴美上市计划，向被邀请员工发放250股原始股并要求登记护照及身份信息，但因监管原因，中国大陆护照员工无法参与原始股激励。该限制与另一家拟赴美上市币圈公司要求一致，但其未披露另一家拟上市公司信息。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/c5babc16-53e8-4ecd-92c8-95b4e1a6a8a4.html",
+            "pub_date": "2025-08-19 15:29:43",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "39b1cb02-8b3f-4304-80a9-7b05bf98a063",
+            "title": "Upbit 上线 API3",
+            "description": "PANews 8月19日消息，Upbit 上线 API3。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/39b1cb02-8b3f-4304-80a9-7b05bf98a063.html",
+            "pub_date": "2025-08-19 15:30:35",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0f7e845b-3b0d-4578-bc05-22fd1a4c3ff9",
             "title": "上海市新增4款已完成登记的生成式人工智能服务",
             "description": "PANews 8月19日消息，截止今日，上海市新增4款已完成登记的生成式人工智能服务，累计已完成105款生成式人工智能服务登记。已上线的生成式人工智能应用或功能，应在显著位置或产品详情页面标明所取得的上线编号。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，Binance Wallet与MitosisOrg共同开启Season 1 Booster Campaign，用户通过Binance Wallet向Simple Yield Mitosis金库存入BNB或USDT，可瓜分总计100万美元MITO代币奖励。活动所得代币将按项目方设定锁定期释放，参与前需了解相关风险。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/08eb51e5-7f29-4599-bd64-5376f783fae4.html",
             "pub_date": "2025-08-19 12:02:53",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "81431e4b-c938-4a74-8159-0f9783f9c788",
-            "title": "某巨鲸地址在ETH价格测试4200美元关口时被清算907.7枚WETH",
-            "description": "PANews 8月19日消息，据PeckShieldAlert报道，ETH价格测试4200美元关口时，地址0xbf2b…15bd因持仓被清算，涉及907.7枚WETH（约390万美元）。该地址目前仍供应633.6枚WETH和21.3枚WBTC，借入稳定币总额约360万美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/81431e4b-c938-4a74-8159-0f9783f9c788.html",
-            "pub_date": "2025-08-19 11:58:43",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "ad5fdea5-1282-49ec-b502-793bfe1439e5",
-            "title": "Coinbase完成定期维护，服务已全面恢复",
-            "description": "PANews 8月19日消息，Coinbase宣布已完成计划内维护，所有服务现已恢复。此前维护期间，BTC、LTC、BCH、ZEC、DASH等币种的发送与接收，以及以太坊和以太坊经典网络上的ERC-20和ETH转账均出现延迟。\n此前报道，Coinbase将于8月18日进行系统维护。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/ad5fdea5-1282-49ec-b502-793bfe1439e5.html",
-            "pub_date": "2025-08-19 11:50:53",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
