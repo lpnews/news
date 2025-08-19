@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "7c5d8eb9-af54-4d7f-9818-e1c5c65b19a4",
+            "title": "bitcoin.org域名注册17周年",
+            "description": "PANews 8月19日消息，据WHOIS记录，bitcoin.org域名由匿名注册服务商Anonymousspeech于2008年8月18日21:19:55（北京时间）正式注册。该域名是中本聪最早为比特币项目建立的重要在线门户，至今已满17周年，被视为比特币历史上的重要里程碑。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/7c5d8eb9-af54-4d7f-9818-e1c5c65b19a4.html",
+            "pub_date": "2025-08-19 10:47:51",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0c5415a2-99a3-4c4a-b9e4-ccb3fd5d35e5",
             "title": "Apple将在Xcode原生集成Anthropic Claude",
             "description": "PANews 8月19日消息，据9to5Mac报道，Apple已在Xcode 26 beta 7中加入对Anthropic Claude账户的原生支持，相关代码显示将支持Claude Sonnet 4.0及Claude Opus 4（2025年5月发布版本）。此前Xcode仅原生集成ChatGPT，开发者需通过API接入Claude。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Onchain Lens报道，一巨鲸以4310美元价格出售3075枚ETH，套现1325万美元DAI，当前该地址仍持有15708枚ETH，价值约6782万美元，或将进一步出售。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/0cfb011c-c895-421f-84ce-8d4f37f0a0e9.html",
             "pub_date": "2025-08-19 08:37:35",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "e7db46ce-dd5b-47b9-aac4-f62856e09d44",
-            "title": "旧金山联储提供新方法监测美国经济衰退情况",
-            "description": "PANews 8月19日消息，旧金山联储的研究人员提出了一种新的衰退预警指标，为经济学家评估美国是否可能陷入衰退提供了更多工具。这一名为劳动市场压力指标（Labor Market Stress Indicator, LMSI） 的工具，通过统计各州失业率较过去12个月最低水平上升至少0.5个百分点的州数，揭示劳动市场的地域差异。研究报告指出：“每当有30个或更多州同时出现加速上升的失业率时，全国经济几乎总会陷入衰退。LMSI方法透明——仅统计失业率加速上升的州——易于解读，同时提供了关于经济压力地域分布的宝贵见解。”",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/e7db46ce-dd5b-47b9-aac4-f62856e09d44.html",
-            "pub_date": "2025-08-19 08:39:09",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
