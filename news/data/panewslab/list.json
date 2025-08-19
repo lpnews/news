@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "2a1c6d28-8b4b-44ae-b074-1bf8623899a6",
+            "title": "某Hyperliquid交易员遭部分清算，累计亏损约430万美元",
+            "description": "PANews 8月19日消息，据Lookonchain报道，受市场下跌影响，Hyperliquid交易员General Gordon James遭部分头寸清算，累计亏损约430万美元。目前其持有3,770枚ETH（约1,580万美元）和4,592枚SOL（约81.6万美元）。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/2a1c6d28-8b4b-44ae-b074-1bf8623899a6.html",
+            "pub_date": "2025-08-19 12:21:55",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "ibaee7h4",
             "title": "ETH跌破4200美元，日内下跌 3.47%",
             "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4200美元，现报4195.08美元/枚，日内下跌 3.47%。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据 SoSoValue 数据，今日加密市场各板块持续下跌，仅 PayFi 板块相对坚挺，24小时上涨0.06%，板块内，Monero（XMR）上涨2.19%，Nano（XNO）、Ultima（ULTIMA）分别上涨1.38%、3.63%。此外，Bitcoin（BTC）下跌0.39%，跌破11.6万美元，Ethereum（ETH）下跌2.25%，跌破4300美元。其他板块方面，CeFi 板块下跌0.68%，板块内，OKB 逆势上涨7.40%；Layer2 板块下跌0.94%，其中，Mantle（MNT）、ex-MATIC（POL）相对坚挺，分别上涨1.39%、3.65%；Layer1 板块下跌1.50%，DeFi 板块下跌2.52%，Meme 板块下跌2.73%，BUILDon（B）盘中冲高3.91%。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/986b231b-f1a8-4969-8eac-0b0833c7f1f9.html",
             "pub_date": "2025-08-19 10:39:48",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "6c67b25c-70c7-4836-8e4f-b92daac45a78",
-            "title": "The White Whale在Hyperliquid做多6.32万枚ETH和74.5万枚SOL，总持仓约4.1亿美元",
-            "description": "PANews 8月19日消息，据余烬监测，鲸鱼交易员“The White Whale”通过主账户及5个子账户在Hyperliquid做多6.32万枚ETH（价值2.74亿美元）及74.5万枚SOL（价值1.38亿美元），总持仓约4.1亿美元。其自7月初以来以约2,118万美元本金实现账户价值7,278万美元，累计盈利5,160万美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/6c67b25c-70c7-4836-8e4f-b92daac45a78.html",
-            "pub_date": "2025-08-19 10:23:25",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
