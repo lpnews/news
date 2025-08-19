@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": 874268,
+            "title": "Concordium Launches Privacy-Focused Age Verification App",
+            "description": "According to Cointelegraph, Concordium, a layer-1 proof-of-stake blockchain, has introduced a mobile application designed to verify users' age without disclosing their identity. The app, available for iOS and Android, employs zero-knowledge proofs (ZK-proofs) to enable users to confirm their age while maintaining privacy. This innovative solution creates an encrypted ID for age verification on third-party services, presenting a privacy-friendly alternative to traditional ID-based systems amid growing concerns over government-mandated verification.\n\nConcordium CEO Boris Bohrer-Bilowitzki emphasized the lack of effective age verification systems on the web, highlighting the privacy risks associated with existing solutions. ZK-proofs, a cryptographic method allowing information verification without disclosure, are popular among privacy-focused cryptocurrency developers. Concordium's app allows users to verify attributes such as name, date of birth, nationality, and document type without exposing this information to service providers. Instead, ZK-proofs confirm compliance with requirements like being over 18.\n\nThe launch of Concordium's app coincides with the UK's controversial mandatory online ID checks for age verification to access adult content, which includes a broad range of sites such as Wikipedia. Privacy advocates have criticized these measures, leading to increased VPN usage in the UK. The local communication regulator, Ofcom, has stated that reusable digital ID wallets sharing an \"adult/over-18\" attribute are valid implementations, potentially allowing ZK-proof-based services if they meet Ofcom's standards and UK data protection duties. Concordium is actively engaging with Ofcom regarding their age verification solutions.\n\nInterest in ZK-proofs extends beyond cryptocurrency projects. Google Wallet, the search giant's payment and digital card management application, integrated ZK-proofs for age verification in April, enabling speedy verification across various mobile devices, apps, and websites. This development underscores the growing adoption of privacy-focused technologies in digital services.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874268&language=en-US",
+            "pub_date": "2025-08-19 21:22:35",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874267,
+            "title": "VCI Global Announces $2 Billion Crypto Infrastructure Partnership",
+            "description": "According to Foresight News, Nasdaq-listed VCI Global Limited (NASDAQ: VCIG) has announced a $2 billion partnership with digital asset holders to establish a sovereign-level crypto infrastructure joint venture. The project will be supported by 18,000 BTC, currently valued at approximately $2.16 billion.\n\nVCI Global will hold a 70% stake in the venture and will be responsible for commercialization and infrastructure management, while the partner will retain custody of the BTC assets. The initiative aims to advance the institutional application of cryptocurrencies, including the tokenization of real-world assets backed by BTC, the monetization of crypto storage, and the integration of AI computing.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874267&language=en-US",
+            "pub_date": "2025-08-19 21:25:45",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874266,
+            "title": "TRON DAO Partners with MetaMask for Enhanced Blockchain Accessibility",
+            "description": "According to PANews, TRON DAO has announced a partnership with MetaMask, integrating TRON directly into the MetaMask wallet. This collaboration will enable users to utilize TRON assets through MetaMask, facilitating more convenient cross-chain operations. TRON has established a significant presence in Asia, South America, Africa, and Europe, and this partnership aims to make blockchain technology more accessible to users globally. The two entities will also collaborate on promoting decentralized technology worldwide, with further details to be revealed in the future.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874266&language=en-US",
+            "pub_date": "2025-08-19 21:27:19",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 874260,
             "title": "Bitcoin (BTC) Price Prediction for August 19",
             "description": "Can traders expect test of Bitcoin (BTC), $112,000-$113,000 area, this week?\nsource: https://u.today/bitcoin-btc-price-prediction-for-august-19",
@@ -166,36 +196,6 @@
             "description": "Major pattern brewing on Dogecoin's 12-hour chart\nsource: https://u.today/dogecoin-doge-price-might-jump-40-if-pattern-breakout-holds-details",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874218&language=en-US",
             "pub_date": "2025-08-19 20:33:00",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874217,
-            "title": "Illinois Signs New Crypto Regulatory Bills for Consumer Safety",
-            "description": "Illinois adopts new crypto regulations to enhance consumer protections and oversee digital exchanges.\nsource: https://coincu.com/355905-illinois-crypto-regulatory-bills",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874217&language=en-US",
-            "pub_date": "2025-08-19 20:38:11",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874216,
-            "title": "Ethereum price slips below $4,300 amid market correction",
-            "description": "19-8-2025 – Ethereum (ETH) dipped below $4,300 today, trading at $4,299. 01 per coin, marking a 1. 07% decline over the past 24 hours, as reported by CoinMarketCap. The drop reflects a broader market correction following a period of heightened volatility in the cryptocurrency sector\nsource: https://www.cointrackdaily.com/ethereum-price-slips-below-4300-amid-market-correction/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874216&language=en-US",
-            "pub_date": "2025-08-19 20:40:12",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874215,
-            "title": "Ethereum Falls Below $4,300 Amid Daily Decline",
-            "description": "According to PANews, Ethereum (ETH) has recently dropped below the $4,300 mark. As of now, it is trading at $4,299.01 per coin, reflecting a daily decrease of 1.07%.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874215&language=en-US",
-            "pub_date": "2025-08-19 20:33:35",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
