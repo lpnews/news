@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 6117730,
+            "title": "DeepSeek推出V3.1模型 擴大對話與記憶能力",
+            "description": "<main class=\"c1tt5pk2\" id=\"article-container\" style=\"--c1tt5pk2-0:20px\"><section style=\"margin-top:30px\"><p>中國新創公司深度求索 (DeepSeek) 周二 (19 日) 宣布，推出其人工智慧 (AI) 模型 V3 的升級版 V3.1，並表示已經準備好進入測試階段。</p></section><p></p><div class=\"c1hvmcli\"><figure><div class=\"iirgi4a\"><img alt=\"cover image of news article\" src=\"https://cimg.cnyes.cool/prod/news/6117730/l/34694dbaf50494d8fcd627abd49749df.jpg\"/></div><figcaption class=\"c1gcnfq1\">DeepSeek推出V3.1模型 擴大對話與記憶能力(圖：REUTERS/TPG)</figcaption></figure></div><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>根據該公司在官方微信社群的貼文，V3.1 的主要改進在於擴展了上下文長度 (context window)，意味著模型能在處理單一查詢時考慮更多資訊，從而更好地維持長對話，並提升記憶與回溯能力。不過，DeepSeek 尚未公開更完整的技術細節，也沒有在 Hugging Face 等主流平台發布相關文件。</p></section><section>\n</section><!--$--><!--/$--><section style=\"margin-top:30px\"><p>這家位於杭州的初創公司，近年憑藉 AI 模型的低成本與高效能，快速挑戰美國同業如 OpenAI。特別是今年稍早亮相的 R1 模型，在多項標準化測試中表現超越西方對手，令業界震驚，也讓外界開始關注中國 AI 在全球的競爭力。</p></section><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>不過，粉絲們仍在等待 R1 的後繼者 R2。據中國媒體報導，DeepSeek 執行長梁文鋒因追求完美與模型故障問題，導致研發進度延宕。儘管如此，V3.1 的釋出仍顯示 DeepSeek 在持續推進旗下 AI 模型迭代，並持續擴大與國際對手的競爭。</p></section><section style=\"margin-top:30px\">\n</section></main>",
+            "link": "https://news.cnyes.com/news/id/6117730",
+            "pub_date": "2025-08-19 23:10:02",
+            "source": "cnyes",
+            "kind": 1,
+            "language": "zh-HK"
+        },
+        {
             "id": 6117777,
             "title": "以太坊短時跌破4200美元",
             "description": "<main class=\"c1tt5pk2\" id=\"article-container\" style=\"--c1tt5pk2-0:20px\"><section style=\"margin-top:30px\"><p>BlockBeats 消息，8 月 19 日，根據 HTX 行情數據，<a href=\"https://crypto.cnyes.com/ETH/24h\" target=\"_blank\">以太坊</a>短時跌破 4,200 美元，現報 4,222 美元，24 小時跌幅 2.16%。 </p></section><p></p><section style=\"margin-top:30px\"><p><a href=\"https://m.theblockbeats.info/tw/flash/308101\" rel=\"nofollow\" style=\"color:#A9A9A9\">原文連結</a></p></section></main>",
@@ -86,16 +96,6 @@
             "description": "<main class=\"c1tt5pk2\" id=\"article-container\" style=\"--c1tt5pk2-0:20px\"><section style=\"margin-top:30px\"><p>超微半導體(<a data-ga-click-item=\"USS:AMD:STOCK:COMMON\" data-ga-event-name=\"Click_Quote\" data-ga-section=\"News_Article_文中行情\" data-ga-target=\"news\" href=\"https://invest.cnyes.com/usstock/detail/AMD\" rel=\"noopener noreferrer\" target=\"_self\">AMD-US</a>)截至台北時間19日22:38股價下跌8.81美元，報167.33美元，跌幅5%，成交量23,522,097（股），盤中最高價173.17美元、最低價167.29美元。</p></section><p></p><section style=\"margin-top:30px\"><p><em>美股指數盤中表現</em></p></section><section style=\"margin-top:20px\"><ul><li><a href=\"https://invest.cnyes.com/index/GI/DJI\">道瓊指數</a>：+0.55%</li><li><a href=\"https://invest.cnyes.com/index/GI/INX\">S&amp;P 500</a>指數：-0.16%</li><li><a href=\"https://invest.cnyes.com/index/GI/IXIC\">NASDAQ</a>指數：-0.82%</li><li><a href=\"https://invest.cnyes.com/index/GI/SOX\">費城半導體</a>指數：-0.62%</li></ul></section><section><p><em>超微半導體(<a data-ga-click-item=\"USS:AMD:STOCK:COMMON\" data-ga-event-name=\"Click_Quote\" data-ga-section=\"News_Article_文中行情\" data-ga-target=\"news\" href=\"https://invest.cnyes.com/usstock/detail/AMD\" rel=\"noopener noreferrer\" target=\"_self\">AMD-US</a>)歷史漲跌幅</em></p></section><!--$--><!--/$--><section style=\"margin-top:20px\"><ul> <li>近 1 週：+2.24%</li> <li>近 1 月：+12.2%</li> <li>近 3 月：+50.33%</li> <li>近 6 月：+54.13%</li> <li>今年以來：+45.82%</li></ul></section></main>",
             "link": "https://news.cnyes.com/news/id/6117770",
             "pub_date": "2025-08-19 22:53:22",
-            "source": "cnyes",
-            "kind": 1,
-            "language": "zh-HK"
-        },
-        {
-            "id": 6117759,
-            "title": "美商務部長證實洽談入股英特爾 晶片法案補助金擬改成股權投資",
-            "description": "<main class=\"c1tt5pk2\" id=\"article-container\" style=\"--c1tt5pk2-0:20px\"><section style=\"margin-top:30px\"><p>根據《彭博》報導，美國商務部長盧特尼克 (Howard Lutnick) 周二 (19 日) 證實，美國政府正與英特爾 (<a data-ga-click-item=\"USS:INTC:STOCK:COMMON\" data-ga-event-name=\"Click_Quote\" data-ga-section=\"News_Article_文中行情\" data-ga-target=\"news\" href=\"https://invest.cnyes.com/usstock/detail/INTC\" rel=\"noopener noreferrer\" target=\"_self\">INTC-US</a>) 洽談入股事宜，計劃將《晶片與科學法案》(Chips and Science Act)原本核撥的補助金轉換成股權。他強調，即便聯邦政府未來可能成為英特爾最大股東，此安排將不會賦予任何公司治理或投票權。</p></section><p></p><div class=\"c1hvmcli\"><figure><div class=\"iirgi4a\"><img alt=\"cover image of news article\" src=\"https://cimg.cnyes.cool/prod/news/6117759/l/1a6d75b4f2173e1e90b7c4f762fc375e.jpg\"/></div><figcaption class=\"c1gcnfq1\">美商務部長證實洽談入股英特爾 晶片法案補助金擬改成股權投資(圖：REUTERS/TPG)</figcaption></figure></div><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>盧特尼克在接受《CNBC》採訪時直言，前總統拜登推動的晶片法案，提供半導體製造商鉅額補貼，卻沒有為美國納稅人帶來回報。他表示，川普政府的思路則是將補助轉換成股權，「我們並不追求治理，這只是把拜登時代的補助改成股權，屬於無投票權股份。」</p></section><section>\n</section><!--$--><!--/$--><section style=\"margin-top:30px\"><p>消息曝光後，英特爾股價周二在紐約盤中一度大漲 11%，而日本軟銀集團 (SoftBank) 東京股價收跌 4%。稍早，《彭博》曾報導川普政府考慮持有英特爾約 10% 股權，同時軟銀也宣布將斥資 20 億美元入股英特爾，押注這家陷入困境的晶片製造商能成功復甦。</p></section><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>盧特尼克質疑道：「為什麼我們要把這樣的錢送給一家市值 1,000 億美元的公司？對美國納稅人來說有什麼好處？」他指出，川普的回答是應該要求股權回報。「我們提供的資金本來就是拜登政府承諾過的，只是我們換取股權，這樣才算真正回饋納稅人。」</p></section><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>這項與英特爾的磋商若成形，將代表美國在半導體政策上的重大轉向。盧特尼克直言：「想像一下，拜登政府把錢白白送給英特爾、台積電 (<a data-ga-click-item=\"USS:TSM:STOCK:COMMON\" data-ga-event-name=\"Click_Quote\" data-ga-section=\"News_Article_文中行情\" data-ga-target=\"news\" href=\"https://invest.cnyes.com/usstock/detail/TSM\" rel=\"noopener noreferrer\" target=\"_self\">TSM-US</a>)(<a data-ga-click-item=\"TWS:2330:STOCK:COMMON\" data-ga-event-name=\"Click_Quote\" data-ga-section=\"News_Article_文中行情\" data-ga-target=\"news\" href=\"https://www.cnyes.com/twstock/2330\" rel=\"noopener noreferrer\" target=\"_self\">2330-TW</a>) 等公司。川普則是把這些補助換成股權，這對納稅人來說當然更聰明、更有利。」</p></section><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>他同時強調，美國推動本土晶片製造也是出於國安考量。「我們必須在美國生產自己的晶片，不能依賴台灣。」</p></section><section style=\"margin-top:30px\">\n</section><section style=\"margin-top:30px\"><p>此舉被視為可能為未來與其他半導體企業達成類似協議鋪路，象徵美國政府在晶片產業的角色不再僅是補貼者，而是潛在股東。至於最終能否成案，仍需進一步觀察。</p></section><section style=\"margin-top:30px\">\n</section></main>",
-            "link": "https://news.cnyes.com/news/id/6117759",
-            "pub_date": "2025-08-19 22:37:34",
             "source": "cnyes",
             "kind": 1,
             "language": "zh-HK"

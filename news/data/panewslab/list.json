@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "58a6b78b-3ed8-49f7-8a18-c8c028304317",
+            "title": "2个与机构关联的钱包25分钟前买入9044枚ETH，价值约3800万美元",
+            "description": "PANews 8月19日消息，据Lookonchain监测，尽管市场下跌，机构仍在持续买入ETH。约25分钟前，两个与机构关联的钱包0x50A5和0x9bdB从FalconX接收了9,044枚ETH，价值约3,800万美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/58a6b78b-3ed8-49f7-8a18-c8c028304317.html",
+            "pub_date": "2025-08-19 23:06:23",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "d798da03-88c7-4ac2-bfe5-e443282aba53",
+            "title": "疑似FBG Capital巨鲸30分钟内将约7,060万美元ETH转入币安，获利798万美元",
+            "description": "PANews 8月19日消息，据余烬监测，疑似FBG Capital的巨鲸在过去30分钟内将16,524枚ETH（约7,060万美元）转入币安，获利约798万美元。该巨鲸曾在七月底八月初以8,400万USDT、均价3,894美元购入2.15万枚ETH，目前已全部转入交易所，其中5,000枚（约2,138万美元）转入HashKey Exchange，其余1.65万枚转入币安。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/d798da03-88c7-4ac2-bfe5-e443282aba53.html",
+            "pub_date": "2025-08-19 23:08:16",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "3f92841a-00a8-4fcd-a66d-f4fe2c3ac176",
             "title": "ETH鲸鱼随市场下跌近1小时抛售超1.48亿美元ETH",
             "description": "PANews 8月19日消息，据Lookonchain监测，随着市场下跌，ETH鲸鱼出现恐慌性抛售。地址0x1D8d一小时前向Coinbase存入17,972枚ETH，价值约7,740万美元；地址0x5A8E在过去12分钟内向Binance存入13,521枚ETH，价值约5,772万美元；地址0x3684在20分钟前向Binance存入3,003枚ETH，价值约1,289万美元。总计抛售金额已超1.48亿美元。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，据Glassnode监测，比特币（BTC）期权市场出现新的净看涨买盘热区，124,000至130,000美元区间累计净买盘达4100万美元。同时，低于现货价格的看跌需求较弱。近期市场定位暗示比特币价格可能向120,000至130,000美元区间靠拢，而非进一步下行。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/b8afeba2-dd76-43d6-8d68-0ddcf51b51ff.html",
             "pub_date": "2025-08-19 21:15:16",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "edd1dd04-d3af-47c9-961d-068aa4faeaa1",
-            "title": "VCI Global宣布20亿美元合作：基于1.8万枚BTC推动加密基础设施和资产代币化",
-            "description": "PANews 8月19日消息，纳斯达克上市公司VCI Global Limited（NASDAQ: VCIG）宣布与数字资产持有方达成价值20亿美元的合作协议，建立以18,000枚BTC（当前价值约21.6亿美元）为支撑的主权级加密基础设施合资项目。\nVCI Global持有70%股权并负责商业化及基础设施管理，而合作方保留BTC资产的托管权。项目将推动加密货币的机构化应用，包括BTC支持的现实资产代币化、加密存储货币化及AI计算整合等。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/edd1dd04-d3af-47c9-961d-068aa4faeaa1.html",
-            "pub_date": "2025-08-19 21:06:36",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "0538e83b-4dfa-461a-9b7f-d43dc19a83f2",
-            "title": "Circle Gateway主网正式上线，支持跨链USDC余额统一访问",
-            "description": "PANews 8月19日消息，Circle宣布其跨链流动性解决方案Circle Gateway已在主网上线。该服务允许用户在Arbitrum、Avalanche、Base、Ethereum、Optimism、Polygon及Unichain等区块链间实现统一的USDC余额访问，时间低于500毫秒。\n此外，未来还将支持更多区块链，包括Arc。Circle Gateway旨在帮助支付服务商、交易所、托管机构、钱包和资本效率优化工具简化操作流程，实现跨链流动性统一管理。多家合作伙伴，包括Aori、Blockradar、Cray、DaimoPay、Dfns等，正在共同推进这一创新解决方案的应用落地。\n此前消息，Circle推出新的开发者服务Circle Gateway。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/0538e83b-4dfa-461a-9b7f-d43dc19a83f2.html",
-            "pub_date": "2025-08-19 21:02:45",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
