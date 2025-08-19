@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "9100ff1b-db1b-453c-957f-0fd12320f0ff",
+            "title": "SkyBridge Capital创始人维持比特币年底达18万至20万美元的预测",
+            "description": "PANews 8月19日消息，SkyBridge Capital创始人Anthony Scaramucci在接受采访时表示，维持对比特币2025年底价格18万至20万美元的预测。他还谈及本周举行的怀俄明区块链研讨会、美联储主席人选、稳定币发展等话题，认为比特币市场仍具长期潜力。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/9100ff1b-db1b-453c-957f-0fd12320f0ff.html",
+            "pub_date": "2025-08-19 21:35:37",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "3a74d584-2ef1-451b-a010-19fd3a468354",
             "title": "再生能源开发商Mint获1.5亿美元投资推动绿色比特币挖矿与AI数据中心",
             "description": "PANews 8月19日消息，美国特拉华州的可再生能源开发商Green Minting Technologies（简称“Mint”）宣布与GEM Digital达成1.5亿美元投资协议，用于建设600兆瓦离网可再生能源比特币挖矿与AI数据中心项目。\nMint计划通过其$MINT代币进行初始交易所发行（IEO），目标募资4亿美元。公司CEO Alex Wey表示，$MINT代币将帮助个人用户以低成本享受规模化的可再生能源挖矿和计算服务，重新分散比特币挖矿生态。项目还将部分资源用于开发支持AI工具的高等级数据中心。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，Bitwise欧洲研究负责人André Dragosch表示，美国401(k)退休计划纳入加密货币或将成为比特币采用的里程碑，释放数千亿美元新资本，预计到2025年底比特币价格可能突破20万美元。\n此前，美国前总统特朗普于8月7日签署行政令，允许美国民众通过401(k)退休计划投资数字资产。Dragosch指出，这一发展对比特币价格的影响可能超过2024年1月美国现货比特币ETF的批准。若401(k)行业规模达12.2万亿美元，1%的保守配置即可带来约1220亿美元资金流入。随着美联储可能降息及退休计划经理秋季开始投资比特币ETF，比特币价格有望创历史新高。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/827c2af1-f286-461f-8317-c7aaf07cdfb2.html",
             "pub_date": "2025-08-19 19:37:12",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "798d199a-c2aa-457c-8958-bf3df85cd9f3",
-            "title": "Self Chain携手Inference Labs，共建可信AI与Web3生态",
-            "description": "PANews 8月19日消息，Self Chain宣布与Inference Labs达成合作，双方将结合无密钥安全访问与可验证AI执行技术，提升Web3中AI代理的安全性、可靠性及部署效率。\n通过集成MPC-TSS无密钥钱包，用户可实现无种子短语的便捷体验，同时保持完全自托管权限。此举降低了开发者、验证者及AI贡献者的参与门槛，并增强了Web3中AI代理的信任与管理能力。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/798d199a-c2aa-457c-8958-bf3df85cd9f3.html",
-            "pub_date": "2025-08-19 19:32:59",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
