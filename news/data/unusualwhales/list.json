@@ -1,6 +1,66 @@
 {
     "data": [
         {
+            "title": "Aqurus Solutions and Acumatica will showcase manufacturing ERP software at CMTS 2025. Booth #2517.",
+            "id": "408ef871-4d90-4084-b15f-488cda8dd552",
+            "description": "Aqurus Solutions, a top Gold Certified partner of Acumatica Manufacturing ERP, is excited to take part in the Canadian Manufacturing Technology Show 2025 in Toronto. The event will be held in Toronto, CALGARY, AB starting on August 19, 2025. Aqurus Solutions aims to revolutionize Canadian manufacturing through their expertise in Manufacturing ERP software. Join them at CMTS 2025 to discover cutting-edge solutions for the industry.",
+            "link": "https://www.markets.news/headlines/408ef871-4d90-4084-b15f-488cda8dd552",
+            "pub_date": "2025-08-19 15:01:29",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Kalaam Iraq Transit marks one-year success with GCC-Europe connectivity, in partnership with ITPC. Celebrating unmatched performance.",
+            "id": "3579800d-9173-47be-b1c8-5938a4b53e53",
+            "description": "Bahrain-based Kalaam Telecom Group is marking the first-year milestone of the Kalaam Iraq Transit route with pride. The innovative project, established through a key collaboration with Iraqi Informatics & Telecommunication Public Company (ITPC) has notched a successful year since its launch.",
+            "link": "https://www.markets.news/headlines/3579800d-9173-47be-b1c8-5938a4b53e53",
+            "pub_date": "2025-08-19 15:01:31",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Git 2.51 brings major improvements - smaller packs, new indexes, and stash interchange format to boost performance.",
+            "id": "a2c4cc2b-a226-4f8f-a50f-1a0e47196aa4",
+            "description": "The latest version of Git, version 2.51, brings about important enhancements to improve repository performance and flexibility. Some key updates include the introduction of cruft-free multi-pack indexes, enabling smaller pack sizes with path walk functionality, and the implementation of a stash interchange format. These improvements aim to streamline repository management and optimize operations.",
+            "link": "https://www.markets.news/headlines/a2c4cc2b-a226-4f8f-a50f-1a0e47196aa4",
+            "pub_date": "2025-08-19 15:01:39",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "3D housing firm embraces Bitcoin & NFTs in blockchain shift after tokenizing designs of a 3D printed house last month.",
+            "id": "1f550721-2f48-4795-abd3-5933eab3621b",
+            "description": "Lib Work has recently made a foray into the world of Bitcoin, following a milestone last month when it utilized NFTs for the first time to tokenize the designs of one of its 3D printed homes. This move comes as the company continues to explore new avenues for innovation and growth in the realm of digital assets.",
+            "link": "https://www.markets.news/headlines/1f550721-2f48-4795-abd3-5933eab3621b",
+            "pub_date": "2025-08-19 15:01:54",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Jackbit crypto casino praised for speedy payouts in 2025, offers 100 no-wager free spins to new players. Features 6,600 slot games, 200+ live titles, supports 20+ cryptos, $40,000 prize pools, and VIP rakeback rewards up to 30%. Withdrawals processed within minutes, mobile-friendly, and 24/7 customer support in multiple languages.",
+            "id": "157958be-16ec-4512-8519-2b4d91c0a469",
+            "description": "The Jackbit crypto casino, operated by Ryker B.V., has been praised in 2025 for its speedy payouts, meeting a rising demand for fast access to funds in the industry. Jackbit stands out with its fast transaction processing, offering over 6,600 slot games, 200+ live casino titles, sportsbook, mini-games, virtual sports, and racing. It supports 20+ cryptocurrencies, multiple fiat payment methods, and features instant crypto and fiat withdrawals with no processing delays. The casino hosts weekly tournaments with prize pools up to $40,000 and provides 24/7 customer support in multiple languages. The VIP Club offers tiered rakeback percentages from 5% to 30%, with no wagering requirements on rakeback rewards. Withdrawals at Jackbit are recognized for their speed, often processing payouts within minutes. Players can withdraw by selecting their preferred cryptocurrency, entering the amount, and providing their wallet address. Once approved, funds are transferred instantly. Full story on Benzinga.com.",
+            "link": "https://www.markets.news/headlines/157958be-16ec-4512-8519-2b4d91c0a469",
+            "pub_date": "2025-08-19 15:03:38",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Ross Gerber criticizes companies like MSTR, calling their Bitcoin approach 'crazy bad math' that could 'nuke' BTC. MSTR shares show limited movement. Gerber questions selling 'inflated' stock to buy Bitcoin, citing Strategy's stock trading at a premium to its Bitcoin holdings at 1.61x. Strategy's Bitcoin yield is also mentioned.",
+            "id": "c0ffaacc-e087-4ff0-af93-6b7edb706daa",
+            "description": "Veteran investor Ross Gerber criticized companies like Strategy Inc. for selling stock to buy Bitcoin, warning that this approach could harm the cryptocurrency. Gerber, CEO of Gerber Kawasaki Wealth and Investment Management, expressed skepticism about companies using inflated stock values to purchase Bitcoin, stating it is \"crazy bad math for the investor.\" Strategy Inc.'s stock trades at a premium to its Bitcoin holdings, currently at 1.61x, indicating investors are paying a multiple for exposure to Bitcoin. Gerber's concerns highlight potential risks associated with using stock to invest in cryptocurrency.",
+            "link": "https://www.markets.news/headlines/c0ffaacc-e087-4ff0-af93-6b7edb706daa",
+            "pub_date": "2025-08-19 15:03:41",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "",
             "id": "a6e6e1ce-0e6c-46cb-a432-4e28e178c594",
             "description": "NVIDIA's New China AI Chip May Offer About Half the Computing Power of the B300, Sources Say",
@@ -136,66 +196,6 @@
             "description": "Bitcoin's rally towards a new high of $124,000 is drawing attention to comments made by SkyBridge Capital CEO Anthony Scaramucci. On May 14, Scaramucci predicted that Bitcoin would achieve recognition as a fully established asset class once it hits $500,000. Speaking at CoinDesk's Consensus 2025 conference, he noted, \"$3 trillion represents a Mag 7 stock, while $20 trillion signifies an asset class. If Bitcoin reaches $500,000, headlines will declare it as an asset class.\" Scaramucci stressed the importance of Bitcoin aligning with the market. For the full story, visit Benzinga.com.",
             "link": "https://www.markets.news/headlines/b3dccdbe-8e50-43f8-9c9f-cbc8eb8938ff",
             "pub_date": "2025-08-19 14:47:31",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Gentoo Media Inc. to release Q2 2025 results on Aug 26, 2025. CEO Jonas Warrer to host livestream at 10:00 CET.",
-            "id": "55abdb17-a753-48fc-907a-2c8c9deb3c70",
-            "description": "Gentoo Media Inc. has released its interim report for the second quarter of 2025 in St. Julians, Malta. The report will be available to the public before the market opens on Tuesday, August 26, 2025. CEO Jonas Warrer will conduct a livestream presentation to discuss the Q2 2025 results at 10:00 CET. This event aims to provide stakeholders with key insights into the company's performance during the mentioned period.",
-            "link": "https://www.markets.news/headlines/55abdb17-a753-48fc-907a-2c8c9deb3c70",
-            "pub_date": "2025-08-19 14:43:26",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "52a5da5c-6fee-4e22-b701-2be720032305",
-            "description": "India’s National Security Advisor States China Has Maintained Peace and Increased Bilateral Talks",
-            "link": "https://www.markets.news/headlines/52a5da5c-6fee-4e22-b701-2be720032305",
-            "pub_date": "2025-08-19 14:36:39",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "e637ba59-2805-454f-ba79-82af69bb8deb",
-            "description": "India’s National Security Advisor on China: The newly created environment has helped us advance in several areas.",
-            "link": "https://www.markets.news/headlines/e637ba59-2805-454f-ba79-82af69bb8deb",
-            "pub_date": "2025-08-19 14:37:14",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "d6fc8837-aa85-4f6d-8bfe-b3919b29d078",
-            "description": "India’s National Security Advisor on China: Relations are on an upward trend, and the border has remained quiet.",
-            "link": "https://www.markets.news/headlines/d6fc8837-aa85-4f6d-8bfe-b3919b29d078",
-            "pub_date": "2025-08-19 14:37:45",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Last day to trade Golden Ocean shares before merger with CMB.TECH; key dates announced.",
-            "id": "5d06f3e2-5ceb-40f5-9ebd-3fee12f36b5a",
-            "description": "In Hamilton, Bermuda, on August 19, 2025, Golden Ocean Group Limited (NASDAQ: GOGL; Euronext Oslo Børs: GOGL) announced key dates for the merger with CMB.TECH NV (NYSE: CMBT; Euronext Brussels: CMBT). The merger completion dates were disclosed in a stock exchange announcement made on August 18, 2025.",
-            "link": "https://www.markets.news/headlines/5d06f3e2-5ceb-40f5-9ebd-3fee12f36b5a",
-            "pub_date": "2025-08-19 14:31:23",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "4b31d061-3d56-4bdb-9c4b-7f1fbf7bc284",
-            "description": "Rheinmetall Might Manufacture Air Defense Systems in the Netherlands, Reports BNR",
-            "link": "https://www.markets.news/headlines/4b31d061-3d56-4bdb-9c4b-7f1fbf7bc284",
-            "pub_date": "2025-08-19 14:33:18",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"
