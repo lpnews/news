@@ -1,6 +1,96 @@
 {
     "data": [
         {
+            "title": "",
+            "id": "da50d479-7e3f-44ad-adff-22faa37cd5f9",
+            "description": "Australia August: Westpac Consumer Confidence Up 5.7% Month on Month",
+            "link": "https://www.markets.news/headlines/da50d479-7e3f-44ad-adff-22faa37cd5f9",
+            "pub_date": "2025-08-19 08:31:12",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "608b2028-96c0-4904-b1fa-e4e474fdbcf3",
+            "description": "Australia Aug. Westpac Consumer Confidence Increases to 98.5",
+            "link": "https://www.markets.news/headlines/608b2028-96c0-4904-b1fa-e4e474fdbcf3",
+            "pub_date": "2025-08-19 08:31:12",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "39d31489-6289-4c02-a9cc-64396e4c7191",
+            "description": "JGBs Edge Lower Ahead of 20-Year Bond Auction-WSJ",
+            "link": "https://www.markets.news/headlines/39d31489-6289-4c02-a9cc-64396e4c7191",
+            "pub_date": "2025-08-19 08:31:50",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "03c8b175-92d7-4d55-b9c6-29561e5870eb",
+            "description": "BHP Underlying Earnings Fall on Lower Iron Ore, Coal Prices-WSJ",
+            "link": "https://www.markets.news/headlines/03c8b175-92d7-4d55-b9c6-29561e5870eb",
+            "pub_date": "2025-08-19 08:33:29",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "ad880f2f-1466-4fa3-856f-b43044a77497",
+            "description": "Lawmakers Win Round in Spending Fight With White House-WSJ",
+            "link": "https://www.markets.news/headlines/ad880f2f-1466-4fa3-856f-b43044a77497",
+            "pub_date": "2025-08-19 08:33:30",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "9c718c48-b398-41b9-8328-f93287fd0ccb",
+            "description": "Trump Pushes for Peace Summit With U.S., Russia and Ukraine-WSJ",
+            "link": "https://www.markets.news/headlines/9c718c48-b398-41b9-8328-f93287fd0ccb",
+            "pub_date": "2025-08-19 08:34:14",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "SoftBank and Intel strike $2B investment deal in Tokyo and California.",
+            "id": "bb800054-a7d8-4ee1-a7be-b14c98eeb1e3",
+            "description": "SoftBank Group and Intel Corporation have recently announced a groundbreaking $2 billion investment agreement. The deal was finalized between the two companies, with SoftBank Group based in Tokyo and Intel Corporation headquartered in Santa Clara, California. This significant investment is poised to have a major impact on the technology industry and is expected to benefit both companies in terms of innovation and growth.",
+            "link": "https://www.markets.news/headlines/bb800054-a7d8-4ee1-a7be-b14c98eeb1e3",
+            "pub_date": "2025-08-19 08:34:52",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Carbon Nanotubes Market expected to reach $2.63B by 2029 at 14.9% CAGR. MWCNTs lead, used in electronics, automotive, healthcare industries. (Characters: 134)",
+            "id": "4047e66c-6ddb-49aa-ad25-d258f9464392",
+            "description": "The Carbon Nanotubes Market is projected to reach USD 2.63 billion by 2029, up from USD 1.31 billion in 2024, with a CAGR of 14.9% as per MarketsandMarkets™ study. The demand is rising in electronics, automotive, and healthcare sectors, with developing nations like China, India, Brazil, and Argentina expected to drive growth. MWCNT type dominates the market volume-wise, offering strong electrical conductivity and finding applications in various sectors. Major players include LG Chem, Cabot Corporation, and others. Drivers include increased demand for electronics in Asia Pacific, while challenges revolve around environmental and health concerns. Maintaining quality and reducing processing costs are key challenges in this market.",
+            "link": "https://www.markets.news/headlines/4047e66c-6ddb-49aa-ad25-d258f9464392",
+            "pub_date": "2025-08-19 08:35:27",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "7df85f38-8e6e-4dc2-9bcf-bd1680e2c428",
+            "description": "Japan Yield On 30-Year JGB Flat At 3.115%",
+            "link": "https://www.markets.news/headlines/7df85f38-8e6e-4dc2-9bcf-bd1680e2c428",
+            "pub_date": "2025-08-19 08:35:38",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "Traction Uranium Corp appoints Paul Sparkes as Director on Aug 18, 2025 via GLOBE NEWSWIRE. CSE: TRAC, OTC: TRCTF, FRA: Z1K.",
             "id": "e6ea7efd-99f3-4a76-add6-151e6d35897e",
             "description": "In Calgary, Alberta, on August 18, 2025, Traction Uranium Corp revealed the appointment of Paul Sparkes as Director. Identified by the tickers CSE: TRAC, OTC: TRCTF, and FRA: Z1K, the Company expressed satisfaction in adding Sparkes to their team.",
@@ -106,96 +196,6 @@
             "description": "Japan Early Trade: Nikkei Futures Up 0.21%; 10-Year JGB Futures Down 0.09 Point",
             "link": "https://www.markets.news/headlines/63f93e21-ff75-49b5-bc2f-bf8472d6ccd2",
             "pub_date": "2025-08-19 07:58:42",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "04e7ede3-3101-4bce-9ae7-31e35878dd60",
-            "description": "Oil Prices Stable After Trump's Discussion With Zelenskiy, Traders Consider Effects on Energy and Regional Security, WTI Close to $63 Per Barrel. Investors Eye Federal Reserve’s Jackson Hole Meeting As Jerome Powell Likely Announces New Policy Plans, Markets Anticipating Possible",
-            "link": "https://www.markets.news/headlines/04e7ede3-3101-4bce-9ae7-31e35878dd60",
-            "pub_date": "2025-08-19 07:53:33",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "bed33e8a-22aa-4222-ae84-6cf3b888eeab",
-            "description": "Amazon is expanding its Manhattan presence with a new 259,000 sq ft lease at WeWork’s 1440 Broadway, totaling 560,000 sq ft. This move continues Amazon’s post-pandemic office growth in New York, including previous deals at 330 W. 34th St., 5 Manhattan West, and Fifth Avenue.",
-            "link": "https://www.markets.news/headlines/bed33e8a-22aa-4222-ae84-6cf3b888eeab",
-            "pub_date": "2025-08-19 07:47:32",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "1d524e3f-717d-49f5-ae0d-8f69f8781cfd",
-            "description": "US appeals court temporarily blocks land transfer for Rio Tinto and BHP’s Resolution Copper project in Arizona, pending review of San Carlos Apache Tribe’s request.",
-            "link": "https://www.markets.news/headlines/1d524e3f-717d-49f5-ae0d-8f69f8781cfd",
-            "pub_date": "2025-08-19 07:44:34",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "6ba5b19a-43ad-4206-9c15-7ef9a951ab07",
-            "description": "Brazil soy lobby ABIOVE “surprised” by competition authority probe of soy moratorium signatories; will defend itself and cooperate.",
-            "link": "https://www.markets.news/headlines/6ba5b19a-43ad-4206-9c15-7ef9a951ab07",
-            "pub_date": "2025-08-19 07:45:08",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "20471e0d-6fde-42e9-8495-a36802edf9c4",
-            "description": "$2B invested by SoftBank for 2% stake in Intel post 60% stock drop; a show of support amidst AI competition with Nvidia.",
-            "link": "https://www.markets.news/headlines/20471e0d-6fde-42e9-8495-a36802edf9c4",
-            "pub_date": "2025-08-19 07:45:09",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "ec12aac3-17fe-48e9-bf3a-787fc35ec272",
-            "description": "France's President Macron: Progress Made, Remain Cautious",
-            "link": "https://www.markets.news/headlines/ec12aac3-17fe-48e9-bf3a-787fc35ec272",
-            "pub_date": "2025-08-19 07:37:24",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "c4d751e6-d244-466f-b2e3-0912343af019",
-            "description": "RUSSIAN SPECIAL ENVOY DMITRIEV SAYS IT WAS 'AN IMPORTANT DAY OF DIPLOMACY TODAY WITH THE FOCUS ON LASTING PEACE NOT A TEMPORARY CEASEFIRE'",
-            "link": "https://www.markets.news/headlines/c4d751e6-d244-466f-b2e3-0912343af019",
-            "pub_date": "2025-08-19 07:38:34",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "b7e78858-bee5-4050-a3cd-ceaff67d4e1d",
-            "description": "President Macron of France: Europeans must have seat at the table",
-            "link": "https://www.markets.news/headlines/b7e78858-bee5-4050-a3cd-ceaff67d4e1d",
-            "pub_date": "2025-08-19 07:32:11",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "PRCP, Lyon Living, and Silverpeak acquire 2M sq ft Lakewood Center in Southern California for redevelopment into mixed-use hub",
-            "id": "5d20b15b-3de6-4e0a-bb30-9d823d8973fd",
-            "description": "A partnership between Pacific Retail Capital Partners (“PRCP”), Lyon Living, and Silverpeak has successfully acquired the Lakewood Center, a prominent 2 million-square-foot property in Southern California. This collaboration aims to transform the center into a dynamic mixed-use community hub, leveraging the expertise of each partner in retail, residential, and investment sectors. Situated in the vibrant Lakewood area, known for its diverse and family-oriented community, this repositioning project will revitalize the iconic property.",
-            "link": "https://www.markets.news/headlines/5d20b15b-3de6-4e0a-bb30-9d823d8973fd",
-            "pub_date": "2025-08-19 07:32:35",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"

@@ -3,6 +3,66 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429049888640387,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429049888640387,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755564595742,
+                    "widgetTitle": "\u4e24\u5e02\u878d\u8d44\u4f59\u989d\u589e\u52a0392.16\u4ebf\u5143",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u622a\u81f38\u670818\u65e5\uff0c\u4e0a\u4ea4\u6240\u878d\u8d44\u4f59\u989d\u62a510571.81\u4ebf\u5143\uff0c\u8f83\u524d\u4e00\u4ea4\u6613\u65e5\u589e\u52a0194.25\u4ebf\u5143\uff1b\u6df1\u4ea4\u6240\u878d\u8d44\u4f59\u989d\u62a510239.31\u4ebf\u5143\uff0c\u8f83\u524d\u4e00\u4ea4\u6613\u65e5\u589e\u52a0197.91\u4ebf\u5143\uff1b\u4e24\u5e02\u5408\u8ba120811.12\u4ebf\u5143\uff0c\u8f83\u524d\u4e00\u4ea4\u6613\u65e5\u589e\u52a0392.16\u4ebf\u5143\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429049888640387",
+                "siteId": 1
+            },
+            {
+                "itemId": 3429049358519684,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429049358519684,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755564563386,
+                    "widgetTitle": "\u4e2d\u4fe1\u8bc1\u5238\uff1aAI PCB\u9700\u6c42\u7206\u53d1\uff0c\u63a8\u52a8\u8bbe\u5907\u3001\u8017\u6750\u9ad8\u666f\u6c14",
+                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u4e2d\u4fe1\u8bc1\u5238\u7814\u62a5\u6307\u51fa\uff0c\u968f\u7740AI\u7b97\u529b\u57fa\u7840\u8bbe\u65bd\u5efa\u8bbe\u63d0\u901f\uff0c\u5370\u5236\u7535\u8def\u677f\uff08PCB\uff09\u9700\u6c42\u7206\u53d1\u3002\u5728\u6b64\u80cc\u666f\u4e0b\uff0c\u9ad8\u591a\u5c42\u677f\u3001\u9ad8\u5bc6\u5ea6\u4e92\u8fde\u677f\uff08HDI\u677f\uff09\u3001IC\u8f7d\u677f\u89c4\u5212\u4ea7\u503c\u589e\u957f\u8f83\u5feb\uff0c\u56fd\u4ea7\u5382\u5546\u79ef\u6781\u6269\u4ea7\u9ad8\u7aef\u4ea7\u80fd\uff0c\u9884\u8ba1\u6211\u56fd\u5934\u90e8PCB\u516c\u53f82025-2026\u5e74\u5f62\u6210\u9879\u76ee\u6295\u8d44\u989d419\u4ebf\u5143\u3002AI\u670d\u52a1\u5668\u5bf9 PCB\u7684\u7528\u91cf\u3001\u5bc6\u5ea6\u3001\u6027\u80fd\u8981\u6c42\u66f4\u9ad8\uff0c\u5bf9\u5e94\u8bbe\u5907\u7684\u7cbe\u5bc6\u5ea6\u8981\u6c42\u63d0\u5347\u3001\u6298\u635f\u52a0\u5feb\uff0c\u66dd\u5149\u3001\u94bb\u5b54\u3001\u7535\u9540\u3001\u68c0\u6d4b\u7b49\u73af\u8282\u6700\u4e3a\u53d7\u76ca\u3002\u56fd\u4ea7PCB\u8bbe\u5907\u5382\u5546\u6709\u671b\u628a\u63e1AI PCB\u666f\u6c14\u7a97\u53e3\u671f\uff0c\u52a0\u5feb\u9a8c\u8bc1\u65b0\u5174\u6280\u672f\uff0c\u79ef\u6781\u627f\u63a5\u589e\u91cf\u9700\u6c42\uff0c\u5b9e\u73b0\u56fd\u4ea7\u4efd\u989d\u6269\u5927\u4e0e\u4ef7\u503c\u91cf\u63d0\u5347\u3002",
+                    "hasRed": 0,
+                    "statComment": 0,
+                    "hasRelevant": 0,
+                    "relevantProject": {
+                        "projectUrlRoute": "https://36kr.com/project/1678243207984128",
+                        "projectName": "\u4e2d\u4fe1\u8bc1\u5238"
+                    }
+                },
+                "route": "detail_newsflash?itemId=3429049358519684",
+                "siteId": 1
+            },
+            {
+                "itemId": 3429046623489415,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429046623489415,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755564396453,
+                    "widgetTitle": "\u4eac\u6d25\u5180\u6700\u5927\u5730\u4e0b\u50a8\u6c14\u5e93\u7fa4\u5e74\u50a8\u91c7\u80fd\u529b\u7a81\u783430\u4ebf\u7acb\u65b9\u7c73",
+                    "widgetContent": "\u4e2d\u56fd\u77f3\u6cb9\u6d88\u606f\uff0c\u4eac\u6d25\u5180\u5730\u533a\u6700\u5927\u7684\u5730\u4e0b\u50a8\u6c14\u5e93\u7fa4\uff0c\u5927\u6e2f\u6cb9\u7530\u50a8\u6c14\u5e93\u7fa4\u5e74\u50a8\u91c7\u5929\u7136\u6c14\u80fd\u529b\u7a81\u783430\u4ebf\u7acb\u65b9\u7c73\uff0c\u6210\u4e3a\u4fdd\u969c\u533a\u57df\u80fd\u6e90\u5b89\u5168\u7684\u201c\u5730\u4e0b\u6c14\u4ed3\u201d\u3002\u5927\u6e2f\u6cb9\u7530\u50a8\u6c14\u5e93\u7fa4\u4f4d\u4e8e\u5929\u6d25\u6ee8\u6d77\u65b0\u533a\uff0c\u5305\u542b\u5927\u5f20\u5768\u3001\u677f\u5357\u3001\u9a74\u9a79\u6cb3\u7b4911\u5ea7\u5730\u4e0b\u50a8\u6c14\u5e93\u3002\u4eca\u5e743\u6708\u4efd\u50a8\u6c14\u5e93\u7fa4\u542f\u52a8\u5e74\u5ea6\u6ce8\u6c14\u5de5\u4f5c\u4ee5\u6765\uff0c\u901a\u8fc7\u4f18\u5316\u6ce8\u6c14\u5de5\u827a\u6d41\u7a0b\u3001\u5b9e\u65bd\u7cbe\u7ec6\u5316\u8fd0\u7ef4\u7ba1\u7406\u7b49\u4e3e\u63aa\uff0c\u6ce8\u6c14\u6548\u7387\u8f83\u53bb\u5e74\u63d0\u534715%\uff0c\u6700\u5927\u65e5\u6ce8\u6c14\u91cf\u8fbe2116\u4e07\u7acb\u65b9\u7c73\uff0c\u622a\u81f3\u76ee\u524d\u5df2\u5b8c\u6210\u5e74\u5ea6\u6ce8\u6c14\u4efb\u52a1\u768492%\u3002\uff08\u592e\u89c6\u65b0\u95fb\uff09",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Ftv.cctv.com%2F2025%2F08%2F19%2FVIDEWtENDwjz5eRlyTfAzd6c250819.shtml",
+                    "statComment": 0,
+                    "hasRelevant": 0,
+                    "relevantProject": {
+                        "projectUrlRoute": "https://36kr.com/project/1678243207984128",
+                        "projectName": "\u4e2d\u4fe1\u8bc1\u5238"
+                    }
+                },
+                "route": "detail_newsflash?itemId=3429046623489415",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429044494028419,
                 "itemType": 20,
                 "templateMaterial": {
@@ -340,61 +400,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429017946033540",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429014015806855,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429014015806855,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755562406238,
-                    "widgetTitle": "\u7279\u65af\u62c9Model Y L\u4e0a\u5e02\uff0c33.9\u4e07\u5143\u8d77\u552e",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c8\u670819\u65e5\uff0c\u7279\u65af\u62c9\u4e2d\u56fd\u5b98\u7f51\u4e0a\u7ebfModel Y L\u8f66\u578b\uff0c33.9\u4e07\u5143\u8d77\u552e\uff0c\u9884\u8ba1\u4ea4\u4ed8\u65f6\u95f42025\u5e749\u6708\u3002",
-                    "hasRed": 0,
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429014015806855",
-                "siteId": 1
-            },
-            {
-                "itemId": 3429013785267584,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429013785267584,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755562392167,
-                    "widgetTitle": "\u5f00\u6e90\u8bc1\u5238\uff1a\u667a\u9a7e\u5f3a\u52bf\u4e3b\u673a\u5382\u53ca\u9ad8\u6210\u957f\u548c\u673a\u5668\u4eba\u5e03\u5c40\u7684\u96f6\u90e8\u4ef6\u516c\u53f8\u6709\u671b\u8fce\u6765\u663e\u8457\u673a\u4f1a",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u5f00\u6e90\u8bc1\u5238\u6307\u51fa\uff0c\u667a\u9a7e\u9010\u6b65\u5f00\u542f\u5546\u4e1a\u5316\u843d\u5730\uff0c\u6709\u5173\u4e3b\u673a\u5382\u548c\u96f6\u90e8\u4ef6\u516c\u53f8\u6709\u671b\u6301\u7eed\u53d7\u76ca\uff0c\u667a\u9a7e\u5f3a\u52bf\u4e3b\u673a\u5382\u53ca\u9ad8\u6210\u957f\u548c\u673a\u5668\u4eba\u5e03\u5c40\u7684\u96f6\u90e8\u4ef6\u516c\u53f8\u6709\u671b\u8fce\u6765\u663e\u8457\u673a\u4f1a\u3002",
-                    "hasRed": 0,
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429013785267584",
-                "siteId": 1
-            },
-            {
-                "itemId": 3429013025296007,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429013025296007,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755562345782,
-                    "widgetTitle": "\u5e74\u5185ETF\u603b\u89c4\u6a21\u589e\u957f1.04\u4e07\u4ebf\u5143\uff0c\u5bbd\u57faETF\u6210\u4e3a\u201c\u538b\u8231\u77f3\u201d",
-                    "widgetContent": "Wind\u8d44\u8baf\u7edf\u8ba1\u663e\u793a\uff0c\u622a\u81f38\u670818\u65e5\uff0cETF\uff08\u4ea4\u6613\u578b\u5f00\u653e\u5f0f\u6307\u6570\u57fa\u91d1\uff09\u603b\u4efd\u989d\u589e\u52a0\u4e86\u8fd11200\u4ebf\u4efd\uff0c\u76ee\u524d\u5df2\u8fbe2.77\u4e07\u4ebf\u4efd\uff1b\u603b\u89c4\u6a21\u9ad8\u8fbe4.77\u4e07\u4ebf\u5143\uff0c\u5e74\u5185\u589e\u957f1.04\u4e07\u4ebf\u5143\uff0c\u76f8\u8f83\u53bb\u5e74\u5e95\u589e\u5e45\u9ad8\u8fbe27.88%\uff1b\u4ece\u5404\u7c7b\u4ea7\u54c1\u8868\u73b0\u6765\u770b\uff0c\u5bbd\u57faETF\u6210\u4e3a\u201c\u538b\u8231\u77f3\u201d\uff0c\u5176\u89c4\u6a21\u4e0e\u589e\u901f\u5747\u8868\u73b0\u7a81\u51fa\u3002\u53d7\u8bbf\u4e1a\u5185\u4eba\u58eb\u8868\u793a\uff0c\u8fd1\u4e24\u5e74\uff0c\u4ee5\u6caa\u6df1300\u548c\u4e2d\u8bc1A500\u4e3a\u4ee3\u8868\u7684\u5bbd\u57faETF\uff0c\u5728\u4e2d\u592e\u6c47\u91d1\u7b49\u4e2d\u957f\u671f\u8d44\u91d1\u7684\u6301\u7eed\u4e70\u5165\u4e0b\uff0c\u89c4\u6a21\u663e\u8457\u6269\u5f20\uff1b\u540c\u65f6\uff0c\u4ee5\u4e2d\u8bc1A50\u3001\u4e2d\u8bc1A500\u7cfb\u5217ETF\u7b49\u4e3a\u4ee3\u8868\u7684\u4ea7\u54c1\u6210\u4e3a\u521b\u65b0\u6807\u6746\uff0c\u63a8\u52a8\u5bbd\u57faETF\u671d\u7740\u4e3b\u9898\u4e30\u5bcc\u3001\u5de5\u5177\u94fe\u5b8c\u5584\u7684\u65b9\u5411\u53d1\u5c55\u3002\uff08\u8bc1\u5238\u65e5\u62a5\uff09",
-                    "hasRed": 0,
-                    "sourceUrlRoute": "webview?url=http%3A%2F%2Fepaper.zqrb.cn%2Fhtml%2F2025-08%2F19%2Fcontent_1172822.htm",
-                    "statComment": 0,
-                    "hasRelevant": 0
-                },
-                "route": "detail_newsflash?itemId=3429013025296007",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5MDQ0NDk0MDI4NDE5LCJsYXN0SWQiOjM0MjkwMTMwMjUyOTYwMDcsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU2NDI2NjQ4MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1NjIzNDU3ODIsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5MDQ5ODg4NjQwMzg3LCJsYXN0SWQiOjM0MjkwMTc5NDYwMzM1NDAsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU2NDU5NTc0MiwibGFzdENyZWF0ZVRpbWUiOjE3NTU1NjI2NDYxMjAsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
