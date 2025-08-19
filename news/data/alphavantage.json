@@ -4,6 +4,84 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Claude Can Now Rage-Quit Your AI Conversation-For Its Own Mental Health",
+            "url": "https://decrypt.co/335732/claude-rage-quit-conversation-own-mental-health",
+            "time_published": "20250819T010102",
+            "authors": [
+                "Jose Antonio Lanz"
+            ],
+            "summary": "Anthropic rolled out a feature letting its AI assistant terminate chats with abusive users, citing \"AI welfare\" concerns and sparking debates about digital consciousness.",
+            "banner_image": "https://img.decrypt.co/insecure/rs:fit:3840:0:0:0/plain/https://cdn.decrypt.co/wp-content/uploads/2025/08/Screenshot-2025-08-18-163247.png@webp",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [],
+            "overall_sentiment_score": -0.12412,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.059049",
+                    "ticker_sentiment_score": "0.041383",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "CytoMed Therapeutics Limited Announces At-the-Market  ( ATM )  Offering Program",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135384/0/en/CytoMed-Therapeutics-Limited-Announces-At-the-Market-ATM-Offering-Program.html",
+            "time_published": "20250819T010000",
+            "authors": [
+                "CYTOMED THERAPEUTICS LIMITED"
+            ],
+            "summary": "SINGAPORE, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- CytoMed Therapeutics Limited ( NASDAQ: GDTC ) ( \"CytoMed\" or \"Company\" ) , a Singapore-based clinical stage biopharmaceutical company focused on harnessing its proprietary technologies to develop novel donor blood-derived, cell-based allogeneic ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/077e953a-7922-47fd-95d5-9f73e6701608",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.192549,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Bitcoin 'liquidity zones swept' but uptick in open interest hints at BTC recovery",
+            "url": "https://cointelegraph.com/news/bitcoin-liquidity-zones-swept-but-uptick-in-open-interest-hints-at-btc-recovery",
+            "time_published": "20250819T003006",
+            "authors": [
+                "Big Smokey"
+            ],
+            "summary": "Bitcoin's sharp sell-off caught many traders off-guard, intensifying the rate of long liquidations, but data shows bulls stepping in to buy the dip.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bfb7-3a75-7d8c-a07e-f8ccca871d23",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [],
+            "overall_sentiment_score": 0.004768,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.338582",
+                    "ticker_sentiment_score": "0.071881",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Traction Uranium Corp. Appoints Paul Sparkes as Director - Traction Uranium  ( OTC:TRCTF ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47199482/traction-uranium-corp-appoints-paul-sparkes-as-director",
             "time_published": "20250819T002116",
@@ -1743,7 +1821,7 @@
                 "Zacks Equity Research"
             ],
             "summary": "Core & Main (CNM) closed the most recent trading day at $64.83, moving +1.11% from the previous trading session.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default82.jpg",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default289.jpg",
             "source": "Zacks Commentary",
             "category_within_source": "n/a",
             "source_domain": "www.zacks.com",
@@ -1758,80 +1836,6 @@
                 }
             ],
             "overall_sentiment_score": 0.194165,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Compared to Estimates, Palo Alto  ( PANW )  Q4 Earnings: A Look at Key Metrics",
-            "url": "https://www.zacks.com/stock/news/2731827/compared-to-estimates-palo-alto-panw-q4-earnings-a-look-at-key-metrics",
-            "time_published": "20250818T220001",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "While the top- and bottom-line numbers for Palo Alto (PANW) give a sense of how the business performed in the quarter ended July 2025, it could be worth looking at how some of its key metrics compare to Wall Street estimates and year-ago values.",
-            "banner_image": "https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.211849,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Signet  ( SIG )  Ascends While Market Falls: Some Facts to Note",
-            "url": "https://www.zacks.com/stock/news/2731826/signet-sig-ascends-while-market-falls-some-facts-to-note",
-            "time_published": "20250818T220001",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the closing of the recent trading day, Signet (SIG) stood at $83.93, denoting a +2.38% move from the preceding trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default252.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.99246"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                }
-            ],
-            "overall_sentiment_score": 0.226035,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Cohen Circle Acquisition Corp. II Announces the Separate Trading of its Class A Ordinary Shares and Warrants, Commencing August 22, 2025",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135359/0/en/Cohen-Circle-Acquisition-Corp-II-Announces-the-Separate-Trading-of-its-Class-A-Ordinary-Shares-and-Warrants-Commencing-August-22-2025.html",
-            "time_published": "20250818T220000",
-            "authors": [
-                "Cohen Circle Acquisition Corp. II"
-            ],
-            "summary": "PHILADELPHIA, PA, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Cohen Circle Acquisition Corp. II ( NASDAQ:CCIIU ) ( the \"Company\" ) announced today that, commencing August 22, 2025, holders of the units sold in the Company's initial public offering may elect to separately trade the Company's Class A ...",
-            "banner_image": "",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.157349,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
         }

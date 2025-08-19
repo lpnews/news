@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "441c2767-7330-49e7-836a-7f1c5e581a78",
+            "title": "标普维持美国AA+/A-1+主权评级；前景展望维持稳定",
+            "description": "PANews 8月19日消息，标普维持美国AA+/A-1+主权评级；前景展望维持稳定。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/441c2767-7330-49e7-836a-7f1c5e581a78.html",
+            "pub_date": "2025-08-19 09:34:48",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "f0fb4c27-1739-402e-add5-62f5c89a3c99",
             "title": "Boundless公布ZKC代币经济学，6%用于社区销售与空投",
             "description": "PANews 8月19日消息，可验证计算协议 Boundless 公布 ZKC 代币经济学，ZKC 总量为 10 亿枚，其中 31%分配给生态系统基金，18%分配战略增长基金，6%用于社区销售与空投，21.5%分配给投资者，23.5%分配核心团队及早期贡献者。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月18日消息，据Informal Systems消息，其高性能BFT共识引擎Malachite已被Circle收购，用于支持新开源Layer-1区块链网络Arc的推出，Arc专注于稳定币金融，预计今年晚些时候上线测试网。Malachite采用Tendermint算法，模块化设计提升了性能、可靠性和安全性，并保持开源以促进行业创新。部分Informal团队成员将加入Circle推动Arc开发，Informal将继续支持其他Malachite应用及区块链技术发展。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/4151cb71-cfe7-45de-b7d7-aa3b70481e18.html",
             "pub_date": "2025-08-18 23:57:48",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "b76f0a5c-324c-4777-9b5a-67d84131aa0a",
-            "title": "PLUME上线币安最高触及0.1035美元，现报价0.092美元",
-            "description": "PANews 8月18日消息，据币安行情数据显示，PLUME现货已上线币安，最高触及0.1035美元，现报价0.092美元，较开盘价0.072美元上涨27.99%。\n此前消息，币安推出第32期HODLer空投项目Plume (PLUME)，币安将于8月18日23:00开通PLUME交易对，包括USDT、USDC、BNB、FDUSD和TRY，并适用种子标签交易规则。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/b76f0a5c-324c-4777-9b5a-67d84131aa0a.html",
-            "pub_date": "2025-08-18 23:53:17",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
