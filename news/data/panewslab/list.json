@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "750b20ef-1c21-4451-b6a8-cf6431b6c8f6",
+            "title": "英特尔美股盘前涨幅扩大至6%",
+            "description": "PANews 8月19日消息，英特尔(INTC.O)美股盘前涨幅扩大至6%，消息面上，软银集团斥资20亿美元入股英特尔。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/750b20ef-1c21-4451-b6a8-cf6431b6c8f6.html",
+            "pub_date": "2025-08-19 16:03:43",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "2271e17e-0e59-484a-99c6-523158c90e06",
             "title": "瑞典加密交易公司Safello将推出实物支持的TAO ETP",
             "description": "PANews 8月19日消息，据Marketscreener报道，瑞典加密交易公司Safello宣布将推出欧洲市场首只实物支持的TAO交易所交易产品（ETP），该ETP拟在瑞士证券交易所SIX Swiss Exchange、巴黎和阿姆斯特丹泛欧交易所以及德意志交易所Xetra上市，为机构和散户投资者提供对Bittensor原生代币TAO的投资机会。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据The Block报道，韩国金融服务委员会（FSC）已通知本地数字资产交易所，要求其暂停加密货币借贷业务，直至相关监管指引出台。FSC指出，相关服务处于法律灰色地带，存在用户损失风险。此前Upbit、Bithumb等交易所已推出加密借贷服务，部分用户因价格波动被强制平仓。FSC将允许现有合同还款及展期，并计划对未遵守指引的交易所进行现场检查。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/108f8827-1340-4b80-82e8-eef7ff4d0e86.html",
             "pub_date": "2025-08-19 12:45:30",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "2a1c6d28-8b4b-44ae-b074-1bf8623899a6",
-            "title": "某Hyperliquid交易员遭部分清算，累计亏损约430万美元",
-            "description": "PANews 8月19日消息，据Lookonchain报道，受市场下跌影响，Hyperliquid交易员General Gordon James遭部分头寸清算，累计亏损约430万美元。目前其持有3,770枚ETH（约1,580万美元）和4,592枚SOL（约81.6万美元）。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/2a1c6d28-8b4b-44ae-b074-1bf8623899a6.html",
-            "pub_date": "2025-08-19 12:21:55",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
