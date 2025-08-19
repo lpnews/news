@@ -11,7 +11,7 @@ from util.spider_util import SpiderUtil
 
 headers = {
     "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36",
-    "_pcc": "AADasurSp4vqPth+GkI9ag6ZR4d/6dejiH/1xPmehwRpOso4cEJncyludfZXhaKi2L1pKNUfjv3jF1NMavxp08bHLtA8nGxwKYd1WCCxxLvnQfcLEQAHt0hsGyNIJJYQlNi4OutOHXLS5A0KGWecHUBc+mtGpS9oZmt0NbrFxUY=",
+    "_pcc": "ZIFkJpjCx7n5us4tdbdV7QwK0P5i1FUA+edbnMKhZBv+ZYdpOAJQXSETcjGONWca8C4598+IqRs8nRB9Yylb2VjW1ZY5nv06kkNXU4uqUJHaYNJdreJrp8PiCXWRnbUVP879FLhgT8gbwGTJrgqZ/+QnoUTBcqjyC0QBHXhEygo=",
     "accept": "application/json, text/plain, */*",
     "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
     "cache-control": "no-cache",
