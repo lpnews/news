@@ -4,6 +4,28 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "'Not easy': how a US firm avoided Trump's China tariffs by sourcing American",
+            "url": "https://www.scmp.com/economy/global-economy/article/3322375/not-easy-how-us-firm-avoided-trumps-china-tariffs-sourcing-american",
+            "time_published": "20250819T130009",
+            "authors": [
+                "Ralph Jennings"
+            ],
+            "summary": "Denis Gagnon had long wanted to establish a manufacturing firm supplied only by American-made parts, a vision shaped by his experience in the international corporate world and his assessment of business risks offshore.",
+            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/19/476a0d5d-97eb-4728-baeb-abcd9db7cd25_e35febfa.jpg?itok=__yRenwJ&v=1755593515",
+            "source": "South China Morning Post",
+            "category_within_source": "Economy",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.15347,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Morning Minute: Solana Hits 100K TPS",
             "url": "https://decrypt.co/335782/morning-minute-solana-hits-100k-tps",
             "time_published": "20250819T125750",
@@ -117,6 +139,146 @@
             ]
         },
         {
+            "title": "Keysight Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Keysight Techs  ( NYSE:KEYS ) , Synopsys  ( NASDAQ:SNPS ) ",
+            "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/25/08/47206906/keysight-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-a",
+            "time_published": "20250819T125749",
+            "authors": [
+                "Avi Kapoor"
+            ],
+            "summary": "Keysight Technologies, Inc. KEYS will release financial results for the third quarter after the closing bell on Tuesday, Aug. 19. Analysts expect the Santa Rosa, California-based company to report quarterly earnings at $1.67 per share, up from $1.57 per share in the year-ago period.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Beijing--China---June-4--2023-Keysight-S.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.614606"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.25"
+                }
+            ],
+            "overall_sentiment_score": 0.208838,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNPS",
+                    "relevance_score": "0.16117",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WFC",
+                    "relevance_score": "0.081001",
+                    "ticker_sentiment_score": "-0.083464",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.081001",
+                    "ticker_sentiment_score": "-0.013427",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KEYS",
+                    "relevance_score": "0.31583",
+                    "ticker_sentiment_score": "0.084678",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSM",
+                    "relevance_score": "0.16117",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Equinor ASA: Share buy-back - third tranche for 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135723/0/en/Equinor-ASA-Share-buy-back-third-tranche-for-2025.html",
+            "time_published": "20250819T125500",
+            "authors": [
+                "Equinor ASA"
+            ],
+            "summary": "Please see below information about transactions made under the third tranche of the 2025 share buy-back programme for Equinor ASA ( OSE:EQNR, NYSE:EQNR, CEUX:EQNRO, TQEX:EQNRO ) .",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/e60cd9f0-14f4-48a6-8ef3-351dd8211a6c",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                }
+            ],
+            "overall_sentiment_score": 0.294425,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "EQNR",
+                    "relevance_score": "0.662945",
+                    "ticker_sentiment_score": "0.594399",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "LPL Financial Welcomes Zarra Wealth Management",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135724/29579/en/LPL-Financial-Welcomes-Zarra-Wealth-Management.html",
+            "time_published": "20250819T125500",
+            "authors": [
+                "LPL Financial Holdings",
+                "Inc."
+            ],
+            "summary": "SAN DIEGO, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- LPL Financial LLC announced today that the advisors of Zarra Wealth Management have joined LPL Financial's broker-dealer, Registered Investment Advisor ( RIA ) platform. They reported serving approximately $270 million in advisory, brokerage and ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/53e1e8c9-85a6-4959-822d-a2cead7e0840",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.929393"
+                }
+            ],
+            "overall_sentiment_score": 0.4238,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LPLA",
+                    "relevance_score": "0.488007",
+                    "ticker_sentiment_score": "0.494987",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
             "title": "German National Tourist Office Leverages GuideGeek AI Technology to Engage American Travelers",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47206846/german-national-tourist-office-leverages-guidegeek-ai-technology-to-engage-american-travelers",
             "time_published": "20250819T125500",
@@ -175,6 +337,39 @@
                     "relevance_score": "0.471254",
                     "ticker_sentiment_score": "0.476444",
                     "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "60 Degrees Pharmaceuticals Selects Icahn School of Medicine at Mount Sinai as Central Clinical Trial Site for Phase II Study to Evaluate Tafenoquine for Chronic Babesiosis",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135722/0/en/60-Degrees-Pharmaceuticals-Selects-Icahn-School-of-Medicine-at-Mount-Sinai-as-Central-Clinical-Trial-Site-for-Phase-II-Study-to-Evaluate-Tafenoquine-for-Chronic-Babesiosis.html",
+            "time_published": "20250819T125400",
+            "authors": [
+                "Sixty Degrees Pharmaceuticals"
+            ],
+            "summary": "60 Degrees Pharma selects Mount Sinai as central site for Phase II tafenoquine trial in chronic babesiosis. enrollment starts Q4 2025, data 2026.",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/c950cab5-27b1-476f-befc-4d92a7389fdd",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": -0.048177,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SXTP",
+                    "relevance_score": "0.154738",
+                    "ticker_sentiment_score": "0.054566",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -292,6 +487,178 @@
             ]
         },
         {
+            "title": "TradePulse Power Inflow Alert: Oracle Reverses Early Weakness, Rises 1.9% - Oracle  ( NYSE:ORCL ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47206788/tradepulse-power-inflow-alert-oracle-reverses-early-weakness-rises-1-9",
+            "time_published": "20250819T125107",
+            "authors": [
+                "Finit"
+            ],
+            "summary": "Oracle Corp. ( ORCL ) experienced a Power Inflow Monday, a significant event for those who follow where smart money goes and value order flow analytics in their trading decisions. At 10:14 AM on August 18th, a significant trading signal occurred for Oracle Corp. ( ORCL ) as it demonstrated a ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999999"
+                }
+            ],
+            "overall_sentiment_score": 0.278583,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.274012",
+                    "ticker_sentiment_score": "0.238733",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Tria Federal Promotes Murali Mallina to Chief Technology Officer",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206786/tria-federal-promotes-murali-mallina-to-chief-technology-officer",
+            "time_published": "20250819T125100",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "ARLINGTON, Va., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Tria Federal ( Tria ) has promoted Murali Mallina to be the company's new Chief Technology Officer ( CTO ) .",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.378454,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Larry Ellison Once Said Bill Gates Isn't The Smartest Or Most 'Brilliant,' But Has Two Traits That Very Few Have-'Bill, Forgive Me' - Microsoft  ( NASDAQ:MSFT ) , IBM  ( NYSE:IBM ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47206762/larry-ellison-once-said-bill-gates-isnt-the-smartest-or-most-brilliant-but-has-two-traits-that-very-",
+            "time_published": "20250819T124944",
+            "authors": [
+                "Namrata Sen"
+            ],
+            "summary": "Larry Ellison lauded Billionaire Bill Gates for his exceptional business acumen, calling him one of the most remarkable business people he has ever met. Ellison, the co-founder of Oracle Corporation ORCL in a 2011 interview with TellTaleStory stated, \"There are a lot of brilliant, really ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Washington--Dc--Usa---Bill-Gates--Presid.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.464323,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.47672",
+                    "ticker_sentiment_score": "0.726452",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.47672",
+                    "ticker_sentiment_score": "0.329335",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why Globant Stock Faces More Downside And Remains A Risky Bet - Globant  ( NYSE:GLOB ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47206733/why-globant-stock-faces-more-downside-and-remains-a-risky-bet",
+            "time_published": "20250819T124630",
+            "authors": [
+                "Shivank Goswami"
+            ],
+            "summary": "Globant GLOB is currently in Phase 16 of its 18-phase Adhishthana cycle on the weekly chart. The stock is navigating through the Adhishthana Guna Triads, and the formation suggests a prolonged period of weakness. Here is how the cycle has unfolded so far and what investors need to keep in mind.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Globant-Guna-Triads-Adhishthana.png?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.503496"
+                }
+            ],
+            "overall_sentiment_score": -0.133355,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GLOB",
+                    "relevance_score": "0.50746",
+                    "ticker_sentiment_score": "-0.296171",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "CAVA",
+                    "relevance_score": "0.155451",
+                    "ticker_sentiment_score": "-0.153157",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Cannabix Technologies delivers Marijuana Breath Test Hardware to Omega Laboratories Inc.",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135718/0/en/Cannabix-Technologies-delivers-Marijuana-Breath-Test-Hardware-to-Omega-Laboratories-Inc.html",
+            "time_published": "20250819T124500",
+            "authors": [
+                "Cannabix Technologies Inc."
+            ],
+            "summary": "VANCOUVER, British Columbia, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Cannabix Technologies Inc. ( CSE: BLO ) ( OTC PINK: BLOZF ) ( Frankfurt: 8CT ) ( the \"Company or Cannabix\" ) reports that it has delivered multiple Cannabix Marijuana Breath Test ( \"MBT\" ) units to Omega Laboratories Inc. of Ohio, ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/669d9ddb-7b69-43e8-a693-b85d07ebc40e/cannabix-marijuana-breath-test-bcu-and-breath-cartridges-figure-1.jpg",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.097143,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BLOZF",
+                    "relevance_score": "0.129983",
+                    "ticker_sentiment_score": "0.050603",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BCTCF",
+                    "relevance_score": "0.043499",
+                    "ticker_sentiment_score": "0.004881",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Cannabix Technologies delivers Marijuana Breath Test Hardware to Omega Laboratories Inc. - Cannabix Technologies  ( OTC:BLOZF ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47206689/cannabix-technologies-delivers-marijuana-breath-test-hardware-to-omega-laboratories-inc",
             "time_published": "20250819T124500",
@@ -317,6 +684,43 @@
                     "ticker": "BCTCF",
                     "relevance_score": "0.041828",
                     "ticker_sentiment_score": "0.003881",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Cingulate Inc. Reports Second Quarter 2025 Financial Results and Provides Recent Highlights",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135717/0/en/Cingulate-Inc-Reports-Second-Quarter-2025-Financial-Results-and-Provides-Recent-Highlights.html",
+            "time_published": "20250819T124500",
+            "authors": [
+                "Cingulate Inc."
+            ],
+            "summary": "Submitted New Drug Application ( NDA ) to the FDA for lead asset CTx-1301Anticipate FDA Decision in Q4 2025 regarding NDA Acceptance with Potential PDUFA Date in ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/61f4cd24-74d3-4103-b8f8-a768ef66e0ec",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.714479"
+                }
+            ],
+            "overall_sentiment_score": 0.160178,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CING",
+                    "relevance_score": "0.319242",
+                    "ticker_sentiment_score": "0.120541",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
@@ -547,6 +951,253 @@
             ]
         },
         {
+            "title": "What's Going On With Medtronic Stock Tuesday? - Medtronic  ( NYSE:MDT ) ",
+            "url": "https://www.benzinga.com/markets/earnings/25/08/47206568/medtronic-lifts-annual-outlook-appoints-new-directors-in-post-elliott-strategic-shift",
+            "time_published": "20250819T123624",
+            "authors": [
+                "Vandana Singh"
+            ],
+            "summary": "Q1 sales hit $8.58 billion vs. $8.38 billion expected; adjusted EPS $1.26 vs. $1.23 est. FY26 sales guidance raised to $35.72 billion-$35.82 billion vs. $35.32 billion consensus. Get the exact trades and sectors to target before August's biggest earnings-driven market moves. Details here \u2192",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Chicago--Illinois--Usa--Aug-31--2023--Me.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.99994"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.314968,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MDT",
+                    "relevance_score": "0.588165",
+                    "ticker_sentiment_score": "0.464768",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SLP SECURITIES: Simulations Plus, Inc. Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law  ( NASDAQ:SLP )  - Simulations Plus  ( NASDAQ:SLP ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206542/slp-securities-simulations-plus-inc-shareholders-that-lost-money-may-have-been-affected-by-fraud-c",
+            "time_published": "20250819T123600",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces an investigation into Simulations Plus, Inc. SLP for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.2059,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.057767",
+                    "ticker_sentiment_score": "0.189035",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AWON",
+                    "relevance_score": "0.057767",
+                    "ticker_sentiment_score": "0.043006",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.057767",
+                    "ticker_sentiment_score": "0.189035",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SLP",
+                    "relevance_score": "0.782008",
+                    "ticker_sentiment_score": "0.314106",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "FLYW SECURITIES: Flywire Corporation Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law before the Class Action Deadline  ( NASDAQ:FLYW )  - Flywire  ( NASDAQ:FLYW ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206545/flyw-securities-flywire-corporation-shareholders-that-lost-money-may-have-been-affected-by-fraud-c",
+            "time_published": "20250819T123600",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces that a lawsuit has been filed against Flywire Corporation FLYW and certain of the Company's senior executives for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.134272,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FLYW",
+                    "relevance_score": "0.74841",
+                    "ticker_sentiment_score": "0.126424",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.076115",
+                    "ticker_sentiment_score": "0.192217",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.076115",
+                    "ticker_sentiment_score": "0.192217",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "SRPT SECURITIES: Sarepta Therapeutics, Inc. Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law before the Class Action Deadline  ( NASDAQ:SRPT )  - Sarepta Therapeutics  ( NASDAQ:SRPT ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206541/srpt-securities-sarepta-therapeutics-inc-shareholders-that-lost-money-may-have-been-affected-by-fr",
+            "time_published": "20250819T123600",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces that a lawsuit has been filed against Sarepta Therapeutics, Inc. SRPT and certain of the Company's senior executives for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.87644"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.104505,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SRPT",
+                    "relevance_score": "0.269776",
+                    "ticker_sentiment_score": "0.108427",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.068698",
+                    "ticker_sentiment_score": "0.190331",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.068698",
+                    "ticker_sentiment_score": "0.190331",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "CNC SECURITIES: Centene Corporation Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law before the Class Action Deadline  ( NYSE:CNC )  - Centene  ( NYSE:CNC ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206544/cnc-securities-centene-corporation-shareholders-that-lost-money-may-have-been-affected-by-fraud-co",
+            "time_published": "20250819T123600",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces that a lawsuit has been filed against Centene Corporation CNC and certain of the Company's senior executives for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.240049,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CNC",
+                    "relevance_score": "0.819522",
+                    "ticker_sentiment_score": "0.398236",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.071145",
+                    "ticker_sentiment_score": "0.190867",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.071145",
+                    "ticker_sentiment_score": "0.190867",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "BRBR SECURITIES: BellRing Brands, Inc. Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law  ( NYSE:BRBR )  - BellRing Brands  ( NYSE:BRBR ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47206543/brbr-securities-bellring-brands-inc-shareholders-that-lost-money-may-have-been-affected-by-fraud-c",
             "time_published": "20250819T123600",
@@ -635,6 +1286,294 @@
                     "relevance_score": "0.058188",
                     "ticker_sentiment_score": "0.28607",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "RXST SECURITIES: RxSight, Inc. Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law before the Class Action Deadline  ( NASDAQ:RXST )  - RxSight  ( NASDAQ:RXST ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206526/rxst-securities-rxsight-inc-shareholders-that-lost-money-may-have-been-affected-by-fraud-contact-b",
+            "time_published": "20250819T123500",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces that a lawsuit has been filed against RxSight, Inc. RXST and certain of the Company's senior executives for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.796627"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.156722,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RXST",
+                    "relevance_score": "0.751437",
+                    "ticker_sentiment_score": "0.198687",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.070725",
+                    "ticker_sentiment_score": "0.190769",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.070725",
+                    "ticker_sentiment_score": "0.190769",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Nvidia's Upcoming Earnings Report Puts Direxion's NVDA-Focused Bull And Bear Funds In The Limelight - NVIDIA  ( NASDAQ:NVDA ) , Direxion Daily NVDA Bear 1X Shares  ( NASDAQ:NVDD ) ",
+            "url": "https://www.benzinga.com/etfs/specialty-etfs/25/08/47206497/nvidias-upcoming-earnings-report-puts-direxions-nvda-focused-bull-and-bear-funds-in-the-limel",
+            "time_published": "20250819T123342",
+            "authors": [
+                "JE Insights"
+            ],
+            "summary": "Tech juggernaut Nvidia is set to release its Q2 earnings results on Aug. 27 after the market close. AI enthusiasm clashes with an ultra-rich premium, fueling relevance for Direxion's NVDU and NVDD ETFs.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Screenshot-2025-08-19-at-6-02-02PM.png?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999966"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.96136"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.175898,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GS",
+                    "relevance_score": "0.042571",
+                    "ticker_sentiment_score": "0.144253",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.714306",
+                    "ticker_sentiment_score": "0.321711",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.042571",
+                    "ticker_sentiment_score": "0.144253",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "LINE SECURITIES: Lineage, Inc. Shareholders that Lost Money may have been Affected by Fraud -- Contact BFA Law before the Class Action Deadline  ( NASDAQ:LINE )  - Lineage  ( NASDAQ:LINE ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206313/line-securities-lineage-inc-shareholders-that-lost-money-may-have-been-affected-by-fraud-contact-b",
+            "time_published": "20250819T123300",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Leading securities law firm Bleichmar Fonti & Auld LLP announces that a lawsuit has been filed against Lineage, Inc. LINE and certain of the Company's senior executives and directors for potential violations of the federal securities laws.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.769861"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.918141"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.128581,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TRI",
+                    "relevance_score": "0.066598",
+                    "ticker_sentiment_score": "0.189941",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LINE",
+                    "relevance_score": "0.757965",
+                    "ticker_sentiment_score": "0.122237",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.066598",
+                    "ticker_sentiment_score": "0.189941",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "374Water's AirSCWO Technology Destroys PFAS 'Forever Chemicals' in Landfill Leachate",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135705/0/en/374Water-s-AirSCWO-Technology-Destroys-PFAS-Forever-Chemicals-in-Landfill-Leachate.html",
+            "time_published": "20250819T123100",
+            "authors": [
+                "374Water"
+            ],
+            "summary": "DURHAM, N.C., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- 374Water Inc. ( NASDAQ: SCWO ) ( \"374Water\" ) ( the \"Company\" ) , a global leader in organic waste destruction technology and services for the municipal, federal, and industrial markets, today announced the successful waste destruction of toxic ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/9a622b9a-be3a-4c5a-be91-4f54bb60eed3",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": -0.086109,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GIC",
+                    "relevance_score": "0.037446",
+                    "ticker_sentiment_score": "0.038876",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SCWO",
+                    "relevance_score": "0.148961",
+                    "ticker_sentiment_score": "-0.137101",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WM",
+                    "relevance_score": "0.112008",
+                    "ticker_sentiment_score": "0.015239",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "374Water's AirSCWO Technology Destroys PFAS 'Forever Chemicals' in Landfill Leachate - 374Water  ( NASDAQ:SCWO ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206289/374waters-airscwo-technology-destroys-pfas-forever-chemicals-in-landfill-leachate",
+            "time_published": "20250819T123100",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "DURHAM, N.C., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- 374Water Inc. SCWO ( \"374Water\" ) ( the \"Company\" ) , a global leader in organic waste destruction technology and services for the municipal, federal, and industrial markets, today announced the successful waste destruction of toxic PFAS in ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": -0.083487,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GIC",
+                    "relevance_score": "0.035821",
+                    "ticker_sentiment_score": "0.038798",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SCWO",
+                    "relevance_score": "0.142565",
+                    "ticker_sentiment_score": "-0.129078",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "WM",
+                    "relevance_score": "0.107175",
+                    "ticker_sentiment_score": "0.014957",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Empowering the Self-Directed Investor: Crowd Street Taps Leading Investment Consultant Callan to Support Expanding Access Beyond Commercial Real Estate and into the Broader Private Markets",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206283/empowering-the-self-directed-investor-crowd-street-taps-leading-investment-consultant-callan-to-su",
+            "time_published": "20250819T123035",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Crowd Street, the private market investment platform helping members achieve their financial goals by providing access to investment opportunities, today announced a new strategic relationship with Callan, a trusted advisor to hundreds of ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.343182,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SDEC",
+                    "relevance_score": "0.054483",
+                    "ticker_sentiment_score": "0.280971",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "REZNF",
+                    "relevance_score": "0.054483",
+                    "ticker_sentiment_score": "0.009005",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -731,6 +1670,39 @@
             ]
         },
         {
+            "title": "La Rosa Holdings Corp. Reports 27% Year-Over-Year Increase in Revenue to $40.7 Million for First Half of 2025 as Compared to First Half of 2024",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135702/0/en/La-Rosa-Holdings-Corp-Reports-27-Year-Over-Year-Increase-in-Revenue-to-40-7-Million-for-First-Half-of-2025-as-Compared-to-First-Half-of-2024.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "La Rosa Holdings Corp."
+            ],
+            "summary": "Q2 2025 Revenue Increased 22% Year-Over Year to $23.2 Million as Compared to Q2 2024 Q2 2025 Revenue Increased 22% Year-Over Year to $23.2 Million as Compared to ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/f854f31e-8844-4c15-a86b-772ced2fcb2a",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999999"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.714479"
+                }
+            ],
+            "overall_sentiment_score": 0.186786,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LRHC",
+                    "relevance_score": "0.36237",
+                    "ticker_sentiment_score": "0.219416",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Cracker Barrel Teams up with Country Music Star Jordan Davis to Invite Guests to Discover \"All the More\" this Fall - Cracker Barrel Old  ( NASDAQ:CBRL ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47206271/cracker-barrel-teams-up-with-country-music-star-jordan-davis-to-invite-guests-to-discover-all-the-",
             "time_published": "20250819T123000",
@@ -764,6 +1736,245 @@
             ]
         },
         {
+            "title": "HydroGraph Adds Growth Strategist and Defense Industry Expert Cordell Bennigson to Its Board - Hydrograph Clean Power  ( OTC:HGRAF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206217/hydrograph-adds-growth-strategist-and-defense-industry-expert-cordell-bennigson-to-its-board",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "VANCOUVER, British Columbia, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- HydroGraph Clean Power Inc. ( CSE: \u200eHG ) HGRAF ( the \"Company\" or \"HydroGraph\" ) , producer of one of the world's highest purity graphenes, today announced the appointment of technology executive, military veteran and leadership ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.368707,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Inspira Secures $27 Million Government Binding Purchase Order for ART100 Systems with Full Payment in 2025 - Inspira Technologies Oxy  ( NASDAQ:IINN ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47206212/inspira-secures-27-million-government-binding-purchase-order-for-art100-systems-with-full-payment-",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "RA'ANANA, Israel, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Inspira\u2122 Technologies OXY B.H.N. Ltd.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                }
+            ],
+            "overall_sentiment_score": 0.186252,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Vivos Therapeutics Schedules Release of Second Quarter 2025 Financial Results and Conference Call",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135692/0/en/Vivos-Therapeutics-Schedules-Release-of-Second-Quarter-2025-Financial-Results-and-Conference-Call.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Inc",
+                "Vivos Therapeutics"
+            ],
+            "summary": "LITTLETON, Colo., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Vivos Therapeutics, Inc. ( \"Vivos\" or the \"Company'' ) ( NASDAQ: VVOS ) , a leading medical device and technology company specializing in the development and commercialization of highly effective proprietary treatments for sleep related ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/22d07f60-2e17-421d-bbc3-748c2402061e",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": 0.069593,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VVOS",
+                    "relevance_score": "0.17179",
+                    "ticker_sentiment_score": "0.039104",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "HydroGraph Adds Growth Strategist and Defense Industry Expert Cordell Bennigson to Its Board",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135682/0/en/HydroGraph-Adds-Growth-Strategist-and-Defense-Industry-Expert-Cordell-Bennigson-to-Its-Board.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Hydrograph Clean Power Inc."
+            ],
+            "summary": "VANCOUVER, British Columbia, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- HydroGraph Clean Power Inc. ( CSE: \u200eHG ) ( OTCQB: HGRAF ) ( the \"Company\" or \"HydroGraph\" ) , producer of one of the world's highest purity graphenes, today announced the appointment of technology executive, military veteran and ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/9ed5b64a-32d8-4383-86fc-cdde33f41b0e",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.276179,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "iPower Inc. Announces Arrival of U.S. Packaging Production Line and Initial Orders for Domestic Manufacturing Venture",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135683/0/en/iPower-Inc-Announces-Arrival-of-U-S-Packaging-Production-Line-and-Initial-Orders-for-Domestic-Manufacturing-Venture.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "IPOWER"
+            ],
+            "summary": "First U.S. Production Line Delivered. Assembly and Test Run Phase to Commence, Advancing iPower's \"Made In USA\" Initiative First U.S. Production Line Delivered. Assembly and Test Run Phase to Commence, Advancing iPower's \"Made In USA\" Initiative ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/12569efe-378b-4373-9e70-830792ebbae8",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.198123,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IPW",
+                    "relevance_score": "0.580018",
+                    "ticker_sentiment_score": "0.313185",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Propanc Biopharma Announces Closing of Public Offering and Uplisting to NASDAQ",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135687/0/en/Propanc-Biopharma-Announces-Closing-of-Public-Offering-and-Uplisting-to-NASDAQ.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Inc.",
+                "Propanc Biopharma"
+            ],
+            "summary": "Propanc Biopharma closes an underwritten public offering of 1,000,000 shares of its common stock at a price of $4.00 per share ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/0de2a486-4708-45bf-a406-f462ad395dec",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.976913"
+                }
+            ],
+            "overall_sentiment_score": 0.038359,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "PainReform/DeepSolar Accepted into NVIDIA Connect Program",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135689/0/en/PainReform-DeepSolar-Accepted-into-NVIDIA-Connect-Program.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "PainReform Ltd"
+            ],
+            "summary": "Acceptance to NVIDIA Connect Program offers access to unique tools for the development of DeepSolar's nextgen, AI-driven, solar forecasting platform to improve weather prediction accuracy by up to 50% and optimize energy asset performance Acceptance to NVIDIA Connect Program offers access to ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/26041366-4c41-4bb3-a1da-6c516bd9cb6b",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                }
+            ],
+            "overall_sentiment_score": 0.312632,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "RENI",
+                    "relevance_score": "0.032207",
+                    "ticker_sentiment_score": "0.27103",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.222546",
+                    "ticker_sentiment_score": "0.172132",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "PRFX",
+                    "relevance_score": "0.253316",
+                    "ticker_sentiment_score": "0.207864",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "EKSO",
+                    "relevance_score": "0.032207",
+                    "ticker_sentiment_score": "0.149331",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SBGSF",
+                    "relevance_score": "0.032207",
+                    "ticker_sentiment_score": "0.149331",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "XOM",
+                    "relevance_score": "0.032207",
+                    "ticker_sentiment_score": "0.149331",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Allspring Closed-End Funds Declare Monthly and Quarterly Distributions - Allspring Income Opps  ( AMEX:EAD ) , Allspring Glb Div Opp  ( NYSE:EOD ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/n47206248/allspring-closed-end-funds-declare-monthly-and-quarterly-distributions",
             "time_published": "20250819T123000",
@@ -788,6 +1999,43 @@
             "overall_sentiment_score": 0.238184,
             "overall_sentiment_label": "Somewhat-Bullish",
             "ticker_sentiment": []
+        },
+        {
+            "title": "Mercurity Fintech Holding Inc. Announces Closing of $6 Million Private Placement Financing to Support Digital Asset Treasury Strategy",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135686/0/en/Mercurity-Fintech-Holding-Inc-Announces-Closing-of-6-Million-Private-Placement-Financing-to-Support-Digital-Asset-Treasury-Strategy.html",
+            "time_published": "20250819T123000",
+            "authors": [
+                "Mercurity Fintech Holding Inc."
+            ],
+            "summary": "New York, NY, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Mercurity Fintech Holding Inc. ( the \"Company,\" \"we,\" \"us,\" \"our company,\" or \"MFH\" ) ( Nasdaq: MFH ) , a digital fintech group, is pleased to announce the successful closing of a private placement financing.",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.682689"
+                }
+            ],
+            "overall_sentiment_score": 0.256093,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MFH",
+                    "relevance_score": "0.469253",
+                    "ticker_sentiment_score": "0.486463",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
         },
         {
             "title": "Lotus Technology Received up to $300 Million Funding Commitment to Advance Business Development and Strengthen Liquidity - Lotus Technology  ( NASDAQ:LOT ) ",
@@ -818,1236 +2066,6 @@
                     "ticker": "LOT",
                     "relevance_score": "0.197011",
                     "ticker_sentiment_score": "0.271582",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Soleno Therapeutics  ( SLNO )  Drops Amid Critical Scorpion Report -- Hagens Berman - Soleno Therapeutics  ( NASDAQ:SLNO ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47206151/soleno-therapeutics-slno-drops-amid-critical-scorpion-report-hagens-berman",
-            "time_published": "20250819T122125",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SAN FRANCISCO, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- On August 15, 2025, shares in Soleno Therapeutics, Inc. SLNO experienced a significant drop following the release of a highly critical report by Scorpion Capital. Hagens Berman, a national shareholders rights firm, has opened an investigation ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.024461,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SLNO",
-                    "relevance_score": "0.123209",
-                    "ticker_sentiment_score": "-0.023013",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "If You Own These 5 Tech Stocks, Watch Out - Their Momentum Is Fading Fast - Digital Turbine  ( NASDAQ:APPS ) , Blend Labs  ( NYSE:BLND ) ",
-            "url": "https://www.benzinga.com/markets/equities/25/08/47206148/if-you-own-these-5-tech-stocks-watch-out-their-momentum-is-fading-fast",
-            "time_published": "20250819T122113",
-            "authors": [
-                "Rishabh Mishra"
-            ],
-            "summary": "A few notable software application companies are showing signs of slowing momentum. These firms have experienced a significant drop in their momentum percentile scores over the past week, signaling a potential cooling of investor enthusiasm.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/A-Big-Bet-on-AI-and-Tech-Infrastructure.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.995077"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.048601,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APPS",
-                    "relevance_score": "0.140896",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "IVZ",
-                    "relevance_score": "0.070725",
-                    "ticker_sentiment_score": "0.100097",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BLND",
-                    "relevance_score": "0.140896",
-                    "ticker_sentiment_score": "0.098814",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "LEEF Brands Reports Second Quarter 2025 Financial Results",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135674/0/en/LEEF-Brands-Reports-Second-Quarter-2025-Financial-Results.html",
-            "time_published": "20250819T122000",
-            "authors": [
-                "LEEF Brands Inc."
-            ],
-            "summary": "LEEF Brands reports Q2 revenue of $8.7M (+10% YoY), with NY license and first Salisbury Ranch harvest set to drive margin growth in 2H 2025.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/5c2d9556-e9bd-49ce-ac88-d5752dae280f",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.684621"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.227325,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.139265",
-                    "ticker_sentiment_score": "0.093453",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "BiomX Provides Update on BX004 Phase 2b Trial for the Treatment of Patients with Cystic Fibrosis",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135672/0/en/BiomX-Provides-Update-on-BX004-Phase-2b-Trial-for-the-Treatment-of-Patients-with-Cystic-Fibrosis.html",
-            "time_published": "20250819T121900",
-            "authors": [
-                "BiomX Inc"
-            ],
-            "summary": "U.S. FDA has placed a clinical hold on the Phase 2b study as it reviews data submitted by BiomX on third-party nebulizer used to deliver BX004. no concerns were raised in the clinical hold notification regarding the BX004 drug candidate ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/d2c84a29-3ba3-417f-b71d-e67f2f0d2586",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.092674,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTRK",
-                    "relevance_score": "0.034332",
-                    "ticker_sentiment_score": "-0.016493",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Caitlin Long Lauds The Fed's Crypto Shift, But There's A Twist",
-            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47206080/caitlin-long-lauds-the-feds-crypto-shift-but-theres-a-twist",
-            "time_published": "20250819T121840",
-            "authors": [
-                "Murtuza J Merchant"
-            ],
-            "summary": "She said community banks could benefit if compliance costs ease through regulatory clarity and interbank information sharing. Long expects the Clarity Act to pass this year, supported by President Trump, further cementing a federal framework for crypto.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Headquarter-Of-The-Federal-Reserve-In-Wa.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.9545"
-                }
-            ],
-            "overall_sentiment_score": 0.230484,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FRBA",
-                    "relevance_score": "0.066414",
-                    "ticker_sentiment_score": "0.205677",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.066414",
-                    "ticker_sentiment_score": "0.147365",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.066414",
-                    "ticker_sentiment_score": "0.147365",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.066414",
-                    "ticker_sentiment_score": "0.25906",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "What's Going On With Home Depot Stock Tuesday? - Home Depot  ( NYSE:HD ) ",
-            "url": "https://www.benzinga.com/markets/earnings/25/08/47206055/home-depot-navigates-traffic-decline-reaffirms-annual-outlook",
-            "time_published": "20250819T121627",
-            "authors": [
-                "Akanksha Bakshi"
-            ],
-            "summary": "Q2 adjusted EPS of $4.68 and revenue of $45.277B both missed Wall Street estimates. Home Depot reaffirmed fiscal 2025 guidance with sales forecast at $163.980B and adjusted EPS at $14.94. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/The-Home-Depot-Red--White--and-Renovate.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Economy - Fiscal",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.77141"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.967645"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.06162,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.058903",
-                    "ticker_sentiment_score": "0.147",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HD",
-                    "relevance_score": "0.395012",
-                    "ticker_sentiment_score": "0.147837",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.058903",
-                    "ticker_sentiment_score": "0.147",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Nuwellis Signs Letter of Intent to Explore Acquisition of Rendiatech Ltd., A Real-Time Fluid Monitoring Company",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135669/26106/en/Nuwellis-Signs-Letter-of-Intent-to-Explore-Acquisition-of-Rendiatech-Ltd-A-Real-Time-Fluid-Monitoring-Company.html",
-            "time_published": "20250819T121500",
-            "authors": [
-                "Nuwellis",
-                "Inc."
-            ],
-            "summary": "Proposed acquisition supports strategy to drive technology expansion of fluid management offering to include continuous renal health monitoring technologies supporting the full patient journey, from early risk assessment to targeted fluid removal ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/a7338565-263b-4f16-98d1-16fbce69070d",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.239977,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NUWE",
-                    "relevance_score": "0.462953",
-                    "ticker_sentiment_score": "0.381329",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Ocean Power Technologies Unveils Enhanced Merrows\u2122 Maritime Domain Awareness Solution - Ocean Power Techs  ( AMEX:OPTT ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47206045/ocean-power-technologies-unveils-enhanced-merrows-maritime-domain-awareness-solution",
-            "time_published": "20250819T121500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "MONROE TOWNSHIP, N.J., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Ocean Power Technologies, Inc. OPTT ( \"OPT\" or the \"Company\" ) , a leader in intelligent maritime solutions, today announced a major upgrade to its AI-capable Merrows\u2122 Maritime Domain Awareness Solution ( MDAS ) .",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.650727"
-                }
-            ],
-            "overall_sentiment_score": 0.311602,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Nuwellis Signs Letter of Intent to Explore Acquisition of Rendiatech Ltd., A Real-Time Fluid Monitoring Company - Nuwellis  ( NASDAQ:NUWE ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47206046/nuwellis-signs-letter-of-intent-to-explore-acquisition-of-rendiatech-ltd-a-real-time-fluid-monitor",
-            "time_published": "20250819T121500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Proposed acquisition supports strategy to drive technology expansion of fluid management offering to include continuous renal health monitoring technologies supporting the full patient journey, from early risk assessment to targeted fluid removal MINNEAPOLIS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Mergers",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.221501,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NUWE",
-                    "relevance_score": "0.438268",
-                    "ticker_sentiment_score": "0.369021",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Ocean Power Technologies Unveils Enhanced Merrows\u2122 Maritime Domain Awareness Solution",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135671/9069/en/Ocean-Power-Technologies-Unveils-Enhanced-Merrows-Maritime-Domain-Awareness-Solution.html",
-            "time_published": "20250819T121500",
-            "authors": [
-                "Ocean Power Technologies",
-                "Inc."
-            ],
-            "summary": "MONROE TOWNSHIP, N.J., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Ocean Power Technologies, Inc. ( NYSE American: OPTT ) ( \"OPT\" or the \"Company\" ) , a leader in intelligent maritime solutions, today announced a major upgrade to its AI-capable Merrows\u2122 Maritime Domain Awareness Solution ( MDAS ) .",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/37cacdbe-8798-448b-acbc-529b6949576c",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.318352,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Profusa Welcomes Former Acting U.S. Veterans Affairs Secretary Peter O'Rourke as Lead Independent Director; Adds Seasoned Finance Executive Fred Knechtel as CFO",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135670/0/en/Profusa-Welcomes-Former-Acting-U-S-Veterans-Affairs-Secretary-Peter-O-Rourke-as-Lead-Independent-Director-Adds-Seasoned-Finance-Executive-Fred-Knechtel-as-CFO.html",
-            "time_published": "20250819T121500",
-            "authors": [
-                "Inc.",
-                "Profusa"
-            ],
-            "summary": "Board addition served in the Trump Administration, overseeing 1,300 facilities serving more than 9 million veterans. New CFO has led finance and operations at companies including Northrop Grumman, Stanley Black & Decker, and DuPont ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/a8137a61-b858-48da-9e47-1f1bf8f6ddba",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.209929,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AZTA",
-                    "relevance_score": "0.043186",
-                    "ticker_sentiment_score": "0.178315",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "PFSA",
-                    "relevance_score": "0.670305",
-                    "ticker_sentiment_score": "0.2343",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "NOC",
-                    "relevance_score": "0.086245",
-                    "ticker_sentiment_score": "0.166997",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SWK",
-                    "relevance_score": "0.086245",
-                    "ticker_sentiment_score": "0.166997",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.043186",
-                    "ticker_sentiment_score": "-0.029707",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Jupiter Neurosciences Names NBA Legend Chris Webber as Second Nugevia\u2122 Brand Ambassador",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135668/0/en/Jupiter-Neurosciences-Names-NBA-Legend-Chris-Webber-as-Second-Nugevia-Brand-Ambassador.html",
-            "time_published": "20250819T121200",
-            "authors": [
-                "Inc.",
-                "Jupiter Neurosciences"
-            ],
-            "summary": "Partnership expands momentum for launch of new longevity supplement line powered by clinical science and performance-driven innovation ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/0382f124-47ce-4422-b016-05955e22d599/picture1.png",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [],
-            "overall_sentiment_score": 0.293916,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "JUNS",
-                    "relevance_score": "0.306484",
-                    "ticker_sentiment_score": "0.262104",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Block Advisors Awards Six Women-Owned Small Businesses with Second Annual 'Fund Her Future' Grant",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135667/0/en/Block-Advisors-Awards-Six-Women-Owned-Small-Businesses-with-Second-Annual-Fund-Her-Future-Grant.html",
-            "time_published": "20250819T120700",
-            "authors": [
-                "HRB Tax Group",
-                "Inc."
-            ],
-            "summary": "Block Advisors by H&R Block announces six 2025 Fund Her Future Grant Recipients to receive funding and a year of small business services.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/2e02de28-a0d3-4f68-b230-236d79fa5d32",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [],
-            "overall_sentiment_score": 0.380107,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "HRB",
-                    "relevance_score": "0.239698",
-                    "ticker_sentiment_score": "0.345712",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "BSQKZ",
-                    "relevance_score": "0.040553",
-                    "ticker_sentiment_score": "0.286823",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Block Advisors Awards Six Women-Owned Small Businesses with Second Annual 'Fund Her Future' Grant - H&R Block  ( NYSE:HRB ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205948/block-advisors-awards-six-women-owned-small-businesses-with-second-annual-fund-her-future-grant",
-            "time_published": "20250819T120700",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "KANSAS CITY, Mo., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Block Advisors by H&R Block today announces the six recipients of its second annual Fund Her Future grant program. The program provides $100,000 in grants to women-owned small businesses.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.377774,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "HRB",
-                    "relevance_score": "0.233931",
-                    "ticker_sentiment_score": "0.33953",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "BSQKZ",
-                    "relevance_score": "0.039548",
-                    "ticker_sentiment_score": "0.286423",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Silo Pharma's PTSD Candidate SPC-15 Achieves Positive Safety Milestone, Paving Way for Accelerated Clinical Trials Under 505 ( b )  ( 2 )  Pathway",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135664/0/en/Silo-Pharma-s-PTSD-Candidate-SPC-15-Achieves-Positive-Safety-Milestone-Paving-Way-for-Accelerated-Clinical-Trials-Under-505-b-2-Pathway.html",
-            "time_published": "20250819T120500",
-            "authors": [
-                "Silo Pharma",
-                "Inc."
-            ],
-            "summary": "SPC-15's intranasal spray formulation meets safety standards for clinical trial development ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/3b635464-4382-4b8b-8175-39cc32e08050",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.227998,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "A Collector's Dream in Olive Yellow Green, This 1995 Defender 110 Was Built for the Open Horizon",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135665/0/en/A-Collector-s-Dream-in-Olive-Yellow-Green-This-1995-Defender-110-Was-Built-for-the-Open-Horizon.html",
-            "time_published": "20250819T120500",
-            "authors": [
-                "E.C.D. Automotive Design"
-            ],
-            "summary": "Introduces Project Daybreak, a custom-built Defender 110 that perfectly balances rugged capability, refined comfort, and timeless heritage.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/94d79a21-1a41-416c-84aa-7f5ba6e2ed6d/daybreak1.jpg",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.366314,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ECDA",
-                    "relevance_score": "0.166169",
-                    "ticker_sentiment_score": "0.303961",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Former Google Exec Outlines the High-Stakes Battle Behind Google Reviews on Maury Blackman's Great Minds Think Data",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47205918/former-google-exec-outlines-the-high-stakes-battle-behind-google-reviews-on-maury-blackmans-great-",
-            "time_published": "20250819T120500",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "SAN FRANCISCO, Aug. 19, 2025 /PRNewswire/ -- In The Data Behind the Stars, a new episode of Great Minds Think Data, Maury Blackman, CEO of The Transparency Company, interviews Brad Wetherall, former Director of Global Operations for Google My Business.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": -0.036454,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SPOT",
-                    "relevance_score": "0.071784",
-                    "ticker_sentiment_score": "0.32245",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.281422",
-                    "ticker_sentiment_score": "-0.126338",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "24/7 Market News: VENU Exceeds Development Demand Expectations Through Ryan LLC Partnership",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135663/0/en/24-7-Market-News-VENU-Exceeds-Development-Demand-Expectations-Through-Ryan-LLC-Partnership.html",
-            "time_published": "20250819T120500",
-            "authors": [
-                "24/7 Market News and VENU"
-            ],
-            "summary": "VENU (NYSE American: VENU) is now in active discussions with 38 municipalities across the nation concerning its state of the art live music venues ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/ae238b3a-0a50-411d-b4df-532456278d54",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.371203,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ARMK",
-                    "relevance_score": "0.056011",
-                    "ticker_sentiment_score": "0.108897",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "New PXM Manifesto Demonstrates Urgency of Leading in the Age of Agentic AI",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205909/new-pxm-manifesto-demonstrates-urgency-of-leading-in-the-age-of-agentic-ai",
-            "time_published": "20250819T120500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "BOSTON, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Salsify, the leading Product Experience Management ( PXM ) platform, today announced the publication of \"The PXM AI Manifesto,\" a no-nonsense guide for digital commerce leaders.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.220868,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.049221",
-                    "ticker_sentiment_score": "-0.05341",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "KO",
-                    "relevance_score": "0.049221",
-                    "ticker_sentiment_score": "0.222138",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "LRLCF",
-                    "relevance_score": "0.049221",
-                    "ticker_sentiment_score": "0.222138",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DASH",
-                    "relevance_score": "0.049221",
-                    "ticker_sentiment_score": "0.222138",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ASCCF",
-                    "relevance_score": "0.049221",
-                    "ticker_sentiment_score": "0.222138",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "A Collector's Dream in Olive Yellow Green, This 1995 Defender 110 Was Built for the Open Horizon - ECD Automotive Design  ( NASDAQ:ECDA ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205908/a-collectors-dream-in-olive-yellow-green-this-1995-defender-110-was-built-for-the-open-horizon",
-            "time_published": "20250819T120500",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "KISSIMMEE, Fla., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- ECD Automotive Design, the world's leader in reimagined Land Rovers, proudly introduces Project Daybreak, a custom-built Defender 110 that perfectly balances rugged capability, refined comfort, and timeless heritage.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.332189,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ECDA",
-                    "relevance_score": "0.180798",
-                    "ticker_sentiment_score": "0.31543",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Wyoming launches Visa-supported FRNT stablecoin on 7 blockchains",
-            "url": "https://cointelegraph.com/news/wyoming-frnt-stablecoin-visa-support-7-blockchains",
-            "time_published": "20250819T120327",
-            "authors": [
-                "Helen Partz"
-            ],
-            "summary": "Wyoming announced the mainnet launch of the Frontier Stable Token stablecoin, becoming one of the first US states to issue a stablecoin.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c249-461c-7434-92ca-0c0ea170fb94",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.99489"
-                }
-            ],
-            "overall_sentiment_score": 0.177693,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.092569",
-                    "ticker_sentiment_score": "0.063925",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.092569",
-                    "ticker_sentiment_score": "0.061017",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Why Palo Alto Shares Are Trading Higher By Around 7%; Here Are 20 Stocks Moving Premarket - Color Star Tech  ( NASDAQ:ADD ) , Adecoagro  ( NYSE:AGRO ) ",
-            "url": "https://www.benzinga.com/trading-ideas/movers/25/08/47205627/why-palo-alto-shares-are-trading-higher-by-around-7-here-are-20-stocks-moving-premarket",
-            "time_published": "20250819T120109",
-            "authors": [
-                "Avi Kapoor"
-            ],
-            "summary": "Shares of Palo Alto Networks, Inc. PANW rose sharply in pre-market trading as the company reported better-than-expected financial results for the fourth quarter of fiscal 2025 and issued strong guidance for fiscal 2026 after the market closed on Monday.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Q4-Outperformance.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.2"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.947132"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "0.2"
-                }
-            ],
-            "overall_sentiment_score": 0.193816,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ADD",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.204058",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "FLXS",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.326516",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "LASE",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.110385",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "XYF",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PGEN",
-                    "relevance_score": "0.172507",
-                    "ticker_sentiment_score": "0.206967",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "FN",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.151953",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SNGX",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "WALD",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AWON",
-                    "relevance_score": "0.057907",
-                    "ticker_sentiment_score": "0.194",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "XNET",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "-0.290544",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "IOVA",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MB",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "-0.21053",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "PLYM",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.274781",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ALXO",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "-0.047145",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AGRO",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "-0.354537",
-                    "ticker_sentiment_label": "Bearish"
-                },
-                {
-                    "ticker": "BINI",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.175594",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GLMD",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "-0.014526",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PANW",
-                    "relevance_score": "0.115509",
-                    "ticker_sentiment_score": "0.244328",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "iBio Announces Pricing of $50 Million Public Offering",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135662/0/en/iBio-Announces-Pricing-of-50-Million-Public-Offering.html",
-            "time_published": "20250819T120100",
-            "authors": [
-                "iBio",
-                "Inc."
-            ],
-            "summary": "SAN DIEGO, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- iBio, Inc. ( Nasdaq: IBIO ) , an AI-driven innovator of precision antibody therapies, today announced the pricing of an underwritten public offering ( the \"offering\" ) of ( i ) pre-funded warrants to purchase 71,540,000 shares of iBio's common stock ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/c472b1f4-0d21-4a83-b703-3214f1faebbc",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999491"
-                }
-            ],
-            "overall_sentiment_score": 0.119427,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "STT",
-                    "relevance_score": "0.029113",
-                    "ticker_sentiment_score": "0.051441",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Fuel Tech Awarded Air Pollution Control Orders Totaling $3.2 Million",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135661/0/en/Fuel-Tech-Awarded-Air-Pollution-Control-Orders-Totaling-3-2-Million.html",
-            "time_published": "20250819T120100",
-            "authors": [
-                "Inc",
-                "Fuel Tech"
-            ],
-            "summary": "WARRENVILLE, Ill., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Fuel Tech, Inc. ( NASDAQ: FTEK ) , a technology company using advanced engineering processes to provide emissions control systems and water treatment technologies in utility and industrial applications, today announced the receipt of air ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/a2e4cd11-2467-4d09-852f-362d775cee84",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.576289"
-                }
-            ],
-            "overall_sentiment_score": 0.173332,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTEK",
-                    "relevance_score": "0.326129",
-                    "ticker_sentiment_score": "0.196145",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Fuel Tech Awarded Air Pollution Control Orders Totaling $3.2 Million - Fuel Tech  ( NASDAQ:FTEK ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205618/fuel-tech-awarded-air-pollution-control-orders-totaling-3-2-million",
-            "time_published": "20250819T120100",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "WARRENVILLE, Ill., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Fuel Tech, Inc.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.891286"
-                }
-            ],
-            "overall_sentiment_score": 0.177384,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTEK",
-                    "relevance_score": "0.309725",
-                    "ticker_sentiment_score": "0.186342",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "SpyGlass Pharma Appoints Elizabeth O'Farrell to its Board of Directors - Genmab  ( NASDAQ:GMAB ) , Geron  ( NASDAQ:GERN ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205518/spyglass-pharma-appoints-elizabeth-ofarrell-to-its-board-of-directors",
-            "time_published": "20250819T120013",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "ALISO VIEJO, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- SpyGlass Pharma\u2122, a privately held ophthalmic biotechnology company, today announced the appointment of Elizabeth ( Liz ) O'Farrell to its Board of Directors as an Independent Director and Chair of the Audit Committee, effective ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.218451,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GMAB",
-                    "relevance_score": "0.123844",
-                    "ticker_sentiment_score": "0.073299",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "LNSR",
-                    "relevance_score": "0.123844",
-                    "ticker_sentiment_score": "0.073299",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GERN",
-                    "relevance_score": "0.123844",
-                    "ticker_sentiment_score": "0.073299",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "CLEAR to Launch eGate Pilot Program at Select U.S. Airports Ahead of FIFA World Cup 2026 - Clear Secure  ( NYSE:YOU ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205453/clear-to-launch-egate-pilot-program-at-select-u-s-airports-ahead-of-fifa-world-cup-2026",
-            "time_published": "20250819T120000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- CLEAR YOU, the secure identity company, today announced the launch of biometric eGates to help modernize America's airports ahead of the FIFA World Cup 2026 games. CLEAR is investing to improve security and the traveler experience at no cost to ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.744043"
-                }
-            ],
-            "overall_sentiment_score": 0.415298,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Interact Launches New Features to Expand Its Industry-Leading Employee Experience Platform",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205441/interact-launches-new-features-to-expand-its-industry-leading-employee-experience-platform",
-            "time_published": "20250819T120000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "MANCHESTER, United Kingdom and NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Interact, the provider of the Employee Experience ( EX ) Platform that powers the world's best workplaces, today announced a significant expansion of its platform capabilities with a host of new features and products ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.425289,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MANU",
-                    "relevance_score": "0.059194",
-                    "ticker_sentiment_score": "0.160004",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.059194",
-                    "ticker_sentiment_score": "0.049989",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NOW",
-                    "relevance_score": "0.059194",
-                    "ticker_sentiment_score": "0.049989",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "AgEagle Aerial Systems and Drummond Ltd. Pioneer Advanced Drone Operations in Colombia",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135632/0/en/AgEagle-Aerial-Systems-and-Drummond-Ltd-Pioneer-Advanced-Drone-Operations-in-Colombia.html",
-            "time_published": "20250819T120000",
-            "authors": [
-                "Inc.",
-                "AgEagle Aerial Systems"
-            ],
-            "summary": "Drummond's New Certifications for BVLOS, Night Flights, and Multi-Drone Operations with AgEagle's eBee X Enhance Safety and Efficiency in Mining ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/0d6de7df-9eb6-495c-9606-97aebce30194",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.188388,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "zSpace Empowers Educators with zKnow\u2122: AI-Powered Assistant Delivers Instant Answers, Saving Teachers Valuable Time - ZSPACE  ( NASDAQ:ZSPC ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205469/zspace-empowers-educators-with-zknow-ai-powered-assistant-delivers-instant-answers-saving-teachers",
-            "time_published": "20250819T120000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SAN JOSE, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- zSpace, Inc. ZSPC, a leader in immersive augmented reality ( AR ) solutions for education, today announced zKnowTM, an intelligent AI assistant that instantly answers educator questions about zSpace's extensive library of immersive learning ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.351413,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ZSPC",
-                    "relevance_score": "0.524949",
-                    "ticker_sentiment_score": "0.457198",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Lumanity Launches Expert-Directed AI Platform to Transform Value Demonstration of Life-Changing Medicines",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47205460/lumanity-launches-expert-directed-ai-platform-to-transform-value-demonstration-of-life-changing-me",
-            "time_published": "20250819T120000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "New platform fuses human expertise, robust data, and the computing power of AI to enhance quality, agility, and the innovation needed to engineer breakthrough value",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [],
-            "overall_sentiment_score": 0.408015,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DHKCF",
-                    "relevance_score": "0.044141",
-                    "ticker_sentiment_score": "0.239205",
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
