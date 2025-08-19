@@ -4,6 +4,299 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "S&P Reaffirms US Credit Rating Amid 'Meaningful Tariff Revenue,' But Says Fed Independence Key To Long-Term Outlook",
+            "url": "https://www.benzinga.com/markets/macro-economic-events/25/08/47202036/sp-reaffirms-us-credit-rating-amid-meaningful-tariff-revenue-but-says-fed-independe",
+            "time_published": "20250819T071656",
+            "authors": [
+                "Namrata Sen"
+            ],
+            "summary": "S&P Global has reaffirmed the 'AA+' credit rating for the U.S. The decision is largely based on the anticipated tariff revenue that is expected to counterbalance the fiscal impact of President Donald Trump's latest tax-cut and spending bill. ArrivedBuy shares of homes and vacation rentals for as ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Safe-haven-Currency-For-Investment--Fina.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.116192,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MCO",
+                    "relevance_score": "0.074001",
+                    "ticker_sentiment_score": "0.054551",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SPGI",
+                    "relevance_score": "0.074001",
+                    "ticker_sentiment_score": "0.067513",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "CMS  ( 867.HK, 8A8.SG )  Reports Growth in Revenue and Profit for H1 2025, Strategic Transformation Unlocks New Drivers",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135432/0/en/CMS-867-HK-8A8-SG-Reports-Growth-in-Revenue-and-Profit-for-H1-2025-Strategic-Transformation-Unlocks-New-Drivers.html",
+            "time_published": "20250819T070800",
+            "authors": [
+                "China Medical System Holdings Ltd."
+            ],
+            "summary": "SHENZHEN, CHINA, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- On 18 August, China Medical System Holdings Limited ( \"CMS\" or the \"Company\" ) announced its interim results for the six months ended 30 June 2025 ( the \"Reporting Period\" ) , with both revenue and profit recording year-on-year growth, ...",
+            "banner_image": "",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.955357"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.315928,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BICEF",
+                    "relevance_score": "0.022772",
+                    "ticker_sentiment_score": "0.348606",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SPXCF",
+                    "relevance_score": "0.022772",
+                    "ticker_sentiment_score": "0.062519",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NHPEF",
+                    "relevance_score": "0.022772",
+                    "ticker_sentiment_score": "0.139079",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SZIHF",
+                    "relevance_score": "0.022772",
+                    "ticker_sentiment_score": "0.090689",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BNXYF",
+                    "relevance_score": "0.022772",
+                    "ticker_sentiment_score": "0.265395",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Prediction: This Unstoppable Stock Will Join Nvidia, Microsoft, Apple, Amazon, and Alphabet in the $2 Trillion Club by 2028",
+            "url": "https://www.fool.com/investing/2025/08/19/predition-unstoppable-stock-that-could-join-nvidia/",
+            "time_published": "20250819T070200",
+            "authors": [
+                "Danny Vena"
+            ],
+            "summary": "Semiconductors underpin the artificial intelligence (AI) revolution, and this company is already ringing the cash register.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829045%2Fa-closeup-of-a-person-reviewing-graphs-across-multiple-large-computer-monitors.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.986714"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.29917,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.11123",
+                    "ticker_sentiment_score": "0.161716",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AAPL",
+                    "relevance_score": "0.166169",
+                    "ticker_sentiment_score": "0.199181",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FTRK",
+                    "relevance_score": "0.055751",
+                    "ticker_sentiment_score": "0.162999",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.11123",
+                    "ticker_sentiment_score": "0.150926",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ARM",
+                    "relevance_score": "0.11123",
+                    "ticker_sentiment_score": "0.150926",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.055751",
+                    "ticker_sentiment_score": "0.151997",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSM",
+                    "relevance_score": "0.166169",
+                    "ticker_sentiment_score": "0.187038",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Hong Kong's London Metal Exchange warehouses key for China: Paul Chan",
+            "url": "https://www.scmp.com/business/commodities/article/3322342/hong-kong-benefit-joining-london-metal-exchanges-warehouse-network-paul-chan",
+            "time_published": "20250819T070015",
+            "authors": [
+                "Cao Li"
+            ],
+            "summary": "Hong Kong has taken a significant step in developing a commodities ecosystem by joining the London Metal Exchange's (LSE) global network of storage and delivery, according to Financial Secretary Paul Chan Mo-po. At Tuesday's launch of two of the eight warehouse facilities in the city certified by ...",
+            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/d8/images/canvas/2025/08/19/d9d244ee-194c-492d-af59-4b62a0893e8f_fc9d9760.jpg",
+            "source": "South China Morning Post",
+            "category_within_source": "Business",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.191276,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HKXCF",
+                    "relevance_score": "0.073773",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Jackbit Rewards New Casino Players with 100 No-Wager Free Spins",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47201859/jackbit-rewards-new-casino-players-with-100-no-wager-free-spins",
+            "time_published": "20250819T070000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Jackbit crypto casino, operated by Ryker B.V., has been recognized for its lightning fast payout in 2025. The recognition highlights a growing demand among users for faster fund access, reduced processing times, and dependable payout systems.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.308191,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MA",
+                    "relevance_score": "0.0378",
+                    "ticker_sentiment_score": "0.001976",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.0378",
+                    "ticker_sentiment_score": "0.001976",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.0378",
+                    "ticker_sentiment_score": "0.252737",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.113062",
+                    "ticker_sentiment_score": "0.070516",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.113062",
+                    "ticker_sentiment_score": "0.070516",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:DOGE",
+                    "relevance_score": "0.075516",
+                    "ticker_sentiment_score": "0.062577",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:USDT",
+                    "relevance_score": "0.0378",
+                    "ticker_sentiment_score": "0.059379",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:LTC",
+                    "relevance_score": "0.075516",
+                    "ticker_sentiment_score": "0.062577",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Ross Gerber Calls Michael Saylor's Bitcoin Approach 'Crazy Bad Math' For Investors, Predicts It Can 'Nuke' BTC If Things Go Wrong - Strategy  ( NASDAQ:MSTR ) ",
             "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47201847/ross-gerber-calls-michael-saylors-bitcoin-approach-crazy-bad-math-for-investors-predicts-it",
             "time_published": "20250819T065711",
@@ -1313,6 +1606,32 @@
             ]
         },
         {
+            "title": "Most Traders Record Their Trades - The Best Predict Them",
+            "url": "https://www.zacks.com/personal-finance/article/2733148/most-traders-record-their-trades---the-best-predict-them",
+            "time_published": "20250819T052300",
+            "authors": [
+                "Zacks Investment Research"
+            ],
+            "summary": "Most investors simply log their trades. Personal finance editor Meredith Margrave reveals the one habit top traders use to level up - and how it can sharpen your instincts, calm your nerves, and improve your results.",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default2.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.180984,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
             "title": "Basilea on track with strong 2025 half-year results",
             "url": "https://www.globenewswire.com/news-release/2025/08/19/3135398/0/en/Basilea-on-track-with-strong-2025-half-year-results.html",
             "time_published": "20250819T051500",
@@ -1597,211 +1916,6 @@
             "overall_sentiment_score": 0.43073,
             "overall_sentiment_label": "Bullish",
             "ticker_sentiment": []
-        },
-        {
-            "title": "argenx to Host R&D Webinar Highlighting ARGX-119 on September 16, 2025",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135395/0/en/argenx-to-Host-R-D-Webinar-Highlighting-ARGX-119-on-September-16-2025.html",
-            "time_published": "20250819T050000",
-            "authors": [
-                "argenx SE"
-            ],
-            "summary": "August 19, 2025Amsterdam, the Netherlands - argenx ( Euronext & Nasdaq: ARGX ) , a global immunology company committed to improving the lives of people suffering from severe autoimmune diseases, today announced it will host a webinar, titled \"R&D Spotlight | Pioneering MuSK Biology with ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/be37b058-e737-46dc-b05a-c2240f4da489",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.12126,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ARGX",
-                    "relevance_score": "0.965603",
-                    "ticker_sentiment_score": "0.216052",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.152499",
-                    "ticker_sentiment_score": "0.144575",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.152499",
-                    "ticker_sentiment_score": "0.144575",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Idorsia publishes end results of repurchase offer for its 2025 and 2028 convertible bonds",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135397/0/en/Idorsia-publishes-end-results-of-repurchase-offer-for-its-2025-and-2028-convertible-bonds.html",
-            "time_published": "20250819T050000",
-            "authors": [
-                "Idorsia Pharmaceuticals Ltd"
-            ],
-            "summary": "Ad hoc announcement pursuant to Art. 53 LR ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/bb724119-468d-4b1d-8206-3c2175d07f2b",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.796627"
-                }
-            ],
-            "overall_sentiment_score": 0.214967,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IDRSF",
-                    "relevance_score": "0.349329",
-                    "ticker_sentiment_score": "0.237812",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Santhera Secures Agreement with Uniphar for the Distribution of AGAMREE\u00ae  ( Vamorolone )  in five GCC  ( Gulf Cooperation Council )  Countries",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135391/0/en/Santhera-Secures-Agreement-with-Uniphar-for-the-Distribution-of-AGAMREE-Vamorolone-in-five-GCC-Gulf-Cooperation-Council-Countries.html",
-            "time_published": "20250819T050000",
-            "authors": [
-                "Santhera Pharmaceuticals Holding AG"
-            ],
-            "summary": "Pratteln, Switzerland, 19 August, 2025 - Santhera Pharmaceuticals ( SIX: SANN ) announces the signing of an exclusive agreement with Uniphar to manage the distribution of AGAMREE\u00ae ( vamorolone ) in the United Arab Emirates, the Kingdom of Saudi Arabia, Kuwait, Oman and Bahrain, for the treatment ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/63cd960e-70ce-4ba8-8984-92f72954c235",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.366229,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CPRX",
-                    "relevance_score": "0.037387",
-                    "ticker_sentiment_score": "0.09517",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SPHDF",
-                    "relevance_score": "0.037387",
-                    "ticker_sentiment_score": "0.03424",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "40/2025\u30fbTrifork Group AG and key employees divest 51% of Trifork Security A/S to Wingmen Solutions ApS",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135387/0/en/40-2025-Trifork-Group-AG-and-key-employees-divest-51-of-Trifork-Security-A-S-to-Wingmen-Solutions-ApS.html",
-            "time_published": "20250819T045800",
-            "authors": [
-                "Trifork Group AG"
-            ],
-            "summary": "Company announcement no. 40 / 2025Schindellegi, Switzerland - 19 August ...",
-            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/6b9ce300-46ec-4af4-85f4-42c2bfc29c79",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.332305,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRWD",
-                    "relevance_score": "0.052685",
-                    "ticker_sentiment_score": "0.129873",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "European markets set to open higher amid positive reaction to Trump-Zelenskyy talks",
-            "url": "https://www.cnbc.com/2025/08/19/european-markets-on-aug-19-stoxx-600-ftse-dax-trump-talks-fed.html",
-            "time_published": "20250819T045536",
-            "authors": [],
-            "summary": "European stocks are expected to open broadly higher on Tuesday as global markets reacted positively to the latest U.S.-Ukraine talks.",
-            "banner_image": null,
-            "source": "CNBC",
-            "category_within_source": "Top News",
-            "source_domain": "www.cnbc.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": -0.00474,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Fujitsu signs new licensing agreement with Palantir",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47201000/fujitsu-signs-new-licensing-agreement-with-palantir",
-            "time_published": "20250819T043300",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "KAWASAKI, Japan, Aug. 19, 2025 /PRNewswire/ -- Fujitsu today announced the signing of a new licensing agreement with Palantir Technologies Japan for the Palantir Artificial Intelligence Platform ( Palantir AIP ) , a software that supports the integration of generative AI into business operations.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.355713,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FJTSF",
-                    "relevance_score": "0.795641",
-                    "ticker_sentiment_score": "0.596517",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "PLTR",
-                    "relevance_score": "0.09186",
-                    "ticker_sentiment_score": "0.176378",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
         }
     ]
 }

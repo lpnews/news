@@ -1,6 +1,17 @@
 {
     "data": [
         {
+            "id": "4486807",
+            "title": "Nvidia said to develop new AI chip for China that beats the H20",
+            "description": "<html><body><p>Nvidia (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/NVDA\" title=\"NVIDIA Corporation\">NVDA</a></span>) is working on a new artificial intelligence chip for China based on its latest Blackwell architecture, which will be more powerful than the current H20 model it is permitted to sell, <em>Reuters </em>reported, citing two sources familiar with the matter.</p>\n<p>The new chip, tentatively called the B30A, will feature a single-die design expected to deliver about half the raw computing power of the dual-die configuration in Nvidia’s flagship B300 accelerator, the sources said.</p>\n<p>The chip is expected to include high-bandwidth memory and Nvidia’s NVLink technology for fast data transfers between chips, features also found in the H20 model built on the company’s previous Hopper architecture, the sources said.</p>\n<p>The specifications of the chip are still being finalized, but Nvidia aims to provide samples to Chinese customers for testing as early as next month, the sources added.</p>\n<p>Nvidia (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/NVDA\" title=\"NVIDIA Corporation\">NVDA</a></span>) did not immediately respond to Seeking Alpha’s request for comment.</p>\n<p>China’s access to advanced AI chips, which accounted for 13% of Nvidia’s revenue in the last fiscal year, remains one of the most contentious issues in U.S.-China trade relations.</p>\n<p>Nvidia was only cleared in July to resume sales of the H20, a chip it had developed specifically for China after U.S. export restrictions were imposed in 2023. The company, however, was abruptly ordered to halt sales in April.</p>\n<p>President Donald Trump indicated last week that he might allow Nvidia (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/NVDA\" title=\"NVIDIA Corporation\">NVDA</a></span>) to sell a <a href=\"https://seekingalpha.com/news/4483638-trump-signals-openness-to-nvidia-selling-scaled-back-blackwell-to-china\" target=\"_blank\" title=\"scaled-down version\">scaled-down version</a> of its most advanced AI chip to China.</p>\n<p>Speaking to reporters, Trump said he would consider a deal permitting shipments of the company’s Blackwell processors if they were made less powerful. “It’s possible I’d make a deal on a somewhat enhanced — in a negative way — Blackwell,” he said, suggesting the chip’s capabilities could be reduced by “30% to 50%.”</p>\n</body></html>",
+            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1412721464/image_1412721464.jpg?io=getty-c-w750",
+            "link": "https://seekingalpha.com/news/4486807-nvidia-said-to-develop-new-ai-chip-for-china-that-beats-the-h20",
+            "pub_date": "2025-08-19 15:36:48",
+            "source": "seekalpha",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "4486809",
             "title": "Fjordland Exploration appoints Elyssia Patterson as CFO after Mark Brown resigns",
             "description": "<html><body><ul>\n<li>Fjordland Exploration (<span class=\"ticker-hover-wrapper\">TSXV:<a href=\"https://seekingalpha.com/symbol/FEX:CA\" title=\"Fjordland Exploration Inc.\">FEX:CA</a></span>) Monday <a href=\"https://seekingalpha.com/pr/20204340-fjordland-exploration-inc-announces-cfo-transition\" target=\"_blank\" title=\" said \"> said </a>that Mark T. Brown has resigned as Chief Financial Officer, effective immediately.</li>\n<li>The Board of Directors has appointed Elyssia Patterson, an existing member of the Board, as Chief Financial Officer.</li>\n</ul>\n<p> </p>\n</body></html>",
@@ -95,17 +106,6 @@
             "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2187761442/image_2187761442.jpg?io=getty-c-w750",
             "link": "https://seekingalpha.com/news/4486802-sinclair-reportedly-offers-to-merge-broadcast-tv-operations-with-tegna",
             "pub_date": "2025-08-19 14:40:34",
-            "source": "seekalpha",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "4486795",
-            "title": "Indonesia plans quick-to-build oil refineries for US crude, doubts persist - report",
-            "description": "<html><body><p>Indonesia plans to build a network of small modular refineries to process U.S. and domestic oil, aiming to reduce gasoline imports, but analysts, according to <em>Reuters</em>, warn that the switch in strategy from large-scale refineries could prove uneconomical.</p>\n<p>The prefabricated refinery units, which can be constructed faster and more cost-effectively than traditional plants, will help Asia's largest gasoline importer meet its domestic demand and fulfill its commitment to increase <a href=\"https://seekingalpha.com/news/4467524-trump-announces-trade-deal-with-indonesia\" target=\"_blank\" title=\"U.S. imports.\">U.S. imports.</a></p>\n<p><em>Reuters</em> reported last month that Indonesian sovereign wealth fund Danantara planned to sign an $8 billion contract with U.S. engineering firm KBR (<a href=\"https://seekingalpha.com/symbol/KBR\" title=\"KBR, Inc.\">KBR</a>) for 17 modular refineries.</p>\n<p>\"Building the 17 refineries seems quite ambitious considering that RDMP plans are also under way,\" said Pankaj Srivastava, senior vice president at Rystad Energy.</p>\n<p>Simple refineries can be completed in less than half the time of larger complexes and cost less, providing a \"quick fix\" and easing Indonesia's reliance on refined oil imports, but will not help the country achieve its goal to expand its petrochemical capacity, he said.</p>\n<p>Additionally, the projects, with a smaller feedstock requirement and terminal restrictions, will likely require the use of smaller vessels to import crude, raising costs significantly, said Sparta Commodities' senior analyst June Goh.</p>\n<p>She also warned that the arbitrage may not always be economical for U.S. West Texas Intermediate crude (<a href=\"https://seekingalpha.com/symbol/CL1:COM\" title=\"Crude Oil Futures\">CL1:COM</a>).</p>\n<p>\"If there is no crude flexibility in-built into the modular refinery projects, then Indonesia will be very exposed to the prices of U.S. crude delivered into the country,\" she said.</p>\n</body></html>",
-            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/638355596/image_638355596.jpg?io=getty-c-w750",
-            "link": "https://seekingalpha.com/news/4486795-indonesia-plans-quick-to-build-oil-refineries-for-us-crude-doubts-persist---report",
-            "pub_date": "2025-08-19 14:25:30",
             "source": "seekalpha",
             "kind": 1,
             "language": "en"
