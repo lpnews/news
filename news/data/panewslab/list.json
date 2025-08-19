@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "2f9411aa-9131-49e4-b6d8-9a19d0fe4832",
+            "title": "两大比特币巨鲸持续增持，近月吸纳逾1900枚BTC",
+            "description": "PANews 8月19日消息，据Onchain Lens报道，两位巨鲸地址近期通过FalconX累计增持比特币。其中，Whale 1过去一个月获得1,521枚BTC（约1.76亿美元），最新收取300枚BTC（约3,471万美元）；Whale 2近10天累计吸纳466.66枚BTC（约5,407万美元），最新收取210枚BTC（约2,430万美元）。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/2f9411aa-9131-49e4-b6d8-9a19d0fe4832.html",
+            "pub_date": "2025-08-19 11:00:59",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "692e7abb-3685-4691-bd9d-b51d5f34cc8f",
             "title": "稳定币协议Cap上线以太坊主网，推出cUSD与stcUSD两款稳定币产品",
             "description": "PANews 8月19日消息，稳定币协议Cap已正式上线以太坊主网，推出cUSD与stcUSD两款稳定币产品。用户可通过USDC铸造cUSD并获得原生积分“Caps”。协议由运营者与再质押者共同维护，所有闲置USDC将部署至Aave赚取基础收益，stcUSD已在Pendle上线，cUSD价格由Chainlink预言机提供。IMC Trading、Edge Capital、Susquehanna Crypto等机构成为首批协议利益相关方。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据PR TIMES报道，JPYC株式会社已获日本关东财务局注册成为“资金转账服务提供商”，成为国内首家可发行与日元1:1挂钩稳定币的机构。JPYC稳定币将以日元为储备资产，支持Ethereum、Avalanche、Polygon三条链发行，用户可实现日元与JPYC的兑换与赎回。JPYC与传统加密货币区分，旨在提升数字金融支付与Web3应用场景。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/26d40b45-aad1-46bc-8668-402a38a7d7f8.html",
             "pub_date": "2025-08-19 08:59:26",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "89783bcd-d56e-4e30-992e-26f00d1f9aef",
-            "title": "特朗普政府称将讨论收购英特尔10%的股份",
-            "description": "PANews 8月19日消息，据一位白宫官员和其他知情人士透露，特朗普政府正在讨论收购英特尔(INTC.O)约10%的股份，此举可能使美国成为这家陷入困境的芯片制造商的最大股东。知情人士表示，联邦政府正在考虑对英特尔进行潜在投资，这将涉及将该公司从《美国芯片与科学法案》获得的部分或全部拨款转换为股权。英特尔此前已被安排获得109亿美元的《芯片法案》拨款，用于商业和军事生产。这个数字大致足以支付目标持股。以英特尔目前的市值计算，该芯片制造商10%的股份价值约105亿美元。知情人士说，股权的确切规模，以及白宫是否选择推进该计划，仍在变动之中。\n据金十报道，软银集团与英特尔(INTC.O)签署20亿美元投资协议。软银将以每股23美元的价格购买英特尔普通股。英特尔(INTC.O)发言人表示：软银的投资将通过英特尔发行普通股的方式进行。根据英特尔周一收盘时的市值计算，这将相当于不到2%的股权比例。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/89783bcd-d56e-4e30-992e-26f00d1f9aef.html",
-            "pub_date": "2025-08-19 08:52:50",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"

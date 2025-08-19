@@ -4,6 +4,150 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Bitcoin at 'mild danger zone' as BTC investors eye profit-taking",
+            "url": "https://cointelegraph.com/news/bitcoin-price-danger-zone-consolidation-profit-takers-analysts",
+            "time_published": "20250819T022315",
+            "authors": [
+                "Ciaran Lyons"
+            ],
+            "summary": "Bitcoin may struggle to return to all-time high levels anytime soon, as most Bitcoin investors are in the green and could look to take profits, says Santiment.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c017-82eb-7057-a4df-e83df6b6f78e",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [],
+            "overall_sentiment_score": 0.047647,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.922387",
+                    "ticker_sentiment_score": "0.216312",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Intel Stock Jumps Over 5% After Hours As SoftBank Buys $2 Billion Stake, Trump Administration Weighs Investment - Advanced Micro Devices  ( NASDAQ:AMD ) , ARM Holdings  ( NASDAQ:ARM ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47200108/intel-stock-jumps-over-5-after-hours-as-softbank-buys-2-billion-stake-trump-administration-weighs-in",
+            "time_published": "20250819T021636",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "Intel Corporation INTC surged in after-hours trading after SoftBank Group SFTBF SFTBY agreed to inject $2 billion into the chipmaker amid reports that the Donald Trump administration is weighing a 10% stake in the company. ArrivedBuy shares of homes and vacation rentals for as little as $100.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Santa-Clara--Ca--Usa---Nov-22--2023-Inte_0.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999186"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.183717,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.117486",
+                    "ticker_sentiment_score": "0.063431",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ARM",
+                    "relevance_score": "0.117486",
+                    "ticker_sentiment_score": "0.063431",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.583672",
+                    "ticker_sentiment_score": "0.370061",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.175433",
+                    "ticker_sentiment_score": "0.146119",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSM",
+                    "relevance_score": "0.117486",
+                    "ticker_sentiment_score": "0.063431",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Bitcoin, Ethereum, Dogecoin, XRP Slide As Crypto Liquidations Top $500 Million: Analyst Says This Is What Is In Store For BTC In The Current Quarter - Grayscale Bitcoin Mini Trust  ( BTC )  Common units of fractional undivided beneficial interest  ( ARCA:BTC ) ",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47200095/bitcoin-ethereum-dogecoin-xrp-slide-as-crypto-liquidations-top-500-million-analyst-says-thi",
+            "time_published": "20250819T020630",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "Leading cryptocurrencies fell further, while stocks barely changed on Monday as investors trimmed risk appetite. Speculate on price movements, claim up to $200 in bonuses, and start with risk-free paper trading with crypto futures on Plus500.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Coin-Bitcoin--Eth-And-Xrp-On-Background-_0.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": -0.02401,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.089129",
+                    "ticker_sentiment_score": "0.268525",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.424317",
+                    "ticker_sentiment_score": "0.014202",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.089129",
+                    "ticker_sentiment_score": "-0.020081",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:XRP",
+                    "relevance_score": "0.089129",
+                    "ticker_sentiment_score": "-0.020081",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "China's exports, investments to Global South surge in 'age of tariffs': report",
             "url": "https://www.scmp.com/economy/china-economy/article/3322225/chinas-exports-investments-global-south-surge-age-tariffs-report",
             "time_published": "20250819T020013",
@@ -51,6 +195,61 @@
                     "relevance_score": "0.639128",
                     "ticker_sentiment_score": "0.564799",
                     "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Motley Fool Interview With Martin Reeves: Innovation and Imagination",
+            "url": "https://www.fool.com/investing/2025/08/18/motley-fool-interview-with-martin-reeves-innovatio/",
+            "time_published": "20250819T014200",
+            "authors": [
+                "Motley Fool Staff"
+            ],
+            "summary": "Martin Reeves is a business strategist, advisor, and author of several books, including Your Strategy Needs a Strategy, The Imagination Machine, and his most recent, Like: The Button That Changed the World.",
+            "banner_image": "https://g.foolcdn.com/editorial/images/829652/interview-with-martin-reeves-innovation-and-imagination.jpg",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.997902"
+                }
+            ],
+            "overall_sentiment_score": 0.121478,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NFLX",
+                    "relevance_score": "0.011597",
+                    "ticker_sentiment_score": "0.055457",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.011597",
+                    "ticker_sentiment_score": "-0.0075",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "YELP",
+                    "relevance_score": "0.011597",
+                    "ticker_sentiment_score": "0.02651",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FDX",
+                    "relevance_score": "0.011597",
+                    "ticker_sentiment_score": "0.055457",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -1848,154 +2047,6 @@
             "overall_sentiment_score": 0.439901,
             "overall_sentiment_label": "Bullish",
             "ticker_sentiment": []
-        },
-        {
-            "title": "Why Viking Therapeutics Stock Zoomed 5% Higher Today",
-            "url": "https://www.fool.com/investing/2025/08/18/why-viking-therapeutics-stock-zoomed-5-higher-toda/",
-            "time_published": "20250818T221807",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "The company is a front-runner in the race to develop an orally administered weight loss drug.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829910%2Fperson-checking-medicine-on-a-shelf-in-a-pharmacy.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.253628,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VKTX",
-                    "relevance_score": "0.249106",
-                    "ticker_sentiment_score": "0.381921",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "NVO",
-                    "relevance_score": "0.249106",
-                    "ticker_sentiment_score": "0.293387",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "$1000 Invested In Ensign Group 15 Years Ago Would Be Worth This Much Today - Ensign Group  ( NASDAQ:ENSG ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198612/1000-invested-in-ensign-group-15-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250818T221518",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Ensign Group ENSG has outperformed the market over the past 15 years by 9.34% on an annualized basis producing an average annual return of 22.15%. Currently, Ensign Group has a market capitalization of $9.47 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ENSG",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Samsara Inc.  ( IOT )  Advances While Market Declines: Some Information for Investors",
-            "url": "https://www.zacks.com/stock/news/2731845/samsara-inc-iot-advances-while-market-declines-some-information-for-investors",
-            "time_published": "20250818T221501",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "The latest trading day saw Samsara Inc. (IOT) settling at $33.9, representing a +1.1% change from its previous close.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default296.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.938793"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.199449,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IOT",
-                    "relevance_score": "0.507932",
-                    "ticker_sentiment_score": "0.19914",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Bitcoin Treasury KindlyMD Closes $200 Million Raise to Buy More BTC",
-            "url": "https://decrypt.co/335709/bitcoin-treasury-kindlymd-closes-200m-raise-buy-btc",
-            "time_published": "20250818T221144",
-            "authors": [
-                "Mat Di Salvo"
-            ],
-            "summary": "The firm is among a growing list of companies that are looking to build their BTC holdings.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/bitcoin-bull-decrypt-style-gID_7.jpg",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.977154"
-                }
-            ],
-            "overall_sentiment_score": 0.106247,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SFTBF",
-                    "relevance_score": "0.093653",
-                    "ticker_sentiment_score": "0.058415",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.841981",
-                    "ticker_sentiment_score": "0.266432",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
         }
     ]
 }
