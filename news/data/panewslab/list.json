@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "0538e83b-4dfa-461a-9b7f-d43dc19a83f2",
+            "title": "Circle Gateway主网正式上线，支持跨链USDC余额统一访问",
+            "description": "PANews 8月19日消息，Circle宣布其跨链流动性解决方案Circle Gateway已在主网上线。该服务允许用户在Arbitrum、Avalanche、Base、Ethereum、Optimism、Polygon及Unichain等区块链间实现统一的USDC余额访问，时间低于500毫秒。\n此外，未来还将支持更多区块链，包括Arc。Circle Gateway旨在帮助支付服务商、交易所、托管机构、钱包和资本效率优化工具简化操作流程，实现跨链流动性统一管理。多家合作伙伴，包括Aori、Blockradar、Cray、DaimoPay、Dfns等，正在共同推进这一创新解决方案的应用落地。\n此前消息，Circle推出新的开发者服务Circle Gateway。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/0538e83b-4dfa-461a-9b7f-d43dc19a83f2.html",
+            "pub_date": "2025-08-19 21:02:45",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "782ed543-7cc0-4efa-b57e-280e95a5c59e",
             "title": "某巨鲸持有3亿美元SOL和ETH多单，持仓浮盈近2000万美元",
             "description": "PANews 8月19日消息，据ai_9684xtpa监测，Hyperliquid平台顶级交易员The White Whale当前通过六个地址持有价值约3亿美元的仓位，包括530,925.04枚SOL的多单和55,358.87枚ETH的多单。\n截至目前，这些仓位共计浮盈1989.5万美元，且为ETH本周大幅回撤后的盈亏情况，之前盈利更为可观。此外，其单个地址0xb8b...d67d2在Hyperliquid的30日盈亏排行榜上排名第三。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Onchain Lens监测，一位鲸鱼在过去20小时内从Wintermute和Kraken提取2318枚ETH，总价值约994万美元。这些资产此前已持有6个月。目前该鲸鱼持有总计5191枚ETH，价值约2231万美元，累计获利达445万美元。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/52bf2b80-0711-46da-b606-5ccbfb8081fe.html",
             "pub_date": "2025-08-19 18:46:34",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "9abce014-a8e1-47d1-a73e-ffa69678c15f",
-            "title": "币安Alpha将于8月21日上线AriaAI（ARIA）",
-            "description": "PANews 8月19日消息，币安宣布其Alpha平台将于北京时间8月21日首发AriaAI（ARIA）。符合条件的用户可在交易开启后，通过Alpha Events页面使用Alpha Points领取空投奖励。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/9abce014-a8e1-47d1-a73e-ffa69678c15f.html",
-            "pub_date": "2025-08-19 18:31:25",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
