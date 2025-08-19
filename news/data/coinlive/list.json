@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": 874248,
+            "title": "Bullish Uses Stablecoins for $1.15 Billion IPO Settlement",
+            "description": "Bullish initiates first U. S. IPO with $1. 15 billion in stablecoins, showcasing blockchain integration.\nsource: https://coincu.com/355914-bullish-stablecoins-ipo-settlement",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874248&language=en-US",
+            "pub_date": "2025-08-19 21:08:05",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874247,
+            "title": "JUST IN: Digital bank SoFi to use Bitcoin Lightning Network for remittances. ️",
+            "description": "null\nsource: https://x.com/BTC_Archive/status/1957792248214458437",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874247&language=en-US",
+            "pub_date": "2025-08-19 21:10:20",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 874257,
+            "title": "Solana Leads Blockchain Fee Stability with High FSR",
+            "description": "According to Foresight News, DeFi Dev Corp. (DFDV) has introduced the Fee Stability Ratio (FSR) metric to assess the reliability and affordability of blockchain transaction fees. The FSR is calculated as FSR = 1 / (median fee × median fee volatility), with higher values indicating lower and more stable fees, benefiting users and decentralized applications (dApps).\n\nIn the latest rankings, Solana tops the list with an FSR of 160.74, offering the most stable and economical transaction fees, which rarely hinder user engagement due to high costs. In contrast, Ethereum's five-year average transaction fee stands at $4.11, peaking at $196, with an FSR of only 0.15, indicating high and volatile fees.\n\nDFDV emphasizes that consistently low fees are crucial for blockchain technology to achieve global scalability, and the FSR metric clearly shows Solana's significant lead over other blockchains in this aspect.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874257&language=en-US",
+            "pub_date": "2025-08-19 21:20:43",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 874246,
             "title": "Circle Gateway Launches on Mainnet for Cross-Chain Liquidity",
             "description": "According to PANews, Circle has announced the launch of its cross-chain liquidity solution, Circle Gateway, on the mainnet. This service enables users to access a unified USDC balance across various blockchains, including Arbitrum, Avalanche, Base, Ethereum, Optimism, Polygon, and Unichain, with a response time of under 500 milliseconds.\n\nCircle Gateway is designed to assist payment service providers, exchanges, custodians, wallets, and capital efficiency optimization tools in streamlining operations and achieving unified cross-chain liquidity management. The solution is being advanced in collaboration with several partners, such as Aori, Blockradar, Cray, DaimoPay, and Dfns.\n\nFuture plans include expanding support to additional blockchains, including Arc. Previously, Circle introduced the new developer service, Circle Gateway.",
@@ -166,36 +196,6 @@
             "description": "Over the past six days, whales controlling between 10,000 and 100,000 coins have dumped more than 30,000 Bitcoin (BTC), worth over $3.45 billion. The sales triggered a pullback, causing the cryptocurrency to slip just barely above key support levels at $115,000. Additional selling pressure is likewise coming from long-term holders, who have also begun cashing out and thus amplifying the downside potential, as per CryptoQuant data on August 19\nsource: https://finbold.com/whales-dump-over-3-billion-in-bitcoin-crash-to-100k-next/",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874209&language=en-US",
             "pub_date": "2025-08-19 20:25:23",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874208,
-            "title": "U.S. President Trump Comments on Ukraine's NATO Aspirations Amid Russia-Ukraine Conflict",
-            "description": "According to Foresight News, U.S. President Donald Trump has expressed his views on the ongoing Russia-Ukraine conflict, stating that Ukraine should not seek NATO membership. Trump emphasized that Ukraine will not become a member of NATO and noted that Russian President Vladimir Putin may be reluctant to reach a peace agreement.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874208&language=en-US",
-            "pub_date": "2025-08-19 20:27:43",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874205,
-            "title": "Pump.fun weekly revenue hits $13.5M, reclaims Solana launchpad top spot",
-            "description": "Pump. fun weekly revenue has climbed to $13. 48 million, its highest in six months, as the platform reclaims the Solana launchpad lead.\nsource: https://www.cryptopolitan.com/pump-fun-weekly-revenue-hits-13-48-m/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874205&language=en-US",
-            "pub_date": "2025-08-19 20:10:05",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 874204,
-            "title": "Polkadot Launches Institutional Division to Bridge Traditional Finance and Web3",
-            "description": "According to PANews, Polkadot has announced the establishment of its institutional division, Polkadot Capital Group, aimed at bridging traditional finance with Web3 infrastructure. Led by David Sedacca, the division will provide data-driven education, market insights, and ecosystem interaction support to asset management firms, banks, and capital allocators. \n\nThe services offered by Polkadot Capital Group encompass both centralized and decentralized trading infrastructure, tokenization of real-world assets (RWA), staking, and decentralized finance (DeFi). Sedacca emphasized that the team will facilitate the adoption of the Polkadot network by institutional investors through knowledge transfer and strategic partnerships, thereby supporting the evolution of market infrastructure.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=874204&language=en-US",
-            "pub_date": "2025-08-19 20:13:00",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
