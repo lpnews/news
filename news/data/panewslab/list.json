@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "032e4336-2cb7-4c8e-affa-f1b7fdef91cc",
+            "title": "一巨鲸过去四天自Binance累计提取129万枚LINK，价值3100万美元",
+            "description": "PANews 8月19日消息，据Onchain Lens报道，一巨鲸地址再次自Binance提取361,118枚LINK（约877万美元），过去四天累计从该平台提取129万枚LINK，合计价值约3100万美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/032e4336-2cb7-4c8e-affa-f1b7fdef91cc.html",
+            "pub_date": "2025-08-19 13:09:00",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "93ece3dd-c1ce-4ca5-afe0-8779854d35a2",
             "title": "香港设立数字资产反洗钱专业委员会，慢雾、圆币等参与",
             "description": "PANews 8月19日消息，据港媒信报报道，非营利组织香港数字资产反洗钱专业委员会（DAAMC）宣布在香港虚拟资产行业协会支持下设立，慢雾、圆币等参与，该组织致力于通过促进受规管金融机构的协作，制定和推广反洗钱及打击恐怖主义融资（AML/CFT）标准与实践。DAAMC将响应香港金融管理局（HKMA）发布的《反洗钱及反恐怖主义融资指引（适用于持牌稳定币发行人）》，并探索研究全球正在形成的与链上身份验证等相关的行业合规标准。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Onchain Lens报道，两位巨鲸地址近期通过FalconX累计增持比特币。其中，Whale 1过去一个月获得1,521枚BTC（约1.76亿美元），最新收取300枚BTC（约3,471万美元）；Whale 2近10天累计吸纳466.66枚BTC（约5,407万美元），最新收取210枚BTC（约2,430万美元）。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/2f9411aa-9131-49e4-b6d8-9a19d0fe4832.html",
             "pub_date": "2025-08-19 11:00:59",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "692e7abb-3685-4691-bd9d-b51d5f34cc8f",
-            "title": "稳定币协议Cap上线以太坊主网，推出cUSD与stcUSD两款稳定币产品",
-            "description": "PANews 8月19日消息，稳定币协议Cap已正式上线以太坊主网，推出cUSD与stcUSD两款稳定币产品。用户可通过USDC铸造cUSD并获得原生积分“Caps”。协议由运营者与再质押者共同维护，所有闲置USDC将部署至Aave赚取基础收益，stcUSD已在Pendle上线，cUSD价格由Chainlink预言机提供。IMC Trading、Edge Capital、Susquehanna Crypto等机构成为首批协议利益相关方。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/692e7abb-3685-4691-bd9d-b51d5f34cc8f.html",
-            "pub_date": "2025-08-19 10:58:59",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
