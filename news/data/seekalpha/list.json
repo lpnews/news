@@ -1,6 +1,17 @@
 {
     "data": [
         {
+            "id": "4486877",
+            "title": "Wallbox regains NYSE compliance",
+            "description": "<html><body><ul>\n<li>Wallbox (<span class=\"ticker-hover-wrapper\">NYSE:<a href=\"https://seekingalpha.com/symbol/WBX\" title=\"Wallbox N.V.\">WBX</a></span>) <a href=\"https://seekingalpha.com/pr/20204568-wallbox-regains-compliance-with-nyse-listing-standards\" target=\"_blank\" title=\"said that\">said that</a> it has regained compliance with the NYSE continued listing standard for minimum share price.</li>\n<li>Wallbox received written confirmation from the NYSE that, as of August 14, the company’s Class A ordinary shares had a closing share price of at least $1.00 and had maintained an average closing share price of at least $1.00 over the 30 trading-day period ending on that date.</li>\n</ul>\n</body></html>",
+            "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/470730839/image_470730839.jpg?io=getty-c-w750",
+            "link": "https://seekingalpha.com/news/4486877-wallbox-regains-nyse-compliance",
+            "pub_date": "2025-08-19 19:10:31",
+            "source": "seekalpha",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "4486883",
             "title": "Viking Holdings Ltd Non-GAAP EPS of $0.99 misses by $0.01, revenue of $1.88B beats by $30M",
             "description": "<html><body><ul>\n<li>Viking Holdings Ltd <a href=\"https://seekingalpha.com/pr/20204602-viking-reports-second-quarter-2025-financial-results\">press release</a>  (<span class=\"ticker-hover-wrapper\">NYSE:<a href=\"https://seekingalpha.com/symbol/VIK\" title=\"Viking Holdings Ltd\">VIK</a></span>): Q2  Non-GAAP EPS of $0.99 <font color=\"red\"> misses by $0.01</font>.</li>\n<li>Revenue of $1.88B (+19.0% Y/Y) <font color=\"green\"> beats by $30M</font>.</li>\n</ul>\n</body></html>",
@@ -95,17 +106,6 @@
             "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
             "link": "https://seekingalpha.com/news/4486871-premier-non-gaap-eps-of-0_46-beats-by-0_12-revenue-of-257_97m-beats-by-10_29m",
             "pub_date": "2025-08-19 18:40:32",
-            "source": "seekalpha",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "4486869",
-            "title": "Ituran Location GAAP EPS of $0.67, revenue of $86.8M",
-            "description": "<html><body><ul>\n<li>Ituran Location <a href=\"https://seekingalpha.com/pr/20204548-ituran-presents-second-quarter-2025-results\">press release</a>  (<span class=\"ticker-hover-wrapper\">NASDAQ:<a href=\"https://seekingalpha.com/symbol/ITRN\" title=\"Ituran Location and Control Ltd.\">ITRN</a></span>): Q2  GAAP EPS of $0.67.</li>\n<li>Revenue of $86.8M (+2.3% Y/Y).</li>\n<li>Added 40,000 net subscribers in the quarter.</li>\n<li><p>Revenues from subscription fees for the quarter were $63.8 million, an increase of 6% over the second quarter of 2024. In local currencies, subscription revenue grew by 7% year-over-year.</p></li>\n<li><p>The subscriber grew to 2,548,000 by the end of June 2025, marking a quarterly increase of 40,000 and a year-over-year increase of 219,000.</p></li>\n</ul>\n</body></html>",
-            "image": "https://static.seekingalpha.com/assets/og_image_1200-29b2bfe1a595477db6826bd2126c63ac2091efb7ec76347a8e7f81ba17e3de6c.png",
-            "link": "https://seekingalpha.com/news/4486869-ituran-location-gaap-eps-of-0_67-revenue-of-86_8m",
-            "pub_date": "2025-08-19 18:35:36",
             "source": "seekalpha",
             "kind": 1,
             "language": "en"
