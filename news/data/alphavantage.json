@@ -4,6 +4,305 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Bitcoin bull and billionaire files for $250M SPAC targeting DeFi, AI",
+            "url": "https://cointelegraph.com/news/billionaire-chamath-palihapitiya-files-250m-spac-targeting-defi-ai",
+            "time_published": "20250819T042242",
+            "authors": [
+                "Brayden Lindrea"
+            ],
+            "summary": "Bitcoiner Chamath Palihapitiya filed documents to raise $250 million for American Exceptionalism, a prospective SPAC focused on the DeFi, AI, energy, and defense sectors.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c08a-31f3-79d9-a033-626b13746729",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": 0.145454,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SOFI",
+                    "relevance_score": "0.090816",
+                    "ticker_sentiment_score": "0.189662",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.090816",
+                    "ticker_sentiment_score": "0.282214",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRCL",
+                    "relevance_score": "0.090816",
+                    "ticker_sentiment_score": "0.212765",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.18046",
+                    "ticker_sentiment_score": "0.143165",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "'SPAC King' Chamath Palihapitiya Returns With $250 Million 'American Exceptionalism' Deal Targeting AI, Energy, Defense - Clover Health Investments  ( NASDAQ:CLOV ) , Opendoor Technologies  ( NASDAQ:OPEN ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47200730/spac-king-chamath-palihapitiya-returns-with-250-million-american-exceptionalism-deal-targeting-a",
+            "time_published": "20250819T040732",
+            "authors": [
+                "Kaustubh Bagalkote"
+            ],
+            "summary": "Venture capitalist Chamath Palihapitiya, once dubbed the \"SPAC King,\" is returning to Wall Street with a new blank-check deal. American Exceptionalism Acquisition Corp. filed a Form S-1 on Monday with the U.S. Securities and Exchange Commission, seeking to raise $250 million through an initial ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Chamath-Palihapitiya.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.858979"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Energy & Transportation",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                }
+            ],
+            "overall_sentiment_score": 0.207094,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SOFI",
+                    "relevance_score": "0.155954",
+                    "ticker_sentiment_score": "-0.032609",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SPCE",
+                    "relevance_score": "0.155954",
+                    "ticker_sentiment_score": "-0.032609",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CLOV",
+                    "relevance_score": "0.155954",
+                    "ticker_sentiment_score": "-0.032609",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "OPEN",
+                    "relevance_score": "0.155954",
+                    "ticker_sentiment_score": "-0.032609",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Development finance could fill the gaps left by cuts in aid programmes",
+            "url": "https://www.ft.com/content/cf1c6b1e-f88d-4498-bfa7-aefde4936762",
+            "time_published": "20250819T040007",
+            "authors": [
+                "Aanu Adeoye"
+            ],
+            "summary": "DFIs can provide an essential source of financing for businesses shut out by private capital in their home countries ...",
+            "banner_image": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F64f007c3-5749-41b0-8432-00731b8eeb98.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+            "source": "Financial Times",
+            "category_within_source": "Companies",
+            "source_domain": "www.ft.com",
+            "topics": [
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.989041"
+                }
+            ],
+            "overall_sentiment_score": 0.0744,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Italian and French bonds meet in the middle",
+            "url": "https://www.ft.com/content/146a19b1-58e1-4f0c-a6ad-f168af27173c",
+            "time_published": "20250819T040000",
+            "authors": [],
+            "summary": "Anxiety grows over France's public finances just as Rome improves its standing with bondholders ...",
+            "banner_image": "https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fnext-video-editor-images.s3.ap-northeast-1.amazonaws.com%2F71f0d2ba-3432-4013-b9dd-b9060ec1bb3b?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+            "source": "Financial Times",
+            "category_within_source": "Markets",
+            "source_domain": "www.ft.com",
+            "topics": [],
+            "overall_sentiment_score": 0.231682,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.417995",
+                    "ticker_sentiment_score": "0.465173",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Preface launches \"Just Start\" AI learning initiative: Hong Kong's first AI-Q Test debuts, with over 30 organisations including Google, Microsoft and Meta joining forces to promote AI for all",
+            "url": "https://www.scmp.com/presented/business/topics/ai-learning-initiative/article/3321947/preface-launches-just-start-ai-learning-initiative-hong-kongs-first-ai-q-test-debuts-over-30",
+            "time_published": "20250819T035908",
+            "authors": [
+                "Advertising partner"
+            ],
+            "summary": "[The content of this article has been produced by our advertising partner.] In an era where artificial intelligence defines competitive advantage, Hong Kong faces a critical choice: adapt collectively or risk obsolescence.",
+            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/styles/660w/public/d8/images/2025/08/15/Copy-of-SC200944.JPG?itok=4kDDS8nT",
+            "source": "South China Morning Post",
+            "category_within_source": "Business",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.218927,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.104228",
+                    "ticker_sentiment_score": "0.145505",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SSNLF",
+                    "relevance_score": "0.052226",
+                    "ticker_sentiment_score": "0.141556",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.104228",
+                    "ticker_sentiment_score": "0.145505",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SCBFF",
+                    "relevance_score": "0.155786",
+                    "ticker_sentiment_score": "0.173733",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Texas judge backs Logan Paul's bid to escape CryptoZoo lawsuit",
+            "url": "https://cointelegraph.com/news/cryptozoo-buyers-not-tied-logal-paul-nft-project-collapse-judge",
+            "time_published": "20250819T035223",
+            "authors": [
+                "Jesse Coghlan"
+            ],
+            "summary": "A US judge says Logan Paul's bid to toss a suit over the collapse of CryptoZoo should be allowed, but a class group should also get the chance to update their claims.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c05b-cb49-7837-a5ae-73b1f2236685",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": -0.186536,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.152983",
+                    "ticker_sentiment_score": "0.142625",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Allianz Life Hack Reportedly Exposes 1.1 Million Customers As US Cyberattack Wave Escalates With Microsoft And UnitedHealth Breaches - Microsoft  ( NASDAQ:MSFT ) , UnitedHealth Group  ( NYSE:UNH ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47200599/allianz-life-hack-reportedly-exposes-1-1-million-customers-as-us-cyberattack-wave-escalates-with-mic",
+            "time_published": "20250819T035054",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "A cyberattack on Allianz Life has reportedly exposed the personal data of 1.1 million people, adding to a string of high-profile breaches impacting U.S. companies, including Microsoft Corporation MSFT and UnitedHealth Group Inc. UNH.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Digital-Crime-By-An-Anonymous-Hacker.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": -0.329927,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.34729",
+                    "ticker_sentiment_score": "-0.246874",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "ALIZF",
+                    "relevance_score": "0.63188",
+                    "ticker_sentiment_score": "-0.364745",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "UNH",
+                    "relevance_score": "0.451494",
+                    "ticker_sentiment_score": "-0.474619",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
             "title": "Hong Kong prime property sees 14% price drop: Knight Frank",
             "url": "https://www.scmp.com/business/article/3322309/global-prime-property-prices-cool-hong-kong-leads-decline-knight-frank-says",
             "time_published": "20250819T033008",
@@ -24,6 +323,104 @@
             "overall_sentiment_score": 0.014586,
             "overall_sentiment_label": "Neutral",
             "ticker_sentiment": []
+        },
+        {
+            "title": "ETHZilla Rebrands From 180 Life Sciences, But Stock Sinks 4% In After-Hours Trading: Here's Why - ETHZilla Corporation - Common Stock  ( NASDAQ:ETHZ ) ",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47200515/ethzilla-rebrands-from-180-life-sciences-but-stock-sinks-4-in-after-hours-trading-heres-why",
+            "time_published": "20250819T032855",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "Shares of the newly branded ETHZilla Corp. ETHZ sank over 4% in Monday's after-hours trading amid a dip in Ethereum ETH/USD, its primary treasury asset. ETHZ shares are sliding after hours. Get the update here.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/18/Eth-Coin-With-Blurred-Candlestick-Chart-.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999186"
+                }
+            ],
+            "overall_sentiment_score": 0.268273,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ATNF",
+                    "relevance_score": "0.106541",
+                    "ticker_sentiment_score": "0.096353",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.106541",
+                    "ticker_sentiment_score": "0.281323",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.819522",
+                    "ticker_sentiment_score": "0.304735",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Google increases TeraWulf stake to 14%, becoming largest shareholder",
+            "url": "https://cointelegraph.com/news/google-largest-shareholder-terawulf-ai-data-center-fluidstack",
+            "time_published": "20250819T032608",
+            "authors": [
+                "Stephen Katte"
+            ],
+            "summary": "TeraWulf's chief strategy officer, Kerri Langlais, says Google has become its largest shareholder, providing \"powerful validation\" from a leading tech giant.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c04b-b835-72a4-93cb-49a21cf95d8f",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.294097,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "WULF",
+                    "relevance_score": "0.562664",
+                    "ticker_sentiment_score": "0.412962",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.302243",
+                    "ticker_sentiment_score": "0.338504",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.439786",
+                    "ticker_sentiment_score": "0.277671",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
         },
         {
             "title": "Laser Photonics Stock Surges 72% After Hours Following Strong Q2 Earnings Beat And Strategic Growth Initiatives - Laser Photonics  ( NASDAQ:LASE ) ",
@@ -57,6 +454,32 @@
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
+        },
+        {
+            "title": "'Make in India' need not transform into 'Make all that India needs': Former RBI Guv D Subbarao",
+            "url": "https://cfo.economictimes.indiatimes.com/news/economy/make-in-india-need-not-transform-into-make-all-that-india-needs-former-rbi-guv-d-subbarao/123376422",
+            "time_published": "20250819T030928",
+            "authors": [
+                "ETCFO"
+            ],
+            "summary": "Former RBI Governor D Subbarao cautioned against 'Make in India' becoming overly protectionist, potentially deterring investments and harming productivity. He highlighted concerns over the US imposing 50% tariffs on Indian exports, which could significantly impact India's competitiveness in its ...",
+            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123376422,imgsize-511264,width-1200,height=627,overlay-etcfo,resizemode-75/economy/make-in-india-need-not-transform-into-make-all-that-india-needs-former-rbi-guv-d-subbarao.jpg",
+            "source": "Economic Times",
+            "category_within_source": "Economy",
+            "source_domain": "cfo.economictimes.indiatimes.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.048074,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
         },
         {
             "title": "Illinois governor blasts Trump's 'crypto bros' in new bill signing",
@@ -1730,337 +2153,6 @@
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
-        },
-        {
-            "title": "$100 Invested In This Stock 5 Years Ago Would Be Worth This Much Today - Nutanix  ( NASDAQ:NTNX ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47198914/100-invested-in-this-stock-5-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250818T230026",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Nutanix NTNX has outperformed the market over the past 5 years by 13.42% on an annualized basis producing an average annual return of 27.05%. Currently, Nutanix has a market capitalization of $18.62 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NTNX",
-                    "relevance_score": "0.971845",
-                    "ticker_sentiment_score": "0.386039",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "My Take | China's involution problem is not just about supply but also demand",
-            "url": "https://www.scmp.com/opinion/china-opinion/article/3322265/chinas-involution-problem-not-just-about-supply-also-demand",
-            "time_published": "20250818T230007",
-            "authors": [
-                "Zhou Xin"
-            ],
-            "summary": "In economic policy documents, Beijing's leadership used the term \"involution\", neijuan in Chinese, in efforts to combat excessive competition in market segments such as photovoltaics and lithium batteries. The authorities, who criticised the domestic dumping of products, have directed local ...",
-            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/18/34bf7151-d520-4673-90cd-7329fc71ecc5_f8b90b26.jpg?itok=uoT4MGYu&v=1755520043",
-            "source": "South China Morning Post",
-            "category_within_source": "Money",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.113163,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Purpose Investments Inc. Announces August 2025 Distributions",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198908/purpose-investments-inc-announces-august-2025-distributions",
-            "time_published": "20250818T230000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "TORONTO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Purpose Investments Inc. ( \"Purpose\" ) is pleased to announce distributions for the month of August 2025 for its open-end exchange-traded funds and closed-end funds ( \"the Funds\" ) . The ex-distribution date for all Open-End Funds is August ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999941"
-                }
-            ],
-            "overall_sentiment_score": 0.217637,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FOREX:UZS",
-                    "relevance_score": "0.113597",
-                    "ticker_sentiment_score": "0.173849",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Lyno AI Early Bird Presale Reaches 289,733.988 Tokens Sold at $0.050",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198907/lyno-ai-early-bird-presale-reaches-289-733-988-tokens-sold-at-0-050",
-            "time_published": "20250818T230000",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "ROAD TOWN, British Virgin Islands, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Lyno AI has announced strong progress in its Early Bird presale round, with more than 289,733.988 tokens sold to date at a presale rate of $0.050 per token. The milestone highlights growing investor participation during this ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.303683,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.06623",
-                    "ticker_sentiment_score": "0.122249",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Oracle: A Risky Bet in the AI Era?",
-            "url": "https://www.fool.com/investing/2025/08/18/oracle-a-risky-bet-in-the-ai-era/",
-            "time_published": "20250818T230000",
-            "authors": [
-                "Motley Fool YouTube"
-            ],
-            "summary": "Join us as we dissect Oracle's potential in the tech market. With heavy investments in AI and cloud services, is Oracle a hidden gem or a risky bet for investors?",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829046/copy-of-tmf-yt-thumbnails-2025-08-12t151536068.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": -0.120964,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ORCL",
-                    "relevance_score": "0.9545",
-                    "ticker_sentiment_score": "-0.246327",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                }
-            ]
-        },
-        {
-            "title": "Opthea Provides Corporate Update",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135369/0/en/Opthea-Provides-Corporate-Update.html",
-            "time_published": "20250818T230000",
-            "authors": [
-                "Opthea Limited"
-            ],
-            "summary": "Successful DFA settlement reached ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/6b4960e3-b3f5-41cb-8993-66ea0b111361",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.995077"
-                }
-            ],
-            "overall_sentiment_score": 0.207937,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPT",
-                    "relevance_score": "0.243775",
-                    "ticker_sentiment_score": "0.173967",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Learning From the Happiest Retirees",
-            "url": "https://www.fool.com/investing/2025/08/18/learning-from-the-happiest-retirees/",
-            "time_published": "20250818T230000",
-            "authors": [
-                "Motley Fool Staff and Robert Brokamp"
-            ],
-            "summary": "For more than a decade, financial advisor and author Wes Moss has surveyed people near and in retirement.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829650/learning-from-the-happiest-retirees.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.576289"
-                },
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.172582,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CMG",
-                    "relevance_score": "0.012875",
-                    "ticker_sentiment_score": "0.038483",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TOP",
-                    "relevance_score": "0.012875",
-                    "ticker_sentiment_score": "-0.079404",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "KR",
-                    "relevance_score": "0.012875",
-                    "ticker_sentiment_score": "0.038483",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PG",
-                    "relevance_score": "0.012875",
-                    "ticker_sentiment_score": "0.038483",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "LEEF Brands Closes Oversubscribed Private Placement for CAD $2.09 Million - Leef Brands  ( OTC:LEEEF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198891/leef-brands-closes-oversubscribed-private-placement-for-cad-2-09-million",
-            "time_published": "20250818T225325",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "VANCOUVER, British Columbia, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- LEEF Brands, Inc. LEEFLEEEF ( \"LEEF\" or the \"Company\" ) , a premier California and New York cannabis operator, is pleased to announce the closing of its previously announced private placement offering ( the \"Offering\" ) .",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.257516,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Johnson Fistel, PLLP Investigates Claims on Behalf of Ibotta, Inc. Long-Term Shareholders - Ibotta  ( NYSE:IBTA ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47198890/johnson-fistel-pllp-investigates-claims-on-behalf-of-ibotta-inc-long-term-shareholders",
-            "time_published": "20250818T225315",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "SAN DIEGO, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Johnson Fistel, PLLP is investigating potential claims on behalf of Ibotta, Inc. IBTA shareholders against certain of its officers and directors who may have breached the fiduciary duties they owed to the Company.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                }
-            ],
-            "overall_sentiment_score": 0.084076,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "IBTA",
-                    "relevance_score": "0.636698",
-                    "ticker_sentiment_score": "0.118198",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "KR",
-                    "relevance_score": "0.103331",
-                    "ticker_sentiment_score": "-0.168707",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "WMT",
-                    "relevance_score": "0.103331",
-                    "ticker_sentiment_score": "-0.168707",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                }
-            ]
-        },
-        {
-            "title": "LEEF Brands Closes Oversubscribed Private Placement for CAD $2.09 Million",
-            "url": "https://www.globenewswire.com/news-release/2025/08/18/3135368/0/en/LEEF-Brands-Closes-Oversubscribed-Private-Placement-for-CAD-2-09-Million.html",
-            "time_published": "20250818T225300",
-            "authors": [
-                "LEEF Brands Inc."
-            ],
-            "summary": "LEEF Brands closes oversubscribed private placement at C$2.09M, issuing 8.36M units-doubling its original target and fueling growth in CA & NY.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/5c2d9556-e9bd-49ce-ac88-d5752dae280f",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.495866"
-                }
-            ],
-            "overall_sentiment_score": 0.275254,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
         }
     ]
 }
