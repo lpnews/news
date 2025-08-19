@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 873879,
+            "title": "Ethereum PoS Network Sees Increase in Exit Queue",
+            "description": "According to PANews, data from the validatorqueue website indicates that as of now, the number of ETH in the Ethereum PoS network exit queue has risen to 907,229. The estimated waiting time for exiting is approximately 15 days and 18 hours. Meanwhile, the amount of ETH waiting to enter the network stands at 265,593, with an expected activation delay of about 4 days and 15 hours.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873879&language=en-US",
+            "pub_date": "2025-08-19 11:23:36",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 873878,
+            "title": "Illinois Enacts New Digital Asset Regulations to Enhance Consumer Protection",
+            "description": "According to PANews, the Governor of Illinois has signed the Digital Assets and Consumer Protection Act along with the Digital Assets Self-Service Terminal Act. These new laws mandate that cryptocurrency exchanges comply with state regulations, implement anti-fraud and cybersecurity measures, and establish guidelines for ATM operators. The regulations include requirements for registration, fraud refunds, an 18% cap on transaction fees, and a daily limit of $2,500 for new users.\n\nThe Governor criticized the federal government's relaxed approach to cryptocurrency regulation under U.S. President Donald Trump. In 2024, Illinois reported cryptocurrency fraud losses amounting to $272 million.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873878&language=en-US",
+            "pub_date": "2025-08-19 11:23:57",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 873877,
             "title": "Illinois governor blasts Trump's ‘crypto bros’ in new bill signing",
             "description": "Illinois enacts first-in-Midwest crypto consumer protections, requiring exchange oversight and capping ATM fees at 18%.\nsource: https://cointelegraph.com/news/illinois-governor-slams-trump-crypto-bros-signs-two-new-crypto-bills?utm_source=rss_feed&utm_medium=rss%3F&utm_campaign=rss_partner_inbound",
@@ -176,26 +196,6 @@
             "description": "The SEC has delayed decisions on several crypto ETFs, including one proposed by Donald Trump's media company to track Bitcoin and Ethereum.\nsource: https://decrypt.co/335695/sec-punts-trump-media-bitcoin-ethereum-etf-decision-xrp-dogecoin",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873841&language=en-US",
             "pub_date": "2025-08-19 09:31:04",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873838,
-            "title": "U.S. Treasury Calls For Public Comment On Combatting Crypto Risks In Line With The GENIUS ACT",
-            "description": "The U. S. Treasury is calling on the public to provide feedback required by the GENIUS Act on how the government could help prevent “illicit finance risks” tied to digital assets, per a Monday press release from the government department. U. S. Treasury Puts The GENIUS Act In ActionAccording to the August 18 notice, the U. S. Treasury is […]\nsource: https://cryptonews.com/news/u-s-treasury-calls-for-pub/",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873838&language=en-US",
-            "pub_date": "2025-08-19 09:03:26",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 873837,
-            "title": "Trump Administration Considers Major Stake in Intel",
-            "description": "The Trump administration explores acquiring a 10% stake in Intel by converting CHIPS Act grants into equity.\nsource: https://coincu.com/355796-trump-intel-shares-proposal",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=873837&language=en-US",
-            "pub_date": "2025-08-19 09:08:02",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
