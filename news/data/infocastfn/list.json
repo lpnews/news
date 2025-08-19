@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "title": "中芯国际 (00981) 有1宗大手成交  涉资2,712.72万元",
+            "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;\n\n股份名称：    中芯国际 (00981)\n大手宗数：    1宗\n价格：        50.80元\n数量：        53.4万\n涉资：        2,712.72万元\n\n\n时间           价格          数量            涉资\n--------------------------------------------------\n13:36:59     50.800       534,000      27,127,200\n\n\n*大手成交：成交金额大於两千万港币\n</span>\n</div>",
+            "pub_date": "2025-08-19 14:00:28",
+            "link": "https://www.infocastfn.com/fn/ajax/news/newsDetail?newsId=4554631&locale=zh_CN",
+            "source": "infocastfn",
+            "kind": 2,
+            "language": "zh-CN",
+            "id": "4554631"
+        },
+        {
             "title": "中电控股 (00002) 有1宗大手成交  涉资2,830.24万元",
             "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;\n\n股份名称：    中电控股 (00002)\n大手宗数：    1宗\n价格：        66.05元\n数量：        42.85万\n涉资：        2,830.24万元\n\n\n时间           价格          数量            涉资\n--------------------------------------------------\n13:28:12     66.050       428,500      28,302,425\n\n\n*大手成交：成交金额大於两千万港币\n</span>\n</div>",
             "pub_date": "2025-08-19 13:50:29",
@@ -89,16 +99,6 @@
             "kind": 2,
             "language": "zh-CN",
             "id": "4554607"
-        },
-        {
-            "title": "渣打刘健恒：本港下半年出口增长料明显放缓 受累美国关税政策",
-            "description": "<div id=\"newsBody\">\n<span class=\"newsDetail\" style=\"font-size: 13px; font-family:MingLiu;Arial;\">&lt;汇港通讯&gt;    渣打银行大中华及北亚区高级经济师刘健恒表示，尽管美国与全球多国陆续达成贸易协议，并同意延长暂缓中国关税，但关税落实始终会增加企业营商成本，亦关注提前订单效应於下半年会否减弱，预期随著美国以外的出口市场陆续受到关税影响，本港下半年出口增长将较上半年明显放缓。<br/><br/>刘健恒指，本港整体聘请人数年初至今已减少约6万人，劳动市场通常会滞後於经济表现，除非整体经济周期持续改善，否则失业率在短期内或进一步恶化，预计下半年大部分时间失业率约维持在3%-4%，到年底才转趋稳定。<br/><br/>刘健恒指，香港银行同业拆息(HIBOR)近日回升，港美息差逐渐正常化，预期第3季末，3个月HIBOR将重上3厘水平，但仍低於年初的约4厘，对经济有一定支持作用。 (ST)<br/><br/>#渣打  #刘健恒 (ST)</span>\n</div>",
-            "pub_date": "2025-08-19 13:20:35",
-            "link": "https://www.infocastfn.com/fn/ajax/news/newsDetail?newsId=4554575&locale=zh_CN",
-            "source": "infocastfn",
-            "kind": 2,
-            "language": "zh-CN",
-            "id": "4554575"
         }
     ]
 }

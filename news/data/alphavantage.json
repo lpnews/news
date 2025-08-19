@@ -4,6 +4,454 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "GoodRx Holdings Surges 5% After Hours on Novo Nordisk Partnership for $499 Monthly Ozempic, Wegovy Access - GoodRx Holdings  ( NASDAQ:GDRX ) , Eli Lilly  ( NYSE:LLY ) ",
+            "url": "https://www.benzinga.com/markets/equities/25/08/47201182/goodrx-holdings-surges-5-after-hours-on-novo-nordisk-partnership-for-499-monthly-ozempic-wegovy-",
+            "time_published": "20250819T052335",
+            "authors": [
+                "Mohd Haider"
+            ],
+            "summary": "GoodRx Holdings Inc. GDRX shares jumped 5.08% in after-hours trading on Monday, following the announcement of a collaboration with Novo Nordisk A/S NVO to offer discounted GLP-1 medications at fixed pricing nationwide. Check out the current price of GDRX stock here.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Logo-Of-Wegovy-Semaglutide-Injection-On-.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.962106"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.209824,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "LLY",
+                    "relevance_score": "0.150592",
+                    "ticker_sentiment_score": "0.045593",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GDRX",
+                    "relevance_score": "0.493666",
+                    "ticker_sentiment_score": "0.18724",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NVO",
+                    "relevance_score": "0.22421",
+                    "ticker_sentiment_score": "0.114868",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Basilea on track with strong 2025 half-year results",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135398/0/en/Basilea-on-track-with-strong-2025-half-year-results.html",
+            "time_published": "20250819T051500",
+            "authors": [
+                "Allschwil",
+                "Basilea Pharmaceutica AG"
+            ],
+            "summary": "Ad hoc announcement pursuant to Art. 53 LR ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/4403c5ae-6c9a-43d2-8c5f-deb2de747a47",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999975"
+                },
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.207086,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PFE",
+                    "relevance_score": "0.023146",
+                    "ticker_sentiment_score": "0.162434",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FOREX:CHF",
+                    "relevance_score": "0.836274",
+                    "ticker_sentiment_score": "0.42479",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "FOREX:USD",
+                    "relevance_score": "0.069361",
+                    "ticker_sentiment_score": "0.117203",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Elizabeth Warren Says Elon Musk's SpaceX Is Paying Less Tax Than You But Getting 'Billions' From The Government: Trump And GOP 'Rigged' The Tax Code - Tesla  ( NASDAQ:TSLA ) ",
+            "url": "https://www.benzinga.com/news/politics/25/08/47201153/elizabeth-warren-says-elon-musks-spacex-is-paying-less-tax-than-you-but-getting-billions-from-the-g",
+            "time_published": "20250819T051257",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "Sen. Elizabeth Warren ( D-Mass. ) has accused Elon Musk's SpaceX of benefiting from billions in U.S. government contracts while paying little to no federal taxes.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/San-Francisco--Ca---August-23--2019-Pres.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.161647"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.021808,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NYT",
+                    "relevance_score": "0.084722",
+                    "ticker_sentiment_score": "0.019029",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TSLA",
+                    "relevance_score": "0.329551",
+                    "ticker_sentiment_score": "0.049438",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "From dumpling-making to pub quizzes: Gen Z's recipe to making friends in real life",
+            "url": "https://www.cnbc.com/2025/08/19/gen-z-workers-are-going-to-irl-networking-events-to-find-friendships.html",
+            "time_published": "20250819T050001",
+            "authors": [],
+            "summary": "Gen Z are \"resisting this digital age because it has become very cluttered and unreliable...they're yearning to connect in person,\" one workplace expert said.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.159648,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MS",
+                    "relevance_score": "0.035661",
+                    "ticker_sentiment_score": "0.032125",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BCS",
+                    "relevance_score": "0.035661",
+                    "ticker_sentiment_score": "0.032125",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "argenx to Host R&D Webinar Highlighting ARGX-119 on September 16, 2025 - argenx  ( NASDAQ:ARGX ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47201053/argenx-to-host-r-d-webinar-highlighting-argx-119-on-september-16-2025",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "August 19, 2025 Amsterdam, the Netherlands - argenx ( ( Euronext &, NASDAQ:ARGX ) , a global immunology company committed to improving the lives of people suffering from severe autoimmune diseases, today announced it will host a webinar, titled \"R&D Spotlight | Pioneering MuSK Biology with ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.118378,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.138464",
+                    "ticker_sentiment_score": "0.129911",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.138464",
+                    "ticker_sentiment_score": "0.129911",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Scatec second quarter 2025: Strong financial performance with continuing growth momentum",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135394/0/en/Scatec-second-quarter-2025-Strong-financial-performance-with-continuing-growth-momentum.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Scatec ASA"
+            ],
+            "summary": "Oslo, 19 August 2025: In the second quarter, Scatec delivered solid financial results and achieved several strategic milestones, reinforcing its position as a leading provider of renewable energy in high-growth markets.",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/8bb6739a-c766-436e-94da-6c261fa5a56f",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.839681"
+                }
+            ],
+            "overall_sentiment_score": 0.301544,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Sigma Debuts 200mm f/2 Super-Telephoto Sports Lens, Ultra-Wide 12mm f/1.4 Primes; First Look YouTube Video, Preorder and More Info at B&H",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47201052/sigma-debuts-200mm-f2-super-telephoto-sports-lens-ultra-wide-12mm-f1-4-primes-first-look-youtube-v",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "Sigma is releasing the 200mm f/2 super-telephoto sports lens, new ultra-wide 12mm f/1.4 for APS-C prime lenses for full-frame mirrorless cameras. NEW YORK, Aug. 19, 2025 ( GLOBE NEWSWIRE ) --",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.272167,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SNEJF",
+                    "relevance_score": "0.181591",
+                    "ticker_sentiment_score": "0.188576",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.091393",
+                    "ticker_sentiment_score": "0.197952",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FUJIF",
+                    "relevance_score": "0.12165",
+                    "ticker_sentiment_score": "0.104595",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:NANO",
+                    "relevance_score": "0.061003",
+                    "ticker_sentiment_score": "0.082347",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "41/2025\u30fbTrifork Group: Interim report for the quarter and half-year ending 30 June 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135393/0/en/41-2025-Trifork-Group-Interim-report-for-the-quarter-and-half-year-ending-30-June-2025.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Trifork Group AG"
+            ],
+            "summary": "Company announcement no. 41/2025Schindellegi, Switzerland - 19 August ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/6b9ce300-46ec-4af4-85f4-42c2bfc29c79",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999941"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.273196,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "NORBIT - Share issue in connection with incentive programs to employees",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135392/0/en/NORBIT-Share-issue-in-connection-with-incentive-programs-to-employees.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "NORBIT ASA"
+            ],
+            "summary": "Trondheim, 19 August 2025: Reference is made to the stock exchange notice dated 4 July 2023 where the Board of Directors of NORBIT ASA ( the 'Company' ) decided to approve incentive share purchase programs for all eligible employees in the NORBIT group of companies.",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/245d5f24-9a9c-4f40-8199-430052592d05",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.650727"
+                }
+            ],
+            "overall_sentiment_score": 0.43073,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "argenx to Host R&D Webinar Highlighting ARGX-119 on September 16, 2025",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135395/0/en/argenx-to-Host-R-D-Webinar-Highlighting-ARGX-119-on-September-16-2025.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "argenx SE"
+            ],
+            "summary": "August 19, 2025Amsterdam, the Netherlands - argenx ( Euronext & Nasdaq: ARGX ) , a global immunology company committed to improving the lives of people suffering from severe autoimmune diseases, today announced it will host a webinar, titled \"R&D Spotlight | Pioneering MuSK Biology with ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/be37b058-e737-46dc-b05a-c2240f4da489",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.12126,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ARGX",
+                    "relevance_score": "0.965603",
+                    "ticker_sentiment_score": "0.216052",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.152499",
+                    "ticker_sentiment_score": "0.144575",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.152499",
+                    "ticker_sentiment_score": "0.144575",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Idorsia publishes end results of repurchase offer for its 2025 and 2028 convertible bonds",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135397/0/en/Idorsia-publishes-end-results-of-repurchase-offer-for-its-2025-and-2028-convertible-bonds.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Idorsia Pharmaceuticals Ltd"
+            ],
+            "summary": "Ad hoc announcement pursuant to Art. 53 LR ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/bb724119-468d-4b1d-8206-3c2175d07f2b",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.796627"
+                }
+            ],
+            "overall_sentiment_score": 0.214967,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "IDRSF",
+                    "relevance_score": "0.349329",
+                    "ticker_sentiment_score": "0.237812",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Santhera Secures Agreement with Uniphar for the Distribution of AGAMREE\u00ae  ( Vamorolone )  in five GCC  ( Gulf Cooperation Council )  Countries",
+            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135391/0/en/Santhera-Secures-Agreement-with-Uniphar-for-the-Distribution-of-AGAMREE-Vamorolone-in-five-GCC-Gulf-Cooperation-Council-Countries.html",
+            "time_published": "20250819T050000",
+            "authors": [
+                "Santhera Pharmaceuticals Holding AG"
+            ],
+            "summary": "Pratteln, Switzerland, 19 August, 2025 - Santhera Pharmaceuticals ( SIX: SANN ) announces the signing of an exclusive agreement with Uniphar to manage the distribution of AGAMREE\u00ae ( vamorolone ) in the United Arab Emirates, the Kingdom of Saudi Arabia, Kuwait, Oman and Bahrain, for the treatment ...",
+            "banner_image": "https://ml-eu.globenewswire.com/Resource/Download/63cd960e-70ce-4ba8-8984-92f72954c235",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.366229,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CPRX",
+                    "relevance_score": "0.037387",
+                    "ticker_sentiment_score": "0.09517",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SPHDF",
+                    "relevance_score": "0.037387",
+                    "ticker_sentiment_score": "0.03424",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "40/2025\u30fbTrifork Group AG and key employees divest 51% of Trifork Security A/S to Wingmen Solutions ApS",
             "url": "https://www.globenewswire.com/news-release/2025/08/19/3135387/0/en/40-2025-Trifork-Group-AG-and-key-employees-divest-51-of-Trifork-Security-A-S-to-Wingmen-Solutions-ApS.html",
             "time_published": "20250819T045800",
@@ -98,6 +546,29 @@
                     "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
+        },
+        {
+            "title": "Munjal Auto Industries appoints Nitin Bachchavat as CFO",
+            "url": "https://cfo.economictimes.indiatimes.com/news/leadership/munjal-auto-industries-announces-nitin-bachchavat-as-new-cfo/123377729",
+            "time_published": "20250819T042927",
+            "authors": [
+                "ETCFO Staff",
+                "ETCFO"
+            ],
+            "summary": "Bachchavat will succeed Brham Prakash Yadav, who will step down from the CFO role on October 15, 2025.",
+            "banner_image": "https://etimg.etb2bimg.com/thumb/msid-123377729,imgsize-56670,width-1200,height=627,overlay-etcfo,resizemode-75/leadership/munjal-auto-industries-announces-nitin-bachchavat-as-new-cfo.jpg",
+            "source": "Economic Times",
+            "category_within_source": "Top Stories",
+            "source_domain": "cfo.economictimes.indiatimes.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.171316,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": []
         },
         {
             "title": "Scott Bessent Says Genius Act 'Essential' To Secure US 'Leadership' In Digital Assets, Says It Will Boost Dollar Access For Billions",
@@ -1625,527 +2096,6 @@
                     "relevance_score": "0.059049",
                     "ticker_sentiment_score": "0.041383",
                     "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Should You Buy Nvidia Stock Before Aug. 27? Here's What History Suggests.",
-            "url": "https://www.fool.com/investing/2025/08/18/should-you-buy-nvidia-stock-before-aug-27-heres-wh/",
-            "time_published": "20250819T010000",
-            "authors": [
-                "Adam Spatacco"
-            ],
-            "summary": "Nvidia stock is scheduled to report second-quarter earnings on Aug. 27.",
-            "banner_image": "https://media.ycharts.com/charts/60f9c1956bdc6d8644e37b3d7efad8e4.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.928139"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.186948,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.079191",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.079191",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.461006",
-                    "ticker_sentiment_score": "0.267666",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "AVGO",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.102037",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.095856",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "SFTBF",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.128783",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "AMD",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.102037",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ASCCF",
-                    "relevance_score": "0.040829",
-                    "ticker_sentiment_score": "0.102037",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "CytoMed Therapeutics Limited Announces At-the-Market  ( ATM )  Offering Program",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135384/0/en/CytoMed-Therapeutics-Limited-Announces-At-the-Market-ATM-Offering-Program.html",
-            "time_published": "20250819T010000",
-            "authors": [
-                "CYTOMED THERAPEUTICS LIMITED"
-            ],
-            "summary": "SINGAPORE, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- CytoMed Therapeutics Limited ( NASDAQ: GDTC ) ( \"CytoMed\" or \"Company\" ) , a Singapore-based clinical stage biopharmaceutical company focused on harnessing its proprietary technologies to develop novel donor blood-derived, cell-based allogeneic ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/077e953a-7922-47fd-95d5-9f73e6701608",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.360215"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.108179"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.192549,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Bitcoin 'liquidity zones swept' but uptick in open interest hints at BTC recovery",
-            "url": "https://cointelegraph.com/news/bitcoin-liquidity-zones-swept-but-uptick-in-open-interest-hints-at-btc-recovery",
-            "time_published": "20250819T003006",
-            "authors": [
-                "Big Smokey"
-            ],
-            "summary": "Bitcoin's sharp sell-off caught many traders off-guard, intensifying the rate of long liquidations, but data shows bulls stepping in to buy the dip.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bfb7-3a75-7d8c-a07e-f8ccca871d23",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [],
-            "overall_sentiment_score": 0.004768,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.338582",
-                    "ticker_sentiment_score": "0.071881",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Traction Uranium Corp. Appoints Paul Sparkes as Director - Traction Uranium  ( OTC:TRCTF ) ",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47199482/traction-uranium-corp-appoints-paul-sparkes-as-director",
-            "time_published": "20250819T002116",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "CALGARY, Alberta, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Traction Uranium Corp. TRAC TRCTF ( FRA: Z1K ) ( the \"Company\" or \"Traction\" ) is pleased to announce the appointment of Paul Sparkes as Director of the Company.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [],
-            "overall_sentiment_score": 0.245078,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APETF",
-                    "relevance_score": "0.077845",
-                    "ticker_sentiment_score": "0.024501",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Traction Uranium Corp. Appoints Paul Sparkes as Director",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3135380/0/en/Traction-Uranium-Corp-Appoints-Paul-Sparkes-as-Director.html",
-            "time_published": "20250819T002100",
-            "authors": [
-                "Traction Uranium Corp."
-            ],
-            "summary": "CALGARY, Alberta, Aug. 18, 2025 ( GLOBE NEWSWIRE ) -- Traction Uranium Corp. ( CSE: TRAC ) ( OTC: TRCTF ) ( FRA: Z1K ) ( the \"Company\" or \"Traction\" ) is pleased to announce the appointment of Paul Sparkes as Director of the Company.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/25a8efdb-ab41-4309-b816-9f25cc01f9c3",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.237297,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "APETF",
-                    "relevance_score": "0.078354",
-                    "ticker_sentiment_score": "0.024523",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "BTCS to pay out loyalty in ETH to deter 'predatory short-sellers'",
-            "url": "https://cointelegraph.com/news/btcs-inc-pay-ethereum-dividend-loyalty-payment",
-            "time_published": "20250819T002021",
-            "authors": [
-                "Brayden Lindrea"
-            ],
-            "summary": "Bitcoin mining-turned Ethereum firm BTCS Inc said it will be the first public company to issue an Ether dividend.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198bfab-82b1-7acd-b918-de462d7a0827",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.538269"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.219309,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SBET",
-                    "relevance_score": "0.11983",
-                    "ticker_sentiment_score": "0.214805",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "BTCS",
-                    "relevance_score": "0.634282",
-                    "ticker_sentiment_score": "0.246033",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.11983",
-                    "ticker_sentiment_score": "0.059778",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.236972",
-                    "ticker_sentiment_score": "0.171566",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.965189",
-                    "ticker_sentiment_score": "0.435387",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:AAVE",
-                    "relevance_score": "0.11983",
-                    "ticker_sentiment_score": "-0.107485",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Asia-Pacific markets mostly fall as investors assess outcome of Trump-Zelenskyy meeting",
-            "url": "https://www.cnbc.com/2025/08/19/asia-stock-markets-today-live-updates-nikkei-225-asx-200-kospi-hang-seng-csi-300-sensex-nifty-50html.html",
-            "time_published": "20250819T001743",
-            "authors": [],
-            "summary": "Investors are also looking ahead to the U.S. Federal Reserve Chair Jerome Powell's annual speech at the central bank's summit in Jackson Hole, Wyoming.",
-            "banner_image": null,
-            "source": "CNBC",
-            "category_within_source": "Top News",
-            "source_domain": "www.cnbc.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": -0.01658,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MSFT",
-                    "relevance_score": "0.158519",
-                    "ticker_sentiment_score": "0.306945",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.158519",
-                    "ticker_sentiment_score": "0.306945",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Alibaba's Qwen 3 AI coding model gains on Claude Sonnet 4 in popularity",
-            "url": "https://www.scmp.com/tech/tech-trends/article/3322264/alibabas-ai-coding-model-qwen-3-coder-soars-popularity-challenging-claude-sonnet-4",
-            "time_published": "20250819T000020",
-            "authors": [
-                "Ben Jiang"
-            ],
-            "summary": "Alibaba Group Holding's artificial intelligence coding model Qwen 3 Coder has been gaining popularity globally amid intensified competition in the AI-assisted coding sector, according to data from a third-party agency.",
-            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/18/8dd275fd-5962-4212-b938-d1a8b477e8a4_b2d22797.jpg?itok=U728o2Zx&v=1755519934",
-            "source": "South China Morning Post",
-            "category_within_source": "Business",
-            "source_domain": "www.scmp.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.266963,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "BABA",
-                    "relevance_score": "0.227007",
-                    "ticker_sentiment_score": "0.345933",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SZIHF",
-                    "relevance_score": "0.114682",
-                    "ticker_sentiment_score": "0.091079",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TCTZF",
-                    "relevance_score": "0.227007",
-                    "ticker_sentiment_score": "0.121128",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BIDU",
-                    "relevance_score": "0.227007",
-                    "ticker_sentiment_score": "0.121128",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $100 Invested In Exxon Mobil 5 Years Ago Would Be Worth Today - Exxon Mobil  ( NYSE:XOM ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47199241/heres-how-much-100-invested-in-exxon-mobil-5-years-ago-would-be-worth-today",
-            "time_published": "20250818T234516",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Exxon Mobil XOM has outperformed the market over the past 5 years by 7.44% on an annualized basis producing an average annual return of 21.08%. Currently, Exxon Mobil has a market capitalization of $463.42 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "XOM",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "$100 Invested In Cigna Group 15 Years Ago Would Be Worth This Much Today - Cigna Group  ( NYSE:CI ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47199121/100-invested-in-cigna-group-15-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250818T233024",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Cigna Group CI has outperformed the market over the past 15 years by 3.3% on an annualized basis producing an average annual return of 16.1%. Currently, Cigna Group has a market capitalization of $79.28 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.178979,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Buy, Hold, or Fade the Recent Rally in UnitedHealth Group  ( UNH )  Stock?",
-            "url": "https://www.zacks.com/stock/news/2732063/buy-hold-or-fade-the-recent-rally-in-unitedhealth-group-unh-stock",
-            "time_published": "20250818T233000",
-            "authors": [
-                "Shaun Pruitt"
-            ],
-            "summary": "UnitedHealth Group (UNH) stock is still down 40% YTD but has surged more than +20% this month following reports that Warren Buffett, and other billionaire hedge fund managers have taken a stake in the company.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/articles/main/08/116260.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.938793"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.796627"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.019428,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OXY",
-                    "relevance_score": "0.165598",
-                    "ticker_sentiment_score": "0.058843",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.165598",
-                    "ticker_sentiment_score": "0.058843",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "UNH",
-                    "relevance_score": "0.825817",
-                    "ticker_sentiment_score": "0.074213",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "BRK-A",
-                    "relevance_score": "0.083251",
-                    "ticker_sentiment_score": "-0.048982",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Why Voyager Technologies Stock Skyrocketed on AI News Today",
-            "url": "https://www.fool.com/investing/2025/08/18/why-voyager-technologies-stock-skyrocketed-on-ai-n/",
-            "time_published": "20250818T232200",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "The space technology developer now has a piece of a potentially quite complementary tech business.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829927%2Fa-rocket-in-the-process-of-launching.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.308067,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VOYG",
-                    "relevance_score": "0.256989",
-                    "ticker_sentiment_score": "0.422499",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $1000 Invested In HCA Healthcare 10 Years Ago Would Be Worth Today - HCA Healthcare  ( NYSE:HCA ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47199050/heres-how-much-1000-invested-in-hca-healthcare-10-years-ago-would-be-worth-today",
-            "time_published": "20250818T231518",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "HCA Healthcare HCA has outperformed the market over the past 10 years by 3.69% on an annualized basis producing an average annual return of 16.83%. Currently, HCA Healthcare has a market capitalization of $92.10 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "HCA",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
                 }
             ]
         }
