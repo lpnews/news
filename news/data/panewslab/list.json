@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "edd1dd04-d3af-47c9-961d-068aa4faeaa1",
+            "title": "VCI Global宣布20亿美元合作：基于1.8万枚BTC推动加密基础设施和资产代币化",
+            "description": "PANews 8月19日消息，纳斯达克上市公司VCI Global Limited（NASDAQ: VCIG）宣布与数字资产持有方达成价值20亿美元的合作协议，建立以18,000枚BTC（当前价值约21.6亿美元）为支撑的主权级加密基础设施合资项目。\nVCI Global持有70%股权并负责商业化及基础设施管理，而合作方保留BTC资产的托管权。项目将推动加密货币的机构化应用，包括BTC支持的现实资产代币化、加密存储货币化及AI计算整合等。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/edd1dd04-d3af-47c9-961d-068aa4faeaa1.html",
+            "pub_date": "2025-08-19 21:06:36",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0538e83b-4dfa-461a-9b7f-d43dc19a83f2",
             "title": "Circle Gateway主网正式上线，支持跨链USDC余额统一访问",
             "description": "PANews 8月19日消息，Circle宣布其跨链流动性解决方案Circle Gateway已在主网上线。该服务允许用户在Arbitrum、Avalanche、Base、Ethereum、Optimism、Polygon及Unichain等区块链间实现统一的USDC余额访问，时间低于500毫秒。\n此外，未来还将支持更多区块链，包括Arc。Circle Gateway旨在帮助支付服务商、交易所、托管机构、钱包和资本效率优化工具简化操作流程，实现跨链流动性统一管理。多家合作伙伴，包括Aori、Blockradar、Cray、DaimoPay、Dfns等，正在共同推进这一创新解决方案的应用落地。\n此前消息，Circle推出新的开发者服务Circle Gateway。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，区块链结算公司Tassat宣布任命现任总裁兼首席战略官Glen Sussman为首席执行官，接替Zain Saidin。Saidin将继续担任公司董事会成员并出任高级顾问，支持公司机构增长战略。\nSussman自2021年加入Tassat以来，推动了Lynq实时结算网络和美国首个代币化存款网络Digital Interbank Network的推出。Tassat计划进一步扩大Lynq平台的应用，并加速稳定币、代币化存款及数字资产证券的采用，以构建合规的机构级金融基础设施。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/3649defa-fac0-4ef0-9d52-7830eacd8238.html",
             "pub_date": "2025-08-19 19:04:47",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "52bf2b80-0711-46da-b606-5ccbfb8081fe",
-            "title": "某鲸鱼20小时内从Wintermute和Kraken提取994万美元ETH",
-            "description": "PANews 8月19日消息，据Onchain Lens监测，一位鲸鱼在过去20小时内从Wintermute和Kraken提取2318枚ETH，总价值约994万美元。这些资产此前已持有6个月。目前该鲸鱼持有总计5191枚ETH，价值约2231万美元，累计获利达445万美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/52bf2b80-0711-46da-b606-5ccbfb8081fe.html",
-            "pub_date": "2025-08-19 18:46:34",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
