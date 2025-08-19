@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "69142e43-7f70-490e-8008-acec318995a3",
+            "title": "Bullish IPO募集资金11.5亿美元，用于发行稳定币",
+            "description": "PANews 8月19日消息，Bullish（NYSE: BLSH）宣布通过其近期完成的首次公开募股（IPO）筹集11.5亿美元资金，并以稳定币形式接收。\n这标志着稳定币在美国IPO中的历史性应用。大部分稳定币在Solana网络上铸造，主要包括USDC和EURC，资金由Coinbase托管。Bullish CFO表示，公司利用稳定币实现快速安全的全球资金转移，并推动相关业务发展。Bullish的股票已于2025年8月14日正式在纽约证券交易所上市，代码为“BLSH”。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/69142e43-7f70-490e-8008-acec318995a3.html",
+            "pub_date": "2025-08-19 20:38:22",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "of4ubsxl",
             "title": "ETH跌破4300美元，日内下跌 1.07%",
             "description": "PANews 8月19日消息，欧易OKX行情显示，ETH刚刚跌破4300美元，现报4299.01美元/枚，日内下跌 1.07%。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，官方公告，Gate 已于 8 月 19 日 18:00 (UTC+8) 上线 ALL 综合指数永续合约交易（USDT结算），支持 1-20 倍杠杆。\n据悉，Gate ALL 综合指数定期每周选取 Gate 合约市场中约 500 个 USDT 交易对作为成分标的，采用选取市场的实时指数价格加权计算，并于每日 16:00 (UTC+8) 例行进行成分再平衡，以确保各成分对指数的贡献均等。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/96a5ebda-a5ab-4254-84c2-f355e2f17c7b.html",
             "pub_date": "2025-08-19 18:32:53",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "79f6bada-a176-4be2-9a85-d78ecdb21533",
-            "title": "Tether任命前白宫加密委员会执行主任Bo Hines为战略顾问",
-            "description": "PANews 8月19日消息，据Tether消息，全球最大数字资产公司Tether宣布任命Bo Hines为战略顾问，负责数字资产及美国市场战略。Hines此前曾担任特朗普政府时期白宫加密委员会执行主任，将立即上任，协助Tether推进美国市场扩张及核心战略。他在公共政策、法律及私营领域经验丰富，曾推动稳定币监管框架、政府与区块链行业合作等创新举措。Tether CEO Paolo Ardoino表示，此次任命彰显公司在美国市场的深耕与投资承诺，目前已在美国生态系统投资近50亿美元。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/79f6bada-a176-4be2-9a85-d78ecdb21533.html",
-            "pub_date": "2025-08-19 18:28:54",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
