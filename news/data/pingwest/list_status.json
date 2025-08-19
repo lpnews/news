@@ -1,6 +1,15 @@
 {
     "data": [
         {
+            "title": "Firefox 142 浏览器发布，强化隐私保护与开发者工具",
+            "description": "<article class=\"wire-content article-style\"><p>品玩8月19日讯，据9to5linux 报道，Mozilla正式发布Firefox 142开源浏览器，同步推出的还有Firefox 140.2 ESR和Firefox 128.14 ESR版本。目前用户可通过Mozilla FTP服务器获取源代码及适配64位、32位、ARM64系统的二进制文件。</p><p>此次更新聚焦隐私与用户体验优化：增强跟踪保护（ETP）严格模式，新增灵活例外列表，将例外功能分为基础与便利两类，兼顾隐私安全与网站兼容性；支持右键移除侧边栏扩展，优化书签对话框滚动速度及blob图像拖放体验；地址栏搜索减少重复历史内容，网络监视器可在请求未完成时显示头信息、Cookie及参数。</p><p>开发者工具方面，新增wllama API（支持扩展集成本地语言模型）、URLPattern API（标准化URL匹配）、优先任务调度API，支持Selection.getComposedRanges() API跨影子DOM获取选中文本，并更新调试器设置，可控制脚本暂停时是否显示覆盖层。这些升级进一步巩固了Firefox在隐私保护与开发友好性上的优势。</p><figure class=\"image\"><img alt=\"\" height=\"574\" src=\"https://cdn.pingwest.com/portal/2025/08/19/QMm5Jm556QN7HWGFSPG4Nt6s6tWpSD5y.png?x-oss-process=style/article-body\" title=\"\" width=\"1053\"/></figure></article>",
+            "link": "https://www.pingwest.com/w/306973",
+            "pub_date": "2025-08-19 16:20:41",
+            "source": "pingwest_status",
+            "kind": 1,
+            "language": "zh-CN"
+        },
+        {
             "title": "MindGPT 3.1 发布：端到端智能体模型带来 AI 交互新体验",
             "description": "<article class=\"wire-content article-style\"><p>品玩8月19日讯，据理想汽车官方消息，MindGPT 3.1今天正式上线，该模型创新性地将智能体能力融入大模型，升级为端到端智能体模型，目前已适配理想同学PC端及App V1.5.0版本。</p><p>相比前代，MindGPT 3.1核心升级在于“边想边搜”功能，深度融合推理思维链与工具调用能力，通过“自主思考-调用工具-进一步推理”的循环机制优化答案，在xbench-DeepSearch深度搜索复杂任务中，完成率较3.0版本提升54.5%。</p><p>速度方面，其每秒最高输出达200 tokens，较3.0版本快近5倍，在同类产品中领先。同时，模型在数学、代码、科学问答等核心维度表现突出，代码能力可实现贪吃蛇、弹球控制等经典案例。数据显示，其深度思考速度以185.91字/秒远超Kimi（167.22字/秒）等竞品，为用户带来更快速、全面、准确的AI交互体验。</p><figure class=\"image\"><img alt=\"\" height=\"684\" src=\"https://cdn.pingwest.com/portal/2025/08/19/2ipfiB4352Yw67ypi5b6YR5Y725Bes_z.png?x-oss-process=style/article-body\" title=\"\" width=\"788\"/></figure></article>",
             "link": "https://www.pingwest.com/w/306972",
@@ -77,15 +86,6 @@
             "description": "<article class=\"wire-content article-style\"><p>品玩8月19日讯，据Cnbeta 报道，英伟达正与富士康紧密合作，积极布局 “人工智能机器人” 市场。富士康作为 NVIDIA AI 供应链的重要一环，一直负责量产 Blackwell 和 Blackwell Ultra 等顶尖 AI 服务器。</p><p>此次双方合作再度升级，据悉，在 11 月的富士康科技日上，NVIDIA 将展示优化后的人形机器人解决方案，该方案融入了法学硕士（LLM）和机器人大脑，展现出强大的智能交互与决策能力。</p><p>值得注意的是，富士康计划利用其美国工厂生产人形机器人以及 Blackwell Ultra GB300 AI 服务器，目前这些机器人正在工业环境中接受严格训练，以适应未来复杂的工作场景。NVIDIA 首席执行官黄仁勋曾断言，“物理 AI” 的影响力将远超生成 AI 或代理系统，因其有望在商业及专业领域深度渗透，切实改变普通人的生活。随着 NVIDIA 与富士康的深入合作，“物理人工智能” 与人形机器人领域或许将迎来新一轮的变革与突破，未来充满无限可能。</p><figure class=\"image\"><img alt=\"\" height=\"1916\" src=\"https://cdn.pingwest.com/portal/2025/08/19/s1zGPi4Fmxf596jMiWtp46d969WM1N3k.jpg?x-oss-process=style/article-body\" title=\"\" width=\"2880\"/></figure></article>",
             "link": "https://www.pingwest.com/w/306962",
             "pub_date": "2025-08-19 11:55:36",
-            "source": "pingwest_status",
-            "kind": 1,
-            "language": "zh-CN"
-        },
-        {
-            "title": "ChatGPT移动应用已创造20亿美元收入",
-            "description": "<article class=\"wire-content article-style\"><p>品玩8月19日讯，据财联社报道，近日，应用情报提供商Appfigures的最新分析显示，自2023年5月推出以来，ChatGPT的iOS和Android应用在全球的收入已达到20亿美元。</p><p>分析显示，这一数字约为ChatGPT竞争对手（包括Claude、Copilot和Grok）在移动端总收入的30 倍。数据显示，今年迄今为止，ChatGPT的移动应用已实现收入13.5亿美元，较2024年同期（1月至7月）的1.74亿美元同比增长673%。</p><p>该应用平均每月营收接近1.93亿美元，高于去年的2500万美元。</p><figure class=\"image\"><img alt=\"\" height=\"1188\" src=\"https://cdn.pingwest.com/portal/2025/08/19/D6dZ3QaCKSW177d42xf555BAiK6J4F2b.jpg?x-oss-process=style/article-body\" title=\"\" width=\"1436\"/></figure></article>",
-            "link": "https://www.pingwest.com/w/306959",
-            "pub_date": "2025-08-19 11:35:32",
             "source": "pingwest_status",
             "kind": 1,
             "language": "zh-CN"
