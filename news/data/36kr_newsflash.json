@@ -3,6 +3,24 @@
     "data": {
         "itemList": [
             {
+                "itemId": 3429102874758792,
+                "itemType": 20,
+                "templateMaterial": {
+                    "itemId": 3429102874758792,
+                    "templateType": 0,
+                    "widgetImage": "",
+                    "publishTime": 1755567829758,
+                    "widgetTitle": "OpenAI\u5728\u5370\u5ea6\u63a8\u51faChatGPT Go\uff0c\u552e\u4ef7\u4e3a399\u5370\u5ea6\u5362\u6bd4",
+                    "widgetContent": "\u636e\u62a5\u9053\uff0cOpenAI\u5728\u5370\u5ea6\u63a8\u51faChatGPT Go\uff0c\u552e\u4ef7\u4e3a399\u5370\u5ea6\u5362\u6bd4\u3002\uff08\u8d22\u8054\u793e\uff09",
+                    "hasRed": 0,
+                    "sourceUrlRoute": "webview?url=https%3A%2F%2Fwww.cls.cn%2Fdetail%2F2118847",
+                    "statComment": 0,
+                    "hasRelevant": 0
+                },
+                "route": "detail_newsflash?itemId=3429102874758792",
+                "siteId": 1
+            },
+            {
                 "itemId": 3429095987137922,
                 "itemType": 20,
                 "templateMaterial": {
@@ -365,30 +383,9 @@
                 },
                 "route": "detail_newsflash?itemId=3429030365187464",
                 "siteId": 1
-            },
-            {
-                "itemId": 3429026547535240,
-                "itemType": 20,
-                "templateMaterial": {
-                    "itemId": 3429026547535240,
-                    "templateType": 0,
-                    "widgetImage": "",
-                    "publishTime": 1755563171114,
-                    "widgetTitle": "\u534e\u6cf0\u8bc1\u5238\uff1a\u5168\u7403\u71c3\u6c14\u8f6e\u673a\u666f\u6c14\u5ea6\u7ee7\u7eed\u4e0a\u884c",
-                    "widgetContent": "36\u6c2a\u83b7\u6089\uff0c\u534e\u6cf0\u8bc1\u5238\u7814\u62a5\u79f0\uff0c\u6d77\u5916\u5927\u9009\u540e\u80fd\u6e90\u653f\u7b56\u53f3\u8f6c\u3001\u4e2d\u4e1c\u6cb9\u8f6c\u6c14\u3001AI\u7535\u6e90\u9700\u6c42\u7b49\u591a\u56e0\u7d20\u63a8\u52a8\u5168\u7403\u71c3\u6c14\u8f6e\u673a\u666f\u6c14\u5ea6\u7ee7\u7eed\u4e0a\u884c\u3002\u534e\u6cf0\u8bc1\u5238\u770b\u597d\u6d77\u5916\u71c3\u6c14\u8f6e\u673a\u4e3b\u673a\u7684\u91cf\u4ef7\u9f50\u5347\uff0c\u4e14\u6709\u671b\u5e26\u52a8\u56fd\u5185\u70ed\u7aef\u53f6\u7247\u3001\u51b7\u7aef\u7f38\u4f53\u7b49\u90e8\u4ef6\u4f01\u4e1a\u51fa\u53e3\u673a\u9047\u3002",
-                    "hasRed": 0,
-                    "statComment": 0,
-                    "hasRelevant": 0,
-                    "relevantProject": {
-                        "projectUrlRoute": "https://36kr.com/project/1678322905936900",
-                        "projectName": "\u534e\u6cf0\u8bc1\u5238"
-                    }
-                },
-                "route": "detail_newsflash?itemId=3429026547535240",
-                "siteId": 1
             }
         ],
-        "pageCallback": "eyJmaXJzdElkIjozNDI5MDk1OTg3MTM3OTIyLCJsYXN0SWQiOjM0MjkwMjY1NDc1MzUyNDAsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU2NzQwOTM3MSwibGFzdENyZWF0ZVRpbWUiOjE3NTU1NjMxNzExMTQsImxhc3RQYXJhbSI6IjEifQ",
+        "pageCallback": "eyJmaXJzdElkIjozNDI5MTAyODc0NzU4NzkyLCJsYXN0SWQiOjM0MjkwMzAzNjUxODc0NjQsImZpcnN0Q3JlYXRlVGltZSI6MTc1NTU2NzgyOTc1OCwibGFzdENyZWF0ZVRpbWUiOjE3NTU1NjM0MDQxMjUsImxhc3RQYXJhbSI6IjEifQ",
         "hasNextPage": 1
     }
 }
