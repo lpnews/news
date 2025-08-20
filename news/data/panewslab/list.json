@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "60aab51f-0985-4eec-baf3-ad8bf359bfee",
+            "title": "日经225指数跌幅扩大至1%，韩国KOSPI指数跌幅扩大至2%",
+            "description": "PANews 8月20日消息，据金十报道，日经225指数跌幅扩大至1%，软银集团股价在东京市场下跌6.4%。韩国KOSPI指数跌幅扩大至2%，SK海力士跌超4%。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/60aab51f-0985-4eec-baf3-ad8bf359bfee.html",
+            "pub_date": "2025-08-20 08:25:40",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "3ebcb589-d8da-4fc6-9945-e65413497017",
+            "title": "美国SEC主席称仅少数加密代币属证券",
+            "description": "PANews 8月20日消息，据Cointelegraph报道，美国SEC主席Paul Atkins表示，只有少数加密代币应被认定为证券，此举标志着该机构在Gary Gensler任期后对加密资产监管立场发生转变。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/3ebcb589-d8da-4fc6-9945-e65413497017.html",
+            "pub_date": "2025-08-20 08:26:53",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "82828ba0-488e-45ec-b5c8-ccc87b435966",
             "title": "\"滚仓哥\"ETH高杠杆多头亏损621万美元全部平仓",
             "description": "PANews 8月20日消息，据余烬报道，\"滚仓哥\"以12.5万美元滚仓做多ETH至699万美元，期间仓位最高增至1.46亿美元，因持续下跌被多次清算，最终认输全部平仓，本次亏损621万美元，剩余资金77.9万美元。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，据glassnode监测，比特币价格从上周跌破11.4万美元后反弹至12.1万美元，链上活动和衍生品市场情绪有所改善。然而，现货交易量下降以及高盈利水平表明市场需谨慎。\n期货市场中，未平仓合约在去杠杆化前一度突破统计极值，资金费率显示交易者对多头仍有需求，但信心较为脆弱。ETF流入强劲，周流入资金超过8.8亿美元，显示机构需求韧性，但价格波动下流入可持续性仍待观察。链上数据显示用户活动和手续费有所放缓，但调整后的转账量激增，表明资本流动可能与市场波动相关。\n当前市场盈利水平较高，供应盈利比例达96%，但未达到极端乐观状态，市场情绪仍显谨慎。整体来看，市场从新高回调至11.4万美元附近，ETF流入与衍生品活动活跃与链上信号疲软形成对比，后续走势或取决于机构资金流与买家信心能否恢复。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/901eb6d4-4976-4efd-80fc-baf227d901d6.html",
             "pub_date": "2025-08-19 22:43:38",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "74faec98-b3f9-44bf-9607-620244ebc2f2",
-            "title": "今日10只比特币ETF净流出约1.97亿美元BTC，9只以太坊ETF净流出约2.73亿美元ETH",
-            "description": "PANews 8月19日消息，据Lookonchain监测，8月19日，比特币和以太坊ETF出现大规模净流出。10只比特币ETF净流出1,717枚BTC（约1.97亿美元），其中Grayscale（GBTC）流出722枚BTC（约8,287万美元），当前持仓为179,855枚BTC（约206.6亿美元）。\n同时，9只以太坊ETF净流出63,778枚ETH（约2.73亿美元），其中Grayscale（ETHE）流出23,427枚ETH（约1.0017亿美元），当前持仓为1,107,989枚ETH（约47.4亿美元）。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/74faec98-b3f9-44bf-9607-620244ebc2f2.html",
-            "pub_date": "2025-08-19 22:31:25",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "65158746-45c4-4f16-b451-6e8a021a496b",
-            "title": "西班牙对DeFi投资者征收1050万美元补税，因加密贷款被认定为资本收益",
-            "description": "PANews 8月19日消息，据当地媒体报道，一位西班牙DeFi投资者因使用加密资产抵押贷款被税务机关要求缴纳约1050万美元的补税。西班牙税务局将该行为认定为资本收益，尽管投资者并未出售资产或实现利润。\n报道称，该投资者此前已申报所有加密货币交易并缴纳了584万美元税款，但三年后税务机关对其通过DeFi协议抵押资产以获得贷款的行为征税。税务顾问表示，这种解读缺乏经济和法律依据，与西班牙及欧盟法律中对资本收益的定义相违背。\n西班牙税务局将稳定币贷款及向DeFi协议（如Beefy或Tarot）转移代币的行为视为应税事件，此举引发争议。根据西班牙个人所得税法第33条，资本收益需体现实际经济利益及净资产变化。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/65158746-45c4-4f16-b451-6e8a021a496b.html",
-            "pub_date": "2025-08-19 22:11:53",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
