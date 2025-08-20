@@ -4,6 +4,326 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Hong Kong exchange's confidential filing option lures tech listings",
+            "url": "https://www.scmp.com/business/banking-finance/article/3322405/hong-kong-exchanges-confidential-filing-option-lures-tech-listing-hopefuls-law-firm-says",
+            "time_published": "20250820T003007",
+            "authors": [
+                "Julie Zhang"
+            ],
+            "summary": "Nearly half of the biotech and technology start-ups seeking initial public offerings (IPOs) in Hong Kong are opting for confidential filings under a new listing channel that allows them to protect sensitive data, according to a lawyer with international law firm Cooley.",
+            "banner_image": "https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/19/a33143d6-8c6a-4065-a84a-6ae281156686_8d9cb92c.jpg?itok=3F9gZHtn&v=1755605361",
+            "source": "South China Morning Post",
+            "category_within_source": "Business",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.769861"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                }
+            ],
+            "overall_sentiment_score": 0.252947,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HKXCF",
+                    "relevance_score": "0.049939",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SZIHF",
+                    "relevance_score": "0.049939",
+                    "ticker_sentiment_score": "0.154192",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "FOREX:USD",
+                    "relevance_score": "0.049939",
+                    "ticker_sentiment_score": "0.305531",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Japan's July exports clock steepest plunge in over four years, dropping by a more than expected 2.6%",
+            "url": "https://www.cnbc.com/2025/08/20/japan-july-exports-imports-us-shipments-goods-trade-auto-reciprocal-tariffs-trump.html",
+            "time_published": "20250820T002754",
+            "authors": [],
+            "summary": "The fall was sharper than the 2.1% contraction expected by economists polled by Reuters and compared to the 0.5% drop seen in June.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.167168,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TM",
+                    "relevance_score": "0.091509",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NHOLF",
+                    "relevance_score": "0.091509",
+                    "ticker_sentiment_score": "-0.112374",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MITSF",
+                    "relevance_score": "0.091509",
+                    "ticker_sentiment_score": "-0.059165",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SSUMF",
+                    "relevance_score": "0.091509",
+                    "ticker_sentiment_score": "-0.059165",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FOREX:JPY",
+                    "relevance_score": "0.091509",
+                    "ticker_sentiment_score": "-0.273184",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Asia markets track Wall Street declines; Japan exports notch steepest drop in over four years",
+            "url": "https://www.cnbc.com/2025/08/20/asia-pacific-markets-today-live-updates-china-lpr-japan-trade-data.html",
+            "time_published": "20250820T001152",
+            "authors": [],
+            "summary": "Asia-Pacific markets were poised to trade mixed Wednesday as investors await a slew of key data in the region.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.538269"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.334884,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.195814",
+                    "ticker_sentiment_score": "-0.205688",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Billionaires Are Buying a Popular AI Index Fund That Could Turn $500 Per Month Into Over $500,000",
+            "url": "https://www.fool.com/investing/2025/08/19/billionaires-are-buying-a-popular-ai-index-fund-th/",
+            "time_published": "20250820T000100",
+            "authors": [
+                "Stefon Walters"
+            ],
+            "summary": "Some prominent Wall Street names are adding this high-flying ETF to their hedge funds.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829255%2Fgettyimages-1770650467.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999997"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.25"
+                }
+            ],
+            "overall_sentiment_score": 0.24709,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.065866",
+                    "ticker_sentiment_score": "0.032124",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.065866",
+                    "ticker_sentiment_score": "0.032124",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COST",
+                    "relevance_score": "0.065866",
+                    "ticker_sentiment_score": "0.179458",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.065866",
+                    "ticker_sentiment_score": "0.032124",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "IVZ",
+                    "relevance_score": "0.195814",
+                    "ticker_sentiment_score": "0.183795",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "XtalPi Signs MOU with Dong-A ST for Joint Research and Development of Immunology and Inflammation Therapies",
+            "url": "https://www.benzinga.com/pressreleases/25/08/n47224307/xtalpi-signs-mou-with-dong-a-st-for-joint-research-and-development-of-immunology-and-inflammation-",
+            "time_published": "20250820T000000",
+            "authors": [
+                "PRNewswire"
+            ],
+            "summary": "CAMBRIDGE, Mass., Aug. 19, 2025 /PRNewswire/ -- XtalPi announced on the 20th that it signed a Memorandum of Understanding ( MOU ) with Korea's leading pharmaceutical company Dong-A ST, to jointly develop therapeutics for immunological and inflammatory diseases.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.207422,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "QNTPF",
+                    "relevance_score": "0.41849",
+                    "ticker_sentiment_score": "0.356232",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "FOREX:VND",
+                    "relevance_score": "0.521465",
+                    "ticker_sentiment_score": "0.22961",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "HUTCHMED Completes Patient Enrollment of SANOVO Phase III Trial of ORPATHYS\u00ae and TAGRISSO\u00ae Combination as a First-Line Therapy for Certain Lung Cancer Patients in China",
+            "url": "https://www.globenewswire.com/news-release/2025/08/20/3136084/0/en/HUTCHMED-Completes-Patient-Enrollment-of-SANOVO-Phase-III-Trial-of-ORPATHYS-and-TAGRISSO-Combination-as-a-First-Line-Therapy-for-Certain-Lung-Cancer-Patients-in-China.html",
+            "time_published": "20250820T000000",
+            "authors": [
+                "HUTCHMED (China) Limited"
+            ],
+            "summary": "HONG KONG and SHANGHAI and FLORHAM PARK, N.J., Aug. 20, 2025 ( GLOBE NEWSWIRE ) -- HUTCHMED ( China ) Limited ( \"HUTCHMED\" ) ( Nasdaq/AIM:HCM. HKEX:13 ) today announces the completion of patient enrollment of SANOVO, a China Phase III study of ORPATHYS\u00ae ( savolitinib ) and TAGRISSO\u00ae ( osimertinib ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/085957ad-3bec-49ee-b13e-39961b83c7be",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.614606"
+                }
+            ],
+            "overall_sentiment_score": 0.048194,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AZN",
+                    "relevance_score": "0.080865",
+                    "ticker_sentiment_score": "0.07009",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "FTRK",
+                    "relevance_score": "0.020249",
+                    "ticker_sentiment_score": "0.023209",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HCM",
+                    "relevance_score": "0.121037",
+                    "ticker_sentiment_score": "0.029563",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Stock Market Today: Tech Weakness Pulls S&P 500, Nasdaq Lower as Dow Holds Steady",
+            "url": "https://www.fool.com/data-news/2025/08/19/stock-market-today-tech-weakness-pulls-nasdaq-sp/",
+            "time_published": "20250819T235114",
+            "authors": [
+                "Daily Stock News"
+            ],
+            "summary": "The S&P 500 and Nasdaq slipped on tech losses, even as the Dow held just above the flat line.",
+            "banner_image": "https://media.ycharts.com/charts/acd6289ef9aa3f0339cf804eea21a03b.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.154957,
+            "overall_sentiment_label": "Somewhat-Bearish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.439786",
+                    "ticker_sentiment_score": "-0.514915",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.439786",
+                    "ticker_sentiment_score": "-0.514915",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "AVGO",
+                    "relevance_score": "0.439786",
+                    "ticker_sentiment_score": "-0.514915",
+                    "ticker_sentiment_label": "Bearish"
+                }
+            ]
+        },
+        {
             "title": "If You Invested $100 In This Stock 20 Years Ago, You Would Have This Much Today - Molina Healthcare  ( NYSE:MOH ) ",
             "url": "https://www.benzinga.com/insights/news/25/08/47224259/if-you-invested-100-in-this-stock-20-years-ago-you-would-have-this-much-today",
             "time_published": "20250819T234523",
@@ -678,6 +998,53 @@
             ]
         },
         {
+            "title": "Allurion Technologies, Inc.  ( ALUR )  Reports Q2 Loss, Misses Revenue Estimates",
+            "url": "https://www.zacks.com/stock/news/2737085/allurion-technologies-inc-alur-reports-q2-loss-misses-revenue-estimates",
+            "time_published": "20250819T224002",
+            "authors": [
+                "Zacks Equity Research"
+            ],
+            "summary": "Allurion Technologies, Inc. (ALUR) delivered earnings and revenue surprises of +12.31% and -43.21%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default301.jpg",
+            "source": "Zacks Commentary",
+            "category_within_source": "n/a",
+            "source_domain": "www.zacks.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.266143"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.999981"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.116849,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "A",
+                    "relevance_score": "0.137671",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ALUR",
+                    "relevance_score": "0.397098",
+                    "ticker_sentiment_score": "0.038234",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Heidmar Targets Growth with PSV Market Entry, Feeder Vessel acquisition - Heidmar Maritime Holdings  ( NASDAQ:HMR ) ",
             "url": "https://www.benzinga.com/general/travel/25/08/47223779/heidmar-targets-growth-with-psv-market-entry-feeder-vessel-acquisition",
             "time_published": "20250819T223631",
@@ -1228,7 +1595,7 @@
                 "Zacks Equity Research"
             ],
             "summary": "Auna S.A. (AUNA) delivered earnings and revenue surprises of +153.85% and -3.00%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default123.jpg",
+            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default5.jpg",
             "source": "Zacks Commentary",
             "category_within_source": "n/a",
             "source_domain": "www.zacks.com",
@@ -1590,302 +1957,6 @@
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
-        },
-        {
-            "title": "Blockchain native protocols get creative in crypto treasury arms race",
-            "url": "https://cointelegraph.com/news/chainlink-cardano-wlf-trump-crypto-protocol-reserve",
-            "time_published": "20250819T220605",
-            "authors": [
-                "Nate Kostar"
-            ],
-            "summary": "The latest wave of crypto treasuries shows protocols exploring creative strategies to sustain token growth.",
-            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c44b-533c-7cc0-adc9-12af9cd3590a",
-            "source": "Cointelegraph",
-            "category_within_source": "n/a",
-            "source_domain": "cointelegraph.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.955357"
-                }
-            ],
-            "overall_sentiment_score": 0.194325,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "ALTS",
-                    "relevance_score": "0.048919",
-                    "ticker_sentiment_score": "0.176834",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.048919",
-                    "ticker_sentiment_score": "0.062603",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:LINK",
-                    "relevance_score": "0.574866",
-                    "ticker_sentiment_score": "0.137221",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ADA",
-                    "relevance_score": "0.193852",
-                    "ticker_sentiment_score": "0.096508",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Meta Breaks Up AI Lab as Part of Superintelligence Push",
-            "url": "https://decrypt.co/335902/meta-breaks-up-ai-lab-part-superintelligence-push",
-            "time_published": "20250819T220447",
-            "authors": [
-                "Jason Nelson"
-            ],
-            "summary": "The shake-up follows Meta's $14 billion investment in Scale AI and aggressive hiring spree earlier this year.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/meta-logo-decrypt-style-1-gID_7.png",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.160416,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NYT",
-                    "relevance_score": "0.09989",
-                    "ticker_sentiment_score": "0.089026",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.09989",
-                    "ticker_sentiment_score": "-0.020713",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "P/E Ratio Insights for Ingersoll Rand - Ingersoll Rand  ( NYSE:IR ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223192/pe-ratio-insights-for-ingersoll-rand",
-            "time_published": "20250819T220027",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "In the current market session, Ingersoll Rand Inc. IR price is at $79.84, after a 1.20% increase. However, over the past month, the stock decreased by 6.55%, and in the past year, by 12.42%. Shareholders might be interested in knowing whether the stock is undervalued, even if the company is ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Markets",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.980922"
-                }
-            ],
-            "overall_sentiment_score": 0.247957,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OPTGF",
-                    "relevance_score": "0.077845",
-                    "ticker_sentiment_score": "-0.176741",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                },
-                {
-                    "ticker": "IR",
-                    "relevance_score": "0.304114",
-                    "ticker_sentiment_score": "0.163915",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much You Would Have Made Owning First Solar Stock In The Last 10 Years - First Solar  ( NASDAQ:FSLR ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223190/heres-how-much-you-would-have-made-owning-first-solar-stock-in-the-last-10-years",
-            "time_published": "20250819T220020",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "First Solar FSLR has outperformed the market over the past 10 years by 3.8% on an annualized basis producing an average annual return of 16.87%. Currently, First Solar has a market capitalization of $22.53 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FSLR",
-                    "relevance_score": "0.967875",
-                    "ticker_sentiment_score": "0.385622",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Kroger  ( KR )  Increases Despite Market Slip: Here's What You Need to Know",
-            "url": "https://www.zacks.com/stock/news/2736949/kroger-kr-increases-despite-market-slip-heres-what-you-need-to-know",
-            "time_published": "20250819T220002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the closing of the recent trading day, Kroger (KR) stood at $70.72, denoting a +1.41% move from the preceding trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default93.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.986564"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.316726"
-                }
-            ],
-            "overall_sentiment_score": 0.204682,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "KR",
-                    "relevance_score": "0.543535",
-                    "ticker_sentiment_score": "0.299683",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Uranium Energy  ( UEC )  Falls More Steeply Than Broader Market: What Investors Need to Know",
-            "url": "https://www.zacks.com/stock/news/2736973/uranium-energy-uec-falls-more-steeply-than-broader-market-what-investors-need-to-know",
-            "time_published": "20250819T220002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the latest trading session, Uranium Energy (UEC) closed at $9.66, marking a -8.87% move from the previous day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default110.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.77141"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.233416,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Dick's Sporting Goods  ( DKS )  Increases Despite Market Slip: Here's What You Need to Know",
-            "url": "https://www.zacks.com/stock/news/2736980/dicks-sporting-goods-dks-increases-despite-market-slip-heres-what-you-need-to-know",
-            "time_published": "20250819T220001",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "In the most recent trading session, Dick's Sporting Goods (DKS) closed at $227.57, indicating a +1.87% shift from the previous trading day.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default280.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.983783"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.152429,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DKS",
-                    "relevance_score": "0.584103",
-                    "ticker_sentiment_score": "0.145044",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Government of Canada invests $275,000 in the MUTEK Festival",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47223189/government-of-canada-invests-275-000-in-the-mutek-festival",
-            "time_published": "20250819T220000",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "MONTR\u00c9AL, Aug. 19, 2025 /CNW/ - Canadian identity and culture drive innovation, economic growth and national pride. Supporting events that celebrate Canada's cultural diversity strengthens communities by bringing people together and providing a platform to share our stories, heritage and ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.608763,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": []
         }
     ]
 }
