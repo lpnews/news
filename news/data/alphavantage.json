@@ -4,6 +4,499 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "High Arctic Announces the Executive Management Changes",
+            "url": "https://www.globenewswire.com/news-release/2025/08/20/3136097/0/en/High-Arctic-Announces-the-Executive-Management-Changes.html",
+            "time_published": "20250820T012800",
+            "authors": [
+                "High Arctic Energy Services Inc."
+            ],
+            "summary": "NOT FOR DISTRIBUTION TO U.S. NEWSWIRE SERVICES OR FOR DISSEMINATION IN THE UNITED STATES. ANY FAILURE TO COMPLY WITH THIS RESTRICTION MAY CONSTITUTE A VIOLATION OF U.S. SECURITIES LAW",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/9f40c05e-c8b6-44d8-bcf5-88b5e290d7c3",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.360215"
+                }
+            ],
+            "overall_sentiment_score": 0.201231,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "HGHAF",
+                    "relevance_score": "0.082393",
+                    "ticker_sentiment_score": "0.012295",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "TASKUS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of TaskUs, Inc. - TASK - TaskUs  ( NASDAQ:TASK ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224807/taskus-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investigates",
+            "time_published": "20250820T012432",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of TaskUs, Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.142583,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BX",
+                    "relevance_score": "0.172097",
+                    "ticker_sentiment_score": "0.069138",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "NEOGEN SHAREHOLDER ALERT BY FORMER LOUISIANA ATTORNEY GENERAL: KAHN SWICK & FOTI, LLC REMINDS INVESTORS WITH LOSSES IN EXCESS OF $100,000 of Lead Plaintiff Deadline in Class Action Lawsuit Against Neogen Corporation - NEOG - Neogen  ( NASDAQ:NEOG ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224800/neogen-shareholder-alert-by-former-louisiana-attorney-general-kahn-swick-foti-llc-reminds-investor",
+            "time_published": "20250820T012245",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK CITY and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Kahn Swick & Foti, LLC ( \"KSF\" ) and KSF partner, former Attorney General of Louisiana, Charles C.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.495866"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.145009,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.075635",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.075635",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NEOG",
+                    "relevance_score": "0.364987",
+                    "ticker_sentiment_score": "0.189026",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Why is Bitcoin crashing and will $112K be the final bottom?",
+            "url": "https://cointelegraph.com/news/why-is-bitcoin-crashing-and-will-112k-be-the-final-bottom",
+            "time_published": "20250820T011825",
+            "authors": [
+                "Marcel Pechman"
+            ],
+            "summary": "Bitcoin's drop below $113,000 reflects investors' worries about the US economy, stock markets and crypto, but the volatility does not end BTC's long-term bullish trend.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c48e-4b44-754b-83ef-1f3047244b2b",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Economy - Fiscal",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                }
+            ],
+            "overall_sentiment_score": 0.0786,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "ALTS",
+                    "relevance_score": "0.07031",
+                    "ticker_sentiment_score": "0.047201",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.572873",
+                    "ticker_sentiment_score": "0.028206",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "WK KELLOGG INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of WK Kellogg Co - KLG - WK Kellogg  ( NYSE:KLG ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224792/wk-kellogg-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investig",
+            "time_published": "20250820T011806",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of WK Kellogg Co KLG to The Ferrero Group.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.14943,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.181137",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.181137",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KLG",
+                    "relevance_score": "0.353059",
+                    "ticker_sentiment_score": "0.150361",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "COUCHBASE INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Couchbase, Inc. - BASE - Couchbase  ( NASDAQ:BASE ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224791/couchbase-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investiga",
+            "time_published": "20250820T011753",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of Couchbase, Inc. BASE to Haveli Investments.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.15171,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.182506",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.182506",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BASE",
+                    "relevance_score": "0.644033",
+                    "ticker_sentiment_score": "0.222781",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "HILLEVAX INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of HilleVax, Inc. - HLVX - XOMA Royalty  ( NASDAQ:XOMA ) , HilleVax  ( NASDAQ:HLVX ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224788/hillevax-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investigat",
+            "time_published": "20250820T011608",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK CITY and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of HilleVax, Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.221736,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.16171",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.16171",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "HLVX",
+                    "relevance_score": "0.459624",
+                    "ticker_sentiment_score": "0.360318",
+                    "ticker_sentiment_label": "Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Y-MABS THERAPEUTICS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Y-mAbs Therapeutics, Inc. - YMAB - Y-mAbs Therapeutics  ( NASDAQ:YMAB ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224766/y-mabs-therapeutics-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc",
+            "time_published": "20250820T010533",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK CITY and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of Y-mAbs Therapeutics, Inc. YMAB to SERB Pharmaceuticals.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.14943,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "YMAB",
+                    "relevance_score": "0.350564",
+                    "ticker_sentiment_score": "0.149557",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.179788",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.179788",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Tencent's game studio eyes global growth with Honour of Kings spin-off",
+            "url": "https://www.scmp.com/tech/big-tech/article/3322324/tencent-game-studio-eyes-global-growth-honour-kings-spin-after-user-milestone",
+            "time_published": "20250820T010013",
+            "authors": [
+                "Ann Cao"
+            ],
+            "summary": "Tencent Holdings, the world's largest video gaming company by revenue, is intensifying its international expansion as its flagship studio reports a record number of overseas players and prepares to launch a new title based on its flagship game, Honour of Kings.",
+            "banner_image": "https://img.i-scmp.com/cdn-cgi/image/fit=contain,width=1024,format=auto/sites/default/files/d8/images/canvas/2025/08/19/d5757eb7-2ccb-4cb1-9ec2-f338f7852e65_6024e473.jpg",
+            "source": "South China Morning Post",
+            "category_within_source": "Companies",
+            "source_domain": "www.scmp.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.266143"
+                }
+            ],
+            "overall_sentiment_score": 0.315065,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TCTZF",
+                    "relevance_score": "0.167709",
+                    "ticker_sentiment_score": "0.180332",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bitcoin Sinks as Concerns Over Inflation, Economic Data Mount",
+            "url": "https://decrypt.co/335927/bitcoin-sinks-concerns-inflation-economic-data-mount",
+            "time_published": "20250820T004918",
+            "authors": [
+                "James Rubin"
+            ],
+            "summary": "Crypto markets slide with Bitcoin under $113,000, pressured by inflation fears, trade tensions, higher yields, and profit-taking.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/bitcoin-down-decrypt-style-gID_7.png",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.972193"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.316726"
+                }
+            ],
+            "overall_sentiment_score": -0.007357,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.211806",
+                    "ticker_sentiment_score": "-0.050114",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.071357",
+                    "ticker_sentiment_score": "0.02535",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:XRP",
+                    "relevance_score": "0.071357",
+                    "ticker_sentiment_score": "0.02535",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SoFi to become first US bank to integrate Bitcoin Lightning, UMA",
+            "url": "https://cointelegraph.com/news/sofi-set-first-us-bank-leveraging-bitcoin-lightning",
+            "time_published": "20250820T003417",
+            "authors": [
+                "Brayden Lindrea"
+            ],
+            "summary": "SoFi Technologies will leverage the Bitcoin network under a partnership with Lightspark to better compete in the $740 billion global remittance market.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c4d4-9f02-7c61-82d1-741fe76434b0",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.333333"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.158519"
+                }
+            ],
+            "overall_sentiment_score": 0.229701,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "PYPL",
+                    "relevance_score": "0.099476",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SOFI",
+                    "relevance_score": "0.099476",
+                    "ticker_sentiment_score": "0.062477",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.197413",
+                    "ticker_sentiment_score": "0.265295",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "NU",
+                    "relevance_score": "0.197413",
+                    "ticker_sentiment_score": "0.081017",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.866386",
+                    "ticker_sentiment_score": "0.326576",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Hong Kong exchange's confidential filing option lures tech listings",
             "url": "https://www.scmp.com/business/banking-finance/article/3322405/hong-kong-exchanges-confidential-filing-option-lures-tech-listing-hopefuls-law-firm-says",
             "time_published": "20250820T003007",
@@ -100,6 +593,88 @@
             ]
         },
         {
+            "title": "Is Constellation Energy Stock a Buy Now?",
+            "url": "https://www.fool.com/investing/2025/08/19/is-constellation-energy-stock-a-buy-now/",
+            "time_published": "20250820T002300",
+            "authors": [
+                "Courtney Carlsen"
+            ],
+            "summary": "Constellation Energy is well positioned to meet the growing energy demand of hyperscalers as the demand for artificial intelligence surges.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829777%2Fenvironmental-technology-concept-image-getty.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.614606"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.373609,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CEG",
+                    "relevance_score": "0.270373",
+                    "ticker_sentiment_score": "0.349643",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "MSFT",
+                    "relevance_score": "0.109956",
+                    "ticker_sentiment_score": "0.222401",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "ENGS",
+                    "relevance_score": "0.055109",
+                    "ticker_sentiment_score": "-0.121844",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "1 Reason I'm Keeping My Eye on UPS Stock Right Now",
+            "url": "https://www.fool.com/investing/2025/08/19/1-reason-im-keeping-my-eye-on-ups-stock-right-now/",
+            "time_published": "20250820T001400",
+            "authors": [
+                "Lee Samaha"
+            ],
+            "summary": "A battle is brewing between income-focused and growth-focused investors over this company's stock.",
+            "banner_image": "https://media.ycharts.com/charts/f471fa2154001ba3bbe30bd21611cd06.png",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.988787"
+                },
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.961735"
+                }
+            ],
+            "overall_sentiment_score": 0.266724,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMZN",
+                    "relevance_score": "0.056808",
+                    "ticker_sentiment_score": "0.077928",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Asia markets track Wall Street declines; Japan exports notch steepest drop in over four years",
             "url": "https://www.cnbc.com/2025/08/20/asia-pacific-markets-today-live-updates-china-lpr-japan-trade-data.html",
             "time_published": "20250820T001152",
@@ -127,6 +702,108 @@
                     "relevance_score": "0.195814",
                     "ticker_sentiment_score": "-0.205688",
                     "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "1 Metric to Watch for Celsius Holdings Stock in 2025",
+            "url": "https://www.fool.com/investing/2025/08/19/1-metric-to-watch-for-celsius-holdings-stock-2025/",
+            "time_published": "20250820T001000",
+            "authors": [
+                "Will Healy"
+            ],
+            "summary": "For better or worse, this metric appears to drive the stock price.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F827210%2Fenergy-drinks-on-ice.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.21098,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CELH",
+                    "relevance_score": "0.870266",
+                    "ticker_sentiment_score": "0.359432",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "PEP",
+                    "relevance_score": "0.238133",
+                    "ticker_sentiment_score": "0.195978",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Is BigBear.ai Stock a Buy Now?",
+            "url": "https://www.fool.com/investing/2025/08/19/is-bigbearai-stock-a-buy-now/",
+            "time_published": "20250820T000700",
+            "authors": [
+                "Robert Izquierdo"
+            ],
+            "summary": "This artificial intelligence (AI) company faces hurdles on the road to capitalizing on the AI frenzy.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829344%2Fai_held_in_hand_performs_tasks-gettyimages-1466924677-1200x604-259c774.png&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.977154"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                }
+            ],
+            "overall_sentiment_score": 0.129768,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "The Ultimate Growth Stock to Buy With $1,000 Right Now",
+            "url": "https://www.fool.com/investing/2025/08/19/ultimate-growth-stock-to-buy-lyft/",
+            "time_published": "20250820T000500",
+            "authors": [
+                "James Brumley"
+            ],
+            "summary": "More and more investors are starting to see this unlikely player in a growth industry can profitably complete with the business's powerhouse.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829729%2Fentering-ride-sharing-car.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.928769"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.180724,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "UBER",
+                    "relevance_score": "0.372912",
+                    "ticker_sentiment_score": "0.193156",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
@@ -1309,651 +1986,6 @@
                     "ticker": "SPGI",
                     "relevance_score": "0.031864",
                     "ticker_sentiment_score": "0.042469",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "OMNIQ Improves Margins and Sharpens Cost Structure in First Half of 2025",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136077/0/en/OMNIQ-Improves-Margins-and-Sharpens-Cost-Structure-in-First-Half-of-2025.html",
-            "time_published": "20250819T222200",
-            "authors": [
-                "OMNIQ Corp."
-            ],
-            "summary": "OMNIQ announced today the financial results of the second quarter 2025, showing a strong financial turnaround in the first half.",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/ee1293de-5e6e-442d-adc1-742b2c98505c",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.77141"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.95493"
-                }
-            ],
-            "overall_sentiment_score": 0.228622,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Snail, Inc.  ( SNAL )  Q2 Earnings Beat Estimates",
-            "url": "https://www.zacks.com/stock/news/2737027/snail-inc-snal-q2-earnings-beat-estimates",
-            "time_published": "20250819T222003",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Snail, Inc. (SNAL) delivered earnings and revenue surprises of +11,400.00% and -14.67%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default226.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999981"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.126184,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SNAL",
-                    "relevance_score": "0.406745",
-                    "ticker_sentiment_score": "0.093886",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Toll Brothers  ( TOL )  Q3 Earnings and Revenues Top Estimates",
-            "url": "https://www.zacks.com/stock/news/2737045/toll-brothers-tol-q3-earnings-and-revenues-top-estimates",
-            "time_published": "20250819T222003",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Toll Brothers (TOL) delivered earnings and revenue surprises of +3.90% and +3.25%, respectively, for the quarter ended July 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default337.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999997"
-                },
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.159238,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "TOL",
-                    "relevance_score": "0.398148",
-                    "ticker_sentiment_score": "0.173265",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "La-Z-Boy  ( LZB )  Q1 Earnings Miss Estimates",
-            "url": "https://www.zacks.com/stock/news/2737050/la-z-boy-lzb-q1-earnings-miss-estimates",
-            "time_published": "20250819T222002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "La-Z-Boy (LZB) delivered earnings and revenue surprises of -11.32% and +0.39%, respectively, for the quarter ended July 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default262.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999997"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.14845,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LZB",
-                    "relevance_score": "0.414559",
-                    "ticker_sentiment_score": "0.125177",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MLKN",
-                    "relevance_score": "0.144275",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "LanzaTech Global, Inc.  ( LNZA )  Reports Q2 Loss, Tops Revenue Estimates",
-            "url": "https://www.zacks.com/stock/news/2737049/lanzatech-global-inc-lnza-reports-q2-loss-tops-revenue-estimates",
-            "time_published": "20250819T222002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "LanzaTech Global, Inc. (LNZA) delivered earnings and revenue surprises of 0.00% and +0.93%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default117.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999483"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.105412,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "LNZA",
-                    "relevance_score": "0.410059",
-                    "ticker_sentiment_score": "0.102094",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Jack Henry  ( JKHY )  Q4 Earnings and Revenues Top Estimates",
-            "url": "https://www.zacks.com/stock/news/2737047/jack-henry-jkhy-q4-earnings-and-revenues-top-estimates",
-            "time_published": "20250819T222002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Jack Henry (JKHY) delivered earnings and revenue surprises of +19.86% and +1.50%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default233.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999992"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.130223,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Fluent  ( FLNT )  Reports Q2 Loss, Lags Revenue Estimates",
-            "url": "https://www.zacks.com/stock/news/2737046/fluent-flnt-reports-q2-loss-lags-revenue-estimates",
-            "time_published": "20250819T222002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Fluent (FLNT) delivered earnings and revenue surprises of -4.35% and -19.85%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default166.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999892"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.110023,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FLNT",
-                    "relevance_score": "0.406745",
-                    "ticker_sentiment_score": "0.047128",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "KFY",
-                    "relevance_score": "0.14131",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Keysight  ( KEYS )  Tops Q3 Earnings and Revenue Estimates",
-            "url": "https://www.zacks.com/stock/news/2737048/keysight-keys-tops-q3-earnings-and-revenue-estimates",
-            "time_published": "20250819T222002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Keysight (KEYS) delivered earnings and revenue surprises of +2.38% and +2.92%, respectively, for the quarter ended July 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default111.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999997"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.163784,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "OSIS",
-                    "relevance_score": "0.202932",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Auna S.A.  ( AUNA )  Beats Q2 Earnings Estimates",
-            "url": "https://www.zacks.com/stock/news/2737051/auna-sa-auna-beats-q2-earnings-estimates",
-            "time_published": "20250819T222001",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Auna S.A. (AUNA) delivered earnings and revenue surprises of +153.85% and -3.00%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default5.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999992"
-                },
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                }
-            ],
-            "overall_sentiment_score": 0.114689,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MODV",
-                    "relevance_score": "0.140896",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Who Needs 280 Bitcoin Domain Names? Massive BTC Bundle Goes Up for Auction",
-            "url": "https://decrypt.co/335905/who-needs-280-bitcoin-domain-names-massive-btc-bundle-auction",
-            "time_published": "20250819T221801",
-            "authors": [
-                "Logan Hitchcock"
-            ],
-            "summary": "Auction house Lloyds is offering a bundle of over 280 Bitcoin domain names, including some it believes are tied to early developers.",
-            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-decrypt-style-25-gID_7.png",
-            "source": "Decrypt.co",
-            "category_within_source": "n/a",
-            "source_domain": "decrypt.co",
-            "topics": [
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.310843"
-                }
-            ],
-            "overall_sentiment_score": 0.222565,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.783279",
-                    "ticker_sentiment_score": "0.330722",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.140076",
-                    "ticker_sentiment_score": "0.271731",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Vivakor Resets Record Date of Special Dividend of Adapti, Inc. Shares for September 5, 2025",
-            "url": "https://www.globenewswire.com/news-release/2025/08/19/3136075/0/en/Vivakor-Resets-Record-Date-of-Special-Dividend-of-Adapti-Inc-Shares-for-September-5-2025.html",
-            "time_published": "20250819T221800",
-            "authors": [
-                "Vivakor",
-                "Inc."
-            ],
-            "summary": "Dallas, TX, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Vivakor, Inc. ( Nasdaq: VIVK ) ( \"Vivakor\" or the \"Company\" ) , an integrated provider of energy transportation, storage, reuse, and remediation services, today announced it would reset the record date of the previously-announced special dividend ...",
-            "banner_image": "https://ml.globenewswire.com/Resource/Download/89ffdbcd-dcbe-45fc-805d-bece68fff440",
-            "source": "GlobeNewswire",
-            "category_within_source": "n/a",
-            "source_domain": "www.globenewswire.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.875462"
-                }
-            ],
-            "overall_sentiment_score": 0.136221,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "VIVK",
-                    "relevance_score": "0.475918",
-                    "ticker_sentiment_score": "0.17339",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "ADTI",
-                    "relevance_score": "0.271777",
-                    "ticker_sentiment_score": "0.256315",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Amber International Is First Asian Listed Firm To Launch On-Chain Shares Under AMBRx Symbol - Amber International  ( NASDAQ:AMBR ) ",
-            "url": "https://www.benzinga.com/markets/asia/25/08/47223582/amber-international-is-first-asian-listed-firm-to-launch-on-chain-shares-under-ambrx-symbol",
-            "time_published": "20250819T221754",
-            "authors": [
-                "Bamboo Works"
-            ],
-            "summary": "Amber International Holding Ltd. AMBR has become the first Asia-based public company to offer its stock on-chain, trading as AMBRx on the solana blockchain, CEO Wayne Huo confirmed on Tuesday during a live webinar hosted on Futubull by Futu.",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/brief-finance-v3-1-8.png?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.451494"
-                }
-            ],
-            "overall_sentiment_score": 0.177694,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FUTU",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NVDA",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.035989",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "TSLA",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.035989",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "PLSQF",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.332802",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.108425",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:ETH",
-                    "relevance_score": "0.154455",
-                    "ticker_sentiment_score": "0.108425",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "$1000 Invested In Delta Air Lines 5 Years Ago Would Be Worth This Much Today - Delta Air Lines  ( NYSE:DAL ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223565/1000-invested-in-delta-air-lines-5-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250819T221519",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Delta Air Lines DAL has outperformed the market over the past 5 years by 1.93% on an annualized basis producing an average annual return of 15.21%. Currently, Delta Air Lines has a market capitalization of $39.37 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DAL",
-                    "relevance_score": "0.963653",
-                    "ticker_sentiment_score": "0.385174",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Jabil  ( JBL )  Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-            "url": "https://www.zacks.com/stock/news/2736983/jabil-jbl-sees-a-more-significant-dip-than-broader-market-some-facts-to-know",
-            "time_published": "20250819T221502",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Jabil (JBL) reached $206.1 at the closing of the latest trading day, reflecting a -4.43% change compared to its last close.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default341.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.976913"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.413559"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.190883,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "JBL",
-                    "relevance_score": "0.595343",
-                    "ticker_sentiment_score": "0.288414",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "AeroVironment  ( AVAV )  Dips More Than Broader Market: What You Should Know",
-            "url": "https://www.zacks.com/stock/news/2737012/aerovironment-avav-dips-more-than-broader-market-what-you-should-know",
-            "time_published": "20250819T221501",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "AeroVironment (AVAV) reached $235.18 at the closing of the latest trading day, reflecting a -4.84% change compared to its last close.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default148.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.796627"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.094151,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "AVAV",
-                    "relevance_score": "0.618426",
-                    "ticker_sentiment_score": "0.11379",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Time to Invest in Solar Energy?",
-            "url": "https://www.zacks.com/stock/news/2736981/time-to-invest-in-solar-energy",
-            "time_published": "20250819T221400",
-            "authors": [
-                "Shaun Pruitt"
-            ],
-            "summary": "Solar energy stocks had been on a tear over the last few trading sessions thanks to a wave of favorable policy changes and investor optimism around clean energy incentives.",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default336.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "IPO",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.995077"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.928769"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.387978,
-            "overall_sentiment_label": "Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FSLR",
-                    "relevance_score": "0.296463",
-                    "ticker_sentiment_score": "0.350159",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "RUN",
-                    "relevance_score": "0.342939",
-                    "ticker_sentiment_score": "0.372472",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "SHLS",
-                    "relevance_score": "0.200273",
-                    "ticker_sentiment_score": "0.157804",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "C",
-                    "relevance_score": "0.050572",
-                    "ticker_sentiment_score": "0.137048",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "IVZ",
-                    "relevance_score": "0.050572",
-                    "ticker_sentiment_score": "-0.061496",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NXT(EXP20091224)",
-                    "relevance_score": "0.050572",
-                    "ticker_sentiment_score": "0.064481",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "CRYPTO:NXT",
-                    "relevance_score": "0.050572",
-                    "ticker_sentiment_score": "0.064481",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
