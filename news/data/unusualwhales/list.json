@@ -1,6 +1,96 @@
 {
     "data": [
         {
+            "title": "GitHub expands task management in Copilot with new Agents panel, facilitating coding task delegation and tracking from any page.",
+            "id": "b623113b-bf81-43c1-b61f-b94eed780d2a",
+            "description": "GitHub has launched the Agents panel to improve Copilot's task management features. This enhancement enables developers to assign coding tasks from any page and monitor progress effectively. This update aims to streamline the workflow for developers and facilitate seamless task delegation.",
+            "link": "https://www.markets.news/headlines/b623113b-bf81-43c1-b61f-b94eed780d2a",
+            "pub_date": "2025-08-20 09:40:42",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Stablecoins hit $250B, reshaping finance globally with efficiency, stability, and programmability. More here!",
+            "id": "a7c7fe55-565b-4783-8660-f1baab814cb6",
+            "description": "The market capitalization of stablecoins has soared to $250 billion, transforming the landscape of global finance. These digital assets are reshaping the concept of money by offering improved efficiency, reliability, and customizable features. Explore further to understand the impact of stablecoins on the financial sector.",
+            "link": "https://www.markets.news/headlines/a7c7fe55-565b-4783-8660-f1baab814cb6",
+            "pub_date": "2025-08-20 09:40:43",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Learn about debunking blockchain privacy myths and advancements in privacy tech in a16z crypto report. Reshaping blockchain landscape with new technologies.",
+            "id": "ea166c6c-196e-466a-8881-98204d7a3775",
+            "description": "Learn about the misconceptions surrounding blockchain privacy and how advancements are tackling these issues, as per a report by a16z crypto. Find out how technologies focused on preserving privacy are transforming the blockchain sector. Explore further to understand the evolving landscape of blockchain with regards to data protection.",
+            "link": "https://www.markets.news/headlines/ea166c6c-196e-466a-8881-98204d7a3775",
+            "pub_date": "2025-08-20 09:40:46",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Former White House Crypto Council Executive Director Bo Hines joins Tether as Strategic Advisor to boost U.S. digital asset plans.",
+            "id": "c3b76d8c-ff2d-484d-b418-73cfd200847d",
+            "description": "Tether, a prominent digital asset company, has brought on board Bo Hines, who previously served as the Executive Director of the White House Crypto Council. Hines will now work as a Strategic Advisor for Tether, focusing on boosting its U.S. strategy and advancing its digital asset projects. This move signifies Tether's commitment to expanding its presence in the American market and reinforcing its position in the industry.",
+            "link": "https://www.markets.news/headlines/c3b76d8c-ff2d-484d-b418-73cfd200847d",
+            "pub_date": "2025-08-20 09:40:48",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Glassnode launches MCP Server, offering AI integration for blockchain analytics. Supports 1,700 assets & 900 metrics. Free access available.",
+            "id": "3b62384b-c268-417a-922b-855eb205ff2b",
+            "description": "Glassnode has introduced its MCP Server in beta, which combines institutional-level blockchain analytics with AI processes, catering to more than 1,700 assets and 900 metrics. The platform offers various capabilities and provides free access for users to explore.",
+            "link": "https://www.markets.news/headlines/3b62384b-c268-417a-922b-855eb205ff2b",
+            "pub_date": "2025-08-20 09:40:49",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "Bitcoin hits $121K with increased on-chain activity and positive derivatives sentiment, as spot volumes and profitability decline. Discover key market signals.",
+            "id": "f2b60d3c-ea7f-4828-9846-02e0761753cc",
+            "description": "The price of Bitcoin has reached $121,000 driven by enhanced on-chain activity and positive derivatives sentiment. However, there are concerns due to decreasing spot volumes and profitability. It is crucial to examine vital market signals of BTC for a better understanding of the situation.",
+            "link": "https://www.markets.news/headlines/f2b60d3c-ea7f-4828-9846-02e0761753cc",
+            "pub_date": "2025-08-20 09:40:52",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "636ae416-e5af-4828-b450-c9022ccf3348",
+            "description": "PBOC cuts the $CNY Central Parity Rate by 25 pips to 7.1384 per USD, 500 pips stronger than market expectations. $USDCNY $USDCNH",
+            "link": "https://www.markets.news/headlines/636ae416-e5af-4828-b450-c9022ccf3348",
+            "pub_date": "2025-08-20 09:43:10",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "66406b99-8f97-41b4-a41c-1c6c6b9bc5a6",
+            "description": "AT OPEN, SHANGHAI INDEX DOWN 0.28%, SHENZHEN COMPONENT DOWN 0.61%, CHINEXT DOWN 1.14%. HANG SENG DOWN 0.61%, TECH INDEX FALLS 0.75%. $SHCOMP $SSEC $ASHR $HSI $KWEB $FXI $HXC $DRAG $YINN $YANG",
+            "link": "https://www.markets.news/headlines/66406b99-8f97-41b4-a41c-1c6c6b9bc5a6",
+            "pub_date": "2025-08-20 09:43:54",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "11eb0d9e-563d-4ad8-bb0a-c64263102ee7",
+            "description": "Yuan starts the day at 7.1865 against the dollar, compared to previous close of 7.1830.",
+            "link": "https://www.markets.news/headlines/11eb0d9e-563d-4ad8-bb0a-c64263102ee7",
+            "pub_date": "2025-08-20 09:44:31",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "",
             "id": "545184aa-f93e-46f6-a0a3-e3c8b5d33cdf",
             "description": "Witkoff on peace deal much more robust than ceasefire",
@@ -106,96 +196,6 @@
             "description": "India and China Will Restart Direct Flights To Strengthen Trade Ties",
             "link": "https://www.markets.news/headlines/8b566d87-729a-46d0-aae7-0463bb95fca0",
             "pub_date": "2025-08-20 09:22:34",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "ca296808-2f25-4012-bb8f-ec7490656e77",
-            "description": "PBOC Injects 497.5b Yuan in Open Market Operations",
-            "link": "https://www.markets.news/headlines/ca296808-2f25-4012-bb8f-ec7490656e77",
-            "pub_date": "2025-08-20 09:23:17",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "The Hanover Insurance Group priced $500 million in senior notes offering due Sept. 1, 2035.",
-            "id": "94337256-6422-4fb7-b52d-d93a417bbf83",
-            "description": "In Worcester, Massachusetts on August 19, 2025, The Hanover Insurance Group, Inc. (NYSE: THG) revealed a registered offering of $500 million in total principal amount for senior, unsecured 5.50% notes set to mature on September 1, 2035 (referred to as the \"Notes\"). The company intends to utilize the funds for...",
-            "link": "https://www.markets.news/headlines/94337256-6422-4fb7-b52d-d93a417bbf83",
-            "pub_date": "2025-08-20 09:16:29",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "fa20ffb0-cdb9-4c76-864b-2a682fa02b56",
-            "description": "Kim Yo Jong says South Korea shows a ‘dual personality’ in its approach to military exercises.",
-            "link": "https://www.markets.news/headlines/fa20ffb0-cdb9-4c76-864b-2a682fa02b56",
-            "pub_date": "2025-08-20 09:17:13",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "b4fa5238-93d1-4de7-aeb2-dd9e27b3c0db",
-            "description": "PBoC USD/CNY Reference Rate Update •New Fix: 7.1384 •Previous Fix: 7.1359 •Previous Close: 7.1830",
-            "link": "https://www.markets.news/headlines/b4fa5238-93d1-4de7-aeb2-dd9e27b3c0db",
-            "pub_date": "2025-08-20 09:19:02",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "2d281651-3e97-41fb-9798-bc0f7351b920",
-            "description": "South Korea’s presidential office, responding to Kim Yo Jong, says it will initiate a new era of coexistence with North Korea, YTN reports.",
-            "link": "https://www.markets.news/headlines/2d281651-3e97-41fb-9798-bc0f7351b920",
-            "pub_date": "2025-08-20 09:12:12",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "0b9171cd-b461-41a7-9b9d-ecf1ff69b996",
-            "description": "Witkoff: Russia made concessions during Alaska discussion",
-            "link": "https://www.markets.news/headlines/0b9171cd-b461-41a7-9b9d-ecf1ff69b996",
-            "pub_date": "2025-08-20 09:12:13",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "76dabf6e-9376-4cf1-9e8b-3914a79ffe23",
-            "description": "Special envoy Witkoff speaks on Fox News Interview",
-            "link": "https://www.markets.news/headlines/76dabf6e-9376-4cf1-9e8b-3914a79ffe23",
-            "pub_date": "2025-08-20 09:12:13",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "a940d028-8d0f-44d2-9f5d-683790b3d897",
-            "description": "Yield for 20-year Japanese Government Bonds climbs 2.0 basis points to 2.620%.",
-            "link": "https://www.markets.news/headlines/a940d028-8d0f-44d2-9f5d-683790b3d897",
-            "pub_date": "2025-08-20 09:12:53",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "71843b68-b10f-4fe9-8535-7d2dbbc0acbb",
-            "description": "China yuan fixing range: 7.1872 to 7.1943",
-            "link": "https://www.markets.news/headlines/71843b68-b10f-4fe9-8535-7d2dbbc0acbb",
-            "pub_date": "2025-08-20 09:12:54",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"

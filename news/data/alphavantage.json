@@ -33,6 +33,61 @@
             ]
         },
         {
+            "title": "GUARANTY BANCSHARES INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Guaranty Bancshares, Inc. - GNTY - Glacier Bancorp  ( NYSE:GBCI ) , Guaranty Bancshares  ( NYSE:GNTY ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224813/guaranty-bancshares-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc",
+            "time_published": "20250820T012639",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of Guaranty Bancshares, Inc. GNTY to Glacier Bancorp, Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.185767,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GBCI",
+                    "relevance_score": "0.331765",
+                    "ticker_sentiment_score": "0.218444",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.169676",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.169676",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "GNTY",
+                    "relevance_score": "0.331765",
+                    "ticker_sentiment_score": "0.218444",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "TASKUS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of TaskUs, Inc. - TASK - TaskUs  ( NASDAQ:TASK ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47224807/taskus-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investigates",
             "time_published": "20250820T012432",
@@ -305,6 +360,83 @@
             ]
         },
         {
+            "title": "TSMC Legend Morris Chang Once Branded Former Intel CEO 'Rude' Over 'Taiwan Is Not A Stable Place' - Today, Intel Struggles In The AI Landscape - Intel  ( NASDAQ:INTC ) , Advanced Micro Devices  ( NASDAQ:AMD ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47224776/tsmc-legend-morris-chang-once-branded-former-intel-ceo-rude-over-taiwan-is-not-a-stable-place-today-",
+            "time_published": "20250820T011140",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "Intel Corp's INTC relationship with Taiwan Semiconductor Manufacturing Co. TSM soured years back - and it all traces back to comments that left TSMC's legendary founder unimpressed. When Pat Gelsinger returned to Intel as CEO in 2021, he was hailed as a technologist who could revive the ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Hsinchu--Taiwan---Jun-5--2017-Tsmc-Chair.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.365926"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.650727"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.103772,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "SSNLF",
+                    "relevance_score": "0.115509",
+                    "ticker_sentiment_score": "-0.094389",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.115509",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "INTC",
+                    "relevance_score": "0.724105",
+                    "ticker_sentiment_score": "0.212054",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.115509",
+                    "ticker_sentiment_score": "0.194748",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.115509",
+                    "ticker_sentiment_score": "-0.094389",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CDNS",
+                    "relevance_score": "0.057907",
+                    "ticker_sentiment_score": "0.166469",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TSM",
+                    "relevance_score": "0.115509",
+                    "ticker_sentiment_score": "0.0988",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Y-MABS THERAPEUTICS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Y-mAbs Therapeutics, Inc. - YMAB - Y-mAbs Therapeutics  ( NASDAQ:YMAB ) ",
             "url": "https://www.benzinga.com/pressreleases/25/08/g47224766/y-mabs-therapeutics-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc",
             "time_published": "20250820T010533",
@@ -354,6 +486,55 @@
             ]
         },
         {
+            "title": "ITEOS THERAPEUTICS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of iTeos Therapeutics, Inc. - ITOS - ITeos Therapeutics  ( NASDAQ:ITOS ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224765/iteos-therapeutics-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-",
+            "time_published": "20250820T010513",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of iTeos Therapeutics, Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.192542,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.146916",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ITOS",
+                    "relevance_score": "0.288893",
+                    "ticker_sentiment_score": "0.200319",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.146916",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
             "title": "Tencent's game studio eyes global growth with Honour of Kings spin-off",
             "url": "https://www.scmp.com/tech/big-tech/article/3322324/tencent-game-studio-eyes-global-growth-honour-kings-spin-after-user-milestone",
             "time_published": "20250820T010013",
@@ -379,6 +560,54 @@
                     "relevance_score": "0.167709",
                     "ticker_sentiment_score": "0.180332",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "2 No-Brainer Restaurant Stocks to Buy Right Now",
+            "url": "https://www.fool.com/investing/2025/08/19/2-no-brainer-restaurant-stocks-to-buy-right-now/",
+            "time_published": "20250820T005000",
+            "authors": [
+                "CFA",
+                "Lawrence Rothman"
+            ],
+            "summary": "These two restaurant stocks have plenty of long-term growth potential.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829674%2Fgettyimages-1403443323-1200x800-5b2df79.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                }
+            ],
+            "overall_sentiment_score": 0.324171,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CMG",
+                    "relevance_score": "0.321393",
+                    "ticker_sentiment_score": "0.482413",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "BROS",
+                    "relevance_score": "0.380978",
+                    "ticker_sentiment_score": "0.603397",
+                    "ticker_sentiment_label": "Bullish"
                 }
             ]
         },
@@ -428,6 +657,43 @@
                     "relevance_score": "0.071357",
                     "ticker_sentiment_score": "0.02535",
                     "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Is Berkshire Hathaway Stock a Buy Now?",
+            "url": "https://www.fool.com/investing/2025/08/19/is-berkshire-hathaway-stock-a-buy-now/",
+            "time_published": "20250820T004100",
+            "authors": [
+                "Courtney Carlsen"
+            ],
+            "summary": "Berkshire Hathaway is undergoing a significant change, and the stock has slumped in recent months. Here's why it could be a buying opportunity for investors.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829815%2Fbuffett19-tmf.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.846708"
+                }
+            ],
+            "overall_sentiment_score": 0.271763,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BRK-A",
+                    "relevance_score": "0.421485",
+                    "ticker_sentiment_score": "0.259134",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
                 }
             ]
         },
@@ -493,6 +759,74 @@
                     "relevance_score": "0.866386",
                     "ticker_sentiment_score": "0.326576",
                     "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "This Quantum Computing Stock Just Made an AI Breakthrough",
+            "url": "https://www.fool.com/investing/2025/08/19/this-quantum-computing-stock-just-made-an-ai-break/",
+            "time_published": "20250820T003300",
+            "authors": [
+                "Robert Izquierdo"
+            ],
+            "summary": "Innovative technology bridges the gap between artificial intelligence and quantum machines.",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F828362%2Fai-chip-glowing-on-circuit-board-gettyimages-1472518089-1201x675-c2b5ff2.png&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.905476"
+                }
+            ],
+            "overall_sentiment_score": 0.112316,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "QBTS",
+                    "relevance_score": "0.242406",
+                    "ticker_sentiment_score": "0.178641",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "JAPAF",
+                    "relevance_score": "0.098255",
+                    "ticker_sentiment_score": "0.00636",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Ford Says Goodbye to 2 Popular Crossovers",
+            "url": "https://www.fool.com/investing/2025/08/19/ford-says-goodbye-to-2-popular-crossovers/",
+            "time_published": "20250820T003200",
+            "authors": [
+                "Daniel Miller"
+            ],
+            "summary": "Is Ford about to make the same mistake one of its cross-town rivals has?",
+            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F829783%2F2022_escp_se_hydsprtpckg_34frntpassmotnfrrstrd_mj.jpg&op=resize&w=700",
+            "source": "Motley Fool",
+            "category_within_source": "n/a",
+            "source_domain": "www.fool.com",
+            "topics": [
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.138898,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "F",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.050184",
+                    "ticker_sentiment_label": "Neutral"
                 }
             ]
         },
@@ -1792,200 +2126,6 @@
                     "ticker": "MORN",
                     "relevance_score": "0.050044",
                     "ticker_sentiment_score": "0.028986",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $100 Invested In Labcorp Hldgs 20 Years Ago Would Be Worth Today - Labcorp Hldgs  ( NYSE:LH ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223673/heres-how-much-100-invested-in-labcorp-hldgs-20-years-ago-would-be-worth-today",
-            "time_published": "20250819T223022",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Labcorp Hldgs LH has outperformed the market over the past 20 years by 1.16% on an annualized basis producing an average annual return of 9.85%. Currently, Labcorp Hldgs has a market capitalization of $22.92 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.178979,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Keysight  ( KEYS )  Q3 Earnings: Taking a Look at Key Metrics Versus Estimates",
-            "url": "https://www.zacks.com/stock/news/2737083/keysight-keys-q3-earnings-taking-a-look-at-key-metrics-versus-estimates",
-            "time_published": "20250819T223002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Although the revenue and EPS for Keysight (KEYS) give a sense of how its business performed in the quarter ended July 2025, it might be worth considering how some key metrics compare with Wall Street estimates and the year-ago numbers.",
-            "banner_image": "https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.211849,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Compared to Estimates, Alcon  ( ALC )  Q2 Earnings: A Look at Key Metrics",
-            "url": "https://www.zacks.com/stock/news/2737084/compared-to-estimates-alcon-alc-q2-earnings-a-look-at-key-metrics",
-            "time_published": "20250819T223002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "The headline numbers for Alcon (ALC) give insight into how the company performed in the quarter ended June 2025, but it may be worthwhile to compare some of its key metrics to Wall Street estimates and the year-ago actuals.",
-            "banner_image": "https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.211849,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Here's What Key Metrics Tell Us About Toll Brothers  ( TOL )  Q3 Earnings",
-            "url": "https://www.zacks.com/stock/news/2737081/heres-what-key-metrics-tell-us-about-toll-brothers-tol-q3-earnings",
-            "time_published": "20250819T223002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "While the top- and bottom-line numbers for Toll Brothers (TOL) give a sense of how the business performed in the quarter ended July 2025, it could be worth looking at how some of its key metrics compare to Wall Street estimates and year-ago values.",
-            "banner_image": "https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.211849,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Jack Henry  ( JKHY )  Q4 Earnings: Taking a Look at Key Metrics Versus Estimates",
-            "url": "https://www.zacks.com/stock/news/2737082/jack-henry-jkhy-q4-earnings-taking-a-look-at-key-metrics-versus-estimates",
-            "time_published": "20250819T223002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "The headline numbers for Jack Henry (JKHY) give insight into how the company performed in the quarter ended June 2025, but it may be worthwhile to compare some of its key metrics to Wall Street estimates and the year-ago actuals.",
-            "banner_image": "https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.211849,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Why Advanced Micro Devices Stock Crumbled on Tuesday",
-            "url": "https://www.fool.com/investing/2025/08/19/why-advanced-micro-devices-stock-crumbled-on-tuesd/",
-            "time_published": "20250819T222500",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "A longtime competitor is receiving a fresh investment from abroad.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F830148%2Fperson-in-a-white-lab-coat-working-with-a-circuit-board.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.955357"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.051052,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "INTC",
-                    "relevance_score": "0.61135",
-                    "ticker_sentiment_score": "0.171307",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SFTBF",
-                    "relevance_score": "0.395012",
-                    "ticker_sentiment_score": "0.16532",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Evolve Announces August 2025 Distributions for Certain Evolve Funds",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47223622/evolve-announces-august-2025-distributions-for-certain-evolve-funds",
-            "time_published": "20250819T222239",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "TORONTO , Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Evolve Funds Group Inc. ( \"Evolve\" ) is pleased to announce the distribution amounts per unit ( the \"Distributions\" ) for certain funds ( the \"Evolve Funds\" ) , as indicated in the table below.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "News",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.999997"
-                }
-            ],
-            "overall_sentiment_score": 0.050513,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.031864",
-                    "ticker_sentiment_score": "0.171623",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.031864",
-                    "ticker_sentiment_score": "0.171623",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "SPGI",
-                    "relevance_score": "0.031864",
-                    "ticker_sentiment_score": "0.042469",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
