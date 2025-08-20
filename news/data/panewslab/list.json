@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "b6c24599-c30a-43d6-8ec0-00b3f9d09c1d",
+            "title": "昨夜今晨重要资讯（8月19日-8月20日）",
+            "description": "联合国开发计划署宣布Stellar与FLock.io加入SDG区块链加速器\n美联储金融监管副主席支持美联储工作人员持有少量加密货币\n美国SEC主席称仅少数加密代币属证券\n怀俄明州推出首个州级稳定币FRNT，已上线Solana、Arbitrum等7个区块链\n知情人士：马斯克暂缓组建新政党，希望继续专注于公司运营\nTether任命前白宫加密委员会执行主任Bo Hines为战略顾问\nPolkadot推出机构部门Polkadot Capital Group连接华尔街与Web3\nSkyBridge Capital计划在Avalanche上实现3亿美元资产代币化\nThumzup拟全股票收购Dogehash，布局Dogecoin及Litecoin矿业\nCoinbase将上线Useless Coin（USELESS）\nPuffer Finance官网及社交媒体已遭黑客攻陷，建议暂时停止所有交互\nPuffer域名问题已解决，服务即将全面恢复\n币安Alpha将于8月21日上线AriaAI（ARIA）\nRobinhood上线SUI现货交易\n比特币域名280个打包拍卖，Lloyds接受加密货币支付\nCyberKongz将发行新代币KONG取代BANANA，2%将空投给以太坊NFT社区\nKindlyMD收购5,744枚比特币扩展Nakamoto比特币储备\nSharpLink增持143,593枚ETH，总持仓达740,760枚\n1inch上线Solana与EVM链跨链兑换功能\nVCI Global宣布20亿美元合作：基于1.8万枚BTC推动加密基础设施和资产代币化\nLM Funding America融资2300万美元扩展BTC储备，目前持有150枚BTC\nBitMine和SharpLink持仓ETH的成本价分别为3730美元和3478美元",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/b6c24599-c30a-43d6-8ec0-00b3f9d09c1d.html",
+            "pub_date": "2025-08-20 11:00:57",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "d980cd63-c0eb-49b6-bcaa-dc80988018d6",
+            "title": "Radiant Capital黑客以864万DAI购买2109.54枚ETH",
+            "description": "PANews 8月20日消息，据Lookonchain监测，Radiant Capital黑客一小时前以864万DAI购买2,109.54枚ETH，成交均价为4,096美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/d980cd63-c0eb-49b6-bcaa-dc80988018d6.html",
+            "pub_date": "2025-08-20 11:04:05",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "b5f8bd11-cd27-4323-8f19-cd117bbb8fab",
             "title": "Puffer域名问题已解决，服务即将全面恢复",
             "description": "PANews 8月20日消息，Puffer Finance团队人员表示，Puffer已解决域名问题，网站及所有相关服务将很快全面恢复上线。官方强调用户资金未受影响，所有资金均安全。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月20日消息，据Onchain Lens报道，歌手黄立成（@machibigbrother）因市场持续下跌，其ETH（25倍）、BTC（40倍）、HYPE（10倍）、PUMP（5倍）多头仓位目前面临1368万美元浮动亏损。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/fda600c0-0b2d-4009-90e6-2f689bca9f53.html",
             "pub_date": "2025-08-20 08:31:54",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "60aab51f-0985-4eec-baf3-ad8bf359bfee",
-            "title": "日经225指数跌幅扩大至1%，韩国KOSPI指数跌幅扩大至2%",
-            "description": "PANews 8月20日消息，据金十报道，日经225指数跌幅扩大至1%，软银集团股价在东京市场下跌6.4%。韩国KOSPI指数跌幅扩大至2%，SK海力士跌超4%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/60aab51f-0985-4eec-baf3-ad8bf359bfee.html",
-            "pub_date": "2025-08-20 08:25:40",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "3ebcb589-d8da-4fc6-9945-e65413497017",
-            "title": "美国SEC主席称仅少数加密代币属证券",
-            "description": "PANews 8月20日消息，据Cointelegraph报道，美国SEC主席Paul Atkins表示，只有少数加密代币应被认定为证券，此举标志着该机构在Gary Gensler任期后对加密资产监管立场发生转变。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/3ebcb589-d8da-4fc6-9945-e65413497017.html",
-            "pub_date": "2025-08-20 08:26:53",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"

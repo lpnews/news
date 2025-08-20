@@ -4,6 +4,462 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "SoftBank Group shares plunge over 9% as Asian tech stocks decline",
+            "url": "https://www.cnbc.com/2025/08/20/softbank-group-shares-plunge-over-9percent-as-asian-tech-stocks-decline-.html",
+            "time_published": "20250820T025851",
+            "authors": [],
+            "summary": "Losses were also seen in other technology stocks in South Korea, Taiwan and Hong Kong.",
+            "banner_image": null,
+            "source": "CNBC",
+            "category_within_source": "Top News",
+            "source_domain": "www.cnbc.com",
+            "topics": [
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.214378"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.088203,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BABA",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.307913",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "SSNLF",
+                    "relevance_score": "0.220809",
+                    "ticker_sentiment_score": "-0.036396",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "TOELF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.071615",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "0.096316",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KSHTY",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.366673",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "HNHPF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "0.096316",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "RNECF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.071615",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ADTTF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.071615",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SFTBF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.28427",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "JDHIF",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.366673",
+                    "ticker_sentiment_label": "Bearish"
+                },
+                {
+                    "ticker": "XIACY",
+                    "relevance_score": "0.111488",
+                    "ticker_sentiment_score": "-0.307913",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                }
+            ]
+        },
+        {
+            "title": "Fed's Top Banking Regulator Floats Allowing Staff to Hold Crypto",
+            "url": "https://decrypt.co/335930/feds-top-banking-regulator-floats-allowing-staff-hold-crypto",
+            "time_published": "20250820T024321",
+            "authors": [
+                "Vince Dioquino"
+            ],
+            "summary": "A top Fed official has signaled openness to staff owning crypto, framing it as a step toward better-informed regulation.",
+            "banner_image": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/Federal-Reserve-Bank-gID_7.jpg",
+            "source": "Decrypt.co",
+            "category_within_source": "n/a",
+            "source_domain": "decrypt.co",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.310843"
+                }
+            ],
+            "overall_sentiment_score": 0.113038,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": []
+        },
+        {
+            "title": "Blue Moon Metals Secures up to US$140 Million Project Finance Package from Hartree/Oaktree to Advance Flagship Nussir Project in Norway - Blue Moon Metals  ( OTC:BMOOF ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47225445/blue-moon-metals-secures-up-to-us-140-million-project-finance-package-from-hartreeoaktree-to-advan",
+            "time_published": "20250820T023945",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "TORONTO, Ontario, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Blue Moon Metals Inc. ( \"Blue Moon\" or the \"Company\" ) ( TSXV:MOON. OTCQX: BMOOF ) , ( TSXV: MOON.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.999326"
+                }
+            ],
+            "overall_sentiment_score": 0.264763,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BAM",
+                    "relevance_score": "0.021124",
+                    "ticker_sentiment_score": "0.070297",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BLUMY",
+                    "relevance_score": "0.229149",
+                    "ticker_sentiment_score": "0.214559",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Blue Moon Metals Secures up to US$140 Million Project Finance Package from Hartree/Oaktree to Advance Flagship Nussir Project in Norway",
+            "url": "https://www.globenewswire.com/news-release/2025/08/20/3136110/0/en/Blue-Moon-Metals-Secures-up-to-US-140-Million-Project-Finance-Package-from-Hartree-Oaktree-to-Advance-Flagship-Nussir-Project-in-Norway.html",
+            "time_published": "20250820T023900",
+            "authors": [
+                "Blue Moon Metals Inc"
+            ],
+            "summary": "TORONTO, Ontario, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Blue Moon Metals Inc. ( \"Blue Moon\" or the \"Company\" ) ( TSXV: MOON. OTCQX: BMOOF ) , is pleased to announce that it has entered into a memorandum of understanding with Hartree Partners, LP ( \"Hartree\" ) and funds managed by Oaktree Capital ...",
+            "banner_image": "https://ml.globenewswire.com/Resource/Download/2184a6d0-0a5a-48a8-9d0a-c9c4f8b707bd",
+            "source": "GlobeNewswire",
+            "category_within_source": "n/a",
+            "source_domain": "www.globenewswire.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.682689"
+                },
+                {
+                    "topic": "Real Estate & Construction",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": 0.295113,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BAM",
+                    "relevance_score": "0.016844",
+                    "ticker_sentiment_score": "0.068288",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "BLUMY",
+                    "relevance_score": "0.183641",
+                    "ticker_sentiment_score": "0.222074",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Bitcoin Falls As 'Fear' Overtakes Investors; Ethereum, Dogecoin, XRP, SOL Also Slide: Analyst Expects More Dips, But Predicts A Bullish September - Grayscale Bitcoin Mini Trust  ( BTC )  Common units of fractional undivided beneficial interest  ( ARCA:BTC ) ",
+            "url": "https://www.benzinga.com/crypto/cryptocurrency/25/08/47225229/bitcoin-falls-as-fear-overtakes-investors-ethereum-dogecoin-xrp-sol-also-slide-analyst-expe",
+            "time_published": "20250820T022439",
+            "authors": [
+                "Aniket Verma"
+            ],
+            "summary": "Leading coins plunged deeper on Tuesday as \"Fear\" sentiment took over the cryptocurrency market. Speculate on price movements, claim up to $200 in bonuses, and start with risk-free paper trading with crypto futures on Plus500. Bitcoin sank below $113,000 late afternoon and has since traded in a ...",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Bitcoin-Gold-Coin-And-Defocused-Chart-Ba.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Trading",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.576289"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "1.0"
+                }
+            ],
+            "overall_sentiment_score": -0.033993,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "AMD",
+                    "relevance_score": "0.192694",
+                    "ticker_sentiment_score": "-0.043617",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "NVDA",
+                    "relevance_score": "0.192694",
+                    "ticker_sentiment_score": "-0.043617",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "PLSQF",
+                    "relevance_score": "0.097062",
+                    "ticker_sentiment_score": "0.273833",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.374312",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.192694",
+                    "ticker_sentiment_score": "-0.133197",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "Trump Embraces TikTok For Messaging Despite National Security Fears: White House Posts 'America We Are BACK' - Meta Platforms  ( NASDAQ:META ) , Blackstone  ( NYSE:BX ) ",
+            "url": "https://www.benzinga.com/markets/tech/25/08/47225206/trump-embraces-tiktok-for-messaging-despite-national-security-fears-white-house-posts-america-we-are",
+            "time_published": "20250820T021747",
+            "authors": [
+                "Ananya Gairola"
+            ],
+            "summary": "The White House has officially joined TikTok, launching an account with President Donald Trump declaring, \"I am your voice,\" even as lawmakers warn the Chinese-owned app may still face a U.S. ban.",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Washington-Dc--United-States--March-21-2.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.11949,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.169081",
+                    "ticker_sentiment_score": "0.082022",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "ORCL",
+                    "relevance_score": "0.169081",
+                    "ticker_sentiment_score": "0.186402",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "SSTK",
+                    "relevance_score": "0.085022",
+                    "ticker_sentiment_score": "0.344198",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "BX",
+                    "relevance_score": "0.169081",
+                    "ticker_sentiment_score": "-0.147968",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "MoneyMe Selects SEON to Strengthen Fraud Prevention and Credit Decisioning",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47225000/moneyme-selects-seon-to-strengthen-fraud-prevention-and-credit-decisioning",
+            "time_published": "20250820T020100",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "AUSTIN, Texas and SINGAPORE, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- SEON, the command center for fraud prevention and AML compliance, today announced that MoneyMe, one of Australia's leading digital lenders, has selected SEON's unified platform to bolster fraud detection as it continues its growth ...",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "General",
+            "source_domain": "www.benzinga.com",
+            "topics": [],
+            "overall_sentiment_score": 0.216245,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "MNYMF",
+                    "relevance_score": "0.595343",
+                    "ticker_sentiment_score": "0.325631",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "Cathie Wood's $21 Million Tuesday Move: Peter Thiel's Crypto Play Gets Boost In Ark Portfolio - Grayscale Bitcoin Mini Trust  ( BTC )  Common units of fractional undivided beneficial interest  ( ARCA:BTC ) ",
+            "url": "https://www.benzinga.com/etfs/broad-u-s-equity-etfs/25/08/47224984/cathie-woods-21-million-tuesday-move-peter-thiels-crypto-play-gets-boost-in-ark-portfo",
+            "time_published": "20250820T015655",
+            "authors": [
+                "Shivdeep Dhaliwal"
+            ],
+            "summary": "Cathie Wood-led Ark Invest made significant trades on Tuesday with notable activity in Bullish BLSH, Robinhood Markets Inc. HOOD, and Tempus AI Inc. TEM. ArrivedBuy shares of homes and vacation rentals for as little as $100. Get Started",
+            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/Russia-Moscow-24-06-2021-Logo-Of-Financi.jpeg?width=1200&height=800&fit=crop",
+            "source": "Benzinga",
+            "category_within_source": "Markets",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.310843"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.998947"
+                },
+                {
+                    "topic": "Manufacturing",
+                    "relevance_score": "0.25"
+                },
+                {
+                    "topic": "Mergers & Acquisitions",
+                    "relevance_score": "0.161647"
+                }
+            ],
+            "overall_sentiment_score": 0.370149,
+            "overall_sentiment_label": "Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "BEAM",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.3013",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "DE",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.374439",
+                    "ticker_sentiment_label": "Bullish"
+                },
+                {
+                    "ticker": "CRSP",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.284666",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GENI",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.233401",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "OPTGF",
+                    "relevance_score": "0.066598",
+                    "ticker_sentiment_score": "-0.174519",
+                    "ticker_sentiment_label": "Somewhat-Bearish"
+                },
+                {
+                    "ticker": "HOOD",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.29061",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "LHX",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.233401",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "TEM",
+                    "relevance_score": "0.383905",
+                    "ticker_sentiment_score": "0.325724",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "COIN",
+                    "relevance_score": "0.066598",
+                    "ticker_sentiment_score": "0.247001",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:BTC",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.292987",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.132733",
+                    "ticker_sentiment_score": "0.292987",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "Top Fed official: Staff should be allowed to hold a little crypto",
             "url": "https://cointelegraph.com/news/fed-staff-should-be-allowed-crypto-holdings-top-official",
             "time_published": "20250820T015133",
@@ -1863,293 +2319,6 @@
                     "ticker": "CRYPTO:XCP",
                     "relevance_score": "0.044885",
                     "ticker_sentiment_score": "0.10797",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "James Hardie Q1 Sales Fall 9 Percent",
-            "url": "https://www.fool.com/data-news/2025/08/19/james-hardie-q1-sales-fall-9-percent/",
-            "time_published": "20250819T232323",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "James Hardie Industries ( NYSE:JHX ) reported first-quarter fiscal 2026 results on August 19, 2025, with global net sales of $900 million, down 9% year over year, and adjusted EBITDA of $226 million at a 25.1% margin. The company completed its acquisition of AZEK, more than doubling its ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/79b766e4527704fb4e4eec7aac870a082e9907fc-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.101796,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "JHX",
-                    "relevance_score": "0.237358",
-                    "ticker_sentiment_score": "0.126706",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "James Hardie  ( JHX )  Q1 2026 Earnings Transcript",
-            "url": "https://www.fool.com/earnings/call-transcripts/2025/08/19/james-hardie-jhx-q1-2026-earnings-transcript/",
-            "time_published": "20250819T232212",
-            "authors": [
-                "Motley Fool Transcribing"
-            ],
-            "summary": "Image source: The Motley Fool.Tuesday, Aug. 19, 2025, 6 p.m. ETChief Executive Officer - Aaron ErterContinue reading ...",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/a2a40ac227551191f40e319646e58c421fd8b8c0-400x427.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Economy - Monetary",
-                    "relevance_score": "0.838487"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.996718"
-                }
-            ],
-            "overall_sentiment_score": 0.297421,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "MCQEF",
-                    "relevance_score": "0.003829",
-                    "ticker_sentiment_score": "0.119356",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "JHX",
-                    "relevance_score": "0.129618",
-                    "ticker_sentiment_score": "0.192095",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "$1000 Invested In Popular 5 Years Ago Would Be Worth This Much Today - Popular  ( NASDAQ:BPOP ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47224056/1000-invested-in-popular-5-years-ago-would-be-worth-this-much-today",
-            "time_published": "20250819T231518",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Popular BPOP has outperformed the market over the past 5 years by 12.21% on an annualized basis producing an average annual return of 25.5%. Currently, Popular has a market capitalization of $8.06 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.259449,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Asia Biologicals Platform Takes Aim at Adoption and Market Gaps",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47224055/asia-biologicals-platform-takes-aim-at-adoption-and-market-gaps",
-            "time_published": "20250819T231508",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "A new regional initiative is being introduced to make biological agri-inputs more relevant, scalable and accessible across Southeast Asia's farming systems. Placeholder image from Stitch/Pexels royalty-free image source",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.796627"
-                }
-            ],
-            "overall_sentiment_score": 0.293211,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "FTRK",
-                    "relevance_score": "0.046816",
-                    "ticker_sentiment_score": "0.087793",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Pure Wallet Delivers First Mobile Experience for Gas-Free, Internet-Free Crypto Transfers",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47224052/pure-wallet-delivers-first-mobile-experience-for-gas-free-internet-free-crypto-transfers",
-            "time_published": "20250819T231335",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "Pure Wallet sets a new standard for mobile crypto security, offering ISO 27001-certified, offline transactions with zero gas fees. Its proprietary blockchain enables ultra-fast, self-custodial transfers, while a successful in-app pre-sale and growing global adoption underscore its practical, ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.890401"
-                }
-            ],
-            "overall_sentiment_score": 0.214163,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.04823",
-                    "ticker_sentiment_score": "0.36743",
-                    "ticker_sentiment_label": "Bullish"
-                },
-                {
-                    "ticker": "CRYPTO:BTC",
-                    "relevance_score": "0.04823",
-                    "ticker_sentiment_score": "0.026936",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much $1000 Invested In Digital Realty Trust 20 Years Ago Would Be Worth Today - Digital Realty Trust  ( NYSE:DLR ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223907/heres-how-much-1000-invested-in-digital-realty-trust-20-years-ago-would-be-worth-today",
-            "time_published": "20250819T230024",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Digital Realty Trust DLR has outperformed the market over the past 20 years by 2.69% on an annualized basis producing an average annual return of 11.39%. Currently, Digital Realty Trust has a market capitalization of $56.70 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Real Estate & Construction",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.181243,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DLR",
-                    "relevance_score": "0.963653",
-                    "ticker_sentiment_score": "0.385174",
-                    "ticker_sentiment_label": "Bullish"
-                }
-            ]
-        },
-        {
-            "title": "GitLab: A Risky Investment in a Competitive Software Landscape?",
-            "url": "https://www.fool.com/investing/2025/08/19/gitlab-a-risky-investment-in-a-competitive-softwar/",
-            "time_published": "20250819T230000",
-            "authors": [
-                "Motley Fool YouTube"
-            ],
-            "summary": "Join us as we dissect GitLab's potential in the competitive software landscape. Can it thrive amid fierce competition, or is it a risky investment? Tune in for insights and ratings from our expert panel.",
-            "banner_image": "https://g.foolcdn.com/editorial/images/829047/copy-of-tmf-yt-thumbnails-2025-08-12t151930055.jpg",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": -0.077192,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "GTLB",
-                    "relevance_score": "0.880871",
-                    "ticker_sentiment_score": "-0.32854",
-                    "ticker_sentiment_label": "Somewhat-Bearish"
-                }
-            ]
-        },
-        {
-            "title": "Why UnitedHealth Stock Dipped Today After Bumping Higher Monday",
-            "url": "https://www.fool.com/investing/2025/08/19/why-unitedhealth-stock-dipped-today-after-bumping/",
-            "time_published": "20250819T225203",
-            "authors": [
-                "Eric Volkman"
-            ],
-            "summary": "Following an investment by Warren Buffett's Berkshire Hathaway, many eyes are on the healthcare insurer these days.",
-            "banner_image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fg.foolcdn.com%2Feditorial%2Fimages%2F830176%2Ftwo-people-participating-in-a-telehealth-session.jpg&op=resize&w=700",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.365926"
-                }
-            ],
-            "overall_sentiment_score": 0.133655,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "UNH",
-                    "relevance_score": "0.661658",
-                    "ticker_sentiment_score": "0.223372",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "BRK-A",
-                    "relevance_score": "0.250386",
-                    "ticker_sentiment_score": "0.029495",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
