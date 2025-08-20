@@ -1,6 +1,106 @@
 {
     "data": [
         {
+            "title": "",
+            "id": "aed2a646-3e6a-4af8-94f7-b1a62c306881",
+            "description": "RBZN minutes: Wednesday 20 August, committee voted on options to reduce OCR by 25 basis points or 50 basis points",
+            "link": "https://www.markets.news/headlines/aed2a646-3e6a-4af8-94f7-b1a62c306881",
+            "pub_date": "2025-08-20 10:04:33",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "a0416ca1-f767-4fa7-9769-d9be93e464c9",
+            "description": "RBZN voted 4 to 2 on rate decision",
+            "link": "https://www.markets.news/headlines/a0416ca1-f767-4fa7-9769-d9be93e464c9",
+            "pub_date": "2025-08-20 10:04:34",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "75a21bef-960e-4a16-9d7e-d0c78230a4be",
+            "description": "RBNZ forecasts indicate strong likelihood of two additional 25bp rate cuts",
+            "link": "https://www.markets.news/headlines/75a21bef-960e-4a16-9d7e-d0c78230a4be",
+            "pub_date": "2025-08-20 10:04:34",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "e3d88ecf-7791-4493-94cc-7a5e85aa064d",
+            "description": "RBNZ minutes: some members place more emphasis on the risk that global policy uncertainty's negative impact on domestic consumption and investment is self-reinforcin...",
+            "link": "https://www.markets.news/headlines/e3d88ecf-7791-4493-94cc-7a5e85aa064d",
+            "pub_date": "2025-08-20 10:05:25",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "f6fbfb06-c02a-4ae2-bca1-98e31fd27951",
+            "description": "RBNZ minutes: Inflation projected to rise to 3.0 percent in the September quarter, there is a significant chance it exceeds the target band.",
+            "link": "https://www.markets.news/headlines/f6fbfb06-c02a-4ae2-bca1-98e31fd27951",
+            "pub_date": "2025-08-20 10:05:26",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "13b56884-2c46-4418-877e-81c559dd5df4",
+            "description": "RBNZ minutes: case for lowering ocr by 50 basis points to 2.75 percent emphasizes declining inflationary pressure and significant spare capacity",
+            "link": "https://www.markets.news/headlines/13b56884-2c46-4418-877e-81c559dd5df4",
+            "pub_date": "2025-08-20 10:05:26",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "de05a0c1-7c98-4491-86ee-20f9bf5b976e",
+            "description": "New Zealand's Economy Growth Stopped in Second Quarter, Says RBNZ",
+            "link": "https://www.markets.news/headlines/de05a0c1-7c98-4491-86ee-20f9bf5b976e",
+            "pub_date": "2025-08-20 10:05:27",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "f8490f2c-80d4-46b6-a58d-b9bedbfd0018",
+            "description": "RBNZ minutes: the case for lowering the OCR by 25 basis points to 3 percent was based on the upside and downside risks around the central projection being broadly balanced",
+            "link": "https://www.markets.news/headlines/f8490f2c-80d4-46b6-a58d-b9bedbfd0018",
+            "pub_date": "2025-08-20 10:05:28",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "3e0de5ec-ce74-4fdf-8819-6e489337e0c6",
+            "description": "RBNZ minutes: reducing the OCR by 25 basis points at this meeting provides the opportunity to adjust this view incrementally in response to new information.",
+            "link": "https://www.markets.news/headlines/3e0de5ec-ce74-4fdf-8819-6e489337e0c6",
+            "pub_date": "2025-08-20 10:05:28",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "title": "",
+            "id": "c98ded6a-6a5d-474a-ae03-2bafb5a0029b",
+            "description": "RBNZ: Significant spare productive capacity in economy",
+            "link": "https://www.markets.news/headlines/c98ded6a-6a5d-474a-ae03-2bafb5a0029b",
+            "pub_date": "2025-08-20 10:05:29",
+            "source": "unusualwhales",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "title": "5th Sunshine Reading Program launched globally by CSCLF & China National Publications during 31st Beijing International Book Fair.",
             "id": "322b7994-e6e3-4b42-b6dd-d0df53130b10",
             "description": "On June 20, 2025, in Beijing, the 5th Sunshine Reading Program was collaboratively introduced by the China Soong Ching Ling Foundation (CSCLF) and China National Publications Import & Export (Group) Co., Ltd. at the 31st Beijing International Book Fair (BIBF).",
@@ -96,106 +196,6 @@
             "description": "TotalEnergies' Texas Refinery Starts Upgrading Small Crude and Other Units According to Sources",
             "link": "https://www.markets.news/headlines/d34da657-dc65-4ffb-94bb-01f248f29b7b",
             "pub_date": "2025-08-20 09:47:03",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "0f1b2b6c-6e9d-4dc2-a13b-fb22691a529a",
-            "description": "PBoC Liquidity Injection – August 2025 •Operation Type: 7-Day Reverse Repos •Total Injected: ¥616B •Interest Rate: 1.40% (unchanged) •Net Injection: ¥497.5B via Open Market Operations (OMO)",
-            "link": "https://www.markets.news/headlines/0f1b2b6c-6e9d-4dc2-a13b-fb22691a529a",
-            "pub_date": "2025-08-20 09:47:03",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "4654ad5a-7db0-4425-8fe9-2674cfcd2453",
-            "description": "SHANGHAI INDEX TURNS POSITIVE, CHINEXT LOSS NARROWS TO 1.38% $SHCOMP $SSEC $ASHR $HSI $KWEB $FXI $HXC $DRAG $YINN $YANG",
-            "link": "https://www.markets.news/headlines/4654ad5a-7db0-4425-8fe9-2674cfcd2453",
-            "pub_date": "2025-08-20 09:50:26",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "GitHub expands task management in Copilot with new Agents panel, facilitating coding task delegation and tracking from any page.",
-            "id": "b623113b-bf81-43c1-b61f-b94eed780d2a",
-            "description": "GitHub has launched the Agents panel to improve Copilot's task management features. This enhancement enables developers to assign coding tasks from any page and monitor progress effectively. This update aims to streamline the workflow for developers and facilitate seamless task delegation.",
-            "link": "https://www.markets.news/headlines/b623113b-bf81-43c1-b61f-b94eed780d2a",
-            "pub_date": "2025-08-20 09:40:42",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Stablecoins hit $250B, reshaping finance globally with efficiency, stability, and programmability. More here!",
-            "id": "a7c7fe55-565b-4783-8660-f1baab814cb6",
-            "description": "The market capitalization of stablecoins has soared to $250 billion, transforming the landscape of global finance. These digital assets are reshaping the concept of money by offering improved efficiency, reliability, and customizable features. Explore further to understand the impact of stablecoins on the financial sector.",
-            "link": "https://www.markets.news/headlines/a7c7fe55-565b-4783-8660-f1baab814cb6",
-            "pub_date": "2025-08-20 09:40:43",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Learn about debunking blockchain privacy myths and advancements in privacy tech in a16z crypto report. Reshaping blockchain landscape with new technologies.",
-            "id": "ea166c6c-196e-466a-8881-98204d7a3775",
-            "description": "Learn about the misconceptions surrounding blockchain privacy and how advancements are tackling these issues, as per a report by a16z crypto. Find out how technologies focused on preserving privacy are transforming the blockchain sector. Explore further to understand the evolving landscape of blockchain with regards to data protection.",
-            "link": "https://www.markets.news/headlines/ea166c6c-196e-466a-8881-98204d7a3775",
-            "pub_date": "2025-08-20 09:40:46",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Former White House Crypto Council Executive Director Bo Hines joins Tether as Strategic Advisor to boost U.S. digital asset plans.",
-            "id": "c3b76d8c-ff2d-484d-b418-73cfd200847d",
-            "description": "Tether, a prominent digital asset company, has brought on board Bo Hines, who previously served as the Executive Director of the White House Crypto Council. Hines will now work as a Strategic Advisor for Tether, focusing on boosting its U.S. strategy and advancing its digital asset projects. This move signifies Tether's commitment to expanding its presence in the American market and reinforcing its position in the industry.",
-            "link": "https://www.markets.news/headlines/c3b76d8c-ff2d-484d-b418-73cfd200847d",
-            "pub_date": "2025-08-20 09:40:48",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Glassnode launches MCP Server, offering AI integration for blockchain analytics. Supports 1,700 assets & 900 metrics. Free access available.",
-            "id": "3b62384b-c268-417a-922b-855eb205ff2b",
-            "description": "Glassnode has introduced its MCP Server in beta, which combines institutional-level blockchain analytics with AI processes, catering to more than 1,700 assets and 900 metrics. The platform offers various capabilities and provides free access for users to explore.",
-            "link": "https://www.markets.news/headlines/3b62384b-c268-417a-922b-855eb205ff2b",
-            "pub_date": "2025-08-20 09:40:49",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "Bitcoin hits $121K with increased on-chain activity and positive derivatives sentiment, as spot volumes and profitability decline. Discover key market signals.",
-            "id": "f2b60d3c-ea7f-4828-9846-02e0761753cc",
-            "description": "The price of Bitcoin has reached $121,000 driven by enhanced on-chain activity and positive derivatives sentiment. However, there are concerns due to decreasing spot volumes and profitability. It is crucial to examine vital market signals of BTC for a better understanding of the situation.",
-            "link": "https://www.markets.news/headlines/f2b60d3c-ea7f-4828-9846-02e0761753cc",
-            "pub_date": "2025-08-20 09:40:52",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "636ae416-e5af-4828-b450-c9022ccf3348",
-            "description": "PBOC cuts the $CNY Central Parity Rate by 25 pips to 7.1384 per USD, 500 pips stronger than market expectations. $USDCNY $USDCNH",
-            "link": "https://www.markets.news/headlines/636ae416-e5af-4828-b450-c9022ccf3348",
-            "pub_date": "2025-08-20 09:43:10",
-            "source": "unusualwhales",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "title": "",
-            "id": "66406b99-8f97-41b4-a41c-1c6c6b9bc5a6",
-            "description": "AT OPEN, SHANGHAI INDEX DOWN 0.28%, SHENZHEN COMPONENT DOWN 0.61%, CHINEXT DOWN 1.14%. HANG SENG DOWN 0.61%, TECH INDEX FALLS 0.75%. $SHCOMP $SSEC $ASHR $HSI $KWEB $FXI $HXC $DRAG $YINN $YANG",
-            "link": "https://www.markets.news/headlines/66406b99-8f97-41b4-a41c-1c6c6b9bc5a6",
-            "pub_date": "2025-08-20 09:43:54",
             "source": "unusualwhales",
             "kind": 1,
             "language": "en"
