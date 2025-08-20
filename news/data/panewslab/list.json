@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "71c59b11-3a80-48a6-84dd-ab5803a1e8c2",
+            "title": "报告：稳定币可将跨境汇款成本降至1%以内",
+            "description": "PANews 8月20日消息，据Keyrock报告，传统银行跨境汇款$200费用约12.66%，MTOs（汇款运营商）约5.35%，移动运营商约3.87%，而稳定币平台可将同类转账成本降低至1%以下，大幅提升资金流转效率。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/71c59b11-3a80-48a6-84dd-ab5803a1e8c2.html",
+            "pub_date": "2025-08-20 08:56:22",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "b4e0e405-e859-4b9d-937c-f9fc71dd8b40",
             "title": "今日恐慌与贪婪指数降至44，等级由贪婪转为恐慌",
             "description": "PANews 8月20日消息，据Alternative数据显示，今日加密货币恐慌与贪婪指数大幅降至44（昨日为56），市场情绪由“贪婪”转为“恐慌”。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Lookonchain监测，随着市场下跌，ETH鲸鱼出现恐慌性抛售。地址0x1D8d一小时前向Coinbase存入17,972枚ETH，价值约7,740万美元；地址0x5A8E在过去12分钟内向Binance存入13,521枚ETH，价值约5,772万美元；地址0x3684在20分钟前向Binance存入3,003枚ETH，价值约1,289万美元。总计抛售金额已超1.48亿美元。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/3f92841a-00a8-4fcd-a66d-f4fe2c3ac176.html",
             "pub_date": "2025-08-19 23:00:39",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "aa36fea6-1507-4d5c-a476-9c28e0c854bc",
-            "title": "Base生态交易平台o1.exchange完成420万美元融资，Coinbase Ventures和AllianceDAO领投",
-            "description": "PANews 8月19日消息，o1.exchange宣布完成420万美元融资，由Coinbase Ventures和AllianceDAO领投。\n平台正在Base链上打造首个全面交易终端，并推出新的现金返还计划，用户可享受45%返现率及41%推荐收益分成。交易终端功能包括：最快1区块内完成交易、多钱包管理与自托管钱包、跨链支持与桥接、TradingView企业级图表、Base链启动台集成以及Uniswap V4整合。此外，还提供高级订单功能如限价单、抢单和TWAP。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/aa36fea6-1507-4d5c-a476-9c28e0c854bc.html",
-            "pub_date": "2025-08-19 22:46:39",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
