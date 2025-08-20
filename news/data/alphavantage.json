@@ -4,6 +4,376 @@
     "relevance_score_definition": "0 < x <= 1, with a higher score indicating higher relevance.",
     "feed": [
         {
+            "title": "Top Fed official: Staff should be allowed to hold a little crypto",
+            "url": "https://cointelegraph.com/news/fed-staff-should-be-allowed-crypto-holdings-top-official",
+            "time_published": "20250820T015133",
+            "authors": [
+                "Jesse Coghlan"
+            ],
+            "summary": "Federal Reserve vice chair for supervision, Michelle Bowman, says the central bank should roll back its restrictions that ban staff from buying crypto.",
+            "banner_image": "https://s3.cointelegraph.com/uploads/2025-08/0198c526-c68e-7213-9676-5b7fe8b42f13",
+            "source": "Cointelegraph",
+            "category_within_source": "n/a",
+            "source_domain": "cointelegraph.com",
+            "topics": [
+                {
+                    "topic": "Economy - Monetary",
+                    "relevance_score": "0.158519"
+                },
+                {
+                    "topic": "Blockchain",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.77141"
+                }
+            ],
+            "overall_sentiment_score": 0.186326,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "CRYPTO:ETH",
+                    "relevance_score": "0.087824",
+                    "ticker_sentiment_score": "-0.099034",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "SELECTQUOTE SHAREHOLDER ALERT BY FORMER LOUISIANA ATTORNEY GENERAL: KAHN SWICK & FOTI, LLC REMINDS INVESTORS WITH LOSSES IN EXCESS OF $100,000 of Lead Plaintiff Deadline in Class Action Lawsuit Against SelectQuote, Inc. - SLQT - SelectQuote  ( NYSE:SLQT ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224965/selectquote-shareholder-alert-by-former-louisiana-attorney-general-kahn-swick-foti-llc-reminds-inv",
+            "time_published": "20250820T014932",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Kahn Swick & Foti, LLC ( \"KSF\" ) and KSF partner, former Attorney General of Louisiana, Charles C.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.796627"
+                }
+            ],
+            "overall_sentiment_score": 0.101008,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.07031",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.07031",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "SLQT",
+                    "relevance_score": "0.40348",
+                    "ticker_sentiment_score": "0.205571",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "FLYWIRE SHAREHOLDER ALERT BY FORMER LOUISIANA ATTORNEY GENERAL: KAHN SWICK & FOTI, LLC REMINDS INVESTORS WITH LOSSES IN EXCESS OF $100,000 of Lead Plaintiff Deadline in Class Action Lawsuit Against Flywire Corporation - FLYW - Flywire  ( NASDAQ:FLYW ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224957/flywire-shareholder-alert-by-former-louisiana-attorney-general-kahn-swick-foti-llc-reminds-investo",
+            "time_published": "20250820T014523",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Kahn Swick & Foti, LLC ( \"KSF\" ) and KSF partner, former Attorney General of Louisiana, Charles C.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Earnings",
+                    "relevance_score": "0.360215"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                }
+            ],
+            "overall_sentiment_score": 0.150109,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "FLYW",
+                    "relevance_score": "0.44622",
+                    "ticker_sentiment_score": "0.219714",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.078611",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.078611",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "PREDICTIVE ONCOLOGY INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Predictive Oncology Inc. - POAI",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224956/predictive-oncology-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc",
+            "time_published": "20250820T014446",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of Predictive Oncology Inc. POAI to Renovaro Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Life Sciences",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.905476"
+                }
+            ],
+            "overall_sentiment_score": 0.158543,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.16849",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.16849",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "POAI",
+                    "relevance_score": "0.712594",
+                    "ticker_sentiment_score": "0.30026",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "VERITEX HOLDINGS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Veritex Holdings, Inc- VBTX - Huntington Bancshares  ( NASDAQ:HBAN ) , Veritex Holdings  ( NASDAQ:VBTX ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224953/veritex-holdings-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-in",
+            "time_published": "20250820T014218",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of Veritex Holdings, Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Finance",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.169909,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "VBTX",
+                    "relevance_score": "0.629492",
+                    "ticker_sentiment_score": "0.283904",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.17715",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.17715",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "KINDERCARE SHAREHOLDER ALERT BY FORMER LOUISIANA ATTORNEY GENERAL: KAHN SWICK & FOTI, LLC REMINDS INVESTORS WITH LOSSES IN EXCESS OF $100,000 of Lead Plaintiff Deadline in Class Action Lawsuit Against KinderCare Learning Companies, Inc. - KLC - KinderCare Learning  ( NYSE:KLC ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224933/kindercare-shareholder-alert-by-former-louisiana-attorney-general-kahn-swick-foti-llc-reminds-inve",
+            "time_published": "20250820T013602",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK CITY and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Kahn Swick & Foti, LLC ( \"KSF\" ) and KSF partner, former Attorney General of Louisiana, Charles C.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "IPO",
+                    "relevance_score": "0.451494"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.684621"
+                }
+            ],
+            "overall_sentiment_score": 0.019586,
+            "overall_sentiment_label": "Neutral",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.074926",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.074926",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "KLC",
+                    "relevance_score": "0.222157",
+                    "ticker_sentiment_score": "0.115442",
+                    "ticker_sentiment_label": "Neutral"
+                }
+            ]
+        },
+        {
+            "title": "MRC GLOBAL INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of MRC Global Inc. - MRC - Dnow  ( NYSE:DNOW ) , MRC Global  ( NYSE:MRC ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224921/mrc-global-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-llc-investig",
+            "time_published": "20250820T013544",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK CITY and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of MRC Global Inc. MRC to DNOW Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Retail & Wholesale",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Technology",
+                    "relevance_score": "0.5"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.169909,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "GOOG",
+                    "relevance_score": "0.17715",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "META",
+                    "relevance_score": "0.17715",
+                    "ticker_sentiment_score": "0.0",
+                    "ticker_sentiment_label": "Neutral"
+                },
+                {
+                    "ticker": "MRC",
+                    "relevance_score": "0.629492",
+                    "ticker_sentiment_score": "0.283904",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
+            "title": "AVIDXCHANGE HOLDINGS INVESTOR ALERT BY THE FORMER ATTORNEY GENERAL OF LOUISIANA: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of AvidXchange Holdings, Inc. - AVDX - AvidXchange Holdings  ( NASDAQ:AVDX ) , TPG  ( NASDAQ:TPG ) ",
+            "url": "https://www.benzinga.com/pressreleases/25/08/g47224826/avidxchange-holdings-investor-alert-by-the-former-attorney-general-of-louisiana-kahn-swick-foti-ll",
+            "time_published": "20250820T013056",
+            "authors": [
+                "Globe Newswire"
+            ],
+            "summary": "NEW YORK and NEW ORLEANS, Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- Former Attorney General of Louisiana Charles C. Foti, Jr., Esq. and the law firm of Kahn Swick & Foti, LLC ( \"KSF\" ) are investigating the proposed sale of AvidXchange Holdings, Inc. AVDX to TPG Inc.",
+            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
+            "source": "Benzinga",
+            "category_within_source": "News",
+            "source_domain": "www.benzinga.com",
+            "topics": [
+                {
+                    "topic": "Technology",
+                    "relevance_score": "1.0"
+                },
+                {
+                    "topic": "Financial Markets",
+                    "relevance_score": "0.108179"
+                }
+            ],
+            "overall_sentiment_score": 0.158543,
+            "overall_sentiment_label": "Somewhat-Bullish",
+            "ticker_sentiment": [
+                {
+                    "ticker": "TPG",
+                    "relevance_score": "0.368773",
+                    "ticker_sentiment_score": "0.157817",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                },
+                {
+                    "ticker": "AVDX",
+                    "relevance_score": "0.662945",
+                    "ticker_sentiment_score": "0.225871",
+                    "ticker_sentiment_label": "Somewhat-Bullish"
+                }
+            ]
+        },
+        {
             "title": "High Arctic Announces the Executive Management Changes",
             "url": "https://www.globenewswire.com/news-release/2025/08/20/3136097/0/en/High-Arctic-Announces-the-Executive-Management-Changes.html",
             "time_published": "20250820T012800",
@@ -1780,352 +2150,6 @@
                     "ticker": "BRK-A",
                     "relevance_score": "0.250386",
                     "ticker_sentiment_score": "0.029495",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Jack Henry Posts 26% Profit Jump in Q4",
-            "url": "https://www.fool.com/data-news/2025/08/19/jack-henry-posts-26-profit-jump-in-q4/",
-            "time_published": "20250819T224924",
-            "authors": [
-                "JesterAI"
-            ],
-            "summary": "Jack Henry & Associates ( NASDAQ:JKHY ) , a technology solutions provider for banks and credit unions, reported results for Q4 and FY2025 that surpassed analyst estimates. The company published its earnings on August 19, 2025, covering the quarter ended June 30, 2025.",
-            "banner_image": "https://cdn.content.foolcdn.com/images/1umn9qeh/production/2e67fde4d458002cf59f26acf09dd58f97b62ce0-1024x1024.png",
-            "source": "Motley Fool",
-            "category_within_source": "n/a",
-            "source_domain": "www.fool.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "1.0"
-                }
-            ],
-            "overall_sentiment_score": 0.343539,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "JKHY",
-                    "relevance_score": "0.229149",
-                    "ticker_sentiment_score": "0.190149",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Fall in Denver: Festivals, Foliage and Family Fun",
-            "url": "https://www.benzinga.com/pressreleases/25/08/n47223856/fall-in-denver-festivals-foliage-and-family-fun",
-            "time_published": "20250819T224800",
-            "authors": [
-                "PRNewswire"
-            ],
-            "summary": "From international sports events to arts, seasonal dining to Halloween thrills, the Mile High City has a full lineup of experiences perfect for the whole family.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Retail & Wholesale",
-                    "relevance_score": "0.333333"
-                },
-                {
-                    "topic": "Manufacturing",
-                    "relevance_score": "0.333333"
-                }
-            ],
-            "overall_sentiment_score": 0.328559,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "NYT",
-                    "relevance_score": "0.012415",
-                    "ticker_sentiment_score": "0.273066",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GOOG",
-                    "relevance_score": "0.012415",
-                    "ticker_sentiment_score": "0.107084",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.012415",
-                    "ticker_sentiment_score": "0.107084",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "NDLS",
-                    "relevance_score": "0.012415",
-                    "ticker_sentiment_score": "0.059813",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "XINXF",
-                    "relevance_score": "0.012415",
-                    "ticker_sentiment_score": "0.273066",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "DKS",
-                    "relevance_score": "0.024826",
-                    "ticker_sentiment_score": "0.158852",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                }
-            ]
-        },
-        {
-            "title": "Here's How Much You Would Have Made Owning Imperial Oil Stock In The Last 5 Years - Imperial Oil  ( AMEX:IMO ) ",
-            "url": "https://www.benzinga.com/insights/news/25/08/47223839/heres-how-much-you-would-have-made-owning-imperial-oil-stock-in-the-last-5-years",
-            "time_published": "20250819T224520",
-            "authors": [
-                "Benzinga Insights"
-            ],
-            "summary": "Imperial Oil IMO has outperformed the market over the past 5 years by 23.86% on an annualized basis producing an average annual return of 37.14%. Currently, Imperial Oil has a market capitalization of $42.03 billion.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.161647"
-                }
-            ],
-            "overall_sentiment_score": 0.178979,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "Star Bulk Carriers President Norton Calls Stock An Exceptional Opportunity at Current Price - Star Bulk Carriers  ( NASDAQ:SBLK ) ",
-            "url": "https://www.benzinga.com/general/travel/25/08/47223827/star-bulk-carriers-president-norton-calls-stock-an-exceptional-opportunity-at-current-price",
-            "time_published": "20250819T224323",
-            "authors": [
-                "Capital Link"
-            ],
-            "summary": "In this episode of Capital Link's Trending News Webinar Series, Star Bulk Carriers SBLK President Mr. Hamish Norton offered his insights and a strategically detailed look at how the company approaches shareholder value creation through disciplined capital allocation.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Energy & Transportation",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.214378"
-                }
-            ],
-            "overall_sentiment_score": 0.205178,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "SBLK",
-                    "relevance_score": "0.100941",
-                    "ticker_sentiment_score": "0.092928",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Kalshi Challenges DraftKings, FanDuel On Player Bets - DraftKings  ( NASDAQ:DKNG ) ",
-            "url": "https://www.benzinga.com/news/sports-betting/25/08/47223816/how-kalshi-is-shaking-up-draftkings-fanduel-this-nfl-season",
-            "time_published": "20250819T224241",
-            "authors": [
-                "Chris Katje"
-            ],
-            "summary": "Prediction markets are taking more steps to enter the market share of online sports betting companies. DraftKings and FanDuel face pressure ahead of the 2025 NFL season. See what Wall Street is buying with instant access to ratings on 1,000 top stocks, including Goldman Sachs, Morgan Stanley, ...",
-            "banner_image": "https://cdn.benzinga.com/files/images/story/2025/08/19/American-Football-Sportsman-Player-On-St.jpeg?width=1200&height=800&fit=crop",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.503496"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.310843"
-                },
-                {
-                    "topic": "Mergers & Acquisitions",
-                    "relevance_score": "0.158519"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "1.0"
-                },
-                {
-                    "topic": "Blockchain",
-                    "relevance_score": "0.158519"
-                }
-            ],
-            "overall_sentiment_score": 0.19398,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "DKNG",
-                    "relevance_score": "0.494156",
-                    "ticker_sentiment_score": "0.205999",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "GS",
-                    "relevance_score": "0.04823",
-                    "ticker_sentiment_score": "0.145846",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "FLUT",
-                    "relevance_score": "0.143987",
-                    "ticker_sentiment_score": "-0.015321",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "HOOD",
-                    "relevance_score": "0.143987",
-                    "ticker_sentiment_score": "0.122883",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MS",
-                    "relevance_score": "0.04823",
-                    "ticker_sentiment_score": "0.145846",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Allurion Technologies, Inc.  ( ALUR )  Reports Q2 Loss, Misses Revenue Estimates",
-            "url": "https://www.zacks.com/stock/news/2737085/allurion-technologies-inc-alur-reports-q2-loss-misses-revenue-estimates",
-            "time_published": "20250819T224002",
-            "authors": [
-                "Zacks Equity Research"
-            ],
-            "summary": "Allurion Technologies, Inc. (ALUR) delivered earnings and revenue surprises of +12.31% and -43.21%, respectively, for the quarter ended June 2025. Do the numbers hold clues to what lies ahead for the stock?",
-            "banner_image": "https://staticx-tuner.zacks.com/images/default_article_images/default301.jpg",
-            "source": "Zacks Commentary",
-            "category_within_source": "n/a",
-            "source_domain": "www.zacks.com",
-            "topics": [
-                {
-                    "topic": "Life Sciences",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.266143"
-                },
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.999981"
-                },
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                }
-            ],
-            "overall_sentiment_score": 0.116849,
-            "overall_sentiment_label": "Neutral",
-            "ticker_sentiment": [
-                {
-                    "ticker": "A",
-                    "relevance_score": "0.137671",
-                    "ticker_sentiment_score": "0.0",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "ALUR",
-                    "relevance_score": "0.397098",
-                    "ticker_sentiment_score": "0.038234",
-                    "ticker_sentiment_label": "Neutral"
-                }
-            ]
-        },
-        {
-            "title": "Heidmar Targets Growth with PSV Market Entry, Feeder Vessel acquisition - Heidmar Maritime Holdings  ( NASDAQ:HMR ) ",
-            "url": "https://www.benzinga.com/general/travel/25/08/47223779/heidmar-targets-growth-with-psv-market-entry-feeder-vessel-acquisition",
-            "time_published": "20250819T223631",
-            "authors": [
-                "Capital Link"
-            ],
-            "summary": "In this Capital Link Trending News Series episode, Mr. Pankaj Khanna, CEO of Heidmar Maritime Holdings HMR discussed the company's second quarter 2025 performance, recent strategic developments, and priorities for the remainder of the year.",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "Trading",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Earnings",
-                    "relevance_score": "0.495866"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.108179"
-                }
-            ],
-            "overall_sentiment_score": 0.297345,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": []
-        },
-        {
-            "title": "CORRECTION - Bringing Advanced Vascular Diagnostics to the Western US with the SmartVascular Dx\u2122 Test",
-            "url": "https://www.benzinga.com/pressreleases/25/08/g47223683/correction-bringing-advanced-vascular-diagnostics-to-the-western-us-with-the-smartvascular-dx-test",
-            "time_published": "20250819T223031",
-            "authors": [
-                "Globe Newswire"
-            ],
-            "summary": "IRVINE, Calif., Aug. 19, 2025 ( GLOBE NEWSWIRE ) -- MorningStar Laboratories, LLC., ( \"MSL\" or \"the Company\" ) , a leading developer of precision diagnostic tests that addresses unmet clinical needs, announced today corrections to the second paragraph of its press release under the same headline ...",
-            "banner_image": "https://www.benzinga.com/next-assets/images/schema-image-default.png",
-            "source": "Benzinga",
-            "category_within_source": "General",
-            "source_domain": "www.benzinga.com",
-            "topics": [
-                {
-                    "topic": "Technology",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Finance",
-                    "relevance_score": "0.5"
-                },
-                {
-                    "topic": "Financial Markets",
-                    "relevance_score": "0.360215"
-                }
-            ],
-            "overall_sentiment_score": 0.16066,
-            "overall_sentiment_label": "Somewhat-Bullish",
-            "ticker_sentiment": [
-                {
-                    "ticker": "HUM",
-                    "relevance_score": "0.050044",
-                    "ticker_sentiment_score": "0.1599",
-                    "ticker_sentiment_label": "Somewhat-Bullish"
-                },
-                {
-                    "ticker": "META",
-                    "relevance_score": "0.050044",
-                    "ticker_sentiment_score": "0.028986",
-                    "ticker_sentiment_label": "Neutral"
-                },
-                {
-                    "ticker": "MORN",
-                    "relevance_score": "0.050044",
-                    "ticker_sentiment_score": "0.028986",
                     "ticker_sentiment_label": "Neutral"
                 }
             ]
