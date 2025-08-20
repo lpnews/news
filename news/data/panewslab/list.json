@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "b4e0e405-e859-4b9d-937c-f9fc71dd8b40",
+            "title": "今日恐慌与贪婪指数降至44，等级由贪婪转为恐慌",
+            "description": "PANews 8月20日消息，据Alternative数据显示，今日加密货币恐慌与贪婪指数大幅降至44（昨日为56），市场情绪由“贪婪”转为“恐慌”。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/b4e0e405-e859-4b9d-937c-f9fc71dd8b40.html",
+            "pub_date": "2025-08-20 08:39:31",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "fda600c0-0b2d-4009-90e6-2f689bca9f53",
             "title": "黄立成的多头仓位目前浮亏达1368万美元",
             "description": "PANews 8月20日消息，据Onchain Lens报道，歌手黄立成（@machibigbrother）因市场持续下跌，其ETH（25倍）、BTC（40倍）、HYPE（10倍）、PUMP（5倍）多头仓位目前面临1368万美元浮动亏损。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，o1.exchange宣布完成420万美元融资，由Coinbase Ventures和AllianceDAO领投。\n平台正在Base链上打造首个全面交易终端，并推出新的现金返还计划，用户可享受45%返现率及41%推荐收益分成。交易终端功能包括：最快1区块内完成交易、多钱包管理与自托管钱包、跨链支持与桥接、TradingView企业级图表、Base链启动台集成以及Uniswap V4整合。此外，还提供高级订单功能如限价单、抢单和TWAP。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/aa36fea6-1507-4d5c-a476-9c28e0c854bc.html",
             "pub_date": "2025-08-19 22:46:39",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "enrx220d",
-            "title": "BTC跌破114000美元，日内下跌 1.86%",
-            "description": "PANews 8月19日消息，欧易OKX行情显示，BTC刚刚跌破114000美元，现报113991.80美元/枚，日内下跌 1.86%。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/enrx220d.html",
-            "pub_date": "2025-08-19 22:43:00",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
