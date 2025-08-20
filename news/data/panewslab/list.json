@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "82828ba0-488e-45ec-b5c8-ccc87b435966",
+            "title": "\"滚仓哥\"ETH高杠杆多头亏损621万美元全部平仓",
+            "description": "PANews 8月20日消息，据余烬报道，\"滚仓哥\"以12.5万美元滚仓做多ETH至699万美元，期间仓位最高增至1.46亿美元，因持续下跌被多次清算，最终认输全部平仓，本次亏损621万美元，剩余资金77.9万美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/82828ba0-488e-45ec-b5c8-ccc87b435966.html",
+            "pub_date": "2025-08-20 08:22:40",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "5d05137b-7d21-4564-aed0-ac9389143945",
             "title": "美媒：扎克伯格计划再次重组Meta的人工智能业务",
             "description": "PANews 8月20日消息，据纽约时报报道，过去几个月，Meta Platforms(META.O)首席执行官扎克伯格一直在重组公司的人工智能业务。现在他计划采取进一步的行动，这可能会加剧该技术业务的内部动荡。据两名知情人士透露，周二，Meta预计宣布将其人工智能部门——Meta超级智能实验室——分成四个小组。一个将专注于人工智能研究；一个专注于一种潜在强大的人工智能，称为“超级智能”；另一个是负责产品；还有一个是负责数据中心和其他人工智能硬件等基础设施。知情人士称，这些举措旨在更好地组织Meta，以便更快地开发人工智能产品，与其他公司竞争。知情人士还表示，一些人工智能高管预计将离开。Meta还在考虑整体缩减人工智能部门的规模，这可能包括裁员或将员工转移到公司的其他部门，因为该部门近年来已经发展到数千人。不过讨论仍在进行中，尚未做出最终决定。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据当地媒体报道，一位西班牙DeFi投资者因使用加密资产抵押贷款被税务机关要求缴纳约1050万美元的补税。西班牙税务局将该行为认定为资本收益，尽管投资者并未出售资产或实现利润。\n报道称，该投资者此前已申报所有加密货币交易并缴纳了584万美元税款，但三年后税务机关对其通过DeFi协议抵押资产以获得贷款的行为征税。税务顾问表示，这种解读缺乏经济和法律依据，与西班牙及欧盟法律中对资本收益的定义相违背。\n西班牙税务局将稳定币贷款及向DeFi协议（如Beefy或Tarot）转移代币的行为视为应税事件，此举引发争议。根据西班牙个人所得税法第33条，资本收益需体现实际经济利益及净资产变化。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/65158746-45c4-4f16-b451-6e8a021a496b.html",
             "pub_date": "2025-08-19 22:11:53",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "910e0eec-24f7-40e3-a689-de9fa07dd363",
-            "title": "Valantis收购Hyperliquid第二大流动质押平台StakedHYPE",
-            "description": "PANews 8月19日消息，去中心化交易协议Valantis宣布收购Hyperliquid区块链上第二大流动质押平台StakedHYPE，具体交易金额未披露。StakedHYPE的运营与开发将移交至Valantis Labs管理，其创始人Addison Spiegel将担任Valantis顾问。\nStakedHYPE总锁仓价值（TVL）超过2亿美元，仅次于Kinetiq，是Hyperliquid生态的重要组成部分。此前，Valantis已推出针对stHYPE和kHYPE的专属交易平台，目前两者的TVL总计约7000万美元，累计交易量超过5亿美元。\n未来，Valantis计划增强stHYPE代币的去中心化属性，深化与其DEX及Hyperliquid生态的整合，并将stHYPE发展为广泛的流动性网络。此次交易已完成，双方数周前开始具体谈判。Valantis背后投资方包括Kraken Ventures与Figment Capital等。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/910e0eec-24f7-40e3-a689-de9fa07dd363.html",
-            "pub_date": "2025-08-19 22:06:56",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
