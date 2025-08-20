@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "07e9d561-4cec-41b6-9451-8ad69aa09a53",
+            "title": "BitMine和SharpLink持仓ETH的成本价分别为3730美元和3478美元",
+            "description": "PANews 8月20日消息，据余烬统计，BitMine（BMNR）自7月9日开始增持ETH，截至8月17日持有1,523,373枚ETH，平均成本为3,730美元；SharpLink（SBET）自6月13日开始增持ETH，截至8月17日持有740,760枚ETH，平均成本为3,478美元。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/07e9d561-4cec-41b6-9451-8ad69aa09a53.html",
+            "pub_date": "2025-08-20 09:41:36",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "e0ed8c03-190a-4627-8475-ea2044efc9b8",
             "title": "港股加密货币概念大幅回调，新火科技跌超10%",
             "description": "PANews 8月20日消息，港股加密货币概念大幅回调，新火科技控股(01611.HK)跌超10%，欧科云链(01499.HK)跌超8%，博雅互动(00434.HK)、OLS集团(00863.HK)、国泰君安国际(01788.HK)等个股跟跌。",
@@ -186,16 +196,6 @@
             "description": "PANews 8月19日消息，据Onchain Lens监测，3个新创建的钱包刚从BitGo接收52,475枚ETH，价值约2.2044亿美元。分析认为，这些钱包可能与BitMNR存在关联。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/c21c6370-b453-465c-90f2-3f54b502feff.html",
             "pub_date": "2025-08-19 23:59:25",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "ec04023d-7a6d-4f86-a9c4-83f920aa10dc",
-            "title": "Coinbase将上线Useless Coin（USELESS）",
-            "description": "PANews 8月19日消息，Coinbase宣布将支持基于Solana网络的Useless Coin（USELESS）。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/ec04023d-7a6d-4f86-a9c4-83f920aa10dc.html",
-            "pub_date": "2025-08-19 23:51:00",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"

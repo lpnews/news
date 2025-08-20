@@ -1,10 +1,28 @@
 {
     "data": [
         {
+            "title": "恒指競價時段跌154點",
+            "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">港股競價時段下跌，恒生指數報24968點，跌154點，跌幅0.61%。 科技指數報5500點，跌41點，跌幅0.75%。 翰森製藥低開約5%，公司計劃折讓6.5%配股，集資約39.2億元。 天岳先進首日掛牌，開市報45.6元，較招股價高逾6%。</p></div>",
+            "link": "https://hk.news.yahoo.com/%E6%81%92%E6%8C%87%E7%AB%B6%E5%83%B9%E6%99%82%E6%AE%B5%E8%B7%8C154%E9%BB%9E-012823768.html",
+            "pub_date": "2025-08-20 09:45:41",
+            "source": "yahoo_finance_asia",
+            "kind": 1,
+            "language": "zh-HK"
+        },
+        {
             "title": "人行維持8月貸款市場報價利率不變",
             "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">人民銀行連續3個月維持貸款市場報價利率（LPR）不變。 8月的1年期LPR維持3厘，5年期以上LPR保持3.5厘。</p></div>",
             "link": "https://hk.news.yahoo.com/%E4%BA%BA%E8%A1%8C%E7%B6%AD%E6%8C%818%E6%9C%88%E8%B2%B8%E6%AC%BE%E5%B8%82%E5%A0%B4%E5%A0%B1%E5%83%B9%E5%88%A9%E7%8E%87%E4%B8%8D%E8%AE%8A-011208454.html",
             "pub_date": "2025-08-20 09:30:38",
+            "source": "yahoo_finance_asia",
+            "kind": 1,
+            "language": "zh-HK"
+        },
+        {
+            "title": "人民幣兌美元中間價跌至逾1周低位",
+            "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">人民幣中間價報7.1384兌1美元，較上日中間價跌25點子，跌至逾1星期低位，較市場預測偏強逾500點子。</p></div>",
+            "link": "https://hk.news.yahoo.com/%E4%BA%BA%E6%B0%91%E5%B9%A3%E5%85%8C%E7%BE%8E%E5%85%83%E4%B8%AD%E9%96%93%E5%83%B9%E8%B7%8C%E8%87%B3%E9%80%BE1%E5%91%A8%E4%BD%8E%E4%BD%8D-012730228.html",
+            "pub_date": "2025-08-20 09:45:43",
             "source": "yahoo_finance_asia",
             "kind": 1,
             "language": "zh-HK"
@@ -68,24 +86,6 @@
             "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">南韓股市在開市初段跌近2%，首爾綜合指數較早時報3093點，跌58點，跌幅1.84%。</p></div>",
             "link": "https://hk.news.yahoo.com/%E9%9F%93%E8%82%A1%E5%88%9D%E6%AE%B5%E8%B7%8C%E8%BF%912-002011373.html",
             "pub_date": "2025-08-20 08:30:43",
-            "source": "yahoo_finance_asia",
-            "kind": 1,
-            "language": "zh-HK"
-        },
-        {
-            "title": "日股初段跌約1%",
-            "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">日本股市在開市初段跌約1%，日經平均指數較早時報43124點，跌422點，跌幅0.97%。</p></div>",
-            "link": "https://hk.news.yahoo.com/%E6%97%A5%E8%82%A1%E5%88%9D%E6%AE%B5%E8%B7%8C%E7%B4%841-001953743.html",
-            "pub_date": "2025-08-20 08:30:44",
-            "source": "yahoo_finance_asia",
-            "kind": 1,
-            "language": "zh-HK"
-        },
-        {
-            "title": "英美期油跌逾1%　市場評估俄烏衝突前景",
-            "description": "<div class=\"atoms\"><p class=\"mb-module-gap break-words leading-[1.4] text-px20 lg:text-px18 lg:leading-[1.8] text-batcave\">國際油價跌逾1%，市場評估俄烏戰爭停火的前景，原油供應或增加。 倫敦布蘭特期油收市報每桶65.79美元，跌81美仙，跌幅1.2%。 周三到期9月份交割的紐約期油，報每桶62.35美元，跌1.07美元，跌幅約1.7%。</p></div>",
-            "link": "https://hk.news.yahoo.com/%E8%8B%B1%E7%BE%8E%E6%9C%9F%E6%B2%B9%E8%B7%8C%E9%80%BE1-%E5%B8%82%E5%A0%B4%E8%A9%95%E4%BC%B0%E4%BF%84%E7%83%8F%E8%A1%9D%E7%AA%81%E5%89%8D%E6%99%AF-223030113.html",
-            "pub_date": "2025-08-20 06:45:34",
             "source": "yahoo_finance_asia",
             "kind": 1,
             "language": "zh-HK"
