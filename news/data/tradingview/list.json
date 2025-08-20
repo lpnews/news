@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "tag:reuters.com,2025:newsml_FWN3UB0PV:0",
+            "title": "Air Canada Says Co Begins Relaunching Flights So Customers Can Travel Again",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>Air Canada </span><span>:</span></p><ul class=\"list-bmN0_SHH list--padded-bmN0_SHH\"><li class=\"listItem-bmN0_SHH\"><p class=\"\"><span>AIR CANADA: AIR CANADA BEGINS RELAUNCHING FLIGHTS SO CUSTOMERS CAN TRAVEL AGAIN</span></p></li><li class=\"listItem-bmN0_SHH\"><p class=\"\"><span>AIR CANADA - 155 FLIGHTS SCHEDULED TO DEPART TODAY FROM TORONTO, MONTREAL, AND VANCOUVER ACROSS NORTH AMERICA AND TO EUROPE, ASIA, SOUTH PACIFIC</span></p></li></ul><p class=\"\"><span>Source https://tinyurl.com/3sbzp954</span></p></span></div></div>",
+            "link": "https://www.tradingview.com/news/reuters.com,2025:newsml_FWN3UB0PV:0-air-canada-says-co-begins-relaunching-flights-so-customers-can-travel-again/",
+            "pub_date": "2025-08-20 08:48:25",
+            "source": "Reuters",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "tag:reuters.com,2025:newsml_L4N3UC01D:0",
+            "title": "Real estate asset manager HMC Capital rebounds from near five-year low",
+            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><p class=\"\"><span>** Shares of Australian real estate asset manager HMC Capital </span><span> surge 10% to A$3.61</span></p><p class=\"\"><span>** Earlier in the session, HMC stock posted its biggest intraday gain since April 10</span></p><p class=\"\"><span>** HMC top gainer in the ASX 200 benchmark index </span></p><p class=\"\"><span>** Stock rebounds from a 6.6% decline in the previous session, finishing at a near five-year low</span></p><p class=\"\"><span>** HMC fell on Tuesday after reporting FY25 earnings 18% below street view, and forecasting pre-tax operating earnings in FY26 below the previous year</span></p><p class=\"\"><span>** Stock down 63% YTD, including the day's moves</span></p></span></div></div>",
+            "link": "https://www.tradingview.com/news/reuters.com,2025:newsml_L4N3UC01D:0-real-estate-asset-manager-hmc-capital-rebounds-from-near-five-year-low/",
+            "pub_date": "2025-08-20 08:50:18",
+            "source": "Reuters",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "tradingview:ade2eadf26e47:0",
             "title": "Replimune Group CFO Sells Shares to Cover Tax Obligations",
             "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div><span><div class=\"tableContainer-VG8_37yK\"><table class=\"table-VG8_37yK\" data-no-swipe=\"true\"><tbody><tr><td><span>Reporter Name</span></td><td><span>Hill Emily Luisa</span></td></tr><tr><td><span>Relationship</span></td><td><span>Chief Financial Officer</span></td></tr><tr><td><span>Type</span></td><td><span>Sell</span></td></tr><tr><td><span>Amount</span></td><td><span>$49,156</span></td></tr><tr><td><span>SEC Filing</span></td><td><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1778279/000110465925080403/xslF345X05/tm2523886-1_4seq1.xml\" rel=\"nofollow\" target=\"_blank\">Form 4</a></td></tr></tbody></table></div><p class=\"\"><span>Replimune Group's Chief Financial Officer, Emily Luisa Hill, sold 9,154 shares of common stock on August 15, 2025, at a price of $5.37 per share, totaling $49,156. This sale was to cover tax withholding obligations related to the partial vesting of Restricted Stock Units. Following this transaction, Hill directly owns 134,368 shares of Replimune Group's common stock.</span></p><p class=\"\"><span>SEC Filing: </span><a class=\"link-zw5jRdec icon-zw5jRdec\" href=\"https://www.sec.gov/Archives/edgar/data/1778279/000110465925080403/xslF345X05/tm2523886-1_4seq1.xml\" rel=\"nofollow\" target=\"_blank\">Replimune Group, Inc. [ REPL ] - Form 4 - Aug. 19, 2025</a></p></span></div></div>",
@@ -277,26 +297,6 @@
             "link": "https://www.tradingview.com/news/DJN_DN20250819009790:0/",
             "pub_date": "2025-08-20 08:13:00",
             "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "DJN_DN20250819009793_20250819009793:0",
-            "title": "Woodside Energy Price Target Cut 0.6% to A$24.85/Share by UBS",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/DJN_DN20250819009793_20250819009793:0/",
-            "pub_date": "2025-08-20 08:14:00",
-            "source": "Dow Jones Newswires",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "macenews:5c54b9d1e094b:0",
-            "title": "JAPAN JULY EXPORT VOLUMES +1.2% Y/Y, 4TH STRAIGHT RISE DESPITE TRUMP TARIFFS; IMPORT VOLUMES +4.0% Y/Y, 5TH STRAIGHT RISE",
-            "description": "<div class=\"body-KX2tCBZq body-pIO_GYwT content-pIO_GYwT\"><div class=\"symbolsContainer-cBh_FN2P logosContainer-cwMMKgmm\" data-no-swipe=\"true\"></div><div></div></div>",
-            "link": "https://www.tradingview.com/news/macenews:5c54b9d1e094b:0-japan-july-export-volumes-1-2-y-y-4th-straight-rise-despite-trump-tariffs-import-volumes-4-0-y-y-5th-straight-rise/",
-            "pub_date": "2025-08-20 08:14:00",
-            "source": "Mace News",
             "kind": 1,
             "language": "en"
         }
