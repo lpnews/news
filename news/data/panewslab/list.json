@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": "5d05137b-7d21-4564-aed0-ac9389143945",
+            "title": "美媒：扎克伯格计划再次重组Meta的人工智能业务",
+            "description": "PANews 8月20日消息，据纽约时报报道，过去几个月，Meta Platforms(META.O)首席执行官扎克伯格一直在重组公司的人工智能业务。现在他计划采取进一步的行动，这可能会加剧该技术业务的内部动荡。据两名知情人士透露，周二，Meta预计宣布将其人工智能部门——Meta超级智能实验室——分成四个小组。一个将专注于人工智能研究；一个专注于一种潜在强大的人工智能，称为“超级智能”；另一个是负责产品；还有一个是负责数据中心和其他人工智能硬件等基础设施。知情人士称，这些举措旨在更好地组织Meta，以便更快地开发人工智能产品，与其他公司竞争。知情人士还表示，一些人工智能高管预计将离开。Meta还在考虑整体缩减人工智能部门的规模，这可能包括裁员或将员工转移到公司的其他部门，因为该部门近年来已经发展到数千人。不过讨论仍在进行中，尚未做出最终决定。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/5d05137b-7d21-4564-aed0-ac9389143945.html",
+            "pub_date": "2025-08-20 08:08:07",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
+            "id": "957c7e39-9472-47a5-839b-ebd4c4c83351",
+            "title": "美股收盘：纳指跌1.4%，英特尔逆势收涨近7%",
+            "description": "PANews 8月20日消息，美股周二收盘，道指微涨，标普500指数跌0.58%，纳指跌1.46%。英特尔(INTC.O)涨6.97%，英伟达(NVDA.O)跌超3%，Meta Platforms(META.O)跌2%。纳斯达克中国金龙指数收跌0.9%。",
+            "link": "https://www.panewslab.com/zh/sqarticledetails/957c7e39-9472-47a5-839b-ebd4c4c83351.html",
+            "pub_date": "2025-08-20 08:10:00",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "0a3498ec-2e86-495a-9a55-21cc2740da0e",
             "title": "知情人士：白宫考虑在布达佩斯举办泽连斯基与普京的和平会谈",
             "description": "PANews 8月20日消息，据Politico报道，一名特朗普政府官员和一名接近美国政府的人士透露，白宫正筹划在匈牙利首都布达佩斯举行一场美、俄、乌三国元首的可能会晤，作为结束这场旷日持久的战争所进行谈判的下一步。美国特勤局正在为这场峰会做准备。这两名匿名人士说，虽然特勤局通常会考察多个地点，最终的地点可能会改变，但布达佩斯正在成为白宫的首选。普京对特朗普说，他更喜欢莫斯科，法国总统马克龙则力促日内瓦成为理想的会晤地点。瑞士外长也不甘落后，他承诺，如果以中立著称的瑞士被选中参加和平谈判，将为普京提供针对悬而未决的战争罪指控的“豁免”。但对乌克兰来说，匈牙利将是一个尴尬的选择，因为这让人想起1994年的《布达佩斯备忘录》。当时，美、英和俄承诺尊重乌克兰的独立、主权和边界，以换取其放弃核武器。但2014年的袭击证明了该协议毫无意义，因为没有一个签署国提供军事力量来反击袭击。",
@@ -176,26 +196,6 @@
             "description": "PANews 8月19日消息，去中心化交易协议Valantis宣布收购Hyperliquid区块链上第二大流动质押平台StakedHYPE，具体交易金额未披露。StakedHYPE的运营与开发将移交至Valantis Labs管理，其创始人Addison Spiegel将担任Valantis顾问。\nStakedHYPE总锁仓价值（TVL）超过2亿美元，仅次于Kinetiq，是Hyperliquid生态的重要组成部分。此前，Valantis已推出针对stHYPE和kHYPE的专属交易平台，目前两者的TVL总计约7000万美元，累计交易量超过5亿美元。\n未来，Valantis计划增强stHYPE代币的去中心化属性，深化与其DEX及Hyperliquid生态的整合，并将stHYPE发展为广泛的流动性网络。此次交易已完成，双方数周前开始具体谈判。Valantis背后投资方包括Kraken Ventures与Figment Capital等。",
             "link": "https://www.panewslab.com/zh/sqarticledetails/910e0eec-24f7-40e3-a689-de9fa07dd363.html",
             "pub_date": "2025-08-19 22:06:56",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "b9c5cf63-b85c-4f6f-898c-cdbac224da6d",
-            "title": "Thumzup拟全股票收购Dogehash，布局Dogecoin及Litecoin矿业",
-            "description": "PANews 8月19日消息，由特朗普家族支持的社交媒体公司Thumzup宣布将以全股票交易方式收购专注于狗狗币和莱特币挖矿的工业级区块链矿企Dogehash Technologies。此次收购是其进军加密货币矿业的战略举措之一。Dogehash目前在北美运营2500台Scrypt ASIC矿机，主要使用可再生能源，并计划进一步扩展矿机规模。\nThumzup于7月通过普通股发行筹集了5000万美元资金，用于购买BTC、ETH、DOGE、LTC和XRP等资产，同时支持加密货币挖矿业务的发展。\n根据协议，Dogehash股东将以30.7百万股Thumzup股票交换其全部股份。合并后的公司将更名为“Dogehash Technologies Holdings, Inc.”，并以新代码“XDOG”在纳斯达克交易，预计交易将在年底前完成。\nThumzup表示，合并后的公司将成为全球领先的狗狗币挖矿平台，同时通过DogeOS生态系统中的DeFi产品质押狗狗币Layer-2基础设施，提升矿工收益并放大区块奖励之外的收益。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/b9c5cf63-b85c-4f6f-898c-cdbac224da6d.html",
-            "pub_date": "2025-08-19 22:10:21",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "59d039d1-ecdf-4191-9d4d-ea0e7ebee350",
-            "title": "SkyBridge Capital计划在Avalanche上实现3亿美元资产代币化",
-            "description": "PANews 8月19日消息，Anthony Scaramucci旗下投资公司SkyBridge Capital宣布计划将约3亿美元资产代币化，并部署至Avalanche区块链。这笔资金占SkyBridge管理资产的约10%，包括专注于比特币等非证券加密货币的基金及其他投资组合基金。代币化将通过合作伙伴Tokeny完成。\nSkyBridge此举顺应了金融巨头如BlackRock和Franklin Templeton等近期在区块链上的资产代币化趋势。\nAvalanche网络目前拥有近20亿美元资产，SkyBridge希望通过此次代币化推动传统金融与区块链技术的融合，同时展示区块链在成本节约方面的优势。",
-            "link": "https://www.panewslab.com/zh/sqarticledetails/59d039d1-ecdf-4191-9d4d-ea0e7ebee350.html",
-            "pub_date": "2025-08-19 22:02:50",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
